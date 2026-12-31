@@ -1,0 +1,796 @@
+{
+  "status": "Fixed author-designed synthetic retrieval checks; not educator gold or general accuracy.",
+  "corpus_sources": 1,
+  "chunks": 13,
+  "sections": 13,
+  "chapter_coverage": [
+    [
+      "Biology",
+      "11",
+      "Cell Cycle and Cell Division"
+    ],
+    [
+      "Biology",
+      "12",
+      "Molecular Basis of Inheritance"
+    ],
+    [
+      "Biology",
+      "12",
+      "Principles of Inheritance and Variation"
+    ],
+    [
+      "Chemistry",
+      "11",
+      "Equilibrium"
+    ],
+    [
+      "Chemistry",
+      "12",
+      "Electrochemistry"
+    ],
+    [
+      "Computer Science",
+      "11",
+      "Getting Started with Python"
+    ],
+    [
+      "Computer Science",
+      "12",
+      "Searching"
+    ],
+    [
+      "Computer Science",
+      "12",
+      "Sorting"
+    ],
+    [
+      "Computer Science",
+      "12",
+      "Structured Query Language (SQL)"
+    ],
+    [
+      "Mathematics",
+      "11",
+      "Complex Numbers and Quadratic Equations"
+    ],
+    [
+      "Mathematics",
+      "12",
+      "Matrices"
+    ],
+    [
+      "Physics",
+      "11",
+      "Work, Energy and Power"
+    ],
+    [
+      "Physics",
+      "12",
+      "Current Electricity"
+    ]
+  ],
+  "supported_questions": 10,
+  "unsupported_questions": 5,
+  "top1_hits": 10,
+  "chapter_top1_hits": 10,
+  "top2_hits": 10,
+  "mrr": 1.0,
+  "irrelevant_rejections": 5,
+  "constructor_seconds": 1.7195808000396937,
+  "index_status": "loaded_persistent",
+  "index_version": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+  "index_bytes": 71075,
+  "sparse_array_bytes": 14072,
+  "features": 1097,
+  "retrieval_p50_ms": 42.19930002000183,
+  "retrieval_p95_ms": 58.3892300375737,
+  "blocked_sources": [
+    {
+      "source_id": "openstax_chemistry2e_candidate",
+      "status": "blocked_pending_written_ai_permission"
+    },
+    {
+      "source_id": "ncert_textbooks_not_authorized",
+      "status": "blocked_no_content_authorization"
+    }
+  ],
+  "rows": [
+    {
+      "id": "RM1",
+      "question": "How can the discriminant tell whether a quadratic has real solutions?",
+      "expected_section": "math11_roots",
+      "expected_chapter": "ncert.math.11.04",
+      "result": {
+        "status": "retrieved",
+        "evidence": [
+          {
+            "id": "math11_roots_0",
+            "title": "Quadratic roots and the discriminant",
+            "subject": "Mathematics",
+            "class": "11",
+            "chapter_id": "ncert.math.11.04",
+            "text": "For a quadratic polynomial a*x^2+b*x+c with a nonzero, a root is a value of x that makes the polynomial zero. The discriminant is b^2-4*a*c. A positive discriminant gives two distinct real roots; zero gives one repeated real root; a negative discriminant gives no real roots. Over the complex numbers a quadratic still has two roots counted with multiplicity. A graph crosses the horizontal axis at a simple real root and touches it at a repeated root.",
+            "section_id": "math11_roots",
+            "chapter": "Complex Numbers and Quadratic Equations",
+            "source_id": "rv_original_fixtures_v1",
+            "source_title": "RoboVaani original educational prototype fixtures",
+            "author": "Original AI-assisted passages drafted for this project; not educator-reviewed",
+            "publisher": "RoboVaani project original prototype fixtures",
+            "attribution": "RoboVaani project original AI-assisted prototype fixtures, version 1. Draft educational material; no educator approval or NCERT endorsement.",
+            "license_identifier": "LicenseRef-RoboVaani-Original-Prototype-Fixture",
+            "license_url": "file:///C:/Users/vansh/OneDrive/Desktop/robovaani-model-research/01_educational_models/rag_resources/source_registry.json#rv_original_fixtures_v1",
+            "source_url": "file:///C:/Users/vansh/OneDrive/Desktop/robovaani-model-research/01_educational_models/rag_resources/fixtures.jsonl#math11_roots",
+            "locator": "fixtures.jsonl#math11_roots:0",
+            "sha256": "ea78bfd318ec44a2b2d29e8b9a19bec34cc9fc4a11848c5af9a9071d3ff534fb",
+            "educator_verified": false,
+            "citation_id": "R1",
+            "relevance": 0.37830527128628205,
+            "index_version": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+            "citation_url": "?rag_source=math11_roots_0&rag_index=f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127"
+          }
+        ],
+        "fingerprint": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+        "blocked_sources": [
+          {
+            "source_id": "openstax_chemistry2e_candidate",
+            "status": "blocked_pending_written_ai_permission"
+          },
+          {
+            "source_id": "ncert_textbooks_not_authorized",
+            "status": "blocked_no_content_authorization"
+          }
+        ],
+        "index_status": "loaded_persistent",
+        "coverage": "Small original AI-assisted fixture collection; not NCERT textbook content or educator gold.",
+        "score_meaning": "TF-IDF lexical relevance, not classifier confidence or factual correctness."
+      },
+      "latency_ms": 79.74700001068413,
+      "rank": 1,
+      "top1_correct": true,
+      "chapter_correct": true,
+      "correctly_rejected": false
+    },
+    {
+      "id": "RM2",
+      "question": "What is special about a repeated real root on the graph of a quadratic?",
+      "expected_section": "math11_roots",
+      "expected_chapter": "ncert.math.11.04",
+      "result": {
+        "status": "retrieved",
+        "evidence": [
+          {
+            "id": "math11_roots_0",
+            "title": "Quadratic roots and the discriminant",
+            "subject": "Mathematics",
+            "class": "11",
+            "chapter_id": "ncert.math.11.04",
+            "text": "For a quadratic polynomial a*x^2+b*x+c with a nonzero, a root is a value of x that makes the polynomial zero. The discriminant is b^2-4*a*c. A positive discriminant gives two distinct real roots; zero gives one repeated real root; a negative discriminant gives no real roots. Over the complex numbers a quadratic still has two roots counted with multiplicity. A graph crosses the horizontal axis at a simple real root and touches it at a repeated root.",
+            "section_id": "math11_roots",
+            "chapter": "Complex Numbers and Quadratic Equations",
+            "source_id": "rv_original_fixtures_v1",
+            "source_title": "RoboVaani original educational prototype fixtures",
+            "author": "Original AI-assisted passages drafted for this project; not educator-reviewed",
+            "publisher": "RoboVaani project original prototype fixtures",
+            "attribution": "RoboVaani project original AI-assisted prototype fixtures, version 1. Draft educational material; no educator approval or NCERT endorsement.",
+            "license_identifier": "LicenseRef-RoboVaani-Original-Prototype-Fixture",
+            "license_url": "file:///C:/Users/vansh/OneDrive/Desktop/robovaani-model-research/01_educational_models/rag_resources/source_registry.json#rv_original_fixtures_v1",
+            "source_url": "file:///C:/Users/vansh/OneDrive/Desktop/robovaani-model-research/01_educational_models/rag_resources/fixtures.jsonl#math11_roots",
+            "locator": "fixtures.jsonl#math11_roots:0",
+            "sha256": "ea78bfd318ec44a2b2d29e8b9a19bec34cc9fc4a11848c5af9a9071d3ff534fb",
+            "educator_verified": false,
+            "citation_id": "R1",
+            "relevance": 0.4321135189411389,
+            "index_version": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+            "citation_url": "?rag_source=math11_roots_0&rag_index=f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127"
+          }
+        ],
+        "fingerprint": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+        "blocked_sources": [
+          {
+            "source_id": "openstax_chemistry2e_candidate",
+            "status": "blocked_pending_written_ai_permission"
+          },
+          {
+            "source_id": "ncert_textbooks_not_authorized",
+            "status": "blocked_no_content_authorization"
+          }
+        ],
+        "index_status": "loaded_persistent",
+        "coverage": "Small original AI-assisted fixture collection; not NCERT textbook content or educator gold.",
+        "score_meaning": "TF-IDF lexical relevance, not classifier confidence or factual correctness."
+      },
+      "latency_ms": 40.503300027921796,
+      "rank": 1,
+      "top1_correct": true,
+      "chapter_correct": true,
+      "correctly_rejected": false
+    },
+    {
+      "id": "RP1",
+      "question": "In a parallel connection must each branch have the same voltage? Explain.",
+      "expected_section": "physics12_parallel",
+      "expected_chapter": "ncert.phys.12.03",
+      "result": {
+        "status": "retrieved",
+        "evidence": [
+          {
+            "id": "physics12_parallel_0",
+            "title": "Parallel branches and a fixed-voltage supply",
+            "subject": "Physics",
+            "class": "12",
+            "chapter_id": "ncert.phys.12.03",
+            "text": "Parallel circuit branches connect across the same pair of nodes, so each branch has the same potential difference. For ideal resistors and an ideal fixed-voltage supply, a branch current equals its voltage divided by its resistance. Total current is the sum of branch currents. Conductances add: the reciprocal of equivalent resistance is the sum of the reciprocals of branch resistances. Adding another finite positive parallel resistance lowers equivalent resistance and increases the supply current under these assumptions.",
+            "section_id": "physics12_parallel",
+            "chapter": "Current Electricity",
+            "source_id": "rv_original_fixtures_v1",
+            "source_title": "RoboVaani original educational prototype fixtures",
+            "author": "Original AI-assisted passages drafted for this project; not educator-reviewed",
+            "publisher": "RoboVaani project original prototype fixtures",
+            "attribution": "RoboVaani project original AI-assisted prototype fixtures, version 1. Draft educational material; no educator approval or NCERT endorsement.",
+            "license_identifier": "LicenseRef-RoboVaani-Original-Prototype-Fixture",
+            "license_url": "file:///C:/Users/vansh/OneDrive/Desktop/robovaani-model-research/01_educational_models/rag_resources/source_registry.json#rv_original_fixtures_v1",
+            "source_url": "file:///C:/Users/vansh/OneDrive/Desktop/robovaani-model-research/01_educational_models/rag_resources/fixtures.jsonl#physics12_parallel",
+            "locator": "fixtures.jsonl#physics12_parallel:0",
+            "sha256": "74cac675c85fd62a57bb43a5e2ebaeb8fcb72f4ee71240c3ccf3a6fbf5beb565",
+            "educator_verified": false,
+            "citation_id": "R1",
+            "relevance": 0.3364160701573138,
+            "index_version": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+            "citation_url": "?rag_source=physics12_parallel_0&rag_index=f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127"
+          }
+        ],
+        "fingerprint": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+        "blocked_sources": [
+          {
+            "source_id": "openstax_chemistry2e_candidate",
+            "status": "blocked_pending_written_ai_permission"
+          },
+          {
+            "source_id": "ncert_textbooks_not_authorized",
+            "status": "blocked_no_content_authorization"
+          }
+        ],
+        "index_status": "loaded_persistent",
+        "coverage": "Small original AI-assisted fixture collection; not NCERT textbook content or educator gold.",
+        "score_meaning": "TF-IDF lexical relevance, not classifier confidence or factual correctness."
+      },
+      "latency_ms": 42.19930002000183,
+      "rank": 1,
+      "top1_correct": true,
+      "chapter_correct": true,
+      "correctly_rejected": false
+    },
+    {
+      "id": "RP2",
+      "question": "What happens to supply current when another parallel branch is added to an ideal fixed-voltage source?",
+      "expected_section": "physics12_parallel",
+      "expected_chapter": "ncert.phys.12.03",
+      "result": {
+        "status": "retrieved",
+        "evidence": [
+          {
+            "id": "physics12_parallel_0",
+            "title": "Parallel branches and a fixed-voltage supply",
+            "subject": "Physics",
+            "class": "12",
+            "chapter_id": "ncert.phys.12.03",
+            "text": "Parallel circuit branches connect across the same pair of nodes, so each branch has the same potential difference. For ideal resistors and an ideal fixed-voltage supply, a branch current equals its voltage divided by its resistance. Total current is the sum of branch currents. Conductances add: the reciprocal of equivalent resistance is the sum of the reciprocals of branch resistances. Adding another finite positive parallel resistance lowers equivalent resistance and increases the supply current under these assumptions.",
+            "section_id": "physics12_parallel",
+            "chapter": "Current Electricity",
+            "source_id": "rv_original_fixtures_v1",
+            "source_title": "RoboVaani original educational prototype fixtures",
+            "author": "Original AI-assisted passages drafted for this project; not educator-reviewed",
+            "publisher": "RoboVaani project original prototype fixtures",
+            "attribution": "RoboVaani project original AI-assisted prototype fixtures, version 1. Draft educational material; no educator approval or NCERT endorsement.",
+            "license_identifier": "LicenseRef-RoboVaani-Original-Prototype-Fixture",
+            "license_url": "file:///C:/Users/vansh/OneDrive/Desktop/robovaani-model-research/01_educational_models/rag_resources/source_registry.json#rv_original_fixtures_v1",
+            "source_url": "file:///C:/Users/vansh/OneDrive/Desktop/robovaani-model-research/01_educational_models/rag_resources/fixtures.jsonl#physics12_parallel",
+            "locator": "fixtures.jsonl#physics12_parallel:0",
+            "sha256": "74cac675c85fd62a57bb43a5e2ebaeb8fcb72f4ee71240c3ccf3a6fbf5beb565",
+            "educator_verified": false,
+            "citation_id": "R1",
+            "relevance": 0.5161985221764755,
+            "index_version": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+            "citation_url": "?rag_source=physics12_parallel_0&rag_index=f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127"
+          }
+        ],
+        "fingerprint": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+        "blocked_sources": [
+          {
+            "source_id": "openstax_chemistry2e_candidate",
+            "status": "blocked_pending_written_ai_permission"
+          },
+          {
+            "source_id": "ncert_textbooks_not_authorized",
+            "status": "blocked_no_content_authorization"
+          }
+        ],
+        "index_status": "loaded_persistent",
+        "coverage": "Small original AI-assisted fixture collection; not NCERT textbook content or educator gold.",
+        "score_meaning": "TF-IDF lexical relevance, not classifier confidence or factual correctness."
+      },
+      "latency_ms": 42.30890003964305,
+      "rank": 1,
+      "top1_correct": true,
+      "chapter_correct": true,
+      "correctly_rejected": false
+    },
+    {
+      "id": "RC1",
+      "question": "Does compression change an ideal-gas equilibrium constant if temperature is held fixed?",
+      "expected_section": "chem11_equilibrium",
+      "expected_chapter": "ncert.chem.11.06",
+      "result": {
+        "status": "retrieved",
+        "evidence": [
+          {
+            "id": "chem11_equilibrium_0",
+            "title": "Mechanical perturbations of an ideal gas equilibrium",
+            "subject": "Chemistry",
+            "class": "11",
+            "chapter_id": "ncert.chem.11.06",
+            "text": "For an initially equilibrated closed ideal-gas mixture at fixed temperature, reducing volume initially scales all reacting partial pressures upward by the same factor s. The reaction quotient scales by s raised to the product gas coefficients minus the reactant gas coefficients. The subsequent reaction restores Q to K. Compression favors the side with fewer gas coefficients; equal gas counts give no such shift. Adding inert gas at fixed volume leaves reacting partial pressures unchanged; at fixed total pressure it expands the mixture and favors more gas coefficients. Total pressure alone does not specify the perturbation. K is unchanged at fixed temperature; coefficients do not supply mixture fractions or reaction enthalpy.",
+            "section_id": "chem11_equilibrium",
+            "chapter": "Equilibrium",
+            "source_id": "rv_original_fixtures_v1",
+            "source_title": "RoboVaani original educational prototype fixtures",
+            "author": "Original AI-assisted passages drafted for this project; not educator-reviewed",
+            "publisher": "RoboVaani project original prototype fixtures",
+            "attribution": "RoboVaani project original AI-assisted prototype fixtures, version 1. Draft educational material; no educator approval or NCERT endorsement.",
+            "license_identifier": "LicenseRef-RoboVaani-Original-Prototype-Fixture",
+            "license_url": "file:///C:/Users/vansh/OneDrive/Desktop/robovaani-model-research/01_educational_models/rag_resources/source_registry.json#rv_original_fixtures_v1",
+            "source_url": "file:///C:/Users/vansh/OneDrive/Desktop/robovaani-model-research/01_educational_models/rag_resources/fixtures.jsonl#chem11_equilibrium",
+            "locator": "fixtures.jsonl#chem11_equilibrium:0",
+            "sha256": "a8d1585a258f27040d45305c4eab1dfacceabfe4bb879f995be2a21ac244aa4d",
+            "educator_verified": false,
+            "citation_id": "R1",
+            "relevance": 0.3225572542810212,
+            "index_version": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+            "citation_url": "?rag_source=chem11_equilibrium_0&rag_index=f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127"
+          }
+        ],
+        "fingerprint": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+        "blocked_sources": [
+          {
+            "source_id": "openstax_chemistry2e_candidate",
+            "status": "blocked_pending_written_ai_permission"
+          },
+          {
+            "source_id": "ncert_textbooks_not_authorized",
+            "status": "blocked_no_content_authorization"
+          }
+        ],
+        "index_status": "loaded_persistent",
+        "coverage": "Small original AI-assisted fixture collection; not NCERT textbook content or educator gold.",
+        "score_meaning": "TF-IDF lexical relevance, not classifier confidence or factual correctness."
+      },
+      "latency_ms": 47.97149996738881,
+      "rank": 1,
+      "top1_correct": true,
+      "chapter_correct": true,
+      "correctly_rejected": false
+    },
+    {
+      "id": "RC2",
+      "question": "Why must we specify how pressure is changed before predicting a gas equilibrium response?",
+      "expected_section": "chem11_equilibrium",
+      "expected_chapter": "ncert.chem.11.06",
+      "result": {
+        "status": "retrieved",
+        "evidence": [
+          {
+            "id": "chem11_equilibrium_0",
+            "title": "Mechanical perturbations of an ideal gas equilibrium",
+            "subject": "Chemistry",
+            "class": "11",
+            "chapter_id": "ncert.chem.11.06",
+            "text": "For an initially equilibrated closed ideal-gas mixture at fixed temperature, reducing volume initially scales all reacting partial pressures upward by the same factor s. The reaction quotient scales by s raised to the product gas coefficients minus the reactant gas coefficients. The subsequent reaction restores Q to K. Compression favors the side with fewer gas coefficients; equal gas counts give no such shift. Adding inert gas at fixed volume leaves reacting partial pressures unchanged; at fixed total pressure it expands the mixture and favors more gas coefficients. Total pressure alone does not specify the perturbation. K is unchanged at fixed temperature; coefficients do not supply mixture fractions or reaction enthalpy.",
+            "section_id": "chem11_equilibrium",
+            "chapter": "Equilibrium",
+            "source_id": "rv_original_fixtures_v1",
+            "source_title": "RoboVaani original educational prototype fixtures",
+            "author": "Original AI-assisted passages drafted for this project; not educator-reviewed",
+            "publisher": "RoboVaani project original prototype fixtures",
+            "attribution": "RoboVaani project original AI-assisted prototype fixtures, version 1. Draft educational material; no educator approval or NCERT endorsement.",
+            "license_identifier": "LicenseRef-RoboVaani-Original-Prototype-Fixture",
+            "license_url": "file:///C:/Users/vansh/OneDrive/Desktop/robovaani-model-research/01_educational_models/rag_resources/source_registry.json#rv_original_fixtures_v1",
+            "source_url": "file:///C:/Users/vansh/OneDrive/Desktop/robovaani-model-research/01_educational_models/rag_resources/fixtures.jsonl#chem11_equilibrium",
+            "locator": "fixtures.jsonl#chem11_equilibrium:0",
+            "sha256": "a8d1585a258f27040d45305c4eab1dfacceabfe4bb879f995be2a21ac244aa4d",
+            "educator_verified": false,
+            "citation_id": "R1",
+            "relevance": 0.2874756567779279,
+            "index_version": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+            "citation_url": "?rag_source=chem11_equilibrium_0&rag_index=f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127"
+          }
+        ],
+        "fingerprint": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+        "blocked_sources": [
+          {
+            "source_id": "openstax_chemistry2e_candidate",
+            "status": "blocked_pending_written_ai_permission"
+          },
+          {
+            "source_id": "ncert_textbooks_not_authorized",
+            "status": "blocked_no_content_authorization"
+          }
+        ],
+        "index_status": "loaded_persistent",
+        "coverage": "Small original AI-assisted fixture collection; not NCERT textbook content or educator gold.",
+        "score_meaning": "TF-IDF lexical relevance, not classifier confidence or factual correctness."
+      },
+      "latency_ms": 49.235900049097836,
+      "rank": 1,
+      "top1_correct": true,
+      "chapter_correct": true,
+      "correctly_rejected": false
+    },
+    {
+      "id": "RB1",
+      "question": "Why can a recessive allele be hidden in a heterozygote?",
+      "expected_section": "bio12_monohybrid",
+      "expected_chapter": "ncert.bio.12.04",
+      "result": {
+        "status": "retrieved",
+        "evidence": [
+          {
+            "id": "bio12_monohybrid_0",
+            "title": "Segregation and complete dominance",
+            "subject": "Biology",
+            "class": "12",
+            "chapter_id": "ncert.bio.12.04",
+            "text": "At a single autosomal locus in a diploid organism, a heterozygote has two different alleles. Under equal segregation each gamete carries one allele from that parent. Combining parental gamete probabilities gives expected offspring genotype probabilities. Complete dominance is an additional phenotype assumption: a heterozygote expresses the dominant phenotype, so a recessive allele can be present without the recessive phenotype appearing. Dominance does not mean an allele is more frequent in a population. Small families need not reproduce exact theoretical ratios.",
+            "section_id": "bio12_monohybrid",
+            "chapter": "Principles of Inheritance and Variation",
+            "source_id": "rv_original_fixtures_v1",
+            "source_title": "RoboVaani original educational prototype fixtures",
+            "author": "Original AI-assisted passages drafted for this project; not educator-reviewed",
+            "publisher": "RoboVaani project original prototype fixtures",
+            "attribution": "RoboVaani project original AI-assisted prototype fixtures, version 1. Draft educational material; no educator approval or NCERT endorsement.",
+            "license_identifier": "LicenseRef-RoboVaani-Original-Prototype-Fixture",
+            "license_url": "file:///C:/Users/vansh/OneDrive/Desktop/robovaani-model-research/01_educational_models/rag_resources/source_registry.json#rv_original_fixtures_v1",
+            "source_url": "file:///C:/Users/vansh/OneDrive/Desktop/robovaani-model-research/01_educational_models/rag_resources/fixtures.jsonl#bio12_monohybrid",
+            "locator": "fixtures.jsonl#bio12_monohybrid:0",
+            "sha256": "3db0d93a300e8c2d6f28ef92ffe22ee20714d884e64ad9c90935e93ed20984b6",
+            "educator_verified": false,
+            "citation_id": "R1",
+            "relevance": 0.29469611610604424,
+            "index_version": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+            "citation_url": "?rag_source=bio12_monohybrid_0&rag_index=f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127"
+          }
+        ],
+        "fingerprint": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+        "blocked_sources": [
+          {
+            "source_id": "openstax_chemistry2e_candidate",
+            "status": "blocked_pending_written_ai_permission"
+          },
+          {
+            "source_id": "ncert_textbooks_not_authorized",
+            "status": "blocked_no_content_authorization"
+          }
+        ],
+        "index_status": "loaded_persistent",
+        "coverage": "Small original AI-assisted fixture collection; not NCERT textbook content or educator gold.",
+        "score_meaning": "TF-IDF lexical relevance, not classifier confidence or factual correctness."
+      },
+      "latency_ms": 42.284500086680055,
+      "rank": 1,
+      "top1_correct": true,
+      "chapter_correct": true,
+      "correctly_rejected": false
+    },
+    {
+      "id": "RB2",
+      "question": "Does dominance mean that an allele occurs more frequently in a population?",
+      "expected_section": "bio12_monohybrid",
+      "expected_chapter": "ncert.bio.12.04",
+      "result": {
+        "status": "retrieved",
+        "evidence": [
+          {
+            "id": "bio12_monohybrid_0",
+            "title": "Segregation and complete dominance",
+            "subject": "Biology",
+            "class": "12",
+            "chapter_id": "ncert.bio.12.04",
+            "text": "At a single autosomal locus in a diploid organism, a heterozygote has two different alleles. Under equal segregation each gamete carries one allele from that parent. Combining parental gamete probabilities gives expected offspring genotype probabilities. Complete dominance is an additional phenotype assumption: a heterozygote expresses the dominant phenotype, so a recessive allele can be present without the recessive phenotype appearing. Dominance does not mean an allele is more frequent in a population. Small families need not reproduce exact theoretical ratios.",
+            "section_id": "bio12_monohybrid",
+            "chapter": "Principles of Inheritance and Variation",
+            "source_id": "rv_original_fixtures_v1",
+            "source_title": "RoboVaani original educational prototype fixtures",
+            "author": "Original AI-assisted passages drafted for this project; not educator-reviewed",
+            "publisher": "RoboVaani project original prototype fixtures",
+            "attribution": "RoboVaani project original AI-assisted prototype fixtures, version 1. Draft educational material; no educator approval or NCERT endorsement.",
+            "license_identifier": "LicenseRef-RoboVaani-Original-Prototype-Fixture",
+            "license_url": "file:///C:/Users/vansh/OneDrive/Desktop/robovaani-model-research/01_educational_models/rag_resources/source_registry.json#rv_original_fixtures_v1",
+            "source_url": "file:///C:/Users/vansh/OneDrive/Desktop/robovaani-model-research/01_educational_models/rag_resources/fixtures.jsonl#bio12_monohybrid",
+            "locator": "fixtures.jsonl#bio12_monohybrid:0",
+            "sha256": "3db0d93a300e8c2d6f28ef92ffe22ee20714d884e64ad9c90935e93ed20984b6",
+            "educator_verified": false,
+            "citation_id": "R1",
+            "relevance": 0.29633133302126635,
+            "index_version": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+            "citation_url": "?rag_source=bio12_monohybrid_0&rag_index=f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127"
+          }
+        ],
+        "fingerprint": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+        "blocked_sources": [
+          {
+            "source_id": "openstax_chemistry2e_candidate",
+            "status": "blocked_pending_written_ai_permission"
+          },
+          {
+            "source_id": "ncert_textbooks_not_authorized",
+            "status": "blocked_no_content_authorization"
+          }
+        ],
+        "index_status": "loaded_persistent",
+        "coverage": "Small original AI-assisted fixture collection; not NCERT textbook content or educator gold.",
+        "score_meaning": "TF-IDF lexical relevance, not classifier confidence or factual correctness."
+      },
+      "latency_ms": 42.402799939736724,
+      "rank": 1,
+      "top1_correct": true,
+      "chapter_correct": true,
+      "correctly_rejected": false
+    },
+    {
+      "id": "RS1",
+      "question": "Why can bubble sort preserve the original order of equal entries?",
+      "expected_section": "cs12_sorting",
+      "expected_chapter": "ncert.cs.12.05",
+      "result": {
+        "status": "retrieved",
+        "evidence": [
+          {
+            "id": "cs12_sorting_0",
+            "title": "Sorting passes, stability and early stopping",
+            "subject": "Computer Science",
+            "class": "12",
+            "chapter_id": "ncert.cs.12.05",
+            "text": "Bubble sort repeatedly compares adjacent entries and swaps a pair when it is out of the requested order. In an ascending left-to-right full pass, a largest remaining entry moves to the right end of the unsorted region. Equal entries are not swapped by a strict greater-than comparison, which preserves their relative order and makes that version stable. Selection sort instead selects a minimum from the unsorted region and places it at the next position; its ordinary swap-based version is not generally stable. A pass with no swaps permits bubble sort to stop early. A requested fixed full-pass trace can still show unchanged passes.",
+            "section_id": "cs12_sorting",
+            "chapter": "Sorting",
+            "source_id": "rv_original_fixtures_v1",
+            "source_title": "RoboVaani original educational prototype fixtures",
+            "author": "Original AI-assisted passages drafted for this project; not educator-reviewed",
+            "publisher": "RoboVaani project original prototype fixtures",
+            "attribution": "RoboVaani project original AI-assisted prototype fixtures, version 1. Draft educational material; no educator approval or NCERT endorsement.",
+            "license_identifier": "LicenseRef-RoboVaani-Original-Prototype-Fixture",
+            "license_url": "file:///C:/Users/vansh/OneDrive/Desktop/robovaani-model-research/01_educational_models/rag_resources/source_registry.json#rv_original_fixtures_v1",
+            "source_url": "file:///C:/Users/vansh/OneDrive/Desktop/robovaani-model-research/01_educational_models/rag_resources/fixtures.jsonl#cs12_sorting",
+            "locator": "fixtures.jsonl#cs12_sorting:0",
+            "sha256": "adf2bcb319aa50dd37311c6abac51968e9e7b064e76d63f369c9386aad15447a",
+            "educator_verified": false,
+            "citation_id": "R1",
+            "relevance": 0.3234528961380714,
+            "index_version": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+            "citation_url": "?rag_source=cs12_sorting_0&rag_index=f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127"
+          }
+        ],
+        "fingerprint": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+        "blocked_sources": [
+          {
+            "source_id": "openstax_chemistry2e_candidate",
+            "status": "blocked_pending_written_ai_permission"
+          },
+          {
+            "source_id": "ncert_textbooks_not_authorized",
+            "status": "blocked_no_content_authorization"
+          }
+        ],
+        "index_status": "loaded_persistent",
+        "coverage": "Small original AI-assisted fixture collection; not NCERT textbook content or educator gold.",
+        "score_meaning": "TF-IDF lexical relevance, not classifier confidence or factual correctness."
+      },
+      "latency_ms": 42.60779998730868,
+      "rank": 1,
+      "top1_correct": true,
+      "chapter_correct": true,
+      "correctly_rejected": false
+    },
+    {
+      "id": "RS2",
+      "question": "Why does binary search need its input arranged in sorted order?",
+      "expected_section": "cs12_searching",
+      "expected_chapter": "ncert.cs.12.06",
+      "result": {
+        "status": "retrieved",
+        "evidence": [
+          {
+            "id": "cs12_searching_0",
+            "title": "Binary search and its sorted-input requirement",
+            "subject": "Computer Science",
+            "class": "12",
+            "chapter_id": "ncert.cs.12.06",
+            "text": "Binary search maintains a candidate interval in a sorted sequence. It compares the target to a middle entry, then discards the half that cannot contain the target under the chosen ordering. An empty candidate interval means the target was not found. The number of comparisons grows logarithmically with the sequence length. Applying the same half-discarding rule to an unsorted sequence is not valid. With repeated values a basic binary search may find any matching position; a first-occurrence search needs an additional boundary convention.",
+            "section_id": "cs12_searching",
+            "chapter": "Searching",
+            "source_id": "rv_original_fixtures_v1",
+            "source_title": "RoboVaani original educational prototype fixtures",
+            "author": "Original AI-assisted passages drafted for this project; not educator-reviewed",
+            "publisher": "RoboVaani project original prototype fixtures",
+            "attribution": "RoboVaani project original AI-assisted prototype fixtures, version 1. Draft educational material; no educator approval or NCERT endorsement.",
+            "license_identifier": "LicenseRef-RoboVaani-Original-Prototype-Fixture",
+            "license_url": "file:///C:/Users/vansh/OneDrive/Desktop/robovaani-model-research/01_educational_models/rag_resources/source_registry.json#rv_original_fixtures_v1",
+            "source_url": "file:///C:/Users/vansh/OneDrive/Desktop/robovaani-model-research/01_educational_models/rag_resources/fixtures.jsonl#cs12_searching",
+            "locator": "fixtures.jsonl#cs12_searching:0",
+            "sha256": "6b4c00de52575fa0926a2a0581e1fc7d9b6791a0cb3f5591783292918697b656",
+            "educator_verified": false,
+            "citation_id": "R1",
+            "relevance": 0.3258839985322521,
+            "index_version": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+            "citation_url": "?rag_source=cs12_searching_0&rag_index=f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127"
+          }
+        ],
+        "fingerprint": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+        "blocked_sources": [
+          {
+            "source_id": "openstax_chemistry2e_candidate",
+            "status": "blocked_pending_written_ai_permission"
+          },
+          {
+            "source_id": "ncert_textbooks_not_authorized",
+            "status": "blocked_no_content_authorization"
+          }
+        ],
+        "index_status": "loaded_persistent",
+        "coverage": "Small original AI-assisted fixture collection; not NCERT textbook content or educator gold.",
+        "score_meaning": "TF-IDF lexical relevance, not classifier confidence or factual correctness."
+      },
+      "latency_ms": 37.903000018559396,
+      "rank": 1,
+      "top1_correct": true,
+      "chapter_correct": true,
+      "correctly_rejected": false
+    },
+    {
+      "id": "RN1",
+      "question": "How do black holes emit Hawking radiation?",
+      "expected_section": "",
+      "expected_chapter": "",
+      "result": {
+        "status": "no_coverage",
+        "evidence": [],
+        "fingerprint": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+        "blocked_sources": [
+          {
+            "source_id": "openstax_chemistry2e_candidate",
+            "status": "blocked_pending_written_ai_permission"
+          },
+          {
+            "source_id": "ncert_textbooks_not_authorized",
+            "status": "blocked_no_content_authorization"
+          }
+        ],
+        "index_status": "loaded_persistent",
+        "coverage": "Small original AI-assisted fixture collection; not NCERT textbook content or educator gold.",
+        "score_meaning": "TF-IDF lexical relevance, not classifier confidence or factual correctness."
+      },
+      "latency_ms": 36.13790008239448,
+      "rank": null,
+      "top1_correct": false,
+      "chapter_correct": false,
+      "correctly_rejected": true
+    },
+    {
+      "id": "RN2",
+      "question": "Explain the immune mechanisms involved in a vaccine response.",
+      "expected_section": "",
+      "expected_chapter": "",
+      "result": {
+        "status": "no_coverage",
+        "evidence": [],
+        "fingerprint": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+        "blocked_sources": [
+          {
+            "source_id": "openstax_chemistry2e_candidate",
+            "status": "blocked_pending_written_ai_permission"
+          },
+          {
+            "source_id": "ncert_textbooks_not_authorized",
+            "status": "blocked_no_content_authorization"
+          }
+        ],
+        "index_status": "loaded_persistent",
+        "coverage": "Small original AI-assisted fixture collection; not NCERT textbook content or educator gold.",
+        "score_meaning": "TF-IDF lexical relevance, not classifier confidence or factual correctness."
+      },
+      "latency_ms": 36.74240002874285,
+      "rank": null,
+      "top1_correct": false,
+      "chapter_correct": false,
+      "correctly_rejected": true
+    },
+    {
+      "id": "RN3",
+      "question": "Describe the mechanism of electrophilic nitration of benzene.",
+      "expected_section": "",
+      "expected_chapter": "",
+      "result": {
+        "status": "no_coverage",
+        "evidence": [],
+        "fingerprint": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+        "blocked_sources": [
+          {
+            "source_id": "openstax_chemistry2e_candidate",
+            "status": "blocked_pending_written_ai_permission"
+          },
+          {
+            "source_id": "ncert_textbooks_not_authorized",
+            "status": "blocked_no_content_authorization"
+          }
+        ],
+        "index_status": "loaded_persistent",
+        "coverage": "Small original AI-assisted fixture collection; not NCERT textbook content or educator gold.",
+        "score_meaning": "TF-IDF lexical relevance, not classifier confidence or factual correctness."
+      },
+      "latency_ms": 40.60059995390475,
+      "rank": null,
+      "top1_correct": false,
+      "chapter_correct": false,
+      "correctly_rejected": true
+    },
+    {
+      "id": "RN4",
+      "question": "Explain integration by parts for a product of differentiable functions.",
+      "expected_section": "",
+      "expected_chapter": "",
+      "result": {
+        "status": "no_coverage",
+        "evidence": [],
+        "fingerprint": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+        "blocked_sources": [
+          {
+            "source_id": "openstax_chemistry2e_candidate",
+            "status": "blocked_pending_written_ai_permission"
+          },
+          {
+            "source_id": "ncert_textbooks_not_authorized",
+            "status": "blocked_no_content_authorization"
+          }
+        ],
+        "index_status": "loaded_persistent",
+        "coverage": "Small original AI-assisted fixture collection; not NCERT textbook content or educator gold.",
+        "score_meaning": "TF-IDF lexical relevance, not classifier confidence or factual correctness."
+      },
+      "latency_ms": 40.470599895343184,
+      "rank": null,
+      "top1_correct": false,
+      "chapter_correct": false,
+      "correctly_rejected": true
+    },
+    {
+      "id": "RN5",
+      "question": "How does a network router select the next hop for a packet?",
+      "expected_section": "",
+      "expected_chapter": "",
+      "result": {
+        "status": "no_coverage",
+        "evidence": [],
+        "fingerprint": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+        "blocked_sources": [
+          {
+            "source_id": "openstax_chemistry2e_candidate",
+            "status": "blocked_pending_written_ai_permission"
+          },
+          {
+            "source_id": "ncert_textbooks_not_authorized",
+            "status": "blocked_no_content_authorization"
+          }
+        ],
+        "index_status": "loaded_persistent",
+        "coverage": "Small original AI-assisted fixture collection; not NCERT textbook content or educator gold.",
+        "score_meaning": "TF-IDF lexical relevance, not classifier confidence or factual correctness."
+      },
+      "latency_ms": 41.15629999432713,
+      "rank": null,
+      "top1_correct": false,
+      "chapter_correct": false,
+      "correctly_rejected": true
+    }
+  ],
+  "limitation": "One original fixture collection. Lexical relevance, source attribution and chapter labels are not factual-entailment or educator accuracy measurements."
+}

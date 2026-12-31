@@ -1,0 +1,22 @@
+{
+  "phase": "7E",
+  "closed": false,
+  "phase8_resumed": false,
+  "current_voice_run_verified": [],
+  "pending": [
+    "five-subject real recordings",
+    "heart regression",
+    "multiple/remove/clear voice commands",
+    "real silence and background noise",
+    "live state isolation",
+    "Qwen call-count comparison",
+    "live highlighted exports",
+    "final protection audit"
+  ],
+  "integration_initial": {
+    "passed": 17,
+    "failed": 3
+  },
+  "integration_targeted_recheck_passed": 3,
+  "offline_smoke_metric_regressions_passed": 4
+}

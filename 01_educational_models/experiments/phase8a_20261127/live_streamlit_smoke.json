@@ -1,0 +1,891 @@
+{
+  "rows": [
+    {
+      "id": "M03",
+      "subject_hint": "Mathematics",
+      "question": "Differentiate 5*x^4-2*x+7 with respect to x.",
+      "test_mode": "real Streamlit AppTest + real Ollama; no browser/microphone",
+      "result": {
+        "question": "Differentiate 5*x^4-2*x+7 with respect to x.",
+        "classification": {
+          "question": "Differentiate 5*x^4-2*x+7 with respect to x.",
+          "subject": "Mathematics",
+          "confidence": 0.9691726565361023,
+          "chapter": "Differentiation",
+          "classification_revision": "phase2-20261022+validated-context-20261027",
+          "subject_review_policy": "top_two_margin",
+          "subject_candidates": [
+            [
+              "Mathematics",
+              0.9691726565361023
+            ],
+            [
+              "Physics",
+              0.01700514554977417
+            ],
+            [
+              "Computer Science",
+              0.005443527828902006
+            ],
+            [
+              "Biology",
+              0.00421162461861968
+            ],
+            [
+              "Chemistry",
+              0.004167020320892334
+            ]
+          ],
+          "subject_reviewed": false,
+          "subject_margin": 0.9521675109863281,
+          "raw_subject": "Mathematics",
+          "subject_method": "DistilBERT",
+          "subject_review_reason": "",
+          "visual_consistency": {},
+          "routing_uncertainty": {
+            "subject": false,
+            "chapter": false,
+            "reason": ""
+          },
+          "chapter_method": "Qwen-reviewed Mathematics classifier",
+          "difficulty": "Moderate",
+          "raw_difficulty": "Easy",
+          "difficulty_method": "Qwen learning-demand rubric (Class 11-12)",
+          "difficulty_reason": "The question requires the application of the power rule for differentiation, which is a standard method in calculus. The learner needs to apply this rule to each term in the polynomial expression.",
+          "scope_review": "educational",
+          "warnings": [
+            "Difficulty is experimental and relative to Class 11-12. Subject confidence is uncalibrated and does not detect unsupported topics."
+          ],
+          "timings": {
+            "subject_ms": 285.1594000021578,
+            "chapter_ms": 15098.668699996779,
+            "difficulty_ms": 10201.512699997693
+          }
+        },
+        "answer": {
+          "concept": "To differentiate the function 5*x^4 - 2*x + 7 with respect to x, we will use the power rule of differentiation.",
+          "steps": [
+            "The power rule states that if f(x) = x^n, then f'(x) = n*x^(n-1).",
+            "Applying the power rule to each term in the function 5*x^4 - 2*x + 7:",
+            "1. For the term 5*x^4, the derivative is 4*5*x^(4-1) = 20*x^3.",
+            "2. For the term -2*x, the derivative is -2*1*x^(1-1) = -2.",
+            "3. For the constant term 7, the derivative is 0 since the derivative of a constant is zero.",
+            "Combining these results, the derivative of 5*x^4 - 2*x + 7 with respect to x is 20*x^3 - 2."
+          ],
+          "final_answer": "20*x^3 - 2",
+          "uncertainty": "Limited checks applied: derivative. The complete explanation is not certified.",
+          "status": "ok",
+          "presentation_safety": {
+            "issues": []
+          },
+          "unverified_source_links": [],
+          "markdown": "### Concept\n\nTo differentiate the function 5*x^4 - 2*x + 7 with respect to x, we will use the power rule of differentiation.\n\n### Step-by-step solution\n\n1. The power rule states that if f(x) = x^n, then f'(x) = n*x^(n-1).\n\n2. Applying the power rule to each term in the function 5*x^4 - 2*x + 7:\n\n3. 1. For the term 5*x^4, the derivative is 4*5*x^(4-1) = 20*x^3.\n\n4. 2. For the term -2*x, the derivative is -2*1*x^(1-1) = -2.\n\n5. 3. For the constant term 7, the derivative is 0 since the derivative of a constant is zero.\n\n6. Combining these results, the derivative of 5*x^4 - 2*x + 7 with respect to x is 20*x^3 - 2.\n\n### Final answer\n\n20*x^3 - 2\n\n**Uncertainty:** Limited checks applied: derivative. The complete explanation is not certified.",
+          "math_validation": {
+            "checks": [],
+            "incorrect": false,
+            "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+            "task_check": {
+              "checked": true,
+              "valid": true,
+              "expected": "20*x**3 - 2",
+              "parsed_final": "20*x**3 - 2",
+              "kind": "polynomial derivative"
+            },
+            "scalar_check": {
+              "checked": false,
+              "reason": "No supported unambiguous scalar calculation was recognized."
+            }
+          },
+          "content_validation": {
+            "issues": []
+          },
+          "fact_validation": {
+            "reference_ids": [],
+            "issues": [],
+            "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+          },
+          "presentation_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "completeness": {
+            "checked": true,
+            "covered": [
+              "answer"
+            ],
+            "requested": [
+              "answer"
+            ],
+            "issues": [],
+            "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+          },
+          "task_verification": {
+            "checks": {
+              "concepts": {
+                "checked": false,
+                "valid": true,
+                "issues": [],
+                "topics": [],
+                "gas_equilibrium_context": null,
+                "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+              },
+              "quantity_equalities": {
+                "checked": false,
+                "valid": true,
+                "checks": [],
+                "issues": [],
+                "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+              },
+              "chemical_equation": {
+                "checked": false,
+                "valid": null,
+                "issues": [],
+                "coverage": "Element conservation in one explicit simple neutral final equation only; no product, mechanism, condition, charge or feasibility certification.",
+                "reason": "No explicit balancing request or final balanced-equation claim."
+              },
+              "physics_results": {
+                "checked": false,
+                "issues": [],
+                "coverage": "Only final labelled values and SI units for the explicitly gated mechanics model; no full derivation or general dimensional proof."
+              }
+            },
+            "issues": [],
+            "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+          },
+          "unit_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "visual_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "quality_repair": {
+            "generation_attempts": 1,
+            "correction_attempts": 0,
+            "method": "ollama",
+            "initial_issues": []
+          },
+          "generation_trace": [
+            {
+              "attempt": 1,
+              "response": "{\n  \"concept\": \"To differentiate the function 5*x^4 - 2*x + 7 with respect to x, we will use the power rule of differentiation.\",\n  \"steps\": [\n    \"The power rule states that if f(x) = x^n, then f'(x) = n*x^(n-1).\",\n    \"Applying the power rule to each term in the function 5*x^4 - 2*x + 7:\",\n    \"1. For the term 5*x^4, the derivative is 4*5*x^(4-1) = 20*x^3.\",\n    \"2. For the term -2*x, the derivative is -2*1*x^(1-1) = -2.\",\n    \"3. For the constant term 7, the derivative is 0 since the derivative of a constant is zero.\",\n    \"Combining these results, the derivative of 5*x^4 - 2*x + 7 with respect to x is 20*x^3 - 2.\"\n  ],\n  \"final_answer\": \"20*x^3 - 2\",\n  \"uncertainty\": \"\",\n  \"status\": \"ok\"\n}",
+              "error": null,
+              "kind": "ollama",
+              "metadata": {
+                "done": true,
+                "done_reason": "stop",
+                "prompt_eval_count": 544,
+                "eval_count": 252,
+                "total_duration": 36842554100,
+                "load_duration": 26126600,
+                "prompt_eval_duration": 6220398000,
+                "eval_duration": 30558102000,
+                "elapsed_seconds": 38.899345199999516,
+                "model": "qwen2.5:3b",
+                "options": {
+                  "temperature": 0,
+                  "seed": 42,
+                  "num_ctx": 4096,
+                  "num_predict": 900
+                },
+                "prompt_chars": 2537,
+                "queue_wait_seconds": 1.4500001270789653e-05
+              },
+              "issues": []
+            }
+          ],
+          "answer_source": "Ollama with bounded verification/repair",
+          "question_type": "symbolic_calculation",
+          "requested_outputs": [
+            {
+              "id": "answer",
+              "request": "Differentiate 5*x^4-2*x+7 with respect to x."
+            }
+          ],
+          "reference_notes": [],
+          "verification": {
+            "status": "passed_limited",
+            "checks_applied": [
+              "derivative"
+            ],
+            "issues": [],
+            "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+          },
+          "timings": {
+            "generation_ms": 38899.953000000096,
+            "verification_ms": 78.2041999991634,
+            "setup_ms": 237.0554999943124,
+            "answer_total_ms": 39215.56259999488,
+            "retrieval_ms": 0.0
+          }
+        },
+        "error": null,
+        "classification_revision": "phase2-20261022+validated-context-20261027",
+        "answer_context_revision": "a77f29fbf7ba97888dff0d6edba458586d36e1f5d6e6cce5d04b9506f27b6f038ecef3e041bc96e70ff64913f4c491b85b976d39da1becc67025c4dd533a47d3",
+        "answer_revision": "phase8a-bounded-answer-checks-20261127",
+        "generation_ms": 39215.6685000009
+      },
+      "exceptions": [],
+      "errors": [],
+      "rerun_extra_ollama_calls": 0,
+      "rerun_answer_unchanged": true,
+      "software_pass": true,
+      "seconds": 109.38781680000102,
+      "calls": [
+        {
+          "kwargs": {
+            "schema": {
+              "type": "object",
+              "properties": {
+                "chapter": {
+                  "type": "string",
+                  "enum": [
+                    "Binomial Theorem",
+                    "Circles",
+                    "Complex Numbers",
+                    "Conic Sections",
+                    "Definite Integration",
+                    "Differential equation",
+                    "Differentiation",
+                    "Ellipse",
+                    "Parabola",
+                    "Permutations and Combinations",
+                    "Probability",
+                    "Quadratic Equations",
+                    "Sequences and Series",
+                    "Sets",
+                    "Straight Lines",
+                    "Triangles",
+                    "Vectors",
+                    "Uncertain chapter"
+                  ]
+                }
+              },
+              "required": [
+                "chapter"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "started_unix": 1795837748.2971568,
+          "raw_response": "{\"chapter\": \"Differentiation\"}",
+          "seconds": 15.01906350000354,
+          "metadata": {
+            "done": true,
+            "done_reason": "stop",
+            "prompt_eval_count": 497,
+            "eval_count": 8,
+            "total_duration": 12968675400,
+            "load_duration": 5838075100,
+            "prompt_eval_duration": 6393025000,
+            "eval_duration": 552095000,
+            "elapsed_seconds": 15.01871250000113,
+            "model": "qwen2.5:3b",
+            "options": {
+              "temperature": 0,
+              "seed": 42,
+              "num_ctx": 4096,
+              "num_predict": 120
+            },
+            "prompt_chars": 2255,
+            "queue_wait_seconds": 1.6400001186411828e-05
+          }
+        },
+        {
+          "kwargs": {
+            "schema": {
+              "type": "object",
+              "properties": {
+                "reason": {
+                  "type": "string"
+                },
+                "difficulty": {
+                  "type": "string",
+                  "enum": [
+                    "Easy",
+                    "Moderate",
+                    "Tough"
+                  ]
+                },
+                "scope": {
+                  "type": "string",
+                  "enum": [
+                    "educational",
+                    "insufficient_information",
+                    "out_of_scope"
+                  ]
+                }
+              },
+              "required": [
+                "reason",
+                "difficulty",
+                "scope"
+              ],
+              "additionalProperties": false
+            },
+            "max_tokens": 180
+          },
+          "started_unix": 1795837763.3608134,
+          "raw_response": "{\n  \"reason\": \"The question requires the application of the power rule for differentiation, which is a standard method in calculus. The learner needs to apply this rule to each term in the polynomial expression.\",\n  \"difficulty\": \"Moderate\",\n  \"scope\": \"educational\"\n}",
+          "seconds": 10.15593380000064,
+          "metadata": {
+            "done": true,
+            "done_reason": "stop",
+            "prompt_eval_count": 335,
+            "eval_count": 59,
+            "total_duration": 8087152100,
+            "load_duration": 19154100,
+            "prompt_eval_duration": 4077447000,
+            "eval_duration": 3941748000,
+            "elapsed_seconds": 10.155617600001278,
+            "model": "qwen2.5:3b",
+            "options": {
+              "temperature": 0,
+              "seed": 42,
+              "num_ctx": 4096,
+              "num_predict": 180
+            },
+            "prompt_chars": 1560,
+            "queue_wait_seconds": 1.4500001270789653e-05
+          }
+        },
+        {
+          "kwargs": {
+            "answer": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "concept": {
+                  "type": "string"
+                },
+                "steps": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "final_answer": {
+                  "type": "string"
+                },
+                "uncertainty": {
+                  "type": "string"
+                },
+                "status": {
+                  "type": "string",
+                  "enum": [
+                    "ok",
+                    "uncertain",
+                    "insufficient_information",
+                    "out_of_scope"
+                  ]
+                }
+              },
+              "required": [
+                "concept",
+                "steps",
+                "final_answer",
+                "uncertainty",
+                "status"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "started_unix": 1795837773.7556407,
+          "raw_response": "{\n  \"concept\": \"To differentiate the function 5*x^4 - 2*x + 7 with respect to x, we will use the power rule of differentiation.\",\n  \"steps\": [\n    \"The power rule states that if f(x) = x^n, then f'(x) = n*x^(n-1).\",\n    \"Applying the power rule to each term in the function 5*x^4 - 2*x + 7:\",\n    \"1. For the term 5*x^4, the derivative is 4*5*x^(4-1) = 20*x^3.\",\n    \"2. For the term -2*x, the derivative is -2*1*x^(1-1) = -2.\",\n    \"3. For the constant term 7, the derivative is 0 since the derivative of a constant is zero.\",\n    \"Combining these results, the derivative of 5*x^4 - 2*x + 7 with respect to x is 20*x^3 - 2.\"\n  ],\n  \"final_answer\": \"20*x^3 - 2\",\n  \"uncertainty\": \"\",\n  \"status\": \"ok\"\n}",
+          "seconds": 38.8999255000017,
+          "metadata": {
+            "done": true,
+            "done_reason": "stop",
+            "prompt_eval_count": 544,
+            "eval_count": 252,
+            "total_duration": 36842554100,
+            "load_duration": 26126600,
+            "prompt_eval_duration": 6220398000,
+            "eval_duration": 30558102000,
+            "elapsed_seconds": 38.899345199999516,
+            "model": "qwen2.5:3b",
+            "options": {
+              "temperature": 0,
+              "seed": 42,
+              "num_ctx": 4096,
+              "num_predict": 900
+            },
+            "prompt_chars": 2537,
+            "queue_wait_seconds": 1.4500001270789653e-05
+          }
+        }
+      ]
+    },
+    {
+      "id": "P06",
+      "subject_hint": "Physics",
+      "question": "In one dimension a 2 kg cart moving at +4 m/s collides with a 1 kg cart moving at -2 m/s. They stick together. Find the final signed velocity and kinetic energy lost. Neglect external impulse.",
+      "test_mode": "real Streamlit AppTest + real Ollama; no browser/microphone",
+      "result": {
+        "question": "In one dimension a 2 kg cart moving at +4 m/s collides with a 1 kg cart moving at -2 m/s. They stick together. Find the final signed velocity and kinetic energy lost. Neglect external impulse.",
+        "classification": {
+          "question": "In one dimension a 2 kg cart moving at +4 m/s collides with a 1 kg cart moving at -2 m/s. They stick together. Find the final signed velocity and kinetic energy lost. Neglect external impulse.",
+          "subject": "Physics",
+          "confidence": 0.9779617786407471,
+          "chapter": "Centre of Mass",
+          "classification_revision": "phase2-20261022+validated-context-20261027",
+          "subject_review_policy": "top_two_margin",
+          "subject_candidates": [
+            [
+              "Physics",
+              0.9779617786407471
+            ],
+            [
+              "Chemistry",
+              0.006626218557357788
+            ],
+            [
+              "Mathematics",
+              0.006575963459908962
+            ],
+            [
+              "Computer Science",
+              0.004816554486751556
+            ],
+            [
+              "Biology",
+              0.004019458778202534
+            ]
+          ],
+          "subject_reviewed": false,
+          "subject_margin": 0.9713355600833893,
+          "raw_subject": "Physics",
+          "subject_method": "DistilBERT",
+          "subject_review_reason": "",
+          "visual_consistency": {},
+          "routing_uncertainty": {
+            "subject": false,
+            "chapter": false,
+            "reason": ""
+          },
+          "chapter_method": "ML + Qwen agreement",
+          "difficulty": "Moderate",
+          "raw_difficulty": "Moderate",
+          "difficulty_method": "Qwen learning-demand rubric (Class 11-12)",
+          "difficulty_reason": "The question requires calculating the final velocity and kinetic energy lost after the collision, which involves applying the principles of conservation of momentum and energy. It also requires understanding the concept of signed velocity and kinetic energy.",
+          "scope_review": "educational",
+          "warnings": [
+            "Difficulty is experimental and relative to Class 11-12. Subject confidence is uncalibrated and does not detect unsupported topics."
+          ],
+          "timings": {
+            "subject_ms": 248.26320000283886,
+            "chapter_ms": 19128.833299997495,
+            "difficulty_ms": 23476.308899997093
+          }
+        },
+        "answer": {
+          "concept": "Given a two-body perfectly inelastic collision, we need to find the final signed velocity and the kinetic energy lost. The masses are 2 kg and 1 kg, with initial velocities of +4 m/s and -2 m/s respectively. The collision is one-dimensional and the bodies stick together.",
+          "steps": [
+            "The final velocity can be calculated using the formula for the final velocity in a perfectly inelastic collision: $v_f = \\frac{m_1 u_1 + m_2 u_2}{m_1 + m_2}$",
+            "Substitute the given values: $v_f = \\frac{2 \\times 4 + 1 \\times (-2)}{2 + 1} = \\frac{8 - 2}{3} = \\frac{6}{3} = 2$ m/s",
+            "The final signed velocity is $v_f = 2$ m/s",
+            "The kinetic energy lost can be calculated using the formula: $\\Delta K = \\frac{m_1 u_1^2 + m_2 u_2^2 - (m_1 + m_2) v_f^2}{2}$",
+            "Substitute the given values: $\\Delta K = \\frac{2 \\times 4^2 + 1 \\times (-2)^2 - (2 + 1) \\times 2^2}{2} = \\frac{2 \\times 16 + 1 \\times 4 - 3 \\times 4}{2} = \\frac{32 + 4 - 12}{2} = \\frac{24}{2} = 12$ J",
+            "The kinetic energy lost is $\\Delta K = 12$ J"
+          ],
+          "final_answer": "The final signed velocity is 2 m/s and the kinetic energy lost is 12 J.\n\n**Part 1:**\n\nThe final signed velocity is 2 m/s.\n\n**Part 2:**\n\nThe kinetic energy lost is 12 J.",
+          "uncertainty": "Limited checks applied: physics_results. The complete explanation is not certified.",
+          "status": "ok",
+          "outputs": {
+            "part_1": "The final signed velocity is 2 m/s.",
+            "part_2": "The kinetic energy lost is 12 J."
+          },
+          "presentation_safety": {
+            "issues": []
+          },
+          "unverified_source_links": [],
+          "markdown": "### Concept\n\nGiven a two-body perfectly inelastic collision, we need to find the final signed velocity and the kinetic energy lost. The masses are 2 kg and 1 kg, with initial velocities of +4 m/s and -2 m/s respectively. The collision is one-dimensional and the bodies stick together.\n\n### Step-by-step solution\n\n1. The final velocity can be calculated using the formula for the final velocity in a perfectly inelastic collision: $v_f = \\frac{m_1 u_1 + m_2 u_2}{m_1 + m_2}$\n\n2. Substitute the given values: $v_f = \\frac{2 \\times 4 + 1 \\times (-2)}{2 + 1} = \\frac{8 - 2}{3} = \\frac{6}{3} = 2$ m/s\n\n3. The final signed velocity is $v_f = 2$ m/s\n\n4. The kinetic energy lost can be calculated using the formula: $\\Delta K = \\frac{m_1 u_1^2 + m_2 u_2^2 - (m_1 + m_2) v_f^2}{2}$\n\n5. Substitute the given values: $\\Delta K = \\frac{2 \\times 4^2 + 1 \\times (-2)^2 - (2 + 1) \\times 2^2}{2} = \\frac{2 \\times 16 + 1 \\times 4 - 3 \\times 4}{2} = \\frac{32 + 4 - 12}{2} = \\frac{24}{2} = 12$ J\n\n6. The kinetic energy lost is $\\Delta K = 12$ J\n\n### Final answer\n\nThe final signed velocity is 2 m/s and the kinetic energy lost is 12 J.\n\n**Part 1:**\n\nThe final signed velocity is 2 m/s.\n\n**Part 2:**\n\nThe kinetic energy lost is 12 J.\n\n**Uncertainty:** Limited checks applied: physics_results. The complete explanation is not certified.",
+          "math_validation": {
+            "checks": [],
+            "incorrect": false,
+            "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+            "task_check": {
+              "checked": false,
+              "reason": "No supported explicit polynomial derivative task."
+            },
+            "scalar_check": {
+              "checked": false,
+              "reason": "No supported unambiguous scalar calculation was recognized."
+            }
+          },
+          "content_validation": {
+            "issues": []
+          },
+          "fact_validation": {
+            "reference_ids": [],
+            "issues": [],
+            "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+          },
+          "presentation_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "completeness": {
+            "checked": true,
+            "covered": [
+              "part_1",
+              "part_2"
+            ],
+            "requested": [
+              "part_1",
+              "part_2"
+            ],
+            "issues": [],
+            "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+          },
+          "task_verification": {
+            "checks": {
+              "concepts": {
+                "checked": false,
+                "valid": true,
+                "issues": [],
+                "topics": [],
+                "gas_equilibrium_context": null,
+                "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+              },
+              "quantity_equalities": {
+                "checked": false,
+                "valid": true,
+                "checks": [],
+                "issues": [],
+                "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+              },
+              "chemical_equation": {
+                "checked": false,
+                "valid": null,
+                "issues": [],
+                "coverage": "Element conservation in one explicit simple neutral final equation only; no product, mechanism, condition, charge or feasibility certification.",
+                "reason": "No explicit balancing request or final balanced-equation claim."
+              },
+              "physics_results": {
+                "checked": true,
+                "valid": true,
+                "checks": [
+                  {
+                    "result": "final_velocity",
+                    "expected": {
+                      "value": 2.0,
+                      "unit": "m/s",
+                      "label": "(?:final\\s+(?:signed\\s+)?)?velocity|\\bv_?f\\b"
+                    },
+                    "observed": [
+                      2.0,
+                      2.0,
+                      2.0
+                    ],
+                    "valid": true
+                  },
+                  {
+                    "result": "kinetic_energy_lost",
+                    "expected": {
+                      "value": 12.0,
+                      "unit": "J",
+                      "label": "(?:kinetic\\s+)?energy\\s+(?:is\\s+)?lost|energy loss|loss\\s+(?:of|in)\\s+(?:kinetic\\s+)?energy|delta\\s*K|\u0394K"
+                    },
+                    "observed": [
+                      12.0,
+                      12.0,
+                      12.0
+                    ],
+                    "valid": true
+                  }
+                ],
+                "issues": [],
+                "coverage": "Only final labelled values and SI units for the explicitly gated mechanics model; no full derivation or general dimensional proof.",
+                "assumptions": "Explicit one-dimensional velocities, two positive masses, bodies stick, negligible external impulse. Momentum is conserved; kinetic energy generally is not."
+              }
+            },
+            "issues": [],
+            "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+          },
+          "unit_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "visual_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "quality_repair": {
+            "generation_attempts": 1,
+            "correction_attempts": 0,
+            "method": "ollama",
+            "initial_issues": []
+          },
+          "generation_trace": [
+            {
+              "attempt": 1,
+              "response": "{\n  \"concept\": \"Given a two-body perfectly inelastic collision, we need to find the final signed velocity and the kinetic energy lost. The masses are 2 kg and 1 kg, with initial velocities of +4 m/s and -2 m/s respectively. The collision is one-dimensional and the bodies stick together.\",\n  \"steps\": [\n    \"The final velocity can be calculated using the formula for the final velocity in a perfectly inelastic collision: $v_f = \\\\frac{m_1 u_1 + m_2 u_2}{m_1 + m_2}$\",\n    \"Substitute the given values: $v_f = \\\\frac{2 \\\\times 4 + 1 \\\\times (-2)}{2 + 1} = \\\\frac{8 - 2}{3} = \\\\frac{6}{3} = 2$ m/s\",\n    \"The final signed velocity is $v_f = 2$ m/s\",\n    \"The kinetic energy lost can be calculated using the formula: $\\\\Delta K = \\\\frac{m_1 u_1^2 + m_2 u_2^2 - (m_1 + m_2) v_f^2}{2}$\",\n    \"Substitute the given values: $\\\\Delta K = \\\\frac{2 \\\\times 4^2 + 1 \\\\times (-2)^2 - (2 + 1) \\\\times 2^2}{2} = \\\\frac{2 \\\\times 16 + 1 \\\\times 4 - 3 \\\\times 4}{2} = \\\\frac{32 + 4 - 12}{2} = \\\\frac{24}{2} = 12$ J\",\n    \"The kinetic energy lost is $\\\\Delta K = 12$ J\"\n  ],\n  \"final_answer\": \"The final signed velocity is 2 m/s and the kinetic energy lost is 12 J.\",\n  \"uncertainty\": \"None\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"part_1\": \"The final signed velocity is 2 m/s.\",\n    \"part_2\": \"The kinetic energy lost is 12 J.\"\n  }\n}",
+              "error": null,
+              "kind": "ollama",
+              "metadata": {
+                "done": true,
+                "done_reason": "stop",
+                "prompt_eval_count": 845,
+                "eval_count": 467,
+                "total_duration": 67412891400,
+                "load_duration": 43941800,
+                "prompt_eval_duration": 23448404000,
+                "eval_duration": 43880738000,
+                "elapsed_seconds": 69.47240600000077,
+                "model": "qwen2.5:3b",
+                "options": {
+                  "temperature": 0,
+                  "seed": 42,
+                  "num_ctx": 4096,
+                  "num_predict": 900
+                },
+                "prompt_chars": 3651,
+                "queue_wait_seconds": 2.5399996957276016e-05
+              },
+              "issues": []
+            }
+          ],
+          "answer_source": "Ollama with bounded verification/repair",
+          "question_type": "multipart_numerical",
+          "requested_outputs": [
+            {
+              "id": "part_1",
+              "request": "final signed velocity"
+            },
+            {
+              "id": "part_2",
+              "request": "kinetic energy lost. Neglect external impulse"
+            }
+          ],
+          "reference_notes": [],
+          "verification": {
+            "status": "passed_limited",
+            "checks_applied": [
+              "physics_results"
+            ],
+            "issues": [],
+            "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+          },
+          "timings": {
+            "generation_ms": 69473.01549999975,
+            "verification_ms": 14.73940000141738,
+            "setup_ms": 41.55429999809712,
+            "answer_total_ms": 69529.73969999584,
+            "retrieval_ms": 0.0
+          }
+        },
+        "error": null,
+        "classification_revision": "phase2-20261022+validated-context-20261027",
+        "answer_context_revision": "a77f29fbf7ba97888dff0d6edba458586d36e1f5d6e6cce5d04b9506f27b6f0349e76d914eebe58182c283255b6fd9a2161efa367e6c00e2263f011246bfeeca",
+        "answer_revision": "phase8a-bounded-answer-checks-20261127",
+        "generation_ms": 69529.82320000592
+      },
+      "exceptions": [],
+      "errors": [],
+      "rerun_extra_ollama_calls": 0,
+      "rerun_answer_unchanged": true,
+      "software_pass": true,
+      "seconds": 115.22017740000592,
+      "calls": [
+        {
+          "kwargs": {
+            "schema": {
+              "type": "object",
+              "properties": {
+                "chapter": {
+                  "type": "string",
+                  "enum": [
+                    "Centre of Mass",
+                    "Current Electricity",
+                    "Dual Nature of Matter",
+                    "Electronic devices",
+                    "Gravitation",
+                    "Kinetic Theory of Gases",
+                    "Mechanical Properties of Fluids",
+                    "Newton's Laws of Motion",
+                    "Ray Optics",
+                    "Rigid Body Dynamics",
+                    "Thermodynamics",
+                    "Wave Optics",
+                    "Work Power & Energy",
+                    "Uncertain chapter"
+                  ]
+                }
+              },
+              "required": [
+                "chapter"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "started_unix": 1795837815.894984,
+          "raw_response": "{\"chapter\": \"Centre of Mass\"}",
+          "seconds": 19.124154899996938,
+          "metadata": {
+            "done": true,
+            "done_reason": "stop",
+            "prompt_eval_count": 513,
+            "eval_count": 9,
+            "total_duration": 17051352000,
+            "load_duration": 20728000,
+            "prompt_eval_duration": 15704227000,
+            "eval_duration": 1290236000,
+            "elapsed_seconds": 19.123423599994567,
+            "model": "qwen2.5:3b",
+            "options": {
+              "temperature": 0,
+              "seed": 42,
+              "num_ctx": 4096,
+              "num_predict": 120
+            },
+            "prompt_chars": 2228,
+            "queue_wait_seconds": 1.5899997379165143e-05
+          }
+        },
+        {
+          "kwargs": {
+            "schema": {
+              "type": "object",
+              "properties": {
+                "reason": {
+                  "type": "string"
+                },
+                "difficulty": {
+                  "type": "string",
+                  "enum": [
+                    "Easy",
+                    "Moderate",
+                    "Tough"
+                  ]
+                },
+                "scope": {
+                  "type": "string",
+                  "enum": [
+                    "educational",
+                    "insufficient_information",
+                    "out_of_scope"
+                  ]
+                }
+              },
+              "required": [
+                "reason",
+                "difficulty",
+                "scope"
+              ],
+              "additionalProperties": false
+            },
+            "max_tokens": 180
+          },
+          "started_unix": 1795837835.0328078,
+          "raw_response": "{\n  \"reason\": \"The question requires calculating the final velocity and kinetic energy lost after the collision, which involves applying the principles of conservation of momentum and energy. It also requires understanding the concept of signed velocity and kinetic energy.\",\n  \"difficulty\": \"Moderate\",\n  \"scope\": \"educational\"\n}",
+          "seconds": 23.462448999998742,
+          "metadata": {
+            "done": true,
+            "done_reason": "stop",
+            "prompt_eval_count": 366,
+            "eval_count": 64,
+            "total_duration": 21394342100,
+            "load_duration": 22073800,
+            "prompt_eval_duration": 10385984000,
+            "eval_duration": 10951699000,
+            "elapsed_seconds": 23.461794199996802,
+            "model": "qwen2.5:3b",
+            "options": {
+              "temperature": 0,
+              "seed": 42,
+              "num_ctx": 4096,
+              "num_predict": 180
+            },
+            "prompt_chars": 1704,
+            "queue_wait_seconds": 1.939999492606148e-05
+          }
+        },
+        {
+          "kwargs": {
+            "answer": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "concept": {
+                  "type": "string"
+                },
+                "steps": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "final_answer": {
+                  "type": "string"
+                },
+                "uncertainty": {
+                  "type": "string"
+                },
+                "status": {
+                  "type": "string",
+                  "enum": [
+                    "ok",
+                    "uncertain",
+                    "insufficient_information",
+                    "out_of_scope"
+                  ]
+                },
+                "outputs": {
+                  "type": "object",
+                  "properties": {
+                    "part_1": {
+                      "type": "string"
+                    },
+                    "part_2": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "part_1",
+                    "part_2"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "required": [
+                "concept",
+                "steps",
+                "final_answer",
+                "uncertainty",
+                "status",
+                "outputs"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "started_unix": 1795837858.5384684,
+          "raw_response": "{\n  \"concept\": \"Given a two-body perfectly inelastic collision, we need to find the final signed velocity and the kinetic energy lost. The masses are 2 kg and 1 kg, with initial velocities of +4 m/s and -2 m/s respectively. The collision is one-dimensional and the bodies stick together.\",\n  \"steps\": [\n    \"The final velocity can be calculated using the formula for the final velocity in a perfectly inelastic collision: $v_f = \\\\frac{m_1 u_1 + m_2 u_2}{m_1 + m_2}$\",\n    \"Substitute the given values: $v_f = \\\\frac{2 \\\\times 4 + 1 \\\\times (-2)}{2 + 1} = \\\\frac{8 - 2}{3} = \\\\frac{6}{3} = 2$ m/s\",\n    \"The final signed velocity is $v_f = 2$ m/s\",\n    \"The kinetic energy lost can be calculated using the formula: $\\\\Delta K = \\\\frac{m_1 u_1^2 + m_2 u_2^2 - (m_1 + m_2) v_f^2}{2}$\",\n    \"Substitute the given values: $\\\\Delta K = \\\\frac{2 \\\\times 4^2 + 1 \\\\times (-2)^2 - (2 + 1) \\\\times 2^2}{2} = \\\\frac{2 \\\\times 16 + 1 \\\\times 4 - 3 \\\\times 4}{2} = \\\\frac{32 + 4 - 12}{2} = \\\\frac{24}{2} = 12$ J\",\n    \"The kinetic energy lost is $\\\\Delta K = 12$ J\"\n  ],\n  \"final_answer\": \"The final signed velocity is 2 m/s and the kinetic energy lost is 12 J.\",\n  \"uncertainty\": \"None\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"part_1\": \"The final signed velocity is 2 m/s.\",\n    \"part_2\": \"The kinetic energy lost is 12 J.\"\n  }\n}",
+          "seconds": 69.47297019999678,
+          "metadata": {
+            "done": true,
+            "done_reason": "stop",
+            "prompt_eval_count": 845,
+            "eval_count": 467,
+            "total_duration": 67412891400,
+            "load_duration": 43941800,
+            "prompt_eval_duration": 23448404000,
+            "eval_duration": 43880738000,
+            "elapsed_seconds": 69.47240600000077,
+            "model": "qwen2.5:3b",
+            "options": {
+              "temperature": 0,
+              "seed": 42,
+              "num_ctx": 4096,
+              "num_predict": 900
+            },
+            "prompt_chars": 3651,
+            "queue_wait_seconds": 2.5399996957276016e-05
+          }
+        }
+      ]
+    }
+  ],
+  "qualification": "Software/runtime evidence only; narrow answer screens separately reported. No new microphone verification."
+}

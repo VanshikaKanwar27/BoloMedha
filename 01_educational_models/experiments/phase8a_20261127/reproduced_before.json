@@ -1,0 +1,41 @@
+{
+  "simulated_responses_not_real_inference": true,
+  "inline_arithmetic": {
+    "draft": {
+      "concept": "The numerical division 18/6=4 gives acceleration.",
+      "steps": [
+        "Formula: $a=F/m$.",
+        "Substitute: $a=18/6$.",
+        "Calculate: $18/6=3$.",
+        "Interpret: Acceleration is $3\\,\\mathrm{m/s^2}$."
+      ],
+      "final_answer": "$3\\,\\mathrm{m/s^2}$",
+      "uncertainty": "",
+      "status": "ok"
+    },
+    "verification": {
+      "status": "passed_limited",
+      "checks_applied": [
+        "units",
+        "scalar",
+        "explicit equations"
+      ],
+      "issues": [],
+      "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+    },
+    "calls": 1
+  },
+  "single_process_transcription": {
+    "checked": false,
+    "valid": true,
+    "issues": [],
+    "topics": [],
+    "gas_equilibrium_context": null,
+    "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+  },
+  "fraction": {
+    "checked": false,
+    "expected": 0.375,
+    "reason": "The final response does not contain exactly one identifiable scalar."
+  }
+}

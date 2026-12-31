@@ -1,0 +1,162 @@
+- log
+- log
+- banner:
+  - button "Main menu":
+- heading "BoloMedha" [level=1]:
+  - text: BoloMedha
+  - link "Link to heading":
+    - /url: "#bolo-medha"
+- paragraph: India's Multilingual Voice AI-Powered Intelligent Tutoring Platform for K-12 Students
+- paragraph: Mathematics · Physics · Chemistry · Biology · Computer Science
+- paragraph: Speak. Explore. Understand.
+- generic "keyboard_arrow_right Current language support":
+  - generic: keyboard_arrow_right
+  - paragraph: Current language support
+- generic "keyboard_arrow_down Language preferences / भाषा प्राथमिकताएँ":
+  - generic: keyboard_arrow_down
+  - paragraph: Language preferences / भाषा प्राथमिकताएँ
+- paragraph: Input language
+- combobox "Input language": Auto (heuristic)
+- button "Open":
+- paragraph: Explanation language
+- combobox "Explanation language": Hinglish
+- button "Open":
+- paragraph: Interface language
+- combobox "Interface language": English
+- button "Open":
+- paragraph: Speech recognition language
+- combobox "Speech recognition language": English
+- button "Open":
+- paragraph: Speech synthesis
+- combobox "Speech synthesis": Unavailable — no TTS model configured
+- button "Open":
+- paragraph: Hindi/Hinglish text is experimental. Non-English questions require your confirmation of an English interpretation. Scientific checks apply to that English question and answer, not to translation meaning. Voice currently uses the existing English Vosk model only. No model downloads occur.
+- paragraph: Ask a question to see its subject, chapter and difficulty, followed by a worked solution.
+- checkbox "Use local curriculum notes (prototype)"
+- paragraph: Use local curriculum notes (prototype)
+- generic "keyboard_arrow_right Learn from your PDFs":
+  - generic: keyboard_arrow_right
+  - paragraph: Learn from your PDFs
+- paragraph: Your educational question
+- textbox "Your educational question":
+  - /placeholder: Include the complete problem, known values and any answer choices.
+  - text: मानव हृदय का चित्र दिखाओ।
+- paragraph: "Detected/input language: हिन्दी (Hindi). Devanagari script detected; mixed technical English may also be present."
+- generic "keyboard_arrow_down English interpretation for classifiers and scientific tools":
+  - generic: keyboard_arrow_down
+  - paragraph: English interpretation for classifiers and scientific tools
+- status:
+  - paragraph: The original question is preserved. Translation may change meaning even when numbers match. Read and confirm the English interpretation before solving; no classifier runs on an unconfirmed translation.
+- button "Prepare English interpretation":
+  - paragraph: Prepare English interpretation
+- paragraph: Review the English interpretation
+- textbox "Review the English interpretation":
+  - /placeholder: ""
+  - text: Draw the picture of a human heart.
+- checkbox "I confirm that this English interpretation preserves my question, conditions and requested results." [checked]
+- paragraph: I confirm that this English interpretation preserves my question, conditions and requested results.
+- paragraph: Using your confirmed English interpretation for classification, deterministic verification, RAG/PDF retrieval and visuals.
+- button "✨ Classify & Generate Answer" [disabled]:
+  - generic "✨ Classify & Generate Answer":
+    - paragraph: ✨ Classify & Generate Answer
+- button "↺ New question":
+  - generic "↺ New question":
+    - paragraph: ↺ New question
+- paragraph: Edit your question or choose New question to start another solution.
+- heading "Question classification" [level=3]:
+  - text: Question classification
+  - link "Link to heading":
+    - /url: "#question-classification"
+- paragraph: Subject
+- paragraph: Biology
+- paragraph: Difficulty
+- paragraph: Easy
+- paragraph: Subject confidence
+- paragraph: 75.7%
+- paragraph:
+  - strong: "Chapter:"
+  - text: Body Fluids and Circulation
+- paragraph: "Difficulty: Usually needs a familiar concept and a few direct steps."
+- generic "keyboard_arrow_right Prediction methods and limitations":
+  - generic: keyboard_arrow_right
+  - paragraph: Prediction methods and limitations
+- separator
+- heading "Your solution" [level=2]:
+  - text: Your solution
+  - link "Link to heading":
+    - /url: "#your-solution"
+- heading "Concept" [level=3]:
+  - text: Concept
+  - link "Link to heading":
+    - /url: "#concept"
+- paragraph: Draw the picture of a human heart.
+- heading "Step-by-step solution" [level=3]:
+  - text: Step-by-step solution
+  - link "Link to heading":
+    - /url: "#step-by-step-solution"
+- paragraph:
+  - strong: Step 1
+- paragraph: "Identify the main parts of the heart: two atria (right and left), two ventricles (right and left), and valves (mitral, tricuspid, aortic, pulmonary)."
+- paragraph:
+  - strong: Step 2
+- paragraph: Draw the heart with a central cavity (the ventricles) and two smaller cavities (the atria) connected by the atrioventricular valves.
+- paragraph:
+  - strong: Step 3
+- paragraph: Label the right atrium, right ventricle, left atrium, and left ventricle.
+- paragraph:
+  - strong: Step 4
+- paragraph: "Indicate the direction of blood flow: from the right atrium to the right ventricle, then to the pulmonary valve into the pulmonary artery, and from the left atrium to the left ventricle, then to the aortic valve into the aorta."
+- paragraph:
+  - strong: Step 5
+- paragraph: Include the pulmonary veins and vena cavae as sources and destinations of blood flow.
+- paragraph:
+  - strong: Step 6
+- paragraph: Add the chordae tendineae to the atrioventricular valves to help them function properly during ventricular contraction.
+- heading "Final answer" [level=3]:
+  - text: Final answer
+  - link "Link to heading":
+    - /url: "#final-answer"
+- paragraph: A picture of a human heart with labeled parts including right atrium, right ventricle, left atrium, left ventricle, mitral valve, tricuspid valve, pulmonary valve, aortic valve, pulmonary artery, pulmonary veins, superior vena cava, inferior vena cava, and chordae tendineae.
+- alert:
+  - paragraph: None, as the description is based on standard anatomical knowledge.
+- generic "keyboard_arrow_right Technical verification details":
+  - generic: keyboard_arrow_right
+  - paragraph: Technical verification details
+- paragraph: Check results describe only the expressions they could verify; they do not certify the full answer.
+- heading "Hinglish — experimental explanation" [level=3]:
+  - text: Hinglish — experimental explanation
+  - link "Link to heading":
+    - /url: "#hinglish-experimental-explanation"
+- alert:
+  - paragraph: The English answer above retains its original verification and uncertainty. This language rendering is not independently verified; matching technical spans does not prove scientific or linguistic equivalence.
+- button "Generate preferred-language explanation" [active]:
+  - paragraph: Generate preferred-language explanation
+- status:
+  - paragraph: Language rendering was unavailable or failed preservation checks. Use the original English answer.
+- heading "Visual Explanation" [level=3]:
+  - text: Visual Explanation
+  - link "Link to heading":
+    - /url: "#visual-explanation"
+- generic "keyboard_arrow_right Voice and typed visual commands":
+  - generic: keyboard_arrow_right
+  - paragraph: Voice and typed visual commands
+- 'button "Fullscreen: Human anatomy: labelled diagrams"':
+- paragraph: "Human anatomy: labelled diagrams"
+- generic "keyboard_arrow_right Diagram sources and technical details":
+  - generic: keyboard_arrow_right
+  - paragraph: Diagram sources and technical details
+- generic "keyboard_arrow_right Zoomable anatomy SVG":
+  - generic: keyboard_arrow_right
+  - paragraph: Zoomable anatomy SVG
+- paragraph: Visual calculated independently from question inputs; it does not certify the generated answer or classifier prediction.
+- button "Download visual PNG":
+  - generic "Download visual PNG":
+    - paragraph: Download visual PNG
+- button "Download visual SVG":
+  - generic "Download visual SVG":
+    - paragraph: Download visual SVG
+- generic "keyboard_arrow_right Verification and local inference timing":
+  - generic: keyboard_arrow_right
+  - paragraph: Verification and local inference timing
+- separator
+- paragraph: BoloMedha · Runs on your computer · DistilBERT + trained classifiers + Ollama Qwen2.5 · AI answers can contain errors

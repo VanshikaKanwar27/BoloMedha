@@ -1,0 +1,22 @@
+{
+  "changed_existing_python": [
+    "01_educational_models/src/annotation_dashboard.py",
+    "01_educational_models/src/answer_generator.py",
+    "01_educational_models/src/answer_quality.py",
+    "01_educational_models/src/demo_distilbert.py",
+    "01_educational_models/src/demo_educational_classifier.py",
+    "01_educational_models/src/multimodal_ui.py",
+    "01_educational_models/src/ui_components.py",
+    "01_educational_models/src/unified_classifier_app.py",
+    "01_educational_models/src/visual_learning/anatomy_voice_ui.py",
+    "01_educational_models/src/visual_learning/brain_lateral_rendering.py",
+    "01_educational_models/src/visual_learning/detailed_anatomy.py",
+    "01_educational_models/src/visual_learning/streamlit_ui.py"
+  ],
+  "new_python": [
+    "01_educational_models/src/branding.py",
+    "tests/test_branding.py"
+  ],
+  "historical_reference_count": 96,
+  "additional_modified_test": "tests/test_streamlit_app.py"
+}

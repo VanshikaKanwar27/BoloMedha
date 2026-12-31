@@ -1,0 +1,12 @@
+[
+  {
+    "ProcessId": 32436,
+    "ParentProcessId": 10916,
+    "CommandLine": "\"C:\\Users\\vansh\\.codex\\visualizations\\2026\\10\\21\\01a15ef0-828a-7b22-a623-81c0e1ab513b\\phase7_multimodal_20261118\\runtime\\Scripts\\python.exe\" -B -m streamlit run C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\unified_classifier_app.py --server.address 127.0.0.1 --server.port 8535 --server.fileWatcherType none --browser.gatherUsageStats false"
+  },
+  {
+    "ProcessId": 2052,
+    "ParentProcessId": 32436,
+    "CommandLine": "\"C:\\Users\\vansh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe\" -B -m streamlit run C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\unified_classifier_app.py --server.address 127.0.0.1 --server.port 8535 --server.fileWatcherType none --browser.gatherUsageStats false"
+  }
+]

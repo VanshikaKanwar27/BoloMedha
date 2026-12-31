@@ -1,0 +1,30 @@
+{
+  "checks": [
+    {
+      "id": "E11",
+      "passed": true
+    },
+    {
+      "id": "E12",
+      "passed": true
+    },
+    {
+      "id": "E15",
+      "passed": true
+    }
+  ],
+  "elapsed_seconds": 64.65,
+  "real_local_model_load": true,
+  "generation_callback_calls": {
+    "E11": 0,
+    "E12": 0,
+    "E15": 0
+  },
+  "repeated_callback_calls": {
+    "E11": 0,
+    "E12": 0,
+    "E15": 0
+  },
+  "run": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\results\\prototype_v2\\end_to_end\\live_20261127T131516358478Z",
+  "scope": "Only the three failed checks rerun after the smoke-report accounting fix; the full 20-test suite was not repeated."
+}

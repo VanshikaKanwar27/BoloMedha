@@ -1,0 +1,905 @@
+{
+  "csv_inventory": [
+    {
+      "path": "01_educational_models\\data\\robovaani_chapter_pilot_30.csv",
+      "rows": 30,
+      "columns": [
+        "subject",
+        "question",
+        "expected_chapter"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\sample_questions.csv",
+      "rows": 50,
+      "columns": [
+        "question",
+        "subject"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\evaluation\\annotation_template.csv",
+      "rows": 0,
+      "columns": [
+        "question_id",
+        "subject",
+        "chapter",
+        "class_level",
+        "prerequisites",
+        "question",
+        "diagram_description",
+        "reference_answer",
+        "worked_solution",
+        "source",
+        "license",
+        "template_group",
+        "educator_1_difficulty",
+        "educator_1_rationale",
+        "educator_2_difficulty",
+        "educator_2_rationale",
+        "adjudicated_difficulty",
+        "adjudicator_notes"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\evaluation\\educational_v1.csv",
+      "rows": 60,
+      "columns": [
+        "id",
+        "subject",
+        "chapter",
+        "difficulty",
+        "question",
+        "label_rationale",
+        "review_status"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\expanded\\protected_evaluation_questions.csv",
+      "rows": 993,
+      "columns": [
+        "question_hash",
+        "question",
+        "evaluation_sources"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\expanded\\robovaani_master_backup_20261013_230158.csv",
+      "rows": 725,
+      "columns": [
+        "question_id",
+        "class_level",
+        "exam_type",
+        "subject",
+        "chapter",
+        "topic",
+        "difficulty",
+        "question",
+        "answer",
+        "source",
+        "license",
+        "review_status"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\expanded\\robovaani_master_dataset.csv",
+      "rows": 725,
+      "columns": [
+        "question_id",
+        "class_level",
+        "exam_type",
+        "subject",
+        "chapter",
+        "topic",
+        "difficulty",
+        "question",
+        "answer",
+        "source",
+        "license",
+        "review_status"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\expanded\\robovaani_training_candidates.csv",
+      "rows": 390,
+      "columns": [
+        "question_id",
+        "class_level",
+        "exam_type",
+        "subject",
+        "chapter",
+        "topic",
+        "difficulty",
+        "question",
+        "answer",
+        "source",
+        "license",
+        "review_status"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\jee\\jee_difficulty_clean.csv",
+      "rows": 2040,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "topic_raw",
+        "subtopic_raw",
+        "difficulty_raw",
+        "difficulty",
+        "question_type",
+        "exam",
+        "source_paper",
+        "original_split"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\jee\\jee_master.csv",
+      "rows": 2307,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "topic_raw",
+        "subtopic_raw",
+        "difficulty_raw",
+        "difficulty",
+        "question_type",
+        "exam",
+        "source_paper",
+        "original_split"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\mmlu\\mmlu_5_subjects.csv",
+      "rows": 1168,
+      "columns": [
+        "question",
+        "subject",
+        "original_subject",
+        "split"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\mmlu\\mmlu_5_subjects_clean.csv",
+      "rows": 1152,
+      "columns": [
+        "question",
+        "subject",
+        "original_subject",
+        "split"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\evaluation\\prototype_v2\\heldout_v2.csv",
+      "rows": 60,
+      "columns": [
+        "id",
+        "subject",
+        "chapter",
+        "difficulty",
+        "question",
+        "label_rationale",
+        "review_status"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\expanded\\chemistry\\chemistry_mapped_candidates.csv",
+      "rows": 356,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "topic_raw",
+        "subtopic_raw",
+        "difficulty_raw",
+        "difficulty",
+        "question_type",
+        "exam",
+        "source_paper",
+        "original_split",
+        "chapter_candidate",
+        "review_status",
+        "normalized_question",
+        "duplicate_question"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\expanded\\chemistry\\chemistry_review_required.csv",
+      "rows": 377,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "topic_raw",
+        "subtopic_raw",
+        "difficulty_raw",
+        "difficulty",
+        "question_type",
+        "exam",
+        "source_paper",
+        "original_split",
+        "chapter_candidate",
+        "review_status",
+        "normalized_question",
+        "duplicate_question"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\expanded\\chemistry\\chemistry_v4_evaluation_candidates.csv",
+      "rows": 236,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "topic_raw",
+        "subtopic_raw",
+        "difficulty_raw",
+        "difficulty",
+        "question_type",
+        "exam",
+        "source_paper",
+        "original_split",
+        "chapter_candidate",
+        "review_status",
+        "normalized_question",
+        "duplicate_question",
+        "question_hash",
+        "supported_chapter",
+        "protected_overlap",
+        "pilot_overlap",
+        "duplicate_hash",
+        "evaluation_status"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\expanded\\chemistry\\chemistry_v4_excluded.csv",
+      "rows": 120,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "topic_raw",
+        "subtopic_raw",
+        "difficulty_raw",
+        "difficulty",
+        "question_type",
+        "exam",
+        "source_paper",
+        "original_split",
+        "chapter_candidate",
+        "review_status",
+        "normalized_question",
+        "duplicate_question",
+        "question_hash",
+        "supported_chapter",
+        "protected_overlap",
+        "pilot_overlap",
+        "duplicate_hash"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\expanded\\chemistry\\chemistry_v4_manual_review.csv",
+      "rows": 53,
+      "columns": [
+        "review_id",
+        "chapter_candidate",
+        "question",
+        "original_split",
+        "chapter_label_correct",
+        "question_text_complete",
+        "review_notes"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\expanded\\chemistry\\chemistry_v4_reviewed_suggestions (4).csv",
+      "rows": 53,
+      "columns": [
+        "review_id",
+        "chapter_candidate",
+        "question",
+        "original_split",
+        "chapter_label_correct",
+        "question_text_complete",
+        "review_notes",
+        "review_status"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\expanded\\chemistry\\chemistry_v4_reviewed_suggestions.csv",
+      "rows": 53,
+      "columns": [
+        "review_id",
+        "chapter_candidate",
+        "question",
+        "original_split",
+        "chapter_label_correct",
+        "question_text_complete",
+        "review_notes",
+        "review_status"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\expanded\\chemistry\\chemistry_v4_review_sample.csv",
+      "rows": 53,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "topic_raw",
+        "subtopic_raw",
+        "difficulty_raw",
+        "difficulty",
+        "question_type",
+        "exam",
+        "source_paper",
+        "original_split",
+        "chapter_candidate",
+        "review_status",
+        "normalized_question",
+        "duplicate_question",
+        "question_hash",
+        "supported_chapter",
+        "protected_overlap",
+        "pilot_overlap",
+        "duplicate_hash",
+        "evaluation_status"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\expanded\\chemistry\\chemistry_v6_fresh_manual_review.csv",
+      "rows": 31,
+      "columns": [
+        "review_id",
+        "chapter_candidate",
+        "question",
+        "original_split",
+        "chapter_label_correct",
+        "question_text_complete",
+        "review_notes"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\expanded\\external_sources\\neet_biology_chapter_pilot.csv",
+      "rows": 10,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "choices",
+        "answer",
+        "chapter",
+        "source",
+        "review_status",
+        "predicted_chapter",
+        "prediction_model",
+        "chapter_review_status"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\expanded\\external_sources\\neet_biology_chapter_pilot_v2.csv",
+      "rows": 10,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "choices",
+        "answer",
+        "chapter",
+        "source",
+        "review_status",
+        "predicted_chapter",
+        "prediction_model",
+        "chapter_review_status"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\expanded\\external_sources\\neet_biology_chapter_pilot_v3.csv",
+      "rows": 50,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "choices",
+        "answer",
+        "chapter",
+        "source",
+        "review_status",
+        "predicted_chapter",
+        "predicted_neet_unit",
+        "prediction_model",
+        "chapter_review_status",
+        "prediction_error"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\expanded\\external_sources\\neet_biology_chapter_pilot_v4.csv",
+      "rows": 50,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "choices",
+        "answer",
+        "chapter",
+        "source",
+        "review_status",
+        "predicted_neet_unit",
+        "predicted_chapter",
+        "prediction_model",
+        "classifier_version",
+        "chapter_review_status",
+        "prediction_error"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\expanded\\external_sources\\neet_biology_clean.csv",
+      "rows": 732,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "choices",
+        "answer",
+        "chapter",
+        "source",
+        "review_status"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\expanded\\external_sources\\neet_biology_conflicts.csv",
+      "rows": 57,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "choices",
+        "answer",
+        "chapter",
+        "source",
+        "review_status"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\expanded\\external_sources\\neet_biology_manual_review.csv",
+      "rows": 2,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "choices",
+        "answer",
+        "chapter",
+        "source",
+        "review_status"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\expanded\\external_sources\\neet_biology_resolved.csv",
+      "rows": 759,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "choices",
+        "answer",
+        "chapter",
+        "source",
+        "review_status"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\expanded\\external_sources\\neet_biology_review.csv",
+      "rows": 793,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "choices",
+        "answer",
+        "chapter",
+        "source",
+        "review_status"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\jee\\difficulty_splits\\jee_difficulty_final_clean.csv",
+      "rows": 1941,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "topic_raw",
+        "subtopic_raw",
+        "difficulty_raw",
+        "difficulty",
+        "question_type",
+        "exam",
+        "source_paper",
+        "original_split",
+        "question_normalized"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\jee\\difficulty_splits\\test.csv",
+      "rows": 294,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "topic_raw",
+        "subtopic_raw",
+        "difficulty_raw",
+        "difficulty",
+        "question_type",
+        "exam",
+        "source_paper",
+        "original_split",
+        "question_normalized"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\jee\\difficulty_splits\\train.csv",
+      "rows": 1647,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "topic_raw",
+        "subtopic_raw",
+        "difficulty_raw",
+        "difficulty",
+        "question_type",
+        "exam",
+        "source_paper",
+        "original_split",
+        "question_normalized"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\jee\\difficulty_splits\\train_final.csv",
+      "rows": 1399,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "topic_raw",
+        "subtopic_raw",
+        "difficulty_raw",
+        "difficulty",
+        "question_type",
+        "exam",
+        "source_paper",
+        "original_split",
+        "question_normalized"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\jee\\difficulty_splits\\validation.csv",
+      "rows": 248,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "topic_raw",
+        "subtopic_raw",
+        "difficulty_raw",
+        "difficulty",
+        "question_type",
+        "exam",
+        "source_paper",
+        "original_split",
+        "question_normalized"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\jee\\topic\\jee_topic_normalized.csv",
+      "rows": 1940,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "topic_raw",
+        "topic",
+        "subtopic_raw",
+        "original_split",
+        "source_paper"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\jee\\topic\\clean\\jee_topic_clean_before_eligibility.csv",
+      "rows": 1197,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "topic_raw",
+        "topic",
+        "subtopic_raw",
+        "original_split",
+        "source_paper"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\jee\\topic\\clean\\jee_topic_final.csv",
+      "rows": 725,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "topic_raw",
+        "topic",
+        "subtopic_raw",
+        "original_split",
+        "source_paper"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\jee\\topic\\clean\\test.csv",
+      "rows": 133,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "topic_raw",
+        "topic",
+        "subtopic_raw",
+        "original_split",
+        "source_paper"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\jee\\topic\\clean\\train_original.csv",
+      "rows": 592,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "topic_raw",
+        "topic",
+        "subtopic_raw",
+        "original_split",
+        "source_paper"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\jee\\topic\\clean\\physics_original_backup\\test.csv",
+      "rows": 52,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "topic_raw",
+        "topic",
+        "subtopic_raw",
+        "original_split",
+        "source_paper"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\jee\\topic\\clean\\physics_original_backup\\train.csv",
+      "rows": 212,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "topic_raw",
+        "topic",
+        "subtopic_raw",
+        "original_split",
+        "source_paper"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\jee\\topic\\clean\\physics_original_backup\\validation.csv",
+      "rows": 54,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "topic_raw",
+        "topic",
+        "subtopic_raw",
+        "original_split",
+        "source_paper"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\jee\\topic\\clean\\physics_v2\\leakage_review.csv",
+      "rows": 17,
+      "columns": [
+        "similarity",
+        "test_topic",
+        "reference_topic",
+        "reference_split",
+        "test_question",
+        "reference_question",
+        "review_status",
+        "notes"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\jee\\topic\\clean\\physics_v2\\leakage_row_mapping.csv",
+      "rows": 17,
+      "columns": [
+        "review_row",
+        "status",
+        "similarity",
+        "test_row",
+        "reference_split",
+        "reference_row",
+        "test_match_count",
+        "reference_match_count"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\jee\\topic\\clean\\physics_v2\\test.csv",
+      "rows": 52,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "topic_raw",
+        "topic",
+        "subtopic_raw",
+        "original_split",
+        "source_paper"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\jee\\topic\\clean\\physics_v2\\train.csv",
+      "rows": 212,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "topic_raw",
+        "topic",
+        "subtopic_raw",
+        "original_split",
+        "source_paper"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\jee\\topic\\clean\\physics_v2\\validation.csv",
+      "rows": 54,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "topic_raw",
+        "topic",
+        "subtopic_raw",
+        "original_split",
+        "source_paper"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\jee\\topic\\clean\\splits\\mathematics\\test.csv",
+      "rows": 81,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "topic_raw",
+        "topic",
+        "subtopic_raw",
+        "original_split",
+        "source_paper"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\jee\\topic\\clean\\splits\\mathematics\\train.csv",
+      "rows": 260,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "topic_raw",
+        "topic",
+        "subtopic_raw",
+        "original_split",
+        "source_paper"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\jee\\topic\\clean\\splits\\mathematics\\validation.csv",
+      "rows": 66,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "topic_raw",
+        "topic",
+        "subtopic_raw",
+        "original_split",
+        "source_paper"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\jee\\topic\\clean\\splits\\physics\\test.csv",
+      "rows": 52,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "topic_raw",
+        "topic",
+        "subtopic_raw",
+        "original_split",
+        "source_paper"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\jee\\topic\\clean\\splits\\physics\\train.csv",
+      "rows": 212,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "topic_raw",
+        "topic",
+        "subtopic_raw",
+        "original_split",
+        "source_paper"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\jee\\topic\\clean\\splits\\physics\\validation.csv",
+      "rows": 54,
+      "columns": [
+        "question_id",
+        "question",
+        "subject",
+        "topic_raw",
+        "topic",
+        "subtopic_raw",
+        "original_split",
+        "source_paper"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\mmlu\\classifier_splits\\test.csv",
+      "rows": 173,
+      "columns": [
+        "question",
+        "subject",
+        "original_subject",
+        "original_split",
+        "classifier_split"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\mmlu\\classifier_splits\\train.csv",
+      "rows": 806,
+      "columns": [
+        "question",
+        "subject",
+        "original_subject",
+        "original_split",
+        "classifier_split"
+      ]
+    },
+    {
+      "path": "01_educational_models\\data\\mmlu\\classifier_splits\\validation.csv",
+      "rows": 173,
+      "columns": [
+        "question",
+        "subject",
+        "original_subject",
+        "original_split",
+        "classifier_split"
+      ]
+    }
+  ],
+  "annotation": {
+    "events": 0,
+    "approved": 0
+  },
+  "protected_files": 136,
+  "source_files": 180,
+  "existing_answer_cases": 10,
+  "existing_workflow_cases": 16,
+  "existing_100_question_answer_benchmark_found": false
+}

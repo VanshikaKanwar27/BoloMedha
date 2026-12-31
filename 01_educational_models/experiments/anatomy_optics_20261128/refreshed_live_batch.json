@@ -1,0 +1,20 @@
+[
+  {
+    "mode": "qwen",
+    "key": "mirror",
+    "seconds": 64.67855330000748,
+    "exit_code": 0
+  },
+  {
+    "mode": "qwen",
+    "key": "brain",
+    "seconds": 75.84752390001086,
+    "exit_code": 0
+  },
+  {
+    "mode": "app",
+    "key": "brain",
+    "seconds": 58.80800210000598,
+    "exit_code": 0
+  }
+]

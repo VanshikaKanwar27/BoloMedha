@@ -1,0 +1,19 @@
+{
+  "command": [
+    "C:\\Users\\vansh\\.codex\\visualizations\\2026\\10\\21\\01a15ef0-828a-7b22-a623-81c0e1ab513b\\phase7_multimodal_20261118\\runtime\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "-m",
+    "not integration",
+    "--junitxml=C:\\Users\\vansh\\.codex\\visualizations\\2026\\10\\21\\01a15ef0-828a-7b22-a623-81c0e1ab513b\\anatomy_optics_20261128\\all.xml",
+    "--basetemp=C:\\Users\\vansh\\.codex\\visualizations\\2026\\10\\21\\01a15ef0-828a-7b22-a623-81c0e1ab513b\\anatomy_optics_20261128\\all_temp",
+    "--durations=8",
+    "tests"
+  ],
+  "exit_code": 0,
+  "seconds": 311.9707439999911
+}

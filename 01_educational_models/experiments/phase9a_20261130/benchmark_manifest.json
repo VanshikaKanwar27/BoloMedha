@@ -1,0 +1,14 @@
+{
+  "sha256": "14f717290dce71ca7a7464162978e27c4ae42d162b077c9fe959df69bd8a2c12",
+  "rows": 150,
+  "families": 50,
+  "counts": {
+    "Mathematics": 10,
+    "Physics": 10,
+    "Chemistry": 10,
+    "Biology": 10,
+    "Computer Science": 10
+  },
+  "protected_data_used": false,
+  "educator_approved": false
+}

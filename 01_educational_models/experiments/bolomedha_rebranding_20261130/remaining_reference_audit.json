@@ -1,0 +1,578 @@
+[
+  {
+    "file": "01_educational_models/src/analyze_expanded_dataset.py",
+    "line": 10,
+    "category": "dataset path compatibility",
+    "text": "\"robovaani_master_dataset.csv\""
+  },
+  {
+    "file": "01_educational_models/src/analyze_expanded_dataset.py",
+    "line": 17,
+    "category": "historical research/evaluation/report generator",
+    "text": "print(\"ROBOVAANI EXPANDED DATASET ANALYSIS\")"
+  },
+  {
+    "file": "01_educational_models/src/annotation_dashboard.py",
+    "line": 29,
+    "category": "legacy configuration compatibility",
+    "text": "path = os.getenv('ROBOVAANI_ANNOTATION_DB',str(REPORT/'annotation/reviews.sqlite3'))"
+  },
+  {
+    "file": "01_educational_models/src/app_security.py",
+    "line": 14,
+    "category": "legacy configuration compatibility",
+    "text": "mode=os.getenv('ROBOVAANI_AUTH_MODE','local')"
+  },
+  {
+    "file": "01_educational_models/src/app_security.py",
+    "line": 16,
+    "category": "legacy configuration compatibility",
+    "text": "if mode!='oidc' or not local_host(host) and os.getenv('ROBOVAANI_ALLOW_NONLOCAL')!='1':"
+  },
+  {
+    "file": "01_educational_models/src/app_security.py",
+    "line": 23,
+    "category": "legacy configuration compatibility",
+    "text": "return {value.strip() for value in os.getenv('ROBOVAANI_'+app.upper()+'_SUBJECTS','').split(',') if value.strip()}"
+  },
+  {
+    "file": "01_educational_models/src/audit_prototype_data.py",
+    "line": 23,
+    "category": "dataset path compatibility",
+    "text": "'expanded_candidates': BASE / 'data/expanded/robovaani_training_candidates.csv'}"
+  },
+  {
+    "file": "01_educational_models/src/branding.py",
+    "line": 17,
+    "category": "former-name presentation compatibility",
+    "text": "return text.replace('RoboVaani',NAME).replace('RoboVani',NAME)"
+  },
+  {
+    "file": "01_educational_models/src/check_neet_duplicates.py",
+    "line": 23,
+    "category": "dataset path compatibility",
+    "text": "/ \"robovaani_master_dataset.csv\""
+  },
+  {
+    "file": "01_educational_models/src/check_neet_duplicates.py",
+    "line": 80,
+    "category": "historical research/evaluation/report generator",
+    "text": "print(\"ROBOVAANI NEET BIOLOGY DUPLICATE AUDIT\")"
+  },
+  {
+    "file": "01_educational_models/src/check_original_splits.py",
+    "line": 9,
+    "category": "dataset path compatibility",
+    "text": "MASTER = DATA / \"expanded\" / \"robovaani_master_dataset.csv\""
+  },
+  {
+    "file": "01_educational_models/src/check_original_splits.py",
+    "line": 47,
+    "category": "historical research/evaluation/report generator",
+    "text": "print(\"ROBOVAANI ORIGINAL SPLIT AUDIT\")"
+  },
+  {
+    "file": "01_educational_models/src/classify_neet_biology.py",
+    "line": 240,
+    "category": "historical research/evaluation/report generator",
+    "text": "print(\"ROBOVAANI NCERT BIOLOGY CHAPTER PILOT V2\")"
+  },
+  {
+    "file": "01_educational_models/src/classify_neet_biology_v3.py",
+    "line": 293,
+    "category": "historical research/evaluation/report generator",
+    "text": "print(\"ROBOVAANI BIOLOGY CLASSIFICATION V3\")"
+  },
+  {
+    "file": "01_educational_models/src/classify_neet_biology_v4.py",
+    "line": 326,
+    "category": "historical research/evaluation/report generator",
+    "text": "print(\"ROBOVAANI BIOLOGY CLASSIFIER V4\")"
+  },
+  {
+    "file": "01_educational_models/src/clean_neet_biology.py",
+    "line": 69,
+    "category": "historical research/evaluation/report generator",
+    "text": "print(\"ROBOVAANI BIOLOGY CLEANING\")"
+  },
+  {
+    "file": "01_educational_models/src/create_safe_training_data.py",
+    "line": 10,
+    "category": "dataset path compatibility",
+    "text": "MASTER = DATA / \"robovaani_master_dataset.csv\""
+  },
+  {
+    "file": "01_educational_models/src/create_safe_training_data.py",
+    "line": 12,
+    "category": "dataset path compatibility",
+    "text": "OUTPUT = DATA / \"robovaani_training_candidates.csv\""
+  },
+  {
+    "file": "01_educational_models/src/create_safe_training_data.py",
+    "line": 65,
+    "category": "historical research/evaluation/report generator",
+    "text": "print(\"ROBOVAANI TRAINING CANDIDATE FILTER\")"
+  },
+  {
+    "file": "01_educational_models/src/educational_images.py",
+    "line": 72,
+    "category": "legacy configuration compatibility",
+    "text": "endpoint = os.getenv('ROBOVAANI_IMAGE_URL', '').strip()"
+  },
+  {
+    "file": "01_educational_models/src/educational_training/sft.py",
+    "line": 15,
+    "category": "pinned provenance or experimental training prompt",
+    "text": "SYSTEM = 'You are RoboVaani, an educational assistant that provides accurate, clear and age-appropriate explanations.'"
+  },
+  {
+    "file": "01_educational_models/src/enrich_jee_difficulty.py",
+    "line": 11,
+    "category": "dataset path compatibility",
+    "text": "MASTER = DATA / \"expanded\" / \"robovaani_master_dataset.csv\""
+  },
+  {
+    "file": "01_educational_models/src/enrich_jee_difficulty.py",
+    "line": 66,
+    "category": "dataset path compatibility",
+    "text": "f\"robovaani_master_backup_{timestamp}.csv\""
+  },
+  {
+    "file": "01_educational_models/src/enrich_jee_difficulty.py",
+    "line": 87,
+    "category": "historical research/evaluation/report generator",
+    "text": "print(\"ROBOVAANI DIFFICULTY ENRICHMENT\")"
+  },
+  {
+    "file": "01_educational_models/src/evaluate_chemistry_v4.py",
+    "line": 11,
+    "category": "dataset path compatibility",
+    "text": "DATA = BASE / \"data\" / \"robovaani_chapter_pilot_30.csv\""
+  },
+  {
+    "file": "01_educational_models/src/evaluate_distilbert_test.py",
+    "line": 315,
+    "category": "historical research/evaluation/report generator",
+    "text": "\"RoboVaani MMLU Subject Classifier\\n\""
+  },
+  {
+    "file": "01_educational_models/src/evaluate_local.py",
+    "line": 44,
+    "category": "dataset path compatibility",
+    "text": "BASE / 'data/expanded/robovaani_training_candidates.csv']"
+  },
+  {
+    "file": "01_educational_models/src/evaluate_qwen_chapters.py",
+    "line": 10,
+    "category": "dataset path compatibility",
+    "text": "DATA = BASE / \"data\" / \"robovaani_chapter_pilot_30.csv\""
+  },
+  {
+    "file": "01_educational_models/src/evaluate_qwen_full.py",
+    "line": 12,
+    "category": "dataset path compatibility",
+    "text": "DATA = BASE / \"data\" / \"robovaani_chapter_pilot_30.csv\""
+  },
+  {
+    "file": "01_educational_models/src/evaluate_qwen_full.py",
+    "line": 37,
+    "category": "historical research/evaluation/report generator",
+    "text": "print(\"ROBOVAANI FULL CHAPTER EVALUATION\")"
+  },
+  {
+    "file": "01_educational_models/src/evaluate_qwen_v2.py",
+    "line": 12,
+    "category": "dataset path compatibility",
+    "text": "DATA = BASE / \"data\" / \"robovaani_chapter_pilot_30.csv\""
+  },
+  {
+    "file": "01_educational_models/src/evaluate_qwen_v3.py",
+    "line": 12,
+    "category": "dataset path compatibility",
+    "text": "DATA = BASE / \"data\" / \"robovaani_chapter_pilot_30.csv\""
+  },
+  {
+    "file": "01_educational_models/src/import_jee_topics.py",
+    "line": 15,
+    "category": "dataset path compatibility",
+    "text": "\"robovaani_master_dataset.csv\""
+  },
+  {
+    "file": "01_educational_models/src/import_jee_topics.py",
+    "line": 97,
+    "category": "historical research/evaluation/report generator",
+    "text": "print(\"ROBOVAANI JEE DATA IMPORT\")"
+  },
+  {
+    "file": "01_educational_models/src/inspect_datasets.py",
+    "line": 9,
+    "category": "historical research/evaluation/report generator",
+    "text": "print(\"ROBOVAANI DATASET INVENTORY\")"
+  },
+  {
+    "file": "01_educational_models/src/inspect_neet_biology.py",
+    "line": 6,
+    "category": "historical research/evaluation/report generator",
+    "text": "print(\"ROBOVAANI NEET BIOLOGY DATASET INSPECTION\")"
+  },
+  {
+    "file": "01_educational_models/src/local_config.py",
+    "line": 34,
+    "category": "legacy configuration compatibility",
+    "text": "raw_models=Path(os.getenv('ROBOVAANI_MODELS_DIR',str(BASE/'models'))).expanduser()"
+  },
+  {
+    "file": "01_educational_models/src/local_config.py",
+    "line": 37,
+    "category": "legacy configuration compatibility",
+    "text": "ollama_url=os.getenv('ROBOVAANI_OLLAMA_URL', 'http://localhost:11434').rstrip('/'),"
+  },
+  {
+    "file": "01_educational_models/src/local_config.py",
+    "line": 38,
+    "category": "legacy configuration compatibility",
+    "text": "ollama_model=os.getenv('ROBOVAANI_OLLAMA_MODEL', 'qwen2.5:3b'),"
+  },
+  {
+    "file": "01_educational_models/src/local_config.py",
+    "line": 39,
+    "category": "legacy configuration compatibility",
+    "text": "chapter_timeout=float(os.getenv('ROBOVAANI_CHAPTER_TIMEOUT', '90')),"
+  },
+  {
+    "file": "01_educational_models/src/local_config.py",
+    "line": 40,
+    "category": "legacy configuration compatibility",
+    "text": "answer_timeout=float(os.getenv('ROBOVAANI_ANSWER_TIMEOUT', '180')),"
+  },
+  {
+    "file": "01_educational_models/src/local_config.py",
+    "line": 41,
+    "category": "legacy configuration compatibility",
+    "text": "allow_remote_ollama=os.getenv('ROBOVAANI_ALLOW_REMOTE_OLLAMA')=='1',"
+  },
+  {
+    "file": "01_educational_models/src/local_config.py",
+    "line": 42,
+    "category": "legacy configuration compatibility",
+    "text": "ollama_queue_timeout=float(os.getenv('ROBOVAANI_OLLAMA_QUEUE_TIMEOUT','180')))"
+  },
+  {
+    "file": "01_educational_models/src/multimodal_ui.py",
+    "line": 116,
+    "category": "legacy configuration compatibility",
+    "text": "st.info('No image backend is configured. Set ROBOVAANI_IMAGE_URL to a compatible local image service to enable generation.')"
+  },
+  {
+    "file": "01_educational_models/src/prepare_chemistry_evaluation.py",
+    "line": 15,
+    "category": "dataset path compatibility",
+    "text": "PILOT = DATA / \"robovaani_chapter_pilot_30.csv\""
+  },
+  {
+    "file": "01_educational_models/src/prepare_expanded_dataset.py",
+    "line": 25,
+    "category": "dataset path compatibility",
+    "text": "output = DATA_DIR / \"robovaani_master_dataset.csv\""
+  },
+  {
+    "file": "01_educational_models/src/prepare_mmlu_dataset.py",
+    "line": 25,
+    "category": "historical research/evaluation/report generator",
+    "text": "print(\"\\nPreparing RoboVaani MMLU educational dataset...\\n\")"
+  },
+  {
+    "file": "01_educational_models/src/prepare_neet_biology.py",
+    "line": 48,
+    "category": "historical research/evaluation/report generator",
+    "text": "print(\"ROBOVAANI NEET BIOLOGY PREPARATION\")"
+  },
+  {
+    "file": "01_educational_models/src/protect_evaluation_data.py",
+    "line": 76,
+    "category": "historical research/evaluation/report generator",
+    "text": "print(\"ROBOVAANI EVALUATION PROTECTION\")"
+  },
+  {
+    "file": "01_educational_models/src/rag_permissions.py",
+    "line": 44,
+    "category": "pinned provenance or experimental training prompt",
+    "text": "and source.get('license_identifier')=='LicenseRef-RoboVaani-Original-Prototype-Fixture'"
+  },
+  {
+    "file": "01_educational_models/src/rag_streamlit.py",
+    "line": 11,
+    "category": "legacy configuration compatibility",
+    "text": "return os.getenv('ROBOVAANI_ALLOW_NONLOCAL')!='1' and local_host(st.get_option('server.address'))"
+  },
+  {
+    "file": "01_educational_models/src/resolve_neet_conflicts.py",
+    "line": 82,
+    "category": "historical research/evaluation/report generator",
+    "text": "print(\"ROBOVAANI BIOLOGY CONFLICT RESOLUTION\")"
+  },
+  {
+    "file": "01_educational_models/src/run_app.py",
+    "line": 41,
+    "category": "legacy configuration compatibility",
+    "text": "path=Path(os.getenv('ROBOVAANI_ANNOTATION_DB',str(BASE.parent/'reports/phase3b_20261023/annotation/reviews.sqlite3'))).expanduser()"
+  },
+  {
+    "file": "01_educational_models/src/run_app.py",
+    "line": 51,
+    "category": "legacy configuration compatibility",
+    "text": "parser.add_argument('--host',default=os.getenv('ROBOVAANI_STREAMLIT_HOST','127.0.0.1'))"
+  },
+  {
+    "file": "01_educational_models/src/run_app.py",
+    "line": 58,
+    "category": "legacy configuration compatibility",
+    "text": "port=args.port if args.port is not None else int(os.getenv('ROBOVAANI_STREAMLIT_PORT','8501' if args.app=='student' else '8502'))"
+  },
+  {
+    "file": "01_educational_models/src/train_baseline.py",
+    "line": 151,
+    "category": "historical research/evaluation/report generator",
+    "text": "print(\"ROBOVAANI SUBJECT CLASSIFIER RESULTS\")"
+  },
+  {
+    "file": "01_educational_models/src/train_baseline.py",
+    "line": 188,
+    "category": "historical research/evaluation/report generator",
+    "text": "file.write(\"RoboVaani Educational Subject Classifier\\n\")"
+  },
+  {
+    "file": "01_educational_models/src/train_mmlu_balanced.py",
+    "line": 212,
+    "category": "historical research/evaluation/report generator",
+    "text": "\"RoboVaani MMLU Subject Classifier\\n\""
+  },
+  {
+    "file": "01_educational_models/src/train_mmlu_baseline.py",
+    "line": 211,
+    "category": "historical research/evaluation/report generator",
+    "text": "\"RoboVaani MMLU Subject Classifier\\n\""
+  },
+  {
+    "file": "01_educational_models/src/train_mmlu_distilbert.py",
+    "line": 470,
+    "category": "historical research/evaluation/report generator",
+    "text": "\"RoboVaani MMLU Subject Classifier\\n\""
+  },
+  {
+    "file": "01_educational_models/src/train_mmlu_mlp.py",
+    "line": 200,
+    "category": "historical research/evaluation/report generator",
+    "text": "\"RoboVaani MMLU Subject Classifier\\n\""
+  },
+  {
+    "file": "01_educational_models/src/ui_components.py",
+    "line": 50,
+    "category": "former-name presentation compatibility",
+    "text": "render_math(NAME + ' supports educational questions in five subjects.' if answer['concept']=='RoboVaani supports educational questions in five subjects.' else answer['concept'], st)"
+  },
+  {
+    "file": "01_educational_models/src/unified_classifier_app_backup.py",
+    "line": 43,
+    "category": "historical backup",
+    "text": "st.header(\"🤖 RoboVaani AI Answer Generation\")"
+  },
+  {
+    "file": "01_educational_models/src/unified_classifier_app_backup.py",
+    "line": 111,
+    "category": "historical backup",
+    "text": "\"RoboVaani Educational AI | \""
+  },
+  {
+    "file": "01_educational_models/src/unified_classifier_backup.py",
+    "line": 419,
+    "category": "historical backup",
+    "text": "page_title=\"RoboVaani Educational AI\","
+  },
+  {
+    "file": "01_educational_models/src/unified_classifier_backup.py",
+    "line": 424,
+    "category": "historical backup",
+    "text": "st.title(\"📚 RoboVaani Educational AI\")"
+  },
+  {
+    "file": "01_educational_models/src/unified_classifier_backup.py",
+    "line": 623,
+    "category": "historical backup",
+    "text": "st.header(\"🤖 RoboVaani AI Answer Generation\")"
+  },
+  {
+    "file": "01_educational_models/src/unified_classifier_backup.py",
+    "line": 691,
+    "category": "historical backup",
+    "text": "\"RoboVaani Educational AI | \""
+  },
+  {
+    "file": "01_educational_models/src/unified_classifier_backup_before_encoding_fix.py",
+    "line": 47,
+    "category": "historical backup",
+    "text": "st.header(\"🤖 RoboVaani AI Answer Generation\")"
+  },
+  {
+    "file": "01_educational_models/src/unified_classifier_backup_before_encoding_fix.py",
+    "line": 115,
+    "category": "historical backup",
+    "text": "\"RoboVaani Educational AI | \""
+  },
+  {
+    "file": "01_educational_models/src/unified_classifier_before_update.py",
+    "line": 385,
+    "category": "historical research/evaluation/report generator",
+    "text": "page_title=\"RoboVaani Educational AI\","
+  },
+  {
+    "file": "01_educational_models/src/unified_classifier_before_update.py",
+    "line": 390,
+    "category": "historical research/evaluation/report generator",
+    "text": "st.title(\"📚 RoboVaani Educational AI\")"
+  },
+  {
+    "file": "01_educational_models/src/unified_classifier_before_update.py",
+    "line": 587,
+    "category": "historical research/evaluation/report generator",
+    "text": "st.header(\"🤖 RoboVaani AI Answer Generation\")"
+  },
+  {
+    "file": "01_educational_models/src/unified_classifier_before_update.py",
+    "line": 655,
+    "category": "historical research/evaluation/report generator",
+    "text": "\"RoboVaani Educational AI | \""
+  },
+  {
+    "file": "01_educational_models/src/unified_classifier_old.py",
+    "line": 385,
+    "category": "historical research/evaluation/report generator",
+    "text": "page_title=\"RoboVaani Educational AI\","
+  },
+  {
+    "file": "01_educational_models/src/unified_classifier_old.py",
+    "line": 390,
+    "category": "historical research/evaluation/report generator",
+    "text": "st.title(\"📚 RoboVaani Educational AI\")"
+  },
+  {
+    "file": "01_educational_models/src/unified_classifier_old.py",
+    "line": 587,
+    "category": "historical research/evaluation/report generator",
+    "text": "st.header(\"🤖 RoboVaani AI Answer Generation\")"
+  },
+  {
+    "file": "01_educational_models/src/unified_classifier_old.py",
+    "line": 655,
+    "category": "historical research/evaluation/report generator",
+    "text": "\"RoboVaani Educational AI | \""
+  },
+  {
+    "file": "01_educational_models/src/visual_learning/anatomy_speech.py",
+    "line": 29,
+    "category": "legacy configuration compatibility",
+    "text": "value=os.getenv('ROBOVAANI_VOSK_MODEL_DIR','').strip()"
+  },
+  {
+    "file": "01_educational_models/src/visual_learning/anatomy_speech.py",
+    "line": 43,
+    "category": "legacy configuration compatibility",
+    "text": "'Voice transcription unavailable: configure the optional Vosk package and ROBOVAANI_VOSK_MODEL_DIR with an existing local model. Typed commands work now. No model is downloaded automatically.')"
+  },
+  {
+    "file": "01_educational_models/src/visual_learning/anatomy_voice_ui.py",
+    "line": 31,
+    "category": "legacy configuration compatibility",
+    "text": "local=local_host(surface.get_option('server.address')) and os.getenv('ROBOVAANI_ALLOW_NONLOCAL')!='1'"
+  },
+  {
+    "file": "01_educational_models/src/visual_learning/highlight_style.py",
+    "line": 17,
+    "category": "stable renderer protocol/cache key",
+    "text": "saved=getattr(figure,'_robovaani_original_styles',None)"
+  },
+  {
+    "file": "01_educational_models/src/visual_learning/highlight_style.py",
+    "line": 18,
+    "category": "stable renderer protocol/cache key",
+    "text": "if saved is None:saved={};figure._robovaani_original_styles=saved"
+  },
+  {
+    "file": "01_educational_models/src/visual_learning/highlight_style.py",
+    "line": 50,
+    "category": "stable renderer protocol/cache key",
+    "text": "if not hasattr(artist,'_robovaani_original_bbox'):"
+  },
+  {
+    "file": "01_educational_models/src/visual_learning/highlight_style.py",
+    "line": 52,
+    "category": "stable renderer protocol/cache key",
+    "text": "artist._robovaani_original_bbox=None if patch is None else dict(facecolor=patch.get_facecolor(),edgecolor=patch.get_edgecolor(),linewidth=patch.get_linewidth(),boxstyle=patch.get_boxstyle())"
+  },
+  {
+    "file": "01_educational_models/src/visual_learning/highlight_style.py",
+    "line": 56,
+    "category": "stable renderer protocol/cache key",
+    "text": "if key not in targets and isinstance(artist,Text) and hasattr(artist,'_robovaani_original_bbox'):"
+  },
+  {
+    "file": "01_educational_models/src/visual_learning/highlight_style.py",
+    "line": 57,
+    "category": "stable renderer protocol/cache key",
+    "text": "artist.set_bbox(artist._robovaani_original_bbox)"
+  },
+  {
+    "file": "01_educational_models/src/visual_learning/ray_optics_rendering.py",
+    "line": 15,
+    "category": "stable renderer protocol/cache key",
+    "text": "with matplotlib.rc_context({'text.usetex':False,'svg.fonttype':'path','svg.hashsalt':'robovaani-ray-optics-v1','font.family':'DejaVu Sans','font.size':10}):"
+  },
+  {
+    "file": "01_educational_models/src/visual_learning/visual_geometry.py",
+    "line": 9,
+    "category": "stable renderer protocol/cache key",
+    "text": "if not hasattr(figure,'_robovaani_elements'):figure._robovaani_elements={}"
+  },
+  {
+    "file": "01_educational_models/src/visual_learning/visual_geometry.py",
+    "line": 10,
+    "category": "stable renderer protocol/cache key",
+    "text": "if key in figure._robovaani_elements:raise ValueError('Duplicate renderer element ID: '+key)"
+  },
+  {
+    "file": "01_educational_models/src/visual_learning/visual_geometry.py",
+    "line": 11,
+    "category": "stable renderer protocol/cache key",
+    "text": "figure._robovaani_elements[key]=artist"
+  },
+  {
+    "file": "01_educational_models/src/visual_learning/visual_geometry.py",
+    "line": 17,
+    "category": "stable renderer protocol/cache key",
+    "text": "targets=set(highlight_targets);artists=getattr(figure,'_robovaani_elements',{})"
+  },
+  {
+    "file": "01_educational_models/src/visual_learning/visual_interaction_ui.py",
+    "line": 50,
+    "category": "legacy configuration compatibility",
+    "text": "local=local_host(surface.get_option('server.address')) and os.getenv('ROBOVAANI_ALLOW_NONLOCAL')!='1'"
+  },
+  {
+    "file": "01_educational_models/src/write_reports.py",
+    "line": 87,
+    "category": "historical research/evaluation/report generator",
+    "text": "results_text = f'''# RoboVaani measured results — 20 October 2026"
+  },
+  {
+    "file": "01_educational_models/src/write_reports.py",
+    "line": 176,
+    "category": "historical research/evaluation/report generator",
+    "text": "technical = f'''# RoboVaani In-House Educational AI — Technical Report"
+  },
+  {
+    "file": "01_educational_models/src/write_reports.py",
+    "line": 182,
+    "category": "historical research/evaluation/report generator",
+    "text": "RoboVaani combines a local DistilBERT subject classifier, trained TF-IDF classifiers"
+  }
+]

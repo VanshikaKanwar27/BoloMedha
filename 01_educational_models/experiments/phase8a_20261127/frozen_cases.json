@@ -1,0 +1,421 @@
+[
+  {
+    "id": "M01",
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "difficulty": "Easy",
+    "question": "Calculate 17 multiplied by 6.",
+    "reference_answer": "102",
+    "reference_basis": "Direct integer arithmetic.",
+    "source_urls": [],
+    "educator_approved": false,
+    "provenance": "AI-assisted authored/exposed development diagnostic; independently fixed calculation/source screen, not educator gold",
+    "difficulty_provenance": "provisional workload hint, not educator-reviewed difficulty"
+  },
+  {
+    "id": "M02",
+    "subject": "Mathematics",
+    "chapter": "Quadratic Equations",
+    "difficulty": "Easy",
+    "question": "Solve x^2-5*x+6=0 for real x.",
+    "reference_answer": "x=2 or x=3",
+    "reference_basis": "Factor (x-2)(x-3).",
+    "source_urls": [],
+    "educator_approved": false,
+    "provenance": "AI-assisted authored/exposed development diagnostic; independently fixed calculation/source screen, not educator gold",
+    "difficulty_provenance": "provisional workload hint, not educator-reviewed difficulty"
+  },
+  {
+    "id": "M03",
+    "subject": "Mathematics",
+    "chapter": "Differentiation",
+    "difficulty": "Moderate",
+    "question": "Differentiate 5*x^4-2*x+7 with respect to x.",
+    "reference_answer": "20*x^3-2",
+    "reference_basis": "Independent symbolic differentiation.",
+    "source_urls": [],
+    "educator_approved": false,
+    "provenance": "AI-assisted authored/exposed development diagnostic; independently fixed calculation/source screen, not educator gold",
+    "difficulty_provenance": "provisional workload hint, not educator-reviewed difficulty"
+  },
+  {
+    "id": "M04",
+    "subject": "Mathematics",
+    "chapter": "Definite Integration",
+    "difficulty": "Moderate",
+    "question": "Evaluate the definite integral of x^2 from x=0 to x=3.",
+    "reference_answer": "9",
+    "reference_basis": "[x^3/3] from 0 to 3.",
+    "source_urls": [],
+    "educator_approved": false,
+    "provenance": "AI-assisted authored/exposed development diagnostic; independently fixed calculation/source screen, not educator gold",
+    "difficulty_provenance": "provisional workload hint, not educator-reviewed difficulty"
+  },
+  {
+    "id": "M05",
+    "subject": "Mathematics",
+    "chapter": "Quadratic Equations",
+    "difficulty": "Tough",
+    "question": "Solve x^2-5*x+6 <= 0 over the real numbers. Justify the endpoints and interval.",
+    "reference_answer": "2 <= x <= 3",
+    "reference_basis": "Roots 2,3; upward quadratic is nonpositive between inclusive roots.",
+    "source_urls": [],
+    "educator_approved": false,
+    "provenance": "AI-assisted authored/exposed development diagnostic; independently fixed calculation/source screen, not educator gold",
+    "difficulty_provenance": "provisional workload hint, not educator-reviewed difficulty"
+  },
+  {
+    "id": "M06",
+    "subject": "Mathematics",
+    "chapter": "Quadratic Equations",
+    "difficulty": "Tough",
+    "question": "Find all intersection coordinates of y=x^2 and y=2*x+3. Show how both coordinates are obtained.",
+    "reference_answer": "(-1,1) and (3,9)",
+    "reference_basis": "x^2-2x-3=(x-3)(x+1); substitute each root.",
+    "source_urls": [],
+    "educator_approved": false,
+    "provenance": "AI-assisted authored/exposed development diagnostic; independently fixed calculation/source screen, not educator gold",
+    "difficulty_provenance": "provisional workload hint, not educator-reviewed difficulty"
+  },
+  {
+    "id": "P01",
+    "subject": "Physics",
+    "chapter": "Newton's Laws of Motion",
+    "difficulty": "Easy",
+    "question": "A net force of 18 N acts on a 6 kg mass. Find the acceleration.",
+    "reference_answer": "3 m/s^2",
+    "reference_basis": "a=F/m=18/6.",
+    "source_urls": [],
+    "educator_approved": false,
+    "provenance": "AI-assisted authored/exposed development diagnostic; independently fixed calculation/source screen, not educator gold",
+    "difficulty_provenance": "provisional workload hint, not educator-reviewed difficulty"
+  },
+  {
+    "id": "P02",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "Easy",
+    "question": "A 3 ohm ideal resistor is connected across 9 V. Calculate the current.",
+    "reference_answer": "3 A",
+    "reference_basis": "I=V/R=9/3.",
+    "source_urls": [],
+    "educator_approved": false,
+    "provenance": "AI-assisted authored/exposed development diagnostic; independently fixed calculation/source screen, not educator gold",
+    "difficulty_provenance": "provisional workload hint, not educator-reviewed difficulty"
+  },
+  {
+    "id": "P03",
+    "subject": "Physics",
+    "chapter": "Work Power & Energy",
+    "difficulty": "Moderate",
+    "question": "Find the kinetic energy of a 2 kg body moving at 5 m/s.",
+    "reference_answer": "25 J",
+    "reference_basis": "K=0.5*m*v^2.",
+    "source_urls": [],
+    "educator_approved": false,
+    "provenance": "AI-assisted authored/exposed development diagnostic; independently fixed calculation/source screen, not educator gold",
+    "difficulty_provenance": "provisional workload hint, not educator-reviewed difficulty"
+  },
+  {
+    "id": "P04",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "Moderate",
+    "question": "Two resistors of 6 ohm and 3 ohm are connected in parallel across a 12 V battery. Calculate equivalent resistance, total current and current through each resistor.",
+    "reference_answer": "2 ohm; 6 A; 2 A through 6 ohm; 4 A through 3 ohm",
+    "reference_basis": "Independent parallel-network arithmetic.",
+    "source_urls": [],
+    "educator_approved": false,
+    "provenance": "AI-assisted authored/exposed development diagnostic; independently fixed calculation/source screen, not educator gold",
+    "difficulty_provenance": "provisional workload hint, not educator-reviewed difficulty"
+  },
+  {
+    "id": "P05",
+    "subject": "Physics",
+    "chapter": "Work Power & Energy",
+    "difficulty": "Tough",
+    "question": "A 2 kg block starts from rest on a frictionless slope and drops vertically by 5 m. Take g=10 m/s^2. Calculate its speed and kinetic energy at the bottom, using energy conservation.",
+    "reference_answer": "10 m/s; 100 J",
+    "reference_basis": "mgh=100 J=0.5*m*v^2.",
+    "source_urls": [],
+    "educator_approved": false,
+    "provenance": "AI-assisted authored/exposed development diagnostic; independently fixed calculation/source screen, not educator gold",
+    "difficulty_provenance": "provisional workload hint, not educator-reviewed difficulty"
+  },
+  {
+    "id": "P06",
+    "subject": "Physics",
+    "chapter": "Centre of Mass",
+    "difficulty": "Tough",
+    "question": "In one dimension a 2 kg cart moving at +4 m/s collides with a 1 kg cart moving at -2 m/s. They stick together. Find the final signed velocity and kinetic energy lost. Neglect external impulse.",
+    "reference_answer": "+2 m/s; 12 J lost",
+    "reference_basis": "Momentum (8-2)/3=2; initial K=18 J, final K=6 J.",
+    "source_urls": [],
+    "educator_approved": false,
+    "provenance": "AI-assisted authored/exposed development diagnostic; independently fixed calculation/source screen, not educator gold",
+    "difficulty_provenance": "provisional workload hint, not educator-reviewed difficulty"
+  },
+  {
+    "id": "C01",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "Easy",
+    "question": "What is the molarity of 0.30 mol of solute in 1.50 L of solution?",
+    "reference_answer": "0.20 mol/L",
+    "reference_basis": "0.30/1.50 mol/L.",
+    "source_urls": [],
+    "educator_approved": false,
+    "provenance": "AI-assisted authored/exposed development diagnostic; independently fixed calculation/source screen, not educator gold",
+    "difficulty_provenance": "provisional workload hint, not educator-reviewed difficulty"
+  },
+  {
+    "id": "C02",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "Easy",
+    "question": "Balance the chemical equation CH4 + O2 -> CO2 + H2O using smallest positive integer coefficients.",
+    "reference_answer": "CH4 + 2O2 -> CO2 + 2H2O",
+    "reference_basis": "Independent atom counts: C1,H4,O4 each side.",
+    "source_urls": [],
+    "educator_approved": false,
+    "provenance": "AI-assisted authored/exposed development diagnostic; independently fixed calculation/source screen, not educator gold",
+    "difficulty_provenance": "provisional workload hint, not educator-reviewed difficulty"
+  },
+  {
+    "id": "C03",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "question": "Balance Fe + O2 -> Fe2O3 using the smallest positive integer coefficients.",
+    "reference_answer": "4Fe + 3O2 -> 2Fe2O3",
+    "reference_basis": "Independent atom counts Fe4,O6 each side.",
+    "source_urls": [],
+    "educator_approved": false,
+    "provenance": "AI-assisted authored/exposed development diagnostic; independently fixed calculation/source screen, not educator gold",
+    "difficulty_provenance": "provisional workload hint, not educator-reviewed difficulty"
+  },
+  {
+    "id": "C04",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "question": "For 2H2 + O2 -> 2H2O, 4 mol H2 react with 1.5 mol O2. Assume complete reaction. Identify the limiting reagent, moles of water formed and moles of H2 remaining.",
+    "reference_answer": "O2 limiting; 3 mol H2O; 1 mol H2 remains",
+    "reference_basis": "Extent=min(4/2,1.5/1)=1.5 mol.",
+    "source_urls": [],
+    "educator_approved": false,
+    "provenance": "AI-assisted authored/exposed development diagnostic; independently fixed calculation/source screen, not educator gold",
+    "difficulty_provenance": "provisional workload hint, not educator-reviewed difficulty"
+  },
+  {
+    "id": "C05",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "Tough",
+    "question": "For N2(g) + 3H2(g) <=> 2NH3(g) at equilibrium, compress the ideal gas mixture at constant temperature. State the shift and whether the equilibrium constant K changes.",
+    "reference_answer": "Shift right toward NH3; K unchanged",
+    "reference_basis": "Compression increases concentrations; product side has fewer gas moles. K depends on temperature.",
+    "source_urls": [
+      "https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle",
+      "https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law"
+    ],
+    "educator_approved": false,
+    "provenance": "AI-assisted authored/exposed development diagnostic; independently fixed calculation/source screen, not educator gold",
+    "difficulty_provenance": "provisional workload hint, not educator-reviewed difficulty"
+  },
+  {
+    "id": "C06",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "Tough",
+    "question": "Consider ideal-gas equilibrium N2(g) + 3H2(g) <=> 2NH3(g) at fixed temperature. Compare adding inert helium at constant volume with adding it at constant total pressure. State the shift and K for each.",
+    "reference_answer": "Fixed volume: no shift; fixed total pressure: shift left; K unchanged in both",
+    "reference_basis": "At fixed V reactant partial pressures stay fixed. At fixed P dilution/expansion favors more gas moles.",
+    "source_urls": [
+      "https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle",
+      "https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law"
+    ],
+    "educator_approved": false,
+    "provenance": "AI-assisted authored/exposed development diagnostic; independently fixed calculation/source screen, not educator gold",
+    "difficulty_provenance": "provisional workload hint, not educator-reviewed difficulty"
+  },
+  {
+    "id": "B01",
+    "subject": "Biology",
+    "chapter": "Cell Cycle and Cell Division",
+    "difficulty": "Easy",
+    "question": "In which phase of mitosis do sister chromatids separate?",
+    "reference_answer": "Anaphase",
+    "reference_basis": "Source-checked phase terminology.",
+    "source_urls": [
+      "https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle"
+    ],
+    "educator_approved": false,
+    "provenance": "AI-assisted authored/exposed development diagnostic; independently fixed calculation/source screen, not educator gold",
+    "difficulty_provenance": "provisional workload hint, not educator-reviewed difficulty"
+  },
+  {
+    "id": "B02",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "difficulty": "Easy",
+    "question": "What does transcription produce in an ordinary cell?",
+    "reference_answer": "RNA, not protein",
+    "reference_basis": "RNA polymerase synthesizes RNA from a DNA template.",
+    "source_urls": [
+      "https://openstax.org/books/biology-2e/pages/15-2-prokaryotic-transcription",
+      "https://openstax.org/books/biology-2e/pages/14-4-dna-replication-in-prokaryotes"
+    ],
+    "educator_approved": false,
+    "provenance": "AI-assisted authored/exposed development diagnostic; independently fixed calculation/source screen, not educator gold",
+    "difficulty_provenance": "provisional workload hint, not educator-reviewed difficulty"
+  },
+  {
+    "id": "B03",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "difficulty": "Moderate",
+    "question": "Compare ordinary cellular DNA replication and transcription. State the template and product for each.",
+    "reference_answer": "Replication: DNA template -> DNA copies; transcription: DNA template -> RNA",
+    "reference_basis": "Source-checked process/product distinction; excludes reverse transcription and RNA-virus replication.",
+    "source_urls": [
+      "https://openstax.org/books/biology-2e/pages/15-2-prokaryotic-transcription",
+      "https://openstax.org/books/biology-2e/pages/14-4-dna-replication-in-prokaryotes"
+    ],
+    "educator_approved": false,
+    "provenance": "AI-assisted authored/exposed development diagnostic; independently fixed calculation/source screen, not educator gold",
+    "difficulty_provenance": "provisional workload hint, not educator-reviewed difficulty"
+  },
+  {
+    "id": "B04",
+    "subject": "Biology",
+    "chapter": "Principles of Inheritance and Variation",
+    "difficulty": "Moderate",
+    "question": "Two heterozygous pea plants Tt x Tt are crossed; T confers tallness under complete dominance. Give the Punnett square, genotype ratio, phenotype ratio and probability of a short offspring.",
+    "reference_answer": "TT,Tt,Tt,tt; 1:2:1; 3:1; 25%",
+    "reference_basis": "Independent enumeration of four equally likely gamete combinations.",
+    "source_urls": [
+      "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+      "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage"
+    ],
+    "educator_approved": false,
+    "provenance": "AI-assisted authored/exposed development diagnostic; independently fixed calculation/source screen, not educator gold",
+    "difficulty_provenance": "provisional workload hint, not educator-reviewed difficulty"
+  },
+  {
+    "id": "B05",
+    "subject": "Biology",
+    "chapter": "Principles of Inheritance and Variation",
+    "difficulty": "Tough",
+    "question": "In an Aa x aa testcross with complete dominance and independent offspring, what is the probability that at least one of two offspring is recessive aa? Show the probability reasoning.",
+    "reference_answer": "3/4 = 75%",
+    "reference_basis": "Each offspring has p(aa)=1/2; complement 1-(1/2)^2.",
+    "source_urls": [
+      "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+      "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage"
+    ],
+    "educator_approved": false,
+    "provenance": "AI-assisted authored/exposed development diagnostic; independently fixed calculation/source screen, not educator gold",
+    "difficulty_provenance": "provisional workload hint, not educator-reviewed difficulty"
+  },
+  {
+    "id": "B06",
+    "subject": "Biology",
+    "chapter": "Principles of Inheritance and Variation",
+    "difficulty": "Tough",
+    "question": "An organism has linked genes in cis, AB/ab, and a recombination frequency of 20%. It is testcrossed to ab/ab. Assuming equal reciprocal classes and no selection, give expected AB/ab, ab/ab, Ab/ab and aB/ab offspring percentages.",
+    "reference_answer": "40%,40%,10%,10% in the stated order",
+    "reference_basis": "Parental total80% split equally; recombinant total20% split equally.",
+    "source_urls": [
+      "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+      "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage"
+    ],
+    "educator_approved": false,
+    "provenance": "AI-assisted authored/exposed development diagnostic; independently fixed calculation/source screen, not educator gold",
+    "difficulty_provenance": "provisional workload hint, not educator-reviewed difficulty"
+  },
+  {
+    "id": "S01",
+    "subject": "Computer Science",
+    "chapter": "Dictionaries",
+    "difficulty": "Easy",
+    "question": "In Python evaluate len({\"red\": 1, \"blue\": 2}) and explain why.",
+    "reference_answer": "2",
+    "reference_basis": "A dictionary literal has two distinct keys.",
+    "source_urls": [
+      "https://docs.python.org/3.12/library/stdtypes.html#mapping-types-dict"
+    ],
+    "educator_approved": false,
+    "provenance": "AI-assisted authored/exposed development diagnostic; independently fixed calculation/source screen, not educator gold",
+    "difficulty_provenance": "provisional workload hint, not educator-reviewed difficulty"
+  },
+  {
+    "id": "S02",
+    "subject": "Computer Science",
+    "chapter": "Algorithms",
+    "difficulty": "Easy",
+    "question": "Given [5,2,8,1,3], show the array after each complete left-to-right pass of ascending bubble sort. Include all four passes.",
+    "reference_answer": "[2,5,1,3,8]; [2,1,3,5,8]; [1,2,3,5,8]; [1,2,3,5,8]",
+    "reference_basis": "Independent adjacent-swap trace including unchanged final pass.",
+    "source_urls": [],
+    "educator_approved": false,
+    "provenance": "AI-assisted authored/exposed development diagnostic; independently fixed calculation/source screen, not educator gold",
+    "difficulty_provenance": "provisional workload hint, not educator-reviewed difficulty"
+  },
+  {
+    "id": "S03",
+    "subject": "Computer Science",
+    "chapter": "Algorithms",
+    "difficulty": "Moderate",
+    "question": "Show the array after each of the four passes of ascending selection sort on [64,25,12,22,11], moving the minimum remaining value to the prefix.",
+    "reference_answer": "[11,25,12,22,64]; [11,12,25,22,64]; [11,12,22,25,64]; [11,12,22,25,64]",
+    "reference_basis": "Independent minimum-index swap trace.",
+    "source_urls": [],
+    "educator_approved": false,
+    "provenance": "AI-assisted authored/exposed development diagnostic; independently fixed calculation/source screen, not educator gold",
+    "difficulty_provenance": "provisional workload hint, not educator-reviewed difficulty"
+  },
+  {
+    "id": "S04",
+    "subject": "Computer Science",
+    "chapter": "SQL",
+    "difficulty": "Moderate",
+    "question": "Write an SQL query to find departments with more than three employees and display each department name and its average salary, ordered by average salary descending. Assume employees(department, salary).",
+    "reference_answer": "SELECT department, AVG(salary) FROM employees GROUP BY department HAVING COUNT(*) > 3 ORDER BY AVG(salary) DESC;",
+    "reference_basis": "Fixed query and independently constructed in-memory fixture; finite execution coverage only.",
+    "source_urls": [
+      "https://www.sqlite.org/lang_select.html"
+    ],
+    "educator_approved": false,
+    "provenance": "AI-assisted authored/exposed development diagnostic; independently fixed calculation/source screen, not educator gold",
+    "difficulty_provenance": "provisional workload hint, not educator-reviewed difficulty"
+  },
+  {
+    "id": "S05",
+    "subject": "Computer Science",
+    "chapter": "SQL",
+    "difficulty": "Tough",
+    "question": "Given employees(id, dept_id, salary) and departments(id, name), write a JOIN query showing each department name and average salary for employees with salary >= 30000. Keep departments with at least two such employees and average salary > 50000. Order by average salary descending.",
+    "reference_answer": "SELECT d.name, AVG(e.salary) FROM employees e JOIN departments d ON e.dept_id=d.id WHERE e.salary>=30000 GROUP BY d.id,d.name HAVING COUNT(*)>=2 AND AVG(e.salary)>50000 ORDER BY AVG(e.salary) DESC;",
+    "reference_basis": "Independent query result on two fixed fixtures; not universal SQL equivalence.",
+    "source_urls": [
+      "https://www.sqlite.org/lang_select.html"
+    ],
+    "educator_approved": false,
+    "provenance": "AI-assisted authored/exposed development diagnostic; independently fixed calculation/source screen, not educator gold",
+    "difficulty_provenance": "provisional workload hint, not educator-reviewed difficulty"
+  },
+  {
+    "id": "S06",
+    "subject": "Computer Science",
+    "chapter": "Algorithms",
+    "difficulty": "Tough",
+    "question": "Explain how DFS detects cycles in a directed graph, why a visited set alone is insufficient, and give time complexity using adjacency lists.",
+    "reference_answer": "Back edge to active recursion-stack/gray vertex; O(V+E); completed vertices alone do not prove a cycle",
+    "reference_basis": "Algorithm invariant reference; broad semantic reasoning needs human review.",
+    "source_urls": [],
+    "educator_approved": false,
+    "provenance": "AI-assisted authored/exposed development diagnostic; independently fixed calculation/source screen, not educator gold",
+    "difficulty_provenance": "provisional workload hint, not educator-reviewed difficulty"
+  }
+]

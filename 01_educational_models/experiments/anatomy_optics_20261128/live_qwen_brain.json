@@ -1,0 +1,234 @@
+{
+  "mode": "qwen",
+  "key": "brain",
+  "question": "Show the human brain and highlight the thalamus.",
+  "requested_subject_hint": "Biology",
+  "qualification": "Development smoke; no educator accuracy metric and no microphone recording.",
+  "answer": {
+    "concept": "The human brain processes information and helps coordinate thoughts, movement and body functions. A midsagittal section reveals selected internal structures.",
+    "steps": [
+      "Thalamus: Deep in the diencephalon, above the brainstem. Relays and processes much sensory information on its way to the cerebral cortex.",
+      "The small central feature in this section is the interthalamic adhesion, not the whole thalamus."
+    ],
+    "final_answer": "**Selected structure: Thalamus**\n\n- Location: Deep in the diencephalon, above the brainstem.\n- Function: Relays and processes much sensory information on its way to the cerebral cortex.\n- The small central feature in this section is the interthalamic adhesion, not the whole thalamus.\n- Related structures: Hypothalamus, Cerebrum.\n\n**Cerebrum and connections**\n\n- Cerebrum, Corpus callosum.\n\n**Deep regions**\n\n- Thalamus, Hypothalamus.\n\n**Brainstem and spinal connection**\n\n- Brainstem, Midbrain, Pons, Medulla oblongata, Spinal cord.\n\n**Coordination**\n\n- Cerebellum.",
+    "uncertainty": "These notes describe normal anatomy. Independent educator review is pending. Limited checks applied: validated visual facts. The complete explanation is not certified.",
+    "status": "ok",
+    "outputs": {
+      "anatomy_1": "**Selected structure: Thalamus**\n\n- Location: Deep in the diencephalon, above the brainstem.\n- Function: Relays and processes much sensory information on its way to the cerebral cortex.\n- The small central feature in this section is the interthalamic adhesion, not the whole thalamus.\n- Related structures: Hypothalamus, Cerebrum.\n\n**Cerebrum and connections**\n\n- Cerebrum, Corpus callosum.\n\n**Deep regions**\n\n- Thalamus, Hypothalamus.\n\n**Brainstem and spinal connection**\n\n- Brainstem, Midbrain, Pons, Medulla oblongata, Spinal cord.\n\n**Coordination**\n\n- Cerebellum."
+    },
+    "presentation_safety": {
+      "issues": []
+    },
+    "unverified_source_links": [],
+    "markdown": "### Concept\n\nThe human brain processes information and helps coordinate thoughts, movement and body functions. A midsagittal section reveals selected internal structures.\n\n### Step-by-step solution\n\n1. Thalamus: Deep in the diencephalon, above the brainstem. Relays and processes much sensory information on its way to the cerebral cortex.\n\n2. The small central feature in this section is the interthalamic adhesion, not the whole thalamus.\n\n### Final answer\n\n**Selected structure: Thalamus**\n\n- Location: Deep in the diencephalon, above the brainstem.\n- Function: Relays and processes much sensory information on its way to the cerebral cortex.\n- The small central feature in this section is the interthalamic adhesion, not the whole thalamus.\n- Related structures: Hypothalamus, Cerebrum.\n\n**Cerebrum and connections**\n\n- Cerebrum, Corpus callosum.\n\n**Deep regions**\n\n- Thalamus, Hypothalamus.\n\n**Brainstem and spinal connection**\n\n- Brainstem, Midbrain, Pons, Medulla oblongata, Spinal cord.\n\n**Coordination**\n\n- Cerebellum.\n\n**Uncertainty:** These notes describe normal anatomy. Independent educator review is pending. Limited checks applied: validated visual facts. The complete explanation is not certified.",
+    "math_validation": {
+      "checks": [],
+      "incorrect": false,
+      "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+      "task_check": {
+        "checked": false,
+        "reason": "No supported explicit polynomial derivative task."
+      },
+      "scalar_check": {
+        "checked": false,
+        "reason": "No supported unambiguous scalar calculation was recognized."
+      }
+    },
+    "content_validation": {
+      "issues": []
+    },
+    "fact_validation": {
+      "reference_ids": [],
+      "issues": [],
+      "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+    },
+    "presentation_validation": {
+      "checked": false,
+      "issues": []
+    },
+    "completeness": {
+      "checked": true,
+      "covered": [
+        "anatomy_1"
+      ],
+      "requested": [
+        "anatomy_1"
+      ],
+      "issues": [],
+      "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+    },
+    "task_verification": {
+      "checks": {
+        "concepts": {
+          "checked": false,
+          "valid": true,
+          "issues": [],
+          "topics": [],
+          "gas_equilibrium_context": null,
+          "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+        },
+        "quantity_equalities": {
+          "checked": false,
+          "valid": true,
+          "checks": [],
+          "issues": [],
+          "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+        },
+        "chemical_equation": {
+          "checked": false,
+          "valid": null,
+          "issues": [],
+          "coverage": "Element conservation in one explicit simple neutral final equation only; no product, mechanism, condition, charge or feasibility certification.",
+          "reason": "No explicit balancing request or final balanced-equation claim."
+        },
+        "physics_results": {
+          "checked": false,
+          "issues": [],
+          "coverage": "Only final labelled values and SI units for the explicitly gated mechanics model; no full derivation or general dimensional proof."
+        }
+      },
+      "issues": [],
+      "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+    },
+    "unit_validation": {
+      "checked": false,
+      "issues": []
+    },
+    "visual_validation": {
+      "checked": true,
+      "valid": true,
+      "issues": [],
+      "kind": "anatomy",
+      "coverage": "Only the specified visual task and listed output facts are checked; full prose reasoning is not certified."
+    },
+    "quality_repair": {
+      "generation_attempts": 1,
+      "correction_attempts": 1,
+      "method": "deterministic_reference",
+      "initial_issues": [
+        {
+          "code": "visual_chemical_identity",
+          "message": "Preserve the canonical validated visual facts for anatomy_1: **Selected structure: Thalamus**\n\n- Location: Deep in the diencephalon, above the brainstem.\n- Function: Relays and processes much sensory information on its way to the cerebral cortex.\n- The small central feature in this section is the interthalamic adhesion, not the whole thalamus.\n- Related structures: Hypothalamus, Cerebrum.\n\n**Cerebrum and connections**\n\n- Cerebrum, Corpus callosum.\n\n**Deep regions**\n\n- Thalamus, Hypothalamus.\n\n**Brainstem and spinal connection**\n\n- Brainstem, Midbrain, Pons, Medulla oblongata, Spinal cord.\n\n**Coordination**\n\n- Cerebellum."
+        }
+      ],
+      "initial_response": "{\n  \"concept\": \"Provide a midsagittal section of the human brain highlighting the thalamus.\",\n  \"steps\": [\n    \"Assume the student data provides a midsagittal section of the brain with the thalamus highlighted.\",\n    \"The thalamus is a key structure in the brain that relays sensory and motor information to the cerebral cortex.\",\n    \"The thalamus is located in the midbrain and is part of the diencephalon.\",\n    \"The midsagittal section will show the thalamus as a distinct structure between the cerebral hemispheres.\",\n    \"The cerebral hemispheres will be on either side of the thalamus.\",\n    \"The thalamus will be visible as a distinct, circular or oval structure in the midsagittal section.\",\n    \"The brainstem, including the midbrain, pons, and medulla oblongata, will be below the thalamus.\",\n    \"The cerebellum will be above the thalamus.\",\n    \"The corpus callosum will be seen as a bundle of white matter fibers connecting the cerebral hemispheres.\",\n    \"The hypothalamus will be located below the thalamus, contributing to homeostasis and endocrine activity.\",\n    \"The midbrain, pons, and medulla oblongata will be below the thalamus, participating in motor pathways, respiratory control, and protective reflexes.\",\n    \"The spinal cord will be below the brainstem, connecting the brain to the body.\",\n    \"The cerebellum will be above the thalamus, helping with coordination and balance.\"\n  ],\n  \"final_answer\": \"Anatomy of the human brain in a midsagittal section with the thalamus highlighted shows the thalamus as a distinct, circular or oval structure between the cerebral hemispheres. The thalamus is located in the midbrain and is part of the diencephalon. The cerebral hemispheres are on either side of the thalamus, the corpus callosum connects them, and the hypothalamus is below the thalamus. The midbrain, pons, and medulla oblongata are below the thalamus, participating in motor pathways, respiratory control, and protective reflexes. The spinal cord is below the brainstem, connecting the brain to the body, and the cerebellum is above the thalamus, helping with coordination and balance.\",\n  \"uncertainty\": \"Assumptions are made based on the provided student data and standard anatomical knowledge. The actual structure and details may vary slightly.\",\n  \"status\": \"ok\"\n}"
+    },
+    "generation_trace": [
+      {
+        "attempt": 1,
+        "response": "{\n  \"concept\": \"Provide a midsagittal section of the human brain highlighting the thalamus.\",\n  \"steps\": [\n    \"Assume the student data provides a midsagittal section of the brain with the thalamus highlighted.\",\n    \"The thalamus is a key structure in the brain that relays sensory and motor information to the cerebral cortex.\",\n    \"The thalamus is located in the midbrain and is part of the diencephalon.\",\n    \"The midsagittal section will show the thalamus as a distinct structure between the cerebral hemispheres.\",\n    \"The cerebral hemispheres will be on either side of the thalamus.\",\n    \"The thalamus will be visible as a distinct, circular or oval structure in the midsagittal section.\",\n    \"The brainstem, including the midbrain, pons, and medulla oblongata, will be below the thalamus.\",\n    \"The cerebellum will be above the thalamus.\",\n    \"The corpus callosum will be seen as a bundle of white matter fibers connecting the cerebral hemispheres.\",\n    \"The hypothalamus will be located below the thalamus, contributing to homeostasis and endocrine activity.\",\n    \"The midbrain, pons, and medulla oblongata will be below the thalamus, participating in motor pathways, respiratory control, and protective reflexes.\",\n    \"The spinal cord will be below the brainstem, connecting the brain to the body.\",\n    \"The cerebellum will be above the thalamus, helping with coordination and balance.\"\n  ],\n  \"final_answer\": \"Anatomy of the human brain in a midsagittal section with the thalamus highlighted shows the thalamus as a distinct, circular or oval structure between the cerebral hemispheres. The thalamus is located in the midbrain and is part of the diencephalon. The cerebral hemispheres are on either side of the thalamus, the corpus callosum connects them, and the hypothalamus is below the thalamus. The midbrain, pons, and medulla oblongata are below the thalamus, participating in motor pathways, respiratory control, and protective reflexes. The spinal cord is below the brainstem, connecting the brain to the body, and the cerebellum is above the thalamus, helping with coordination and balance.\",\n  \"uncertainty\": \"Assumptions are made based on the provided student data and standard anatomical knowledge. The actual structure and details may vary slightly.\",\n  \"status\": \"ok\"\n}",
+        "error": null,
+        "kind": "ollama",
+        "metadata": {
+          "done": true,
+          "done_reason": "stop",
+          "prompt_eval_count": 789,
+          "eval_count": 544,
+          "total_duration": 71895853100,
+          "load_duration": 28817000,
+          "prompt_eval_duration": 14304004000,
+          "eval_duration": 57534223000,
+          "elapsed_seconds": 73.95168170001125,
+          "model": "qwen2.5:3b",
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 4096,
+            "num_predict": 900
+          },
+          "prompt_chars": 3664,
+          "queue_wait_seconds": 7.90000194683671e-06
+        },
+        "issues": [
+          {
+            "code": "visual_chemical_identity",
+            "message": "Preserve the canonical validated visual facts for anatomy_1: **Selected structure: Thalamus**\n\n- Location: Deep in the diencephalon, above the brainstem.\n- Function: Relays and processes much sensory information on its way to the cerebral cortex.\n- The small central feature in this section is the interthalamic adhesion, not the whole thalamus.\n- Related structures: Hypothalamus, Cerebrum.\n\n**Cerebrum and connections**\n\n- Cerebrum, Corpus callosum.\n\n**Deep regions**\n\n- Thalamus, Hypothalamus.\n\n**Brainstem and spinal connection**\n\n- Brainstem, Midbrain, Pons, Medulla oblongata, Spinal cord.\n\n**Coordination**\n\n- Cerebellum."
+          }
+        ]
+      },
+      {
+        "attempt": 2,
+        "response": "{\"concept\": \"The human brain processes information and helps coordinate thoughts, movement and body functions. A midsagittal section reveals selected internal structures.\", \"steps\": [\"Thalamus: Deep in the diencephalon, above the brainstem. Relays and processes much sensory information on its way to the cerebral cortex.\", \"The small central feature in this section is the interthalamic adhesion, not the whole thalamus.\"], \"final_answer\": \"**Selected structure: Thalamus**\\n\\n- Location: Deep in the diencephalon, above the brainstem.\\n- Function: Relays and processes much sensory information on its way to the cerebral cortex.\\n- The small central feature in this section is the interthalamic adhesion, not the whole thalamus.\\n- Related structures: Hypothalamus, Cerebrum.\\n\\n**Cerebrum and connections**\\n\\n- Cerebrum, Corpus callosum.\\n\\n**Deep regions**\\n\\n- Thalamus, Hypothalamus.\\n\\n**Brainstem and spinal connection**\\n\\n- Brainstem, Midbrain, Pons, Medulla oblongata, Spinal cord.\\n\\n**Coordination**\\n\\n- Cerebellum.\", \"outputs\": {\"anatomy_1\": \"**Selected structure: Thalamus**\\n\\n- Location: Deep in the diencephalon, above the brainstem.\\n- Function: Relays and processes much sensory information on its way to the cerebral cortex.\\n- The small central feature in this section is the interthalamic adhesion, not the whole thalamus.\\n- Related structures: Hypothalamus, Cerebrum.\\n\\n**Cerebrum and connections**\\n\\n- Cerebrum, Corpus callosum.\\n\\n**Deep regions**\\n\\n- Thalamus, Hypothalamus.\\n\\n**Brainstem and spinal connection**\\n\\n- Brainstem, Midbrain, Pons, Medulla oblongata, Spinal cord.\\n\\n**Coordination**\\n\\n- Cerebellum.\"}, \"status\": \"ok\", \"uncertainty\": \"These notes describe normal anatomy. Independent educator review is pending.\"}",
+        "error": null,
+        "kind": "deterministic_reference",
+        "metadata": {},
+        "issues": []
+      }
+    ],
+    "answer_source": "Ollama with bounded verification/repair",
+    "learning_assumptions": [
+      "Normal educational anatomy; region halos are approximate, not tissue segmentation. Not for diagnosis.",
+      "Specifications cross-checked against references; no independent educator approval is claimed."
+    ],
+    "question_type": "conceptual",
+    "requested_outputs": [
+      {
+        "id": "anatomy_1",
+        "request": "Human brain: midsagittal section"
+      }
+    ],
+    "reference_notes": [],
+    "verification": {
+      "status": "passed_limited",
+      "checks_applied": [
+        "validated visual facts"
+      ],
+      "issues": [],
+      "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+    },
+    "visual_reference": {
+      "question_sha256": "f918a5d93caa77c212bce48bb7d772aacc0730ffcbead0c41cb436da20e05c17",
+      "spec": "{\"assumptions\": [\"Normal educational anatomy; region halos are approximate, not tissue segmentation. Not for diagnosis.\", \"Specifications cross-checked against references; no independent educator approval is claimed.\"], \"caption\": \"Licensed detailed illustrations where available; otherwise explicitly simplified diagrams. Independent educator review is pending.\", \"kind\": \"anatomy\", \"payload\": \"{\\\"diagrams\\\": [\\\"brain_sagittal\\\"], \\\"highlights\\\": [\\\"Thalamus\\\"]}\", \"sources\": [\"https://commons.wikimedia.org/wiki/File:Brain_human_sagittal_section.svg\", \"https://creativecommons.org/licenses/by/2.5/\", \"https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system\"], \"title\": \"Human anatomy: labelled diagrams\"}",
+      "facts": {
+        "brain_sagittal": {
+          "Cerebrum": "Supports conscious perception, thinking and voluntary movement.",
+          "Corpus callosum": "A major bundle of white-matter fibres connecting the cerebral hemispheres.",
+          "Thalamus": "Relays and processes much sensory and motor information for the cerebral cortex.",
+          "Hypothalamus": "Helps regulate homeostasis, autonomic functions and endocrine activity.",
+          "Midbrain": "The upper brainstem participates in motor pathways and visual/auditory reflex circuits.",
+          "Pons": "Relays signals, including connections with the cerebellum, and contributes to respiratory control.",
+          "Medulla oblongata": "Contains pathways and centres contributing to breathing, cardiovascular control and protective reflexes.",
+          "Spinal cord": "Carries signals between brain and body and participates in spinal reflexes.",
+          "Cerebellum": "Helps coordinate movement and balance; its cut surface is visible here.",
+          "Brainstem": "Includes the midbrain, pons and medulla oblongata and connects with the spinal cord."
+        }
+      }
+    },
+    "timings": {
+      "generation_ms": 73952.18249998288,
+      "verification_ms": 20.947300043189898,
+      "setup_ms": 181.3531000225339,
+      "answer_total_ms": 74154.97080000932,
+      "retrieval_ms": 0.0
+    }
+  },
+  "mode_details": "Direct real Qwen answer with normal bounded deterministic repair; subject is supplied, not measured classification.",
+  "seconds": 74.15543410001555,
+  "calls": [
+    {
+      "answer": true,
+      "response": "{\n  \"concept\": \"Provide a midsagittal section of the human brain highlighting the thalamus.\",\n  \"steps\": [\n    \"Assume the student data provides a midsagittal section of the brain with the thalamus highlighted.\",\n    \"The thalamus is a key structure in the brain that relays sensory and motor information to the cerebral cortex.\",\n    \"The thalamus is located in the midbrain and is part of the diencephalon.\",\n    \"The midsagittal section will show the thalamus as a distinct structure between the cerebral hemispheres.\",\n    \"The cerebral hemispheres will be on either side of the thalamus.\",\n    \"The thalamus will be visible as a distinct, circular or oval structure in the midsagittal section.\",\n    \"The brainstem, including the midbrain, pons, and medulla oblongata, will be below the thalamus.\",\n    \"The cerebellum will be above the thalamus.\",\n    \"The corpus callosum will be seen as a bundle of white matter fibers connecting the cerebral hemispheres.\",\n    \"The hypothalamus will be located below the thalamus, contributing to homeostasis and endocrine activity.\",\n    \"The midbrain, pons, and medulla oblongata will be below the thalamus, participating in motor pathways, respiratory control, and protective reflexes.\",\n    \"The spinal cord will be below the brainstem, connecting the brain to the body.\",\n    \"The cerebellum will be above the thalamus, helping with coordination and balance.\"\n  ],\n  \"final_answer\": \"Anatomy of the human brain in a midsagittal section with the thalamus highlighted shows the thalamus as a distinct, circular or oval structure between the cerebral hemispheres. The thalamus is located in the midbrain and is part of the diencephalon. The cerebral hemispheres are on either side of the thalamus, the corpus callosum connects them, and the hypothalamus is below the thalamus. The midbrain, pons, and medulla oblongata are below the thalamus, participating in motor pathways, respiratory control, and protective reflexes. The spinal cord is below the brainstem, connecting the brain to the body, and the cerebellum is above the thalamus, helping with coordination and balance.\",\n  \"uncertainty\": \"Assumptions are made based on the provided student data and standard anatomical knowledge. The actual structure and details may vary slightly.\",\n  \"status\": \"ok\"\n}",
+      "seconds": 73.95211680000648,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 789,
+        "eval_count": 544,
+        "total_duration": 71895853100,
+        "load_duration": 28817000,
+        "prompt_eval_duration": 14304004000,
+        "eval_duration": 57534223000,
+        "elapsed_seconds": 73.95168170001125,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 900
+        },
+        "prompt_chars": 3664,
+        "queue_wait_seconds": 7.90000194683671e-06
+      }
+    }
+  ]
+}

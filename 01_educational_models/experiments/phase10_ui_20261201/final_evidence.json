@@ -1,0 +1,180 @@
+{
+  "changed_existing_source": [
+    "01_educational_models/src/multimodal_ui.py",
+    "01_educational_models/src/ui_components.py",
+    "01_educational_models/src/unified_classifier_app.py",
+    "01_educational_models/src/multilingual/streamlit_ui.py"
+  ],
+  "new_or_modified_files": [
+    "01_educational_models/src/multimodal_ui.py",
+    "01_educational_models/src/ui_components.py",
+    "01_educational_models/src/unified_classifier_app.py",
+    "01_educational_models/src/multilingual/streamlit_ui.py",
+    "01_educational_models/src/ui_design/__init__.py",
+    "01_educational_models/src/ui_design/brand_mark.svg",
+    "01_educational_models/src/ui_design/components.py",
+    "01_educational_models/src/ui_design/styles.css",
+    "01_educational_models/src/ui_design/theme.py",
+    "tests/test_anatomy_ray_optics.py",
+    "tests/test_anatomy_teaching.py",
+    "tests/test_anatomy_voice_ui.py",
+    "tests/test_curriculum_rag.py",
+    "tests/test_multimodal.py",
+    "tests/test_organic_visuals.py",
+    "tests/test_visual_learning.py",
+    "tests/ui_assertions.py",
+    "tests/test_phase10_ui.py",
+    "PHASE_10_UI_UX_REPORT.md"
+  ],
+  "unchanged_starting_source_and_benchmark_count": 192,
+  "language_guard_functions_unchanged": true,
+  "five_phase9a_frozen_files_unchanged": true,
+  "tests": {
+    "initial_regression.xml": {
+      "tests": 156,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "design_tests.xml": {
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "initial_broad_regression.xml": {
+      "tests": 832,
+      "failures": 16,
+      "errors": 0,
+      "skipped": 0
+    },
+    "broad_regression.xml": {
+      "tests": 832,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "final_polish_checks.xml": {
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "final_guard_ui.xml": {
+      "tests": 75,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "final_pdf_ui.xml": {
+      "tests": 49,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "screenshots": {
+    "phase10_after_home.jpg": {
+      "bytes": 60319,
+      "sha256": "b6a32d563513d94874f5a7daab3e20a431ec8577fc28f6aee47bc99a8cb06707"
+    },
+    "phase10_before_home.jpg": {
+      "bytes": 36106,
+      "sha256": "6b0ff1a2a10e870ce4cd40dab3f65fef0d1adf37dbf706f1938ff7d74c54f7c7"
+    },
+    "phase10_hindi_gate.jpg": {
+      "bytes": 60152,
+      "sha256": "45e025921aeeb0f0eba933305cf1a2d6b0329cee2368ca1f9ebacdf9a15dc9b6"
+    },
+    "phase10_hinglish_gate.jpg": {
+      "bytes": 66614,
+      "sha256": "54f7495eea9d120a8c2be12f02f17bb9845fe2e90ba309a79b8dfa19f0ab2143"
+    },
+    "phase10_home_final_dark.jpg": {
+      "bytes": 67386,
+      "sha256": "81ff0e4f4cf7ec602c40bd069a715600b576e83eece56db814d61406550a2c80"
+    },
+    "phase10_home_final_light.jpg": {
+      "bytes": 71501,
+      "sha256": "836483f6cd4bc5e3fef7567e3b7d6a82fdf12ed7e9cc9d2c2a244f804f95c956"
+    },
+    "phase10_mobile_dark_initial.jpg": {
+      "bytes": 32218,
+      "sha256": "6756975c4c15d514d9809baf674003962f9eb452e1d00d11917486a34eb8d619"
+    },
+    "phase10_mobile_final_dark.jpg": {
+      "bytes": 32642,
+      "sha256": "8a4ae0128de914dccee728155017dec3951e60698cde7202ab4c89cd293eaa10"
+    },
+    "phase10_mobile_final_light.jpg": {
+      "bytes": 31823,
+      "sha256": "94dfb19b524668a84f103149830ed18b9844f006723b1fd068f6990915861b6a"
+    },
+    "phase10_mobile_home.jpg": {
+      "bytes": 31801,
+      "sha256": "6c91435defea5fb05d8363826ca0612a7aaeebc021b0c94f2b9398f6d10633fb"
+    },
+    "phase10_resumed_home.jpg": {
+      "bytes": 60786,
+      "sha256": "e120dd2f7fbb20a0bb9106a735abfec33558d49562134632136f2c984bd8d451"
+    },
+    "phase10_tablet_final_dark.jpg": {
+      "bytes": 69543,
+      "sha256": "c84a92bd20c717336e1c4453c9f0cc4b6eb001e6040a90504a1b1a00a19df08e"
+    },
+    "phase10_visual_final_dark.jpg": {
+      "bytes": 59468,
+      "sha256": "eb14b4c60fa26e224ef8b0ce9b89e15419b00b754525dd3948bc70d8f3deaabe"
+    },
+    "phase10_workspace_dark.jpg": {
+      "bytes": 58086,
+      "sha256": "9fdaa8a963be27bb5dee6879d3a95d66aeb6bca1a13cbbb9486edadfc9b9bcfc"
+    },
+    "phase10_workspace_final.jpg": {
+      "bytes": 59554,
+      "sha256": "1d20dd7bb9e5e7928af614445a553e46791cc979bb092f88db973b4b2e4bc27c"
+    },
+    "phase10_workspace_final_dark.jpg": {
+      "bytes": 58283,
+      "sha256": "845d1d62dc0d0e120fbf31887abde005f912b9840a10291aec8fa5f0e89b0fbe"
+    },
+    "phase10_workspace_light.jpg": {
+      "bytes": 63731,
+      "sha256": "5ca0128a36464d784931f376ba5d83bdc68c2f0312ee5fac7407528c3713e69e"
+    }
+  },
+  "exports": {
+    "BoloMedha_function.png": {
+      "bytes": 51382,
+      "sha256": "4d47390c6114f350e31b066b5a4d42aeaab8a8668cd0b3ae91c42f5ec67dc921"
+    },
+    "BoloMedha_function.svg": {
+      "bytes": 53304,
+      "sha256": "e5748c0aeb4d98bc2a7b65eb5b2319d162a7c77f5b59896e2dc01aed99862363"
+    },
+    "BoloMedha_explanation.md": {
+      "bytes": 1286,
+      "sha256": "279a642c8601455664f95f4ce6b4dd534f472879ea7987e2371b9b659ba548d4"
+    }
+  },
+  "sha256": {
+    "01_educational_models/src/multimodal_ui.py": "e12f60d1afbc1cf6237bb68960033c575760ffddd411301ad256045bb7096be6",
+    "01_educational_models/src/ui_components.py": "b374c836109c414231a9efb566f411eaea25ef16c5cb2171f2a26ba32da98b65",
+    "01_educational_models/src/unified_classifier_app.py": "329bf1d6e4e348d3fe47b91ae46a76358dd8fc471d8c53909baea9d5d702f3a2",
+    "01_educational_models/src/multilingual/streamlit_ui.py": "3166ecbcb5fbdb5c9929af5daed50340fe733a941e05fc146526155ae67255d0",
+    "01_educational_models/src/ui_design/__init__.py": "7db76200b2d29b3dd5a429dc516fc8f15dc666b9610941aeb95d54aba7e6635c",
+    "01_educational_models/src/ui_design/brand_mark.svg": "6fec533f3880080e60c3d0be55c3a76d5779688d5cdeb35ffd4748dc4186846e",
+    "01_educational_models/src/ui_design/components.py": "16b829815591d55757c100aec5f44805119e5b777f2443b64789151c4b309008",
+    "01_educational_models/src/ui_design/styles.css": "706a61a247368a47a08dab1f0ab675d189a881d5e1402285b632eae3da1bf300",
+    "01_educational_models/src/ui_design/theme.py": "b6e5db60d9ab30f6637ed497814ee77ecd910fb00272f379254772f62df5aeed",
+    "tests/test_anatomy_ray_optics.py": "47271d1129ff488f7b0a71daeff6feaa4fd956182e5e1427c9ea113535c079bc",
+    "tests/test_anatomy_teaching.py": "37fb6d8cd9c92bdd35a266005456fe5a718189258490c4980f5100a012df4dcf",
+    "tests/test_anatomy_voice_ui.py": "7d73fe067e794897a20917161b9cc98c875ceb2f4ddef8f3cf19cb1856751324",
+    "tests/test_curriculum_rag.py": "ea175247747f8d05ebbb9ab2225850de7dc8cf530e9e4160b4a72e34d8775ce1",
+    "tests/test_multimodal.py": "11085b1e749a3ebeb1d0b8006a632f0d487fde52f820041479eb0a92dfaeab8e",
+    "tests/test_organic_visuals.py": "2076a9db7e730c1ac2b550b4675587eff48db25b8b0396ecb278a20322f42d7d",
+    "tests/test_visual_learning.py": "e3a465f71f513d10d7ad369a16313d02166668bdad571f78af571e712fa09ec0",
+    "tests/ui_assertions.py": "cd714920779d13db3c895909a84af82e0acb97a624c6abef1abebb6403ecaab7",
+    "tests/test_phase10_ui.py": "d472cc4909cac90068289636efe1bb98a72463e8b3e3b4787e31b6c112cc99d4"
+  }
+}

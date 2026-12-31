@@ -1,0 +1,347 @@
+[
+  {
+    "expected": "function",
+    "question": "Plot y=x^2-4 with roots and tangent at x=1.",
+    "status": "ready",
+    "reason": "",
+    "elements": 11,
+    "regions": 9,
+    "views": [
+      [
+        "main",
+        "Function graph"
+      ]
+    ],
+    "phrases": {
+      "main": 655
+    },
+    "png_bytes": 64986,
+    "svg_bytes": 40716,
+    "seconds": 42.06931349998922
+  },
+  {
+    "expected": "circuit",
+    "question": "Draw two parallel resistors 6 ohm and 3 ohm across 12 V.",
+    "status": "ready",
+    "reason": "",
+    "elements": 5,
+    "regions": 7,
+    "views": [
+      [
+        "main",
+        "Parallel resistor circuit"
+      ]
+    ],
+    "phrases": {
+      "main": 628
+    },
+    "png_bytes": 31749,
+    "svg_bytes": 33441,
+    "seconds": 5.08422900000005
+  },
+  {
+    "expected": "ohm",
+    "question": "Plot current versus voltage for a 6 ohm resistor up to 12 V.",
+    "status": "ready",
+    "reason": "",
+    "elements": 3,
+    "regions": 3,
+    "views": [
+      [
+        "main",
+        "Ohm\u2019s law: ideal resistor"
+      ]
+    ],
+    "phrases": {
+      "main": 304
+    },
+    "png_bytes": 47471,
+    "svg_bytes": 36064,
+    "seconds": 8.953744200000074
+  },
+  {
+    "expected": "motion",
+    "question": "Draw a distance-time graph: times [0, 1, 2] s and distances [0, 2, 4] m.",
+    "status": "ready",
+    "reason": "",
+    "elements": 6,
+    "regions": 6,
+    "views": [
+      [
+        "main",
+        "Distance\u2013time graph"
+      ]
+    ],
+    "phrases": {
+      "main": 547
+    },
+    "png_bytes": 50733,
+    "svg_bytes": 39654,
+    "seconds": 6.3718711999827065
+  },
+  {
+    "expected": "reaction_energy",
+    "question": "Show a reaction-energy diagram: reactants=10 kJ/mol, products=-20 kJ/mol, transition state=40 kJ/mol.",
+    "status": "ready",
+    "reason": "",
+    "elements": 6,
+    "regions": 7,
+    "views": [
+      [
+        "main",
+        "Single-step reaction energy profile"
+      ]
+    ],
+    "phrases": {
+      "main": 493
+    },
+    "png_bytes": 60242,
+    "svg_bytes": 50295,
+    "seconds": 6.4843437999952585
+  },
+  {
+    "expected": "stoichiometry",
+    "question": "Show a stoichiometry bar chart for 2H2 + O2 -> 2H2O.",
+    "status": "ready",
+    "reason": "",
+    "elements": 7,
+    "regions": 5,
+    "views": [
+      [
+        "main",
+        "Balanced reaction: coefficient comparison"
+      ]
+    ],
+    "phrases": {
+      "main": 601
+    },
+    "png_bytes": 41224,
+    "svg_bytes": 42022,
+    "seconds": 10.420091300009517
+  },
+  {
+    "expected": "chemical_equation",
+    "question": "Draw the balanced equation 2H2 + O2 -> 2H2O.",
+    "status": "ready",
+    "reason": "",
+    "elements": 6,
+    "regions": 4,
+    "views": [
+      [
+        "main",
+        "Balanced chemical equation"
+      ]
+    ],
+    "phrases": {
+      "main": 493
+    },
+    "png_bytes": 21001,
+    "svg_bytes": 24982,
+    "seconds": 3.627862900000764
+  },
+  {
+    "expected": "periodic_trend",
+    "question": "Plot electronegativity for period 2.",
+    "status": "ready",
+    "reason": "",
+    "elements": 10,
+    "regions": 10,
+    "views": [
+      [
+        "main",
+        "Period 2 electronegativity"
+      ]
+    ],
+    "phrases": {
+      "main": 817
+    },
+    "png_bytes": 54089,
+    "svg_bytes": 47265,
+    "seconds": 9.377913500007708
+  },
+  {
+    "expected": "anatomy",
+    "question": "Draw the human heart.",
+    "status": "ready",
+    "reason": "",
+    "elements": 15,
+    "regions": 15,
+    "views": [
+      [
+        "heart",
+        "Human heart"
+      ]
+    ],
+    "phrases": {
+      "heart": 871
+    },
+    "png_bytes": 434919,
+    "svg_bytes": 349608,
+    "seconds": 23.69446539998171
+  },
+  {
+    "expected": "punnett",
+    "question": "Show the Tt x Tt Punnett square.",
+    "status": "ready",
+    "reason": "",
+    "elements": 9,
+    "regions": 9,
+    "views": [
+      [
+        "square",
+        "Punnett square"
+      ],
+      [
+        "genotypes",
+        "Genotype probabilities"
+      ],
+      [
+        "phenotypes",
+        "Phenotype probabilities"
+      ]
+    ],
+    "phrases": {
+      "square": 331,
+      "genotypes": 88,
+      "phenotypes": 169
+    },
+    "png_bytes": 50497,
+    "svg_bytes": 47512,
+    "seconds": 21.736369399994146
+  },
+  {
+    "expected": "information_flow",
+    "question": "Draw DNA to RNA to protein information flow.",
+    "status": "ready",
+    "reason": "",
+    "elements": 6,
+    "regions": 6,
+    "views": [
+      [
+        "main",
+        "Information flow in a protein-coding gene"
+      ]
+    ],
+    "phrases": {
+      "main": 250
+    },
+    "png_bytes": 34616,
+    "svg_bytes": 33751,
+    "seconds": 10.418223200016655
+  },
+  {
+    "expected": "sorting",
+    "question": "Visualize bubble sort for [5, 2, 8, 1, 3].",
+    "status": "ready",
+    "reason": "",
+    "elements": 8,
+    "regions": 7,
+    "views": [
+      [
+        "main",
+        "Bubble sort: pass-by-pass"
+      ]
+    ],
+    "phrases": {
+      "main": 1060
+    },
+    "png_bytes": 25211,
+    "svg_bytes": 31232,
+    "seconds": 7.584745000000112
+  },
+  {
+    "expected": "binary_search",
+    "question": "Visualize binary search for target 5 in [1, 3, 5, 7, 9].",
+    "status": "ready",
+    "reason": "",
+    "elements": 11,
+    "regions": 7,
+    "views": [
+      [
+        "main",
+        "Binary search trace"
+      ]
+    ],
+    "phrases": {
+      "main": 1141
+    },
+    "png_bytes": 27509,
+    "svg_bytes": 33058,
+    "seconds": 5.996675900008995
+  },
+  {
+    "expected": "flowchart",
+    "question": "Draw a bubble sort flowchart.",
+    "status": "ready",
+    "reason": "",
+    "elements": 6,
+    "regions": 6,
+    "views": [
+      [
+        "main",
+        "Bubble flowchart"
+      ]
+    ],
+    "phrases": {
+      "main": 439
+    },
+    "png_bytes": 43097,
+    "svg_bytes": 38152,
+    "seconds": 3.88381759999902
+  },
+  {
+    "expected": "molecule",
+    "question": "Draw ethanol.",
+    "status": "ready",
+    "reason": "",
+    "elements": 19,
+    "regions": 18,
+    "views": [
+      [
+        "molecule_0",
+        "Ethanol"
+      ]
+    ],
+    "phrases": {
+      "molecule_0": 1897
+    },
+    "png_bytes": 15456,
+    "svg_bytes": 21868,
+    "seconds": 4.80169539997587
+  },
+  {
+    "expected": "organic_reaction",
+    "question": "Draw ethene hydrogenation to ethane.",
+    "status": "ready",
+    "reason": "",
+    "elements": 37,
+    "regions": 34,
+    "views": [
+      [
+        "main",
+        "Reaction overview"
+      ],
+      [
+        "molecule_0",
+        "Reactant: Ethene"
+      ],
+      [
+        "molecule_1",
+        "Reactant: Hydrogen"
+      ],
+      [
+        "molecule_2",
+        "Product: Ethane"
+      ]
+    ],
+    "phrases": {
+      "main": 358,
+      "molecule_0": 1168,
+      "molecule_1": 358,
+      "molecule_2": 1492
+    },
+    "png_bytes": 33716,
+    "svg_bytes": 66921,
+    "seconds": 0.9031613999977708
+  }
+]

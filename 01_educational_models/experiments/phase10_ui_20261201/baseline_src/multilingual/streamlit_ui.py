@@ -1,0 +1,79 @@
+"""Experimental language boundary; the existing English solver remains intact."""
+import hashlib
+from .config import LanguagePreferences,TEXT_LANGUAGES,label,REVISION,SAFETY_NOTICE
+from .text import detect_language,signature
+from .translation import translate_text,question_form
+
+def preferences(st):
+    with st.expander('Language preferences / भाषा प्राथमिकताएँ'):
+        input_lang=st.selectbox('Input language',['auto',*TEXT_LANGUAGES],format_func=label,key='bm_input_language')
+        explanation=st.selectbox('Explanation language',TEXT_LANGUAGES,format_func=label,key='bm_explanation_language')
+        interface=st.selectbox('Interface language',TEXT_LANGUAGES,format_func=label,key='bm_interface_language')
+        speech=st.selectbox('Speech recognition language',['en'],format_func=label,key='bm_speech_language')
+        st.selectbox('Speech synthesis',['off'],format_func=lambda _: 'Unavailable — no TTS model configured',key='bm_tts_language')
+        st.caption('Hindi/Hinglish text is experimental. Non-English questions require your confirmation of an English interpretation. Scientific checks apply to that English question and answer, not to translation meaning. Voice currently uses the existing English Vosk model only. No model downloads occur.')
+        if interface!='en':st.caption(SAFETY_NOTICE[interface])
+    return LanguagePreferences(input_lang,explanation,speech,'off',interface)
+
+def canonical_question(st,question,prefs):
+    detection=detect_language(question)
+    if question.strip() and detection.language=='unknown':
+        st.warning('This script is not supported by the text prototype. Supply an English, Hindi or Hinglish question; no automatic language conversion was attempted.')
+        return question,False
+    effective=detection.language if prefs.input_language=='auto' else prefs.input_language
+    if detection.language=='hi' and effective=='en':effective='hi'
+    if not question.strip() or effective=='en':return question,True
+    if effective=='unknown':
+        st.warning('Input language is uncertain or unsupported. Select English, Hindi or Hinglish explicitly, or supply an English question.')
+        return question,False
+    key=hashlib.sha256((question+effective+REVISION).encode()).hexdigest()
+    store=st.session_state.setdefault('bm_interpretations',{})
+    if len(store)>8:
+        for old in list(store)[:-8]:store.pop(old,None)
+    st.caption('Detected/input language: '+label(effective)+'. '+detection.evidence)
+    with st.expander('English interpretation for classifiers and scientific tools',expanded=True):
+        st.info('The original question is preserved. Translation may change meaning even when numbers match. Read and confirm the English interpretation before solving; no classifier runs on an unconfirmed translation.')
+        if st.button('Prepare English interpretation',key='bm_prepare_'+key):
+            try:
+                with st.spinner('Preparing an experimental English interpretation locally…'):
+                    draft=translate_text(question,'en')
+                if not question_form(draft['text']): raise ValueError('English interpretation is a fragment or lacks a requested task.')
+                store[key]=draft
+            except Exception as exc:store[key]={'error':'The local English interpretation was rejected or unavailable. Enter an English question or retry explicitly.','detail':type(exc).__name__}
+        draft=store.get(key)
+        if not draft:return question,False
+        if 'error' in draft:st.warning(draft['error']);return question,False
+        edited=st.text_area('Review the English interpretation',value=draft['text'],key='bm_draft_'+key,max_chars=4000)
+        same=signature(question)==signature(edited)
+        if not same:st.warning('A protected number, formula, equation, unit or code span changed. Correct the interpretation or edit the original question.')
+        has_question_form=question_form(edited)
+        if not has_question_form:st.warning('The interpretation must still contain a question or requested task. Restore the question intent before confirming.')
+        approval_key=hashlib.sha256((key+edited).encode()).hexdigest()
+        approved=st.checkbox('I confirm that this English interpretation preserves my question, conditions and requested results.',key='bm_approve_'+approval_key,disabled=not (same and has_question_form))
+        if approved and same and has_question_form:
+            st.caption('Using your confirmed English interpretation for classification, deterministic verification, RAG/PDF retrieval and visuals.')
+            return edited,True
+    return question,False
+
+def localized_explanation(st,answer,prefs):
+    if prefs.explanation_language=='en':return
+    from answer_quality import answer_markdown
+    from math_rendering import render_math
+    source=answer_markdown(answer)
+    key=hashlib.sha256((source+prefs.explanation_language+REVISION).encode()).hexdigest()
+    store=st.session_state.setdefault('bm_localized_answers',{})
+    if len(store)>8:
+        for old in list(store)[:-8]:store.pop(old,None)
+    st.subheader(label(prefs.explanation_language)+' — experimental explanation')
+    st.warning('The English answer above retains its original verification and uncertainty. This language rendering is not independently verified; matching technical spans does not prove scientific or linguistic equivalence.')
+    if st.button('Generate preferred-language explanation',key='bm_translate_'+key):
+        try:
+            with st.spinner('Rendering the explanation locally…'):
+                store[key]=translate_text(source,prefs.explanation_language)
+        except Exception as exc:store[key]={'error':'Language rendering was unavailable or failed preservation checks. Use the original English answer.','detail':type(exc).__name__}
+    result=store.get(key)
+    if result:
+        if 'error' in result:st.info(result['error'])
+        else:
+            render_math(result['text'],st)
+            st.caption(f"Local language rendering: {result['seconds']:.2f} s. No additional inference occurs for highlighting, zoom or ordinary reruns.")

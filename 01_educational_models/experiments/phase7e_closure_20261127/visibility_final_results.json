@@ -1,0 +1,31 @@
+{
+  "tests": 466,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "new_highlight_tests": 22,
+  "protected_files_checked": 134,
+  "protected_changed": [],
+  "preservation": {
+    "modified_files": [
+      "01_educational_models/src/visual_learning/anatomy_rendering.py",
+      "01_educational_models/src/visual_learning/detailed_anatomy.py",
+      "01_educational_models/src/visual_learning/highlight_style.py",
+      "01_educational_models/src/visual_learning/organic_rendering.py",
+      "01_educational_models/src/visual_learning/streamlit_ui.py",
+      "01_educational_models/src/visual_learning/visual_geometry.py",
+      "01_educational_models/src/visual_learning/visual_interaction_ui.py",
+      "tests/test_highlight_visibility.py"
+    ],
+    "unexpected_source_changes": [],
+    "speech_and_parser_unchanged": true,
+    "candidate_mismatches": []
+  },
+  "live_check": {
+    "highlightChangedImage": true,
+    "clearRestoredOriginalImage": true,
+    "answerUnchanged": true,
+    "commandSource": "typed; no new microphone test",
+    "url": "http://127.0.0.1:8512/"
+  }
+}

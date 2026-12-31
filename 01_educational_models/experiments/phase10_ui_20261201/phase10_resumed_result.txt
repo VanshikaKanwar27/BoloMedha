@@ -1,0 +1,313 @@
+- generic: BoloMedha
+- paragraph: Speak. Explore. Understand.
+- paragraph: Your learning space
+- button "Help for Your learning space":
+- radiogroup "Your learning space":
+  - radio "Explore"
+  - paragraph: Explore
+  - radio "Tutor" [checked]
+  - paragraph: Tutor
+- paragraph: Appearance
+- button "Help for Appearance":
+- radiogroup "Appearance":
+  - radio "Light" [checked]
+  - paragraph: Light
+  - radio "Dark"
+  - paragraph: Dark
+- separator
+- paragraph: English tutoring · Hindi & Hinglish text experimental
+- paragraph: Offline English voice commands are available inside supported visuals. Spoken questions and read-aloud answers are not configured.
+- generic "keyboard_arrow_right Learning resources":
+  - generic: keyboard_arrow_right
+  - paragraph: Learning resources
+- generic "keyboard_arrow_right Current language support":
+  - generic: keyboard_arrow_right
+  - paragraph: Current language support
+- generic "keyboard_arrow_right Language preferences / भाषा प्राथमिकताएँ":
+  - generic: keyboard_arrow_right
+  - paragraph: Language preferences / भाषा प्राथमिकताएँ
+- generic "keyboard_arrow_right Recent prompts · this session":
+  - generic: keyboard_arrow_right
+  - paragraph: Recent prompts · this session
+- banner:
+  - button "Main menu":
+- heading "BoloMedha" [level=1]:
+  - text: BoloMedha
+  - link "Link to heading":
+    - /url: "#bolo-medha"
+- paragraph: India's Multilingual Voice AI-Powered Intelligent Tutoring Platform for K-12 Students
+- paragraph: Mathematics · Physics · Chemistry · Biology · Computer Science
+- heading "Your AI tutor workspace" [level=2]:
+  - text: Your AI tutor workspace
+  - link "Link to heading":
+    - /url: "#your-ai-tutor-workspace"
+- paragraph: One question. A worked explanation. A new way to see it.
+- heading "Ask BoloMedha" [level=3]:
+  - text: Ask BoloMedha
+  - link "Link to heading":
+    - /url: "#ask-bolo-medha"
+- paragraph: Explanation language
+- button "Help for Explanation language":
+- combobox "Explanation language": English
+- button "Open":
+- paragraph: English supported · हिन्दी / Hinglish experimental
+- paragraph: Your educational question
+- textbox "Your educational question":
+  - /placeholder: What are you curious about? Include the known values, complete question and any answer choices.
+  - text: Plot y = x² − 4 and explain its vertex and roots.
+- button "✨ Classify & Generate Answer" [disabled]:
+  - generic "✨ Classify & Generate Answer":
+    - paragraph: ✨ Classify & Generate Answer
+- button "↺ New question":
+  - generic "↺ New question":
+    - paragraph: ↺ New question
+- paragraph: English microphone commands are inside supported visuals. Voice question dictation and read-aloud are not configured.
+- heading "Question classification" [level=3]:
+  - text: Question classification
+  - link "Link to heading":
+    - /url: "#question-classification"
+- paragraph: Subject
+- paragraph: Mathematics
+- paragraph: Difficulty
+- paragraph: Moderate
+- paragraph: Subject confidence
+- paragraph: 95.8%
+- paragraph:
+  - strong: "Chapter:"
+  - text: Quadratic Equations
+- paragraph: "Difficulty: Usually needs several linked steps or an application of a concept."
+- generic "keyboard_arrow_right Prediction methods and limitations":
+  - generic: keyboard_arrow_right
+  - paragraph: Prediction methods and limitations
+- separator
+- heading "Your solution" [level=2]:
+  - text: Your solution
+  - link "Link to heading":
+    - /url: "#your-solution"
+- heading "Concept" [level=3]:
+  - text: Concept
+  - link "Link to heading":
+    - /url: "#concept"
+- paragraph: To plot the function y = x² - 4 and find its vertex and roots, we will first plot the function and then determine the vertex and roots.
+- paragraph: Reading view
+- button "Help for Reading view":
+- radiogroup "Reading view":
+  - radio "Full explanation" [checked]
+  - paragraph: Full explanation
+  - radio "Guided steps"
+  - paragraph: Guided steps
+  - radio "Overview"
+  - paragraph: Overview
+- heading "Step-by-step solution" [level=3]:
+  - text: Step-by-step solution
+  - link "Link to heading":
+    - /url: "#step-by-step-solution"
+- paragraph:
+  - strong: Step 1
+- paragraph: Plot the function y = x² - 4 by choosing several x values and calculating the corresponding y values. The function is a parabola that opens upwards with its vertex at the minimum point.
+- paragraph:
+  - strong: Step 2
+- paragraph: The vertex of the parabola y = x² - 4 is at the point (0, -4). This is because the function is in the form y = ax² + bx + c, where a = 1, b = 0, and c = -4. The vertex of such a parabola is given by the formula x = -b/(2a). In this case, a = 1 and b = 0, so x = 0. Substituting x = 0 into the function gives y = -4.
+- paragraph:
+  - strong: Step 3
+- paragraph: To find the roots, we set y = 0 and solve for x. The equation becomes x² - 4 = 0. This can be factored as (x - 2)(x + 2) = 0. Therefore, the roots are x = 2 and x = -2.
+- heading "Final answer" [level=3]:
+  - text: Final answer
+  - link "Link to heading":
+    - /url: "#final-answer"
+- paragraph: The function y = x² - 4 is a parabola that opens upwards with its vertex at the point (0, -4). The roots of the function are x = 2 and x = -2.
+- generic "keyboard_arrow_right Technical verification details":
+  - generic: keyboard_arrow_right
+  - paragraph: Technical verification details
+- paragraph: Check results describe only the expressions they could verify; they do not certify the full answer.
+- generic "keyboard_arrow_down Copy or save this explanation":
+  - generic: keyboard_arrow_down
+  - paragraph: Copy or save this explanation
+- code:
+  - generic: "**Answer status:** ok"
+  - generic: "### Concept"
+  - text: To plot the function y = x² - 4 and find its vertex and roots, we will first plot the function and then determine the vertex and roots.
+  - generic: "### Step-by-step solution"
+  - generic: 1. Plot the function y = x² - 4 by choosing several x values and calculating the corresponding y values. The function is a parabola that opens upwards with its vertex at the minimum point.
+  - generic: 2. The vertex of the parabola y = x² - 4 is at the point (0, -4). This is because the function is in the form y = ax² + bx + c, where a = 1, b = 0, and c = -4. The vertex of such a parabola is given by the formula x = -b/(2a). In this case, a = 1 and b = 0, so x = 0. Substituting x = 0 into the function gives y = -4.
+  - generic: 3. To find the roots, we set y = 0 and solve for x. The equation becomes x² - 4 = 0. This can be factored as (x - 2)(x + 2) = 0. Therefore, the roots are x = 2 and x = -2.
+  - generic: "### Final answer"
+  - text: The function y = x² - 4 is a parabola that opens upwards with its vertex at the point (0, -4). The roots of the function are x = 2 and x = -2.
+  - generic: "**Uncertainty:** Correctness has not been independently verified for this question type. Requested-result presence is checked only."
+  - text: Checks cover supported expressions/facts, not the complete explanation. Educator review may be needed.
+- button "Copy to clipboard":
+- button "Save explanation (.md)":
+  - paragraph: Save explanation (.md)
+- paragraph: This copy includes the original uncertainty. References and verification details remain available above.
+- button "Regenerate this answer":
+  - paragraph: Regenerate this answer
+- heading "Visual Explanation" [level=3]:
+  - text: Visual Explanation
+  - link "Link to heading":
+    - /url: "#visual-explanation"
+- generic "keyboard_arrow_down Voice and typed visual commands":
+  - generic: keyboard_arrow_down
+  - paragraph: Voice and typed visual commands
+- paragraph: Active visual
+- combobox "Active visual": Function graph
+- button "Open":
+- paragraph: Typed Hindi/Hinglish commands are experimental; the microphone still uses the existing English model only.
+- paragraph: Commands affect only the active visual and current frame. Other panels retain their own highlights. Contrasting outlines and halos identify selected renderer elements; they are not image segmentation.
+- paragraph: "Examples: “Highlight x axis”, “Explain y axis”, “Clear highlights”."
+- paragraph: Typed visual command
+- textbox "Typed visual command":
+  - /placeholder: ""
+  - text: Highlight the vertex
+- button "Apply visual command":
+  - paragraph: Apply visual command
+- button "Clear highlights":
+  - paragraph: Clear highlights
+- status:
+  - paragraph: Local speech is configured; actual recognition quality still needs microphone testing.
+- button "Check speech vocabulary":
+  - paragraph: Check speech vocabulary
+- paragraph: Speech vocabulary is checked when you submit a recording, or choose Check speech vocabulary. Opening a visual does not load the speech model.
+- paragraph: "Record up to 15 seconds and 512 KiB: mono 16-bit PCM WAV at 16 kHz. Longer audio is rejected, not automatically stopped. Audio stays in memory on this computer; no external speech service or permanent recording is used. The browser/Streamlit may retain audio temporarily."
+- paragraph: Record a visual command
+- button "Record":
+- generic: 00:00
+- button "Transcribe and apply" [disabled]:
+  - paragraph: Transcribe and apply
+- button "Discard recording and transcript":
+  - paragraph: Discard recording and transcript
+- status:
+  - paragraph: "Visual command status: Highlighted: Vertex 1."
+- paragraph: "Last command source: typed."
+- paragraph: Highlight visual elements (up to 8)
+- generic: Vertex 1
+- button:
+- group "Selected values":
+  - generic "Vertex 1":
+    - generic "Vertex 1"
+    - button "Remove Vertex 1":
+- combobox "Highlight visual elements (up to 8)"
+- button "Clear all":
+- button "Open":
+- generic "keyboard_arrow_right Available visual elements":
+  - generic: keyboard_arrow_right
+  - paragraph: Available visual elements
+- paragraph: "Vertex 1: Plotted point: (0.0, -4.0)."
+- 'button "Fullscreen: Function graph"':
+- paragraph: Function graph
+- generic "keyboard_arrow_right Zoomable visual SVG":
+  - generic: keyboard_arrow_right
+  - paragraph: Zoomable visual SVG
+- paragraph: Curves, real roots and intersections inside the displayed window are computed from the supplied expressions.
+- paragraph: Visual calculated independently from question inputs; it does not certify the generated answer or classifier prediction.
+- paragraph: x is real; trigonometric arguments are in radians. Default windows are illustrative, not given measurements.
+- paragraph: Polynomials are limited to degree two.
+- button "Download visual PNG":
+  - generic "Download visual PNG":
+    - paragraph: Download visual PNG
+- button "Download visual SVG":
+  - generic "Download visual SVG":
+    - paragraph: Download visual SVG
+- generic "keyboard_arrow_down Verification and local inference timing" [active]:
+  - generic: keyboard_arrow_down
+  - paragraph: Verification and local inference timing
+- generic: "{"
+- generic: "\"checks\""
+- generic: ":"
+- generic: "["
+- generic: "]"
+- text: "\""
+- generic: incorrect
+- text: "\""
+- generic: ":"
+- generic: "false"
+- text: "\""
+- generic: coverage
+- text: "\""
+- generic: ":"
+- generic: "\"Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.\""
+- generic: "\"task_check\""
+- generic: ":"
+- generic: "{"
+- text: "\""
+- generic: checked
+- text: "\""
+- generic: ":"
+- generic: "false"
+- text: "\""
+- generic: reason
+- text: "\""
+- generic: ":"
+- generic: "\"No supported explicit polynomial derivative task.\""
+- generic: "}"
+- generic: "\"scalar_check\""
+- generic: ":"
+- generic: "{"
+- text: "\""
+- generic: checked
+- text: "\""
+- generic: ":"
+- generic: "false"
+- text: "\""
+- generic: reason
+- text: "\""
+- generic: ":"
+- generic: "\"No supported unambiguous scalar calculation was recognized.\""
+- generic: "}"
+- generic: "}"
+- generic: "{"
+- text: "\""
+- generic: subject_ms
+- text: "\""
+- generic: ":"
+- generic: "441.5987999527715"
+- text: "\""
+- generic: chapter_ms
+- text: "\""
+- generic: ":"
+- generic: "30890.906899992842"
+- text: "\""
+- generic: difficulty_ms
+- text: "\""
+- generic: ":"
+- generic: "11692.727099987678"
+- text: "\""
+- generic: answer_total_ms
+- text: "\""
+- generic: ":"
+- generic: "50819.611399958376"
+- generic: "\"answer_breakdown\""
+- generic: ":"
+- generic: "{"
+- text: "\""
+- generic: generation_ms
+- text: "\""
+- generic: ":"
+- generic: "50775.147399981506"
+- text: "\""
+- generic: verification_ms
+- text: "\""
+- generic: ":"
+- generic: "18.603599979542196"
+- text: "\""
+- generic: setup_ms
+- text: "\""
+- generic: ":"
+- generic: "25.45230003306642"
+- text: "\""
+- generic: answer_total_ms
+- text: "\""
+- generic: ":"
+- generic: "50819.54510003561"
+- text: "\""
+- generic: retrieval_ms
+- text: "\""
+- generic: ":"
+- generic: "0"
+- generic: "}"
+- generic: "}"
+- generic "keyboard_arrow_right Keep exploring · example questions":
+  - generic: keyboard_arrow_right
+  - paragraph: Keep exploring · example questions
+- separator
+- paragraph: BoloMedha · Speak. Explore. Understand.
+- paragraph: AI explanations can contain mistakes. Checks cover supported calculations and facts, not every statement. Ask a teacher when you are unsure.

@@ -1,0 +1,90 @@
+{
+  "status": "blocked",
+  "config": {
+    "task": "chapter",
+    "subject": "Biology",
+    "label_mode": "provisional",
+    "seed": 42,
+    "min_df": 1,
+    "max_features": 12000,
+    "max_iter": 1000,
+    "C": 1.0
+  },
+  "checks": {
+    "allowed": false,
+    "errors": [
+      "train_empty",
+      "train_fewer_than_two_classes",
+      "train_missing_required_classes",
+      "validation_empty",
+      "validation_fewer_than_two_classes",
+      "validation_missing_required_classes"
+    ],
+    "train_rows": 0,
+    "validation_rows": 0,
+    "train_distribution": {},
+    "validation_distribution": {},
+    "required_labels": [
+      "ncert.bio.11.01",
+      "ncert.bio.11.02",
+      "ncert.bio.11.03",
+      "ncert.bio.11.04",
+      "ncert.bio.11.05",
+      "ncert.bio.11.06",
+      "ncert.bio.11.07",
+      "ncert.bio.11.08",
+      "ncert.bio.11.09",
+      "ncert.bio.11.10",
+      "ncert.bio.11.11",
+      "ncert.bio.11.12",
+      "ncert.bio.11.13",
+      "ncert.bio.11.14",
+      "ncert.bio.11.15",
+      "ncert.bio.11.16",
+      "ncert.bio.11.17",
+      "ncert.bio.11.18",
+      "ncert.bio.11.19",
+      "ncert.bio.12.01",
+      "ncert.bio.12.02",
+      "ncert.bio.12.03",
+      "ncert.bio.12.04",
+      "ncert.bio.12.05",
+      "ncert.bio.12.06",
+      "ncert.bio.12.07",
+      "ncert.bio.12.08",
+      "ncert.bio.12.09",
+      "ncert.bio.12.10",
+      "ncert.bio.12.11",
+      "ncert.bio.12.12",
+      "ncert.bio.12.13"
+    ],
+    "caveat": "Minimum representation gates are not proof of sufficient statistical power. Provisional agreement is not independent accuracy."
+  },
+  "excluded": {
+    "protected_or_test_not_for_training_selection": 3960,
+    "target_missing": 544
+  },
+  "release_fingerprint": "cc75894f8310efcd6f222c89c779597b80251129ce49d8faa8d6c7b8278ed83d",
+  "selected_input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "seed": 42,
+  "python": "3.12.10",
+  "dependency_versions": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0"
+  },
+  "implementation_sha256": {
+    "phase6_experiments.py": "2d10c1b763f7abe39d245ad7ea3d000927f6fce487139adf9da8350785def72a",
+    "training_baseline.py": "11f6d5b4d9cbdb9836974bac5a41e90b3e3a24f1025ee1da44bc79f1298fcb14",
+    "annotation_data.py": "52f28f3797b98ff0e8f594b7960ca258941ddcfae3f08251192e36d24c4deb28",
+    "annotation_store.py": "54dfc4ec7330968f30e0b1362d8e23f17f9bb87ad29738c1a998969d5a1cf3f0"
+  },
+  "candidates": [],
+  "production_changed": false,
+  "automatic_promotion": false,
+  "selection": "Compare fixed candidates on permitted validation only; no test access.",
+  "qualification": "Source/provisional-label agreement is not educator-verified accuracy.",
+  "transformer_training": "Not attempted: requires sufficient permitted multi-class data and a reported resource budget.",
+  "subject_aware_difficulty": "Not attempted: no permitted difficulty labels. A future comparison must use predicted subjects on validation, not oracle subjects."
+}

@@ -1,0 +1,35 @@
+{
+  "changed": [
+    "01_educational_models/src/branding.py",
+    "01_educational_models/src/unified_classifier_app.py",
+    "01_educational_models/src/visual_learning/engine.py",
+    "01_educational_models/src/visual_learning/maths.py",
+    "01_educational_models/src/visual_learning/visual_commands.py",
+    "01_educational_models/src/visual_learning/visual_interaction_ui.py"
+  ],
+  "new": [
+    "01_educational_models/src/multilingual/commands.py",
+    "01_educational_models/src/multilingual/config.py",
+    "01_educational_models/src/multilingual/streamlit_ui.py",
+    "01_educational_models/src/multilingual/terminology.py",
+    "01_educational_models/src/multilingual/text.py",
+    "01_educational_models/src/multilingual/translation.py",
+    "01_educational_models/src/multilingual/__init__.py"
+  ],
+  "unchanged_source_count": 182,
+  "sha256": {
+    "01_educational_models/src/branding.py": "4e19dd49ab7651146284fd411025999dc6bbe4de40850326377e7a258c72d440",
+    "01_educational_models/src/unified_classifier_app.py": "c1e3315a544d48ecfcff3f8594458ab7f0b86dfa36f4d453f907c90da5ab2749",
+    "01_educational_models/src/visual_learning/engine.py": "044f1768ab8172aeb6a4d93501c171262db7df7544ae4975fff011f372e12683",
+    "01_educational_models/src/visual_learning/maths.py": "44804cc51dcd53a1a080d20e9e93710fe979f14e9ed8bee351683286d8a9e689",
+    "01_educational_models/src/visual_learning/visual_commands.py": "6d4e0207536a81867b440ae0b5ca869a52d12fdefd048c8ed42afd4b56187412",
+    "01_educational_models/src/visual_learning/visual_interaction_ui.py": "4153b5f1f8434c2003ab7a09bf1e16f65f6e7a236214f75818494a6f4e5d6580",
+    "01_educational_models/src/multilingual/commands.py": "a7a186984b82acf08ef0652df1f7cc3cdd48dd9ab9ea14394a86097a369cdb8d",
+    "01_educational_models/src/multilingual/config.py": "062601e533da1931864250224168860b088fde9c2da5dc4ade8507f0e07a6150",
+    "01_educational_models/src/multilingual/streamlit_ui.py": "7628b713e3314f7ab0e19e56e3aa3f5eeaa13d68cd368ad9da89ac5bccf10671",
+    "01_educational_models/src/multilingual/terminology.py": "456bc85d5fa66cf865b512018092b5799ddb9780bbedca6956a92fc13c8d754c",
+    "01_educational_models/src/multilingual/text.py": "7242131532b5a7ba467c743f3a7b041851ed6b62b74925b1fa958df30f6e7f83",
+    "01_educational_models/src/multilingual/translation.py": "de9ca1c769f62b1641cbfec9e02c49aba07b90f6d969fbe97115f4d1cda35dd0",
+    "01_educational_models/src/multilingual/__init__.py": "27ba097e52b469a087e51d0d4d2f725f6e984844095a3ccfc21beb8f6e4639f2"
+  }
+}

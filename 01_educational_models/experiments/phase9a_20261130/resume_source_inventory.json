@@ -1,0 +1,6 @@
+{
+  "01_educational_models\\src\\multilingual\\translation.py": "258c0d8aa09ff1ac1024430f882434d11c2ffe6fb4add2e87b739bd99e2dc170",
+  "01_educational_models\\src\\multilingual\\streamlit_ui.py": "4f807958e476bf478758a773a789dbe7d5b7379e4cd0a9c1ff13455b89d54099",
+  "01_educational_models\\src\\multilingual\\config.py": "3468ad0dc25d2ef18b23198269376809922faa5ae566883096145ced087a97ab",
+  "tests\\test_multilingual_phase9a.py": "f6da1a9cfc2b928deaae9be04376869508de991ba5d9b239de260c9a5f4389ad"
+}

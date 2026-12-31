@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="3" skipped="0" tests="20" time="883.258" timestamp="2026-11-27T17:26:37.759331+05:30" hostname="Vanshika_Kanwar"><testcase classname="tests.test_active_development" name="test_real_local_models_with_refused_ollama_connection" time="50.110" /><testcase classname="tests.test_integration" name="test_installed_subject_and_chapter_models" time="16.712" /><testcase classname="tests.test_integration" name="test_live_answer_generation" time="15.996" /><testcase classname="tests.test_integration" name="test_live_complete_workflow[E01]" time="734.798" /><testcase classname="tests.test_integration" name="test_live_complete_workflow[E02]" time="0.005" /><testcase classname="tests.test_integration" name="test_live_complete_workflow[E03]" time="0.003" /><testcase classname="tests.test_integration" name="test_live_complete_workflow[E04]" time="0.003" /><testcase classname="tests.test_integration" name="test_live_complete_workflow[E05]" time="0.007" /><testcase classname="tests.test_integration" name="test_live_complete_workflow[E06]" time="0.008" /><testcase classname="tests.test_integration" name="test_live_complete_workflow[E07]" time="0.008" /><testcase classname="tests.test_integration" name="test_live_complete_workflow[E08]" time="0.008" /><testcase classname="tests.test_integration" name="test_live_complete_workflow[E09]" time="0.008" /><testcase classname="tests.test_integration" name="test_live_complete_workflow[E10]" time="0.008" /><testcase classname="tests.test_integration" name="test_live_complete_workflow[E11]" time="0.008"><failure message="assert (True and False)">identifier = 'E11'
+live_workflow_rows = {'E01': {'id': 'E01', 'expected_subject': 'Mathematics', 'question': 'Differentiate 2*x^5 + 3*x^2 - 4 with respect to ....', 'reference_for_review': 'Insulation; saltatory conduction between nodes of Ranvier; faster conduction.', ...}, ...}
+
+    @pytest.mark.parametrize('identifier', [f'E{i:02d}' for i in range(1, 17)])
+    def test_live_complete_workflow(identifier, live_workflow_rows):
+        row = live_workflow_rows[identifier]
+        assert not row['error'], row['error']
+&gt;       assert row['schema_success'] and row['duplicate_prevented'] and row['stale_cleared']
+E       assert (True and False)
+
+tests\test_integration.py:38: AssertionError</failure></testcase><testcase classname="tests.test_integration" name="test_live_complete_workflow[E12]" time="0.010"><failure message="assert (True and False)">identifier = 'E12'
+live_workflow_rows = {'E01': {'id': 'E01', 'expected_subject': 'Mathematics', 'question': 'Differentiate 2*x^5 + 3*x^2 - 4 with respect to ....', 'reference_for_review': 'Insulation; saltatory conduction between nodes of Ranvier; faster conduction.', ...}, ...}
+
+    @pytest.mark.parametrize('identifier', [f'E{i:02d}' for i in range(1, 17)])
+    def test_live_complete_workflow(identifier, live_workflow_rows):
+        row = live_workflow_rows[identifier]
+        assert not row['error'], row['error']
+&gt;       assert row['schema_success'] and row['duplicate_prevented'] and row['stale_cleared']
+E       assert (True and False)
+
+tests\test_integration.py:38: AssertionError</failure></testcase><testcase classname="tests.test_integration" name="test_live_complete_workflow[E13]" time="0.006" /><testcase classname="tests.test_integration" name="test_live_complete_workflow[E14]" time="0.007" /><testcase classname="tests.test_integration" name="test_live_complete_workflow[E15]" time="0.007"><failure message="assert (True and False)">identifier = 'E15'
+live_workflow_rows = {'E01': {'id': 'E01', 'expected_subject': 'Mathematics', 'question': 'Differentiate 2*x^5 + 3*x^2 - 4 with respect to ....', 'reference_for_review': 'Insulation; saltatory conduction between nodes of Ranvier; faster conduction.', ...}, ...}
+
+    @pytest.mark.parametrize('identifier', [f'E{i:02d}' for i in range(1, 17)])
+    def test_live_complete_workflow(identifier, live_workflow_rows):
+        row = live_workflow_rows[identifier]
+        assert not row['error'], row['error']
+&gt;       assert row['schema_success'] and row['duplicate_prevented'] and row['stale_cleared']
+E       assert (True and False)
+
+tests\test_integration.py:38: AssertionError</failure></testcase><testcase classname="tests.test_integration" name="test_live_complete_workflow[E16]" time="0.004" /><testcase classname="tests.test_integration" name="test_real_connection_failure_and_recovery" time="59.555" /></testsuite></testsuites>

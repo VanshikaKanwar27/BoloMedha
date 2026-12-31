@@ -1,0 +1,16 @@
+{
+  "tests/test_phase8a_quality.py": "97ed861126ad0c9f2d6e1726e53706802dbfda1add0c96de80847b6b70b6f3d7",
+  "01_educational_models/src/answer_generator.py": "21e089de5cea1af43e9ebd6f5fcbfffd74f0d076074946b44a2096999e7b0ddd",
+  "01_educational_models/src/answer_quality.py": "84a3065cc20e15ded699c9f285a5f7f295fdf96f3aabf105d6f54c626245ca9f",
+  "01_educational_models/src/answer_verification.py": "738425db6a341c5a7a41ac60673b005d808b1485d4cfa5861874083dace9d47b",
+  "01_educational_models/src/chemical_verification.py": "25467de29458c2b5cb77fe5e74d00d15a819030261e81587143167bd68109691",
+  "01_educational_models/src/genetics_scope.py": "9072e37cc6ea6751a84a09755b8bc1d5ee70a9021a8190f4192c53f40354a802",
+  "01_educational_models/src/math_support.py": "c82a627e7088232a8d89874dcaf3aaaf2a4a979b6a7833b9c938296dbed9ee52",
+  "01_educational_models/src/numerical_verification.py": "11b30b30ee48efad1547bd452ee0870ab2f6882e7825f78d1aa30996afdb4467",
+  "01_educational_models/src/physics_verification.py": "a933e8b59533736803035b9959214ec64ba055059b0693b576dc5d7b83226469",
+  "01_educational_models/src/question_tasks.py": "b991e1aa623751f802f19c02fe06eeed488a839de3eeffe025640d4555b41764",
+  "01_educational_models/src/reference_notes.py": "7cc1bc6bf240a7980cd1f95cd2918af8b01476340f09140b887030fffc500fab",
+  "01_educational_models/src/ui_components.py": "9c3356296764f7d89d7e9f657da830a4efb6692eb33536501e1abaccd61e8473",
+  "01_educational_models/src/workflow.py": "84ee6bebba3b1b8902f8467893ab63d757e580e1dcc722799a120feb854a3766",
+  "01_educational_models/src/visual_learning/contracts.py": "8c98f1cd09759824da5777af43ddd98ae8774a914f2d934b298c5c120e337334"
+}

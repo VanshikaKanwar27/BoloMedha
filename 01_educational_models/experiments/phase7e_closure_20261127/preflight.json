@@ -1,0 +1,128 @@
+{
+  "student_8512": {
+    "error": "HTTPConnectionPool(host='127.0.0.1', port=8512): Max retries exceeded with url: /_stcore/health (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=8512): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+  },
+  "ollama": {
+    "status": 200,
+    "body": {
+      "models": [
+        {
+          "name": "qwen2.5:3b",
+          "model": "qwen2.5:3b",
+          "modified_at": "2026-10-17T19:15:32.3823561+05:30",
+          "size": 1929912432,
+          "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen2",
+            "families": [
+              "qwen2"
+            ],
+            "parameter_size": "3.1B",
+            "quantization_level": "Q4_K_M",
+            "context_length": 32768,
+            "embedding_length": 2048,
+            "runner": "ggml"
+          },
+          "capabilities": [
+            "completion",
+            "tools"
+          ]
+        },
+        {
+          "name": "qwen2.5:1.5b",
+          "model": "qwen2.5:1.5b",
+          "modified_at": "2026-10-13T22:09:14.8808689+05:30",
+          "size": 986061892,
+          "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen2",
+            "families": [
+              "qwen2"
+            ],
+            "parameter_size": "1.5B",
+            "quantization_level": "Q4_K_M",
+            "context_length": 32768,
+            "embedding_length": 1536,
+            "runner": "ggml"
+          },
+          "capabilities": [
+            "completion",
+            "tools"
+          ]
+        },
+        {
+          "name": "llama3.2:1b",
+          "model": "llama3.2:1b",
+          "modified_at": "2026-03-29T21:07:13.6640899+05:30",
+          "size": 1321098329,
+          "digest": "baf6a787fdffd633537aa2eb51cfd54cb93ff08e28040095462bb63daf552878",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "llama",
+            "families": [
+              "llama"
+            ],
+            "parameter_size": "1.2B",
+            "quantization_level": "Q8_0",
+            "context_length": 131072,
+            "embedding_length": 2048,
+            "runner": "ggml"
+          },
+          "capabilities": [
+            "completion",
+            "tools"
+          ]
+        },
+        {
+          "name": "phi3:latest",
+          "model": "phi3:latest",
+          "modified_at": "2026-03-29T15:29:46.7288387+05:30",
+          "size": 2176178913,
+          "digest": "4f222292793889a9a40a020799cfd28d53f3e01af25d48e06c5e708610fc47e9",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "phi3",
+            "families": [
+              "phi3"
+            ],
+            "parameter_size": "3.8B",
+            "quantization_level": "Q4_0",
+            "context_length": 131072,
+            "embedding_length": 3072,
+            "runner": "ggml"
+          },
+          "capabilities": [
+            "completion"
+          ]
+        }
+      ]
+    }
+  },
+  "models": {
+    "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\jee_math_topic_balanced_logistic_regression.joblib": true,
+    "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\jee_physics_topic_balanced.joblib": true,
+    "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\jee_difficulty_balanced.joblib": true,
+    "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\mmlu_distilbert\\config.json": true,
+    "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\mmlu_distilbert\\model.safetensors": true,
+    "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\mmlu_distilbert\\tokenizer.json": true
+  },
+  "runtime": {
+    "python": "C:\\Users\\vansh\\.codex\\visualizations\\2026\\10\\21\\01a15ef0-828a-7b22-a623-81c0e1ab513b\\phase7_multimodal_20261118\\runtime\\Scripts\\python.exe",
+    "version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "vosk_installed": true,
+    "streamlit_installed": true,
+    "qwen_model": "qwen2.5:3b"
+  },
+  "speech_model_files": {
+    "am/final.mdl": true,
+    "conf/model.conf": true,
+    "graph/HCLr.fst": true,
+    "graph/Gr.fst": true
+  }
+}

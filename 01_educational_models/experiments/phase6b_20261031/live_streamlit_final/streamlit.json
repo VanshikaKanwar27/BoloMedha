@@ -1,0 +1,1277 @@
+{
+  "student": [
+    {
+      "id": "compression",
+      "question": "For N2(g) + 3H2(g) ⇌ 2NH3(g), explain how isothermal compression affects the equilibrium position and K at constant temperature.",
+      "seconds": 196.37838609993923,
+      "workflow": {
+        "question": "For N2(g) + 3H2(g) ⇌ 2NH3(g), explain how isothermal compression affects the equilibrium position and K at constant temperature.",
+        "classification": {
+          "question": "For N2(g) + 3H2(g) ⇌ 2NH3(g), explain how isothermal compression affects the equilibrium position and K at constant temperature.",
+          "subject": "Chemistry",
+          "confidence": 0.5180832147598267,
+          "chapter": "Equilibrium",
+          "classification_revision": "phase2-20261022+validated-context-20261027",
+          "subject_review_policy": "top_two_margin",
+          "subject_candidates": [
+            [
+              "Physics",
+              0.5180832147598267
+            ],
+            [
+              "Chemistry",
+              0.4487758278846741
+            ],
+            [
+              "Mathematics",
+              0.015011513605713844
+            ],
+            [
+              "Biology",
+              0.009399480186402798
+            ],
+            [
+              "Computer Science",
+              0.008729903027415276
+            ]
+          ],
+          "subject_reviewed": true,
+          "subject_margin": 0.06930738687515259,
+          "raw_subject": "Physics",
+          "subject_method": "DistilBERT + low-confidence Qwen review",
+          "subject_review_reason": "The question discusses chemical equilibrium and reaction kinetics, which are core concepts in Chemistry. The focus is on how changing the volume (isothermal compression) affects the equilibrium position and the equilibrium constant (K).",
+          "visual_consistency": {
+            "status": "matched",
+            "conflict_scope": null,
+            "kind": "stoichiometry",
+            "expected_subject": "Chemistry",
+            "initial_route": "Chemistry",
+            "reviewed": false,
+            "review_subject": null,
+            "reason": "",
+            "revision": "validated-task-review-20261027-v1"
+          },
+          "routing_uncertainty": {
+            "subject": false,
+            "chapter": false,
+            "reason": ""
+          },
+          "chapter_method": "Curriculum-description shortlist + Qwen review",
+          "difficulty": "Moderate",
+          "raw_difficulty": "Moderate",
+          "difficulty_method": "Qwen learning-demand rubric (Class 11-12)",
+          "difficulty_reason": "The question asks for an explanation of how isothermal compression affects the equilibrium position and the equilibrium constant (K) for the reaction N2(g) + 3H2(g) ⇌ 2NH3(g) at constant temperature. This requires understanding the Le Chatelier's principle and how changes in pressure affect the equilibrium position of a reaction involving gases. The equilibrium constant (K) is not affected by changes in pressure at constant temperature, but the position of the equilibrium does shift. The question requires an explanation of these concepts.",
+          "scope_review": "educational",
+          "warnings": [
+            "Difficulty is experimental and relative to Class 11-12. Subject confidence is uncalibrated and does not detect unsupported topics.",
+            "Low subject confidence: check that this is a supported educational question."
+          ],
+          "timings": {
+            "subject_ms": 11173.129600007087,
+            "chapter_ms": 9271.385599975474,
+            "difficulty_ms": 19845.77180002816
+          }
+        },
+        "answer": {
+          "concept": "For the specified closed all-gas isothermal compression/expansion, total pressure is not a fixed external constraint. Distinguish this from inert gas added at constant pressure.",
+          "steps": [
+            "Assume the reaction is N₂(g) + 3H₂(g) ⇌ 2NH₃(g). The balanced equation shows that 1 mole of N₂ reacts with 3 moles of H₂ to produce 2 moles of NH₃.",
+            "Under isothermal conditions, the total pressure is not a fixed external constraint. Instead, the pressure change affects the partial pressures of the gases involved in the reaction.",
+            "When the system is compressed, the partial pressures of all gases in the system increase proportionally. This is because the total volume of the system decreases, leading to higher partial pressures of all gases.",
+            "The partial pressure change affects the reaction quotient Q, which is defined as Q = [NH₃]² / ([N₂] [H₂]³). Since the partial pressures of all gases increase, Q will increase.",
+            "Given that the reaction quotient Q increases and the reaction is N₂(g) + 3H₂(g) ⇌ 2NH₃(g), the equilibrium will shift to the side with fewer moles of gas to counteract the increase in Q. In this case, the products (NH₃) will shift to the right.",
+            "The equilibrium constant K remains unchanged under isothermal conditions. The change in partial pressures due to compression does not affect K, as K is a function of temperature and the stoichiometric coefficients of the balanced equation."
+          ],
+          "final_answer": "For the specified closed all-gas isothermal compression, the equilibrium position will shift to the right, favoring the formation of more NH₃(g). The equilibrium constant K remains unchanged at constant temperature.\n\n**Effect of the specified pressure/volume change on equilibrium position:**\n\nThe equilibrium position will shift to the right, favoring the formation of more NH₃(g).",
+          "uncertainty": "The analysis assumes ideal gas behavior and constant temperature. Any deviations from these conditions could affect the results. Limited checks applied: concepts. The complete explanation is not certified.",
+          "status": "ok",
+          "outputs": {
+            "equilibrium_position": "The equilibrium position will shift to the right, favoring the formation of more NH₃(g).",
+            "equilibrium_constant": "The equilibrium constant K remains unchanged at constant temperature."
+          },
+          "presentation_safety": {
+            "issues": []
+          },
+          "markdown": "### Concept\n\nFor the specified closed all-gas isothermal compression/expansion, total pressure is not a fixed external constraint. Distinguish this from inert gas added at constant pressure.\n\n### Step-by-step solution\n\n1. Assume the reaction is N₂(g) + 3H₂(g) ⇌ 2NH₃(g). The balanced equation shows that 1 mole of N₂ reacts with 3 moles of H₂ to produce 2 moles of NH₃.\n\n2. Under isothermal conditions, the total pressure is not a fixed external constraint. Instead, the pressure change affects the partial pressures of the gases involved in the reaction.\n\n3. When the system is compressed, the partial pressures of all gases in the system increase proportionally. This is because the total volume of the system decreases, leading to higher partial pressures of all gases.\n\n4. The partial pressure change affects the reaction quotient Q, which is defined as Q = [NH₃]² / ([N₂] [H₂]³). Since the partial pressures of all gases increase, Q will increase.\n\n5. Given that the reaction quotient Q increases and the reaction is N₂(g) + 3H₂(g) ⇌ 2NH₃(g), the equilibrium will shift to the side with fewer moles of gas to counteract the increase in Q. In this case, the products (NH₃) will shift to the right.\n\n6. The equilibrium constant K remains unchanged under isothermal conditions. The change in partial pressures due to compression does not affect K, as K is a function of temperature and the stoichiometric coefficients of the balanced equation.\n\n### Final answer\n\nFor the specified closed all-gas isothermal compression, the equilibrium position will shift to the right, favoring the formation of more NH₃(g). The equilibrium constant K remains unchanged at constant temperature.\n\n**Effect of the specified pressure/volume change on equilibrium position:**\n\nThe equilibrium position will shift to the right, favoring the formation of more NH₃(g).\n\n**Uncertainty:** The analysis assumes ideal gas behavior and constant temperature. Any deviations from these conditions could affect the results. Limited checks applied: concepts. The complete explanation is not certified.\n\n### Local reference context\n\n- [OpenStax: shifting equilibria](https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle)\n\nThese locally stored notes support specific concepts; they do not certify the complete generated answer.",
+          "math_validation": {
+            "checks": [],
+            "incorrect": false,
+            "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+            "task_check": {
+              "checked": false,
+              "reason": "No supported explicit polynomial derivative task."
+            },
+            "scalar_check": {
+              "checked": false,
+              "reason": "No supported unambiguous scalar calculation was recognized."
+            }
+          },
+          "content_validation": {
+            "issues": []
+          },
+          "fact_validation": {
+            "reference_ids": [],
+            "issues": [],
+            "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+          },
+          "presentation_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "completeness": {
+            "checked": true,
+            "covered": [
+              "equilibrium_position",
+              "equilibrium_constant"
+            ],
+            "requested": [
+              "equilibrium_position",
+              "equilibrium_constant"
+            ],
+            "issues": [],
+            "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+          },
+          "task_verification": {
+            "checks": {
+              "concepts": {
+                "checked": true,
+                "valid": true,
+                "issues": [],
+                "topics": [
+                  "limited stoichiometry-to-thermochemistry claim screen",
+                  "ideal-gas equilibrium at fixed temperature"
+                ],
+                "gas_equilibrium_context": {
+                  "status": "supported",
+                  "reason": "",
+                  "reference": {
+                    "reactant_gas_moles": 4,
+                    "product_gas_moles": 2,
+                    "all_species_gaseous": true,
+                    "assumption": "Ideal gases at fixed temperature; pure condensed-phase activities unchanged, with both phases present. K is unchanged. Initial equilibrium and eventual re-equilibration are assumed.",
+                    "expected_shift": "products",
+                    "mechanism": "compression",
+                    "partial_pressure_change": "increased",
+                    "initial_reaction_quotient_change": "decreased",
+                    "mechanics": "Before re-equilibration, uniform partial-pressure scaling s gives Q_new/Q_old = s^(product gas coefficients - reactant gas coefficients). Stoichiometric coefficients do not supply mixture mole fractions."
+                  }
+                },
+                "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+              },
+              "quantity_equalities": {
+                "checked": false,
+                "valid": true,
+                "checks": [],
+                "issues": [],
+                "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+              }
+            },
+            "issues": [],
+            "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+          },
+          "unit_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "visual_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "quality_repair": {
+            "generation_attempts": 2,
+            "correction_attempts": 1,
+            "method": "ollama",
+            "initial_issues": [
+              {
+                "code": "equilibrium_mechanics",
+                "message": "For the specified closed all-gas isothermal compression/expansion, total pressure is not a fixed external constraint. Distinguish this from inert gas added at constant pressure."
+              }
+            ],
+            "initial_response": "{\n  \"concept\": \"For the reaction N2(g) + 3H2(g) ⇌ 2NH3(g), isothermal compression affects the equilibrium position and the value of K at constant temperature.\",\n  \"steps\": [\n    \"The reaction is N2(g) + 3H2(g) ⇌ 2NH3(g). The stoichiometric coefficients indicate that 1 mole of N2 reacts with 3 moles of H2 to produce 2 moles of NH3.\",\n    \"When isothermal compression occurs, the volume of the system is reduced, leading to an increase in partial pressures of all gases involved in the reaction. This is because the total pressure remains constant, and the gases are in a closed system.\",\n    \"According to Le Chatelier's principle, the system will shift in the direction that counteracts the applied stress. In this case, the system will shift towards the side with fewer moles of gas to reduce the increase in partial pressures.\",\n    \"For the reaction N2(g) + 3H2(g) ⇌ 2NH3(g), the side with fewer moles of gas is the reactant side (N2 and H2). Therefore, the equilibrium will shift towards the products (NH3).\",\n    \"The equilibrium constant K is a measure of the extent to which the reaction proceeds towards products at a given temperature. Since the reaction is shifting towards the products, the value of K will remain unchanged at constant temperature.\"\n  ],\n  \"final_answer\": \"For the reaction N2(g) + 3H2(g) ⇌ 2NH3(g), isothermal compression will shift the equilibrium position towards the products (NH3) and the value of K will remain unchanged at constant temperature.\",\n  \"uncertainty\": \"The validity of this conclusion is based on the assumption that the system is ideal and the partial pressures of the gases are uniform. The exact shift in equilibrium and the value of K would depend on the initial conditions and the specific changes in partial pressures.\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"equilibrium_position\": \"The equilibrium position will shift towards the products (NH3).\",\n    \"equilibrium_constant\": \"The value of K will remain unchanged at constant temperature.\"\n  }\n}"
+          },
+          "generation_trace": [
+            {
+              "attempt": 1,
+              "response": "{\n  \"concept\": \"For the reaction N2(g) + 3H2(g) ⇌ 2NH3(g), isothermal compression affects the equilibrium position and the value of K at constant temperature.\",\n  \"steps\": [\n    \"The reaction is N2(g) + 3H2(g) ⇌ 2NH3(g). The stoichiometric coefficients indicate that 1 mole of N2 reacts with 3 moles of H2 to produce 2 moles of NH3.\",\n    \"When isothermal compression occurs, the volume of the system is reduced, leading to an increase in partial pressures of all gases involved in the reaction. This is because the total pressure remains constant, and the gases are in a closed system.\",\n    \"According to Le Chatelier's principle, the system will shift in the direction that counteracts the applied stress. In this case, the system will shift towards the side with fewer moles of gas to reduce the increase in partial pressures.\",\n    \"For the reaction N2(g) + 3H2(g) ⇌ 2NH3(g), the side with fewer moles of gas is the reactant side (N2 and H2). Therefore, the equilibrium will shift towards the products (NH3).\",\n    \"The equilibrium constant K is a measure of the extent to which the reaction proceeds towards products at a given temperature. Since the reaction is shifting towards the products, the value of K will remain unchanged at constant temperature.\"\n  ],\n  \"final_answer\": \"For the reaction N2(g) + 3H2(g) ⇌ 2NH3(g), isothermal compression will shift the equilibrium position towards the products (NH3) and the value of K will remain unchanged at constant temperature.\",\n  \"uncertainty\": \"The validity of this conclusion is based on the assumption that the system is ideal and the partial pressures of the gases are uniform. The exact shift in equilibrium and the value of K would depend on the initial conditions and the specific changes in partial pressures.\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"equilibrium_position\": \"The equilibrium position will shift towards the products (NH3).\",\n    \"equilibrium_constant\": \"The value of K will remain unchanged at constant temperature.\"\n  }\n}",
+              "error": null,
+              "kind": "ollama",
+              "metadata": {
+                "done": true,
+                "done_reason": "stop",
+                "prompt_eval_count": 1138,
+                "eval_count": 471,
+                "total_duration": 83767521300,
+                "load_duration": 28681300,
+                "prompt_eval_duration": 24605357000,
+                "eval_duration": 58315106000,
+                "elapsed_seconds": 85.85754150000867,
+                "model": "qwen2.5:3b",
+                "options": {
+                  "temperature": 0,
+                  "seed": 42,
+                  "num_ctx": 4096,
+                  "num_predict": 900
+                },
+                "prompt_chars": 5277,
+                "queue_wait_seconds": 1.4999997802078724e-05
+              },
+              "issues": [
+                {
+                  "code": "equilibrium_mechanics",
+                  "message": "For the specified closed all-gas isothermal compression/expansion, total pressure is not a fixed external constraint. Distinguish this from inert gas added at constant pressure."
+                }
+              ]
+            },
+            {
+              "attempt": 2,
+              "response": "{\n  \"concept\": \"For the specified closed all-gas isothermal compression/expansion, total pressure is not a fixed external constraint. Distinguish this from inert gas added at constant pressure.\",\n  \"steps\": [\n    \"Assume the reaction is N₂(g) + 3H₂(g) ⇌ 2NH₃(g). The balanced equation shows that 1 mole of N₂ reacts with 3 moles of H₂ to produce 2 moles of NH₃.\",\n    \"Under isothermal conditions, the total pressure is not a fixed external constraint. Instead, the pressure change affects the partial pressures of the gases involved in the reaction.\",\n    \"When the system is compressed, the partial pressures of all gases in the system increase proportionally. This is because the total volume of the system decreases, leading to higher partial pressures of all gases.\",\n    \"The partial pressure change affects the reaction quotient Q, which is defined as Q = [NH₃]² / ([N₂] [H₂]³). Since the partial pressures of all gases increase, Q will increase.\",\n    \"Given that the reaction quotient Q increases and the reaction is N₂(g) + 3H₂(g) ⇌ 2NH₃(g), the equilibrium will shift to the side with fewer moles of gas to counteract the increase in Q. In this case, the products (NH₃) will shift to the right.\",\n    \"The equilibrium constant K remains unchanged under isothermal conditions. The change in partial pressures due to compression does not affect K, as K is a function of temperature and the stoichiometric coefficients of the balanced equation.\"\n  ],\n  \"final_answer\": \"For the specified closed all-gas isothermal compression, the equilibrium position will shift to the right, favoring the formation of more NH₃(g). The equilibrium constant K remains unchanged at constant temperature.\",\n  \"uncertainty\": \"The analysis assumes ideal gas behavior and constant temperature. Any deviations from these conditions could affect the results.\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"equilibrium_position\": \"The equilibrium position will shift to the right, favoring the formation of more NH₃(g).\",\n    \"equilibrium_constant\": \"The equilibrium constant K remains unchanged at constant temperature.\"\n  }\n}",
+              "error": null,
+              "kind": "ollama",
+              "metadata": {
+                "done": true,
+                "done_reason": "stop",
+                "prompt_eval_count": 1211,
+                "eval_count": 476,
+                "total_duration": 64346813100,
+                "load_duration": 39991800,
+                "prompt_eval_duration": 2988315000,
+                "eval_duration": 61280778000,
+                "elapsed_seconds": 66.51445130002685,
+                "model": "qwen2.5:3b",
+                "options": {
+                  "temperature": 0,
+                  "seed": 42,
+                  "num_ctx": 4096,
+                  "num_predict": 900
+                },
+                "prompt_chars": 5645,
+                "queue_wait_seconds": 1.7300015315413475e-05
+              },
+              "issues": []
+            }
+          ],
+          "answer_source": "Ollama with bounded verification/repair",
+          "learning_assumptions": [
+            "Ideal gases at fixed temperature; pure condensed-phase activities unchanged, with both phases present. K is unchanged. Initial equilibrium and eventual re-equilibration are assumed."
+          ],
+          "question_type": "conceptual",
+          "requested_outputs": [
+            {
+              "id": "equilibrium_position",
+              "request": "Effect of the specified pressure/volume change on equilibrium position"
+            },
+            {
+              "id": "equilibrium_constant",
+              "request": "Effect on K at the stated temperature"
+            }
+          ],
+          "reference_notes": [
+            {
+              "id": "ideal_gas_equilibrium_pressure_v1",
+              "fact": "For standard school-level ideal-gas equilibria, K at a fixed temperature is unchanged by compression. Increasing pressure by reducing volume can shift composition toward the side with fewer gas molecules; equal gas mole counts give no such shift. Adding inert gas at fixed volume does not change reacting partial pressures. Distinguish equilibrium position, reaction quotient Q and equilibrium constant K; specify how pressure was changed.",
+              "sources": [
+                {
+                  "title": "OpenStax: shifting equilibria",
+                  "url": "https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle"
+                }
+              ]
+            }
+          ],
+          "verification": {
+            "status": "passed_limited",
+            "checks_applied": [
+              "concepts"
+            ],
+            "issues": [],
+            "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+          },
+          "timings": {
+            "generation_ms": 152373.09410003945,
+            "verification_ms": 51.5966999810189,
+            "setup_ms": 19.33619996998459,
+            "answer_total_ms": 152445.05589990877
+          }
+        },
+        "error": null,
+        "classification_revision": "phase2-20261022+validated-context-20261027",
+        "answer_revision": "answer-reliability-20261031",
+        "generation_ms": 152446.783100022
+      },
+      "errors": [],
+      "exceptions": [],
+      "images": 1,
+      "downloads": 2,
+      "calls": 5,
+      "visual_expected": true,
+      "visual_facts": {
+        "reactants": [
+          {
+            "formula": "N2",
+            "coefficient": 1,
+            "state": "g"
+          },
+          {
+            "formula": "H2",
+            "coefficient": 3,
+            "state": "g"
+          }
+        ],
+        "products": [
+          {
+            "formula": "NH3",
+            "coefficient": 2,
+            "state": "g"
+          }
+        ],
+        "atoms": {
+          "N": 2,
+          "H": 6
+        }
+      }
+    },
+    {
+      "id": "ambiguous_pressure",
+      "question": "At constant temperature, does increasing pressure change the equilibrium position and K for N2(g) + 3H2(g) ⇌ 2NH3(g)? Explain.",
+      "seconds": 163.57218690006994,
+      "workflow": {
+        "question": "At constant temperature, does increasing pressure change the equilibrium position and K for N2(g) + 3H2(g) ⇌ 2NH3(g)? Explain.",
+        "classification": {
+          "question": "At constant temperature, does increasing pressure change the equilibrium position and K for N2(g) + 3H2(g) ⇌ 2NH3(g)? Explain.",
+          "subject": "Chemistry",
+          "confidence": 0.7468789219856262,
+          "chapter": "Equilibrium",
+          "classification_revision": "phase2-20261022+validated-context-20261027",
+          "subject_review_policy": "top_two_margin",
+          "subject_candidates": [
+            [
+              "Chemistry",
+              0.7468789219856262
+            ],
+            [
+              "Physics",
+              0.2222377061843872
+            ],
+            [
+              "Mathematics",
+              0.01505669392645359
+            ],
+            [
+              "Biology",
+              0.008507088758051395
+            ],
+            [
+              "Computer Science",
+              0.007319563999772072
+            ]
+          ],
+          "subject_reviewed": false,
+          "subject_margin": 0.524641215801239,
+          "raw_subject": "Chemistry",
+          "subject_method": "DistilBERT",
+          "subject_review_reason": "",
+          "visual_consistency": {
+            "status": "matched",
+            "conflict_scope": null,
+            "kind": "stoichiometry",
+            "expected_subject": "Chemistry",
+            "initial_route": "Chemistry",
+            "reviewed": false,
+            "review_subject": null,
+            "reason": "",
+            "revision": "validated-task-review-20261027-v1"
+          },
+          "routing_uncertainty": {
+            "subject": false,
+            "chapter": false,
+            "reason": ""
+          },
+          "chapter_method": "Curriculum-description shortlist + Qwen review",
+          "difficulty": "Moderate",
+          "raw_difficulty": "Moderate",
+          "difficulty_method": "Qwen learning-demand rubric (Class 11-12)",
+          "difficulty_reason": "The question asks whether increasing pressure affects the equilibrium position and the equilibrium constant (K) for the reaction N2(g) + 3H2(g) ⇌ 2NH3(g) at constant temperature. This requires understanding Le Chatelier's principle and how pressure changes affect reactions. The equilibrium position will shift to counteract the change in pressure, and the value of K will remain constant at constant temperature.",
+          "scope_review": "educational",
+          "warnings": [
+            "Difficulty is experimental and relative to Class 11-12. Subject confidence is uncalibrated and does not detect unsupported topics."
+          ],
+          "timings": {
+            "subject_ms": 1017.9264999460429,
+            "chapter_ms": 7700.0390000175685,
+            "difficulty_ms": 16633.105899905786
+          }
+        },
+        "answer": {
+          "concept": "At constant temperature, increasing pressure does not change the equilibrium position for the reaction N2(g) + 3H2(g) ⇌ 2NH3(g). The equilibrium constant K remains unchanged.",
+          "steps": [
+            "Given the reaction N2(g) + 3H2(g) ⇌ 2NH3(g), the balanced equation shows that 1 mole of N2 and 3 moles of H2 react to form 2 moles of NH3.",
+            "At constant temperature, the equilibrium constant K is determined by the ratio of the concentrations of the products to the concentrations of the reactants, each raised to their respective stoichiometric coefficients.",
+            "Increasing pressure does not change the equilibrium position for this reaction. The equilibrium constant K is a measure of the ratio of the concentrations of the products to the reactants at equilibrium, and it is not affected by changes in pressure alone.",
+            "The equilibrium constant K is temperature-dependent, but not pressure-dependent for this reaction. The reaction quotient Q can change with pressure, but the equilibrium position will not shift if the system is at equilibrium.",
+            "The reaction quotient Q is calculated as Q = [NH3]^2 / ([N2] * [H2]^3). At equilibrium, Q = K. Increasing pressure will not change the value of Q, and thus the equilibrium position will not shift.",
+            "The equilibrium constant K for this reaction at a given temperature is determined by the coefficients of the balanced equation and the temperature, not by the pressure. The reaction will remain at equilibrium regardless of the pressure changes."
+          ],
+          "final_answer": "At constant temperature, increasing pressure does not change the equilibrium position for the reaction N2(g) + 3H2(g) ⇌ 2NH3(g). The equilibrium constant K remains unchanged.\n\n**Effect of the specified pressure/volume change on equilibrium position:**\n\nNo shift in equilibrium position\n\n**Effect on K at the stated temperature:**\n\nNo change in K",
+          "uncertainty": "The equilibrium constant K is temperature-dependent, but not pressure-dependent for this reaction. The reaction quotient Q can change with pressure, but the equilibrium position will not shift if the system is at equilibrium. Unresolved after one bounded correction attempt: A total-pressure change alone does not identify reactant partial-pressure changes. Specify compression/expansion or inert gas and its constraint. State a conditional assumption or request clarification; do not certify an unconditional shift/no-shift.",
+          "status": "uncertain",
+          "outputs": {
+            "equilibrium_position": "No shift in equilibrium position",
+            "equilibrium_constant": "No change in K"
+          },
+          "presentation_safety": {
+            "issues": []
+          },
+          "markdown": "### Concept\n\nAt constant temperature, increasing pressure does not change the equilibrium position for the reaction N2(g) + 3H2(g) ⇌ 2NH3(g). The equilibrium constant K remains unchanged.\n\n### Step-by-step solution\n\n1. Given the reaction N2(g) + 3H2(g) ⇌ 2NH3(g), the balanced equation shows that 1 mole of N2 and 3 moles of H2 react to form 2 moles of NH3.\n\n2. At constant temperature, the equilibrium constant K is determined by the ratio of the concentrations of the products to the concentrations of the reactants, each raised to their respective stoichiometric coefficients.\n\n3. Increasing pressure does not change the equilibrium position for this reaction. The equilibrium constant K is a measure of the ratio of the concentrations of the products to the reactants at equilibrium, and it is not affected by changes in pressure alone.\n\n4. The equilibrium constant K is temperature-dependent, but not pressure-dependent for this reaction. The reaction quotient Q can change with pressure, but the equilibrium position will not shift if the system is at equilibrium.\n\n5. The reaction quotient Q is calculated as Q = [NH3]^2 / ([N2] * [H2]^3). At equilibrium, Q = K. Increasing pressure will not change the value of Q, and thus the equilibrium position will not shift.\n\n6. The equilibrium constant K for this reaction at a given temperature is determined by the coefficients of the balanced equation and the temperature, not by the pressure. The reaction will remain at equilibrium regardless of the pressure changes.\n\n### Final answer\n\nAt constant temperature, increasing pressure does not change the equilibrium position for the reaction N2(g) + 3H2(g) ⇌ 2NH3(g). The equilibrium constant K remains unchanged.\n\n**Effect of the specified pressure/volume change on equilibrium position:**\n\nNo shift in equilibrium position\n\n**Effect on K at the stated temperature:**\n\nNo change in K\n\n**Uncertainty:** The equilibrium constant K is temperature-dependent, but not pressure-dependent for this reaction. The reaction quotient Q can change with pressure, but the equilibrium position will not shift if the system is at equilibrium. Unresolved after one bounded correction attempt: A total-pressure change alone does not identify reactant partial-pressure changes. Specify compression/expansion or inert gas and its constraint. State a conditional assumption or request clarification; do not certify an unconditional shift/no-shift.\n\n### Local reference context\n\n- [OpenStax: shifting equilibria](https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle)\n\nThese locally stored notes support specific concepts; they do not certify the complete generated answer.",
+          "math_validation": {
+            "checks": [],
+            "incorrect": false,
+            "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+            "task_check": {
+              "checked": false,
+              "reason": "No supported explicit polynomial derivative task."
+            },
+            "scalar_check": {
+              "checked": false,
+              "reason": "No supported unambiguous scalar calculation was recognized."
+            }
+          },
+          "content_validation": {
+            "issues": []
+          },
+          "fact_validation": {
+            "reference_ids": [],
+            "issues": [],
+            "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+          },
+          "presentation_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "completeness": {
+            "checked": true,
+            "covered": [
+              "equilibrium_position",
+              "equilibrium_constant"
+            ],
+            "requested": [
+              "equilibrium_position",
+              "equilibrium_constant"
+            ],
+            "issues": [],
+            "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+          },
+          "task_verification": {
+            "checks": {
+              "concepts": {
+                "checked": true,
+                "valid": false,
+                "issues": [
+                  {
+                    "code": "equilibrium_conditions",
+                    "message": "A total-pressure change alone does not identify reactant partial-pressure changes. Specify compression/expansion or inert gas and its constraint. State a conditional assumption or request clarification; do not certify an unconditional shift/no-shift."
+                  }
+                ],
+                "topics": [
+                  "limited stoichiometry-to-thermochemistry claim screen",
+                  "ideal-gas equilibrium at fixed temperature"
+                ],
+                "gas_equilibrium_context": {
+                  "status": "ambiguous",
+                  "reason": "A total-pressure change alone does not identify reactant partial-pressure changes. Specify compression/expansion or inert gas and its constraint.",
+                  "reference": null,
+                  "gas_moles": [
+                    4,
+                    2
+                  ]
+                },
+                "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+              },
+              "quantity_equalities": {
+                "checked": false,
+                "valid": true,
+                "checks": [],
+                "issues": [],
+                "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+              }
+            },
+            "issues": [
+              {
+                "code": "equilibrium_conditions",
+                "message": "A total-pressure change alone does not identify reactant partial-pressure changes. Specify compression/expansion or inert gas and its constraint. State a conditional assumption or request clarification; do not certify an unconditional shift/no-shift."
+              }
+            ],
+            "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+          },
+          "unit_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "visual_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "quality_repair": {
+            "generation_attempts": 2,
+            "correction_attempts": 1,
+            "method": "ollama",
+            "initial_issues": [
+              {
+                "code": "equilibrium_conditions",
+                "message": "A total-pressure change alone does not identify reactant partial-pressure changes. Specify compression/expansion or inert gas and its constraint. State a conditional assumption or request clarification; do not certify an unconditional shift/no-shift."
+              }
+            ],
+            "initial_response": "{\n  \"concept\": \"At constant temperature, increasing pressure on a gas-phase equilibrium system does not change the equilibrium position or the equilibrium constant (K). This is because the total pressure is redistributed among the gases, but the relative partial pressures of the gases remain unchanged.\",\n  \"steps\": [\n    \"Given the reaction: N₂(g) + 3H₂(g) ⇌ 2NH₃(g), the stoichiometric coefficients indicate that 1 mole of N₂ reacts with 3 moles of H₂ to produce 2 moles of NH₃.\",\n    \"When pressure is increased, the total pressure of the system increases, but the partial pressures of the individual gases (N₂, H₂, and NH₃) do not change. This is because the total pressure is a function of the sum of the partial pressures of all gases in the system.\",\n    \"The equilibrium position is determined by the relative partial pressures of the gases. Since the partial pressures of N₂, H₂, and NH₃ do not change, the equilibrium position remains unchanged.\",\n    \"The equilibrium constant (K) is a measure of the ratio of the concentrations (or partial pressures) of the products to the concentrations (or partial pressures) of the reactants at equilibrium. Since the partial pressures of the gases do not change, the value of K also remains unchanged.\"\n  ],\n  \"final_answer\": \"At constant temperature, increasing pressure does not change the equilibrium position or the equilibrium constant (K) for the reaction N₂(g) + 3H₂(g) ⇌ 2NH₃(g).\",\n  \"uncertainty\": \"The validity of this conclusion is based on the assumption that the system is ideal and the pressure change is due to a change in volume, not the addition of an inert gas. If an inert gas is added at constant volume, the equilibrium position would shift to reduce the partial pressure of the inert gas, but the equilibrium constant remains unchanged.\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"equilibrium_position\": \"The equilibrium position remains unchanged.\",\n    \"equilibrium_constant\": \"The equilibrium constant (K) remains unchanged.\"\n  }\n}"
+          },
+          "generation_trace": [
+            {
+              "attempt": 1,
+              "response": "{\n  \"concept\": \"At constant temperature, increasing pressure on a gas-phase equilibrium system does not change the equilibrium position or the equilibrium constant (K). This is because the total pressure is redistributed among the gases, but the relative partial pressures of the gases remain unchanged.\",\n  \"steps\": [\n    \"Given the reaction: N₂(g) + 3H₂(g) ⇌ 2NH₃(g), the stoichiometric coefficients indicate that 1 mole of N₂ reacts with 3 moles of H₂ to produce 2 moles of NH₃.\",\n    \"When pressure is increased, the total pressure of the system increases, but the partial pressures of the individual gases (N₂, H₂, and NH₃) do not change. This is because the total pressure is a function of the sum of the partial pressures of all gases in the system.\",\n    \"The equilibrium position is determined by the relative partial pressures of the gases. Since the partial pressures of N₂, H₂, and NH₃ do not change, the equilibrium position remains unchanged.\",\n    \"The equilibrium constant (K) is a measure of the ratio of the concentrations (or partial pressures) of the products to the concentrations (or partial pressures) of the reactants at equilibrium. Since the partial pressures of the gases do not change, the value of K also remains unchanged.\"\n  ],\n  \"final_answer\": \"At constant temperature, increasing pressure does not change the equilibrium position or the equilibrium constant (K) for the reaction N₂(g) + 3H₂(g) ⇌ 2NH₃(g).\",\n  \"uncertainty\": \"The validity of this conclusion is based on the assumption that the system is ideal and the pressure change is due to a change in volume, not the addition of an inert gas. If an inert gas is added at constant volume, the equilibrium position would shift to reduce the partial pressure of the inert gas, but the equilibrium constant remains unchanged.\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"equilibrium_position\": \"The equilibrium position remains unchanged.\",\n    \"equilibrium_constant\": \"The equilibrium constant (K) remains unchanged.\"\n  }\n}",
+              "error": null,
+              "kind": "ollama",
+              "metadata": {
+                "done": true,
+                "done_reason": "stop",
+                "prompt_eval_count": 847,
+                "eval_count": 449,
+                "total_duration": 71099222300,
+                "load_duration": 27647900,
+                "prompt_eval_duration": 330445000,
+                "eval_duration": 70130730000,
+                "elapsed_seconds": 73.1796377999708,
+                "model": "qwen2.5:3b",
+                "options": {
+                  "temperature": 0,
+                  "seed": 42,
+                  "num_ctx": 4096,
+                  "num_predict": 900
+                },
+                "prompt_chars": 4025,
+                "queue_wait_seconds": 1.1500087566673756e-05
+              },
+              "issues": [
+                {
+                  "code": "equilibrium_conditions",
+                  "message": "A total-pressure change alone does not identify reactant partial-pressure changes. Specify compression/expansion or inert gas and its constraint. State a conditional assumption or request clarification; do not certify an unconditional shift/no-shift."
+                }
+              ]
+            },
+            {
+              "attempt": 2,
+              "response": "{\n  \"concept\": \"At constant temperature, increasing pressure does not change the equilibrium position for the reaction N2(g) + 3H2(g) ⇌ 2NH3(g). The equilibrium constant K remains unchanged.\",\n  \"steps\": [\n    \"Given the reaction N2(g) + 3H2(g) ⇌ 2NH3(g), the balanced equation shows that 1 mole of N2 and 3 moles of H2 react to form 2 moles of NH3.\",\n    \"At constant temperature, the equilibrium constant K is determined by the ratio of the concentrations of the products to the concentrations of the reactants, each raised to their respective stoichiometric coefficients.\",\n    \"Increasing pressure does not change the equilibrium position for this reaction. The equilibrium constant K is a measure of the ratio of the concentrations of the products to the reactants at equilibrium, and it is not affected by changes in pressure alone.\",\n    \"The equilibrium constant K is temperature-dependent, but not pressure-dependent for this reaction. The reaction quotient Q can change with pressure, but the equilibrium position will not shift if the system is at equilibrium.\",\n    \"The reaction quotient Q is calculated as Q = [NH3]^2 / ([N2] * [H2]^3). At equilibrium, Q = K. Increasing pressure will not change the value of Q, and thus the equilibrium position will not shift.\",\n    \"The equilibrium constant K for this reaction at a given temperature is determined by the coefficients of the balanced equation and the temperature, not by the pressure. The reaction will remain at equilibrium regardless of the pressure changes.\"\n  ],\n  \"final_answer\": \"At constant temperature, increasing pressure does not change the equilibrium position for the reaction N2(g) + 3H2(g) ⇌ 2NH3(g). The equilibrium constant K remains unchanged.\",\n  \"uncertainty\": \"The equilibrium constant K is temperature-dependent, but not pressure-dependent for this reaction. The reaction quotient Q can change with pressure, but the equilibrium position will not shift if the system is at equilibrium.\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"equilibrium_position\": \"No shift in equilibrium position\",\n    \"equilibrium_constant\": \"No change in K\"\n  }\n}",
+              "error": null,
+              "kind": "ollama",
+              "metadata": {
+                "done": true,
+                "done_reason": "stop",
+                "prompt_eval_count": 926,
+                "eval_count": 466,
+                "total_duration": 61926217000,
+                "load_duration": 56523400,
+                "prompt_eval_duration": 3423218000,
+                "eval_duration": 58395080000,
+                "elapsed_seconds": 64.01489550003316,
+                "model": "qwen2.5:3b",
+                "options": {
+                  "temperature": 0,
+                  "seed": 42,
+                  "num_ctx": 4096,
+                  "num_predict": 900
+                },
+                "prompt_chars": 4467,
+                "queue_wait_seconds": 2.2600055672228336e-05
+              },
+              "issues": [
+                {
+                  "code": "equilibrium_conditions",
+                  "message": "A total-pressure change alone does not identify reactant partial-pressure changes. Specify compression/expansion or inert gas and its constraint. State a conditional assumption or request clarification; do not certify an unconditional shift/no-shift."
+                }
+              ]
+            }
+          ],
+          "answer_source": "Ollama with bounded verification/repair",
+          "learning_assumptions": [
+            "The pressure-change method is unspecified. Any stated compression/expansion or inert-gas conclusion is conditional on that mechanical constraint."
+          ],
+          "question_type": "conceptual",
+          "requested_outputs": [
+            {
+              "id": "equilibrium_position",
+              "request": "Effect of the specified pressure/volume change on equilibrium position"
+            },
+            {
+              "id": "equilibrium_constant",
+              "request": "Effect on K at the stated temperature"
+            }
+          ],
+          "reference_notes": [
+            {
+              "id": "ideal_gas_equilibrium_pressure_v1",
+              "fact": "For standard school-level ideal-gas equilibria, K at a fixed temperature is unchanged by compression. Increasing pressure by reducing volume can shift composition toward the side with fewer gas molecules; equal gas mole counts give no such shift. Adding inert gas at fixed volume does not change reacting partial pressures. Distinguish equilibrium position, reaction quotient Q and equilibrium constant K; specify how pressure was changed.",
+              "sources": [
+                {
+                  "title": "OpenStax: shifting equilibria",
+                  "url": "https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle"
+                }
+              ]
+            }
+          ],
+          "verification": {
+            "status": "failed",
+            "checks_applied": [
+              "concepts"
+            ],
+            "issues": [
+              {
+                "code": "equilibrium_conditions",
+                "message": "A total-pressure change alone does not identify reactant partial-pressure changes. Specify compression/expansion or inert gas and its constraint. State a conditional assumption or request clarification; do not certify an unconditional shift/no-shift."
+              }
+            ],
+            "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+          },
+          "timings": {
+            "generation_ms": 137196.0531999357,
+            "verification_ms": 27.612200123257935,
+            "setup_ms": 1.9510999554768205,
+            "answer_total_ms": 137228.8966999622
+          }
+        },
+        "error": null,
+        "classification_revision": "phase2-20261022+validated-context-20261027",
+        "answer_revision": "answer-reliability-20261031",
+        "generation_ms": 137230.74079991784
+      },
+      "errors": [],
+      "exceptions": [],
+      "images": 1,
+      "downloads": 2,
+      "calls": 4,
+      "visual_expected": true,
+      "visual_facts": {
+        "reactants": [
+          {
+            "formula": "N2",
+            "coefficient": 1,
+            "state": "g"
+          },
+          {
+            "formula": "H2",
+            "coefficient": 3,
+            "state": "g"
+          }
+        ],
+        "products": [
+          {
+            "formula": "NH3",
+            "coefficient": 2,
+            "state": "g"
+          }
+        ],
+        "atoms": {
+          "N": 2,
+          "H": 6
+        }
+      }
+    },
+    {
+      "id": "sql",
+      "question": "Write an SQL query to find departments with more than three employees and display each department name and its average salary, ordered by average salary descending. Assume a table employees(department, salary).",
+      "seconds": 82.02254939998966,
+      "workflow": {
+        "question": "Write an SQL query to find departments with more than three employees and display each department name and its average salary, ordered by average salary descending. Assume a table employees(department, salary).",
+        "classification": {
+          "question": "Write an SQL query to find departments with more than three employees and display each department name and its average salary, ordered by average salary descending. Assume a table employees(department, salary).",
+          "subject": "Computer Science",
+          "confidence": 0.9645425081253052,
+          "chapter": "SQL",
+          "classification_revision": "phase2-20261022+validated-context-20261027",
+          "subject_review_policy": "top_two_margin",
+          "subject_candidates": [
+            [
+              "Computer Science",
+              0.9645425081253052
+            ],
+            [
+              "Mathematics",
+              0.011880740523338318
+            ],
+            [
+              "Biology",
+              0.009180326946079731
+            ],
+            [
+              "Physics",
+              0.007841292768716812
+            ],
+            [
+              "Chemistry",
+              0.006555052008479834
+            ]
+          ],
+          "subject_reviewed": false,
+          "subject_margin": 0.9526617676019669,
+          "raw_subject": "Computer Science",
+          "subject_method": "DistilBERT",
+          "subject_review_reason": "",
+          "visual_consistency": {},
+          "routing_uncertainty": {
+            "subject": false,
+            "chapter": false,
+            "reason": ""
+          },
+          "chapter_method": "Qwen zero-shot classifier",
+          "difficulty": "Moderate",
+          "raw_difficulty": "Moderate",
+          "difficulty_method": "Qwen learning-demand rubric (Class 11-12)",
+          "difficulty_reason": "The question requires understanding of SQL syntax, the use of aggregate functions, and ordering results based on a calculated average salary. It also involves selecting specific conditions (departments with more than three employees). These are standard SQL operations but require a clear understanding of the SQL language and its application.",
+          "scope_review": "educational",
+          "warnings": [
+            "Difficulty is experimental and relative to Class 11-12. Subject confidence is uncalibrated and does not detect unsupported topics.",
+            "Difficulty training data contains no Biology or Computer Science examples."
+          ],
+          "timings": {
+            "subject_ms": 343.9207000192255,
+            "chapter_ms": 3182.532500009984,
+            "difficulty_ms": 10497.917500091717
+          }
+        },
+        "answer": {
+          "concept": "To find departments with more than three employees and display each department name and its average salary, ordered by average salary descending, given a table named 'employees' with columns 'department' and 'salary'.",
+          "steps": [
+            "Identify the table and columns: The table is 'employees' with columns 'department' and 'salary'.",
+            "Projection: We need to project the 'department' and the average 'salary' for each department.",
+            "Grouping: We need to group the results by 'department'.",
+            "Filtering: We need to filter departments with more than three employees. This is done using the HAVING clause.",
+            "Ordering: The results should be ordered by the average salary in descending order.",
+            "Assumption: The 'salary' column is in the correct units (e.g., currency)."
+          ],
+          "final_answer": "$\\text{SELECT department, AVG(salary) \\text{AS} \\text{avg_salary} \\text{FROM} \\text{employees} \\text{GROUP BY} \\text{department} \\text{HAVING COUNT(department) > 3 \\text{ORDER BY} \\text{avg_salary} \\text{DESC}}$",
+          "uncertainty": "Unresolved after one bounded correction attempt: Preserve one complete SQL query in the final answer. SQL result semantics were not independently verified for this request.",
+          "status": "uncertain",
+          "presentation_safety": {
+            "issues": []
+          },
+          "markdown": "### Concept\n\nTo find departments with more than three employees and display each department name and its average salary, ordered by average salary descending, given a table named 'employees' with columns 'department' and 'salary'.\n\n### Step-by-step solution\n\n1. Identify the table and columns: The table is 'employees' with columns 'department' and 'salary'.\n\n2. Projection: We need to project the 'department' and the average 'salary' for each department.\n\n3. Grouping: We need to group the results by 'department'.\n\n4. Filtering: We need to filter departments with more than three employees. This is done using the HAVING clause.\n\n5. Ordering: The results should be ordered by the average salary in descending order.\n\n6. Assumption: The 'salary' column is in the correct units (e.g., currency).\n\n### Final answer\n\n$\\text{SELECT department, AVG(salary) \\text{AS} \\text{avg_salary} \\text{FROM} \\text{employees} \\text{GROUP BY} \\text{department} \\text{HAVING COUNT(department) > 3 \\text{ORDER BY} \\text{avg_salary} \\text{DESC}}$\n\n**Uncertainty:** Unresolved after one bounded correction attempt: Preserve one complete SQL query in the final answer. SQL result semantics were not independently verified for this request.",
+          "math_validation": {
+            "checks": [],
+            "incorrect": false,
+            "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+            "task_check": {
+              "checked": false,
+              "reason": "No supported explicit polynomial derivative task."
+            },
+            "scalar_check": {
+              "checked": false,
+              "reason": "No supported unambiguous scalar calculation was recognized."
+            }
+          },
+          "content_validation": {
+            "issues": []
+          },
+          "fact_validation": {
+            "reference_ids": [],
+            "issues": [],
+            "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+          },
+          "presentation_validation": {
+            "checked": true,
+            "issues": [],
+            "coverage": "Solution stages, math delimiters and SQL code formatting only; these do not certify concepts, reasoning or general code correctness."
+          },
+          "completeness": {
+            "checked": true,
+            "covered": [
+              "sql_query"
+            ],
+            "requested": [
+              "sql_query"
+            ],
+            "issues": [],
+            "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+          },
+          "task_verification": {
+            "checks": {
+              "concepts": {
+                "checked": false,
+                "valid": true,
+                "issues": [],
+                "topics": [],
+                "gas_equilibrium_context": null,
+                "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+              },
+              "quantity_equalities": {
+                "checked": false,
+                "valid": true,
+                "checks": [],
+                "issues": [],
+                "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+              },
+              "sql": {
+                "checked": true,
+                "valid": false,
+                "issues": [
+                  {
+                    "code": "sql_missing",
+                    "message": "Preserve one complete SQL query in the final answer."
+                  }
+                ],
+                "coverage": "Restricted SQLite syntax/execution; semantic comparison only for recognized fixture tasks, on two finite datasets."
+              }
+            },
+            "issues": [
+              {
+                "code": "sql_missing",
+                "message": "Preserve one complete SQL query in the final answer."
+              }
+            ],
+            "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+          },
+          "unit_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "visual_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "quality_repair": {
+            "generation_attempts": 2,
+            "correction_attempts": 1,
+            "method": "ollama",
+            "initial_issues": [
+              {
+                "code": "sql_missing",
+                "message": "Preserve one complete SQL query in the final answer."
+              }
+            ],
+            "initial_response": "{\n  \"concept\": \"To find departments with more than three employees and display each department name and its average salary, ordered by average salary descending. The table structure is assumed to be `employees(department, salary)`.\",\n  \"steps\": [\n    \"Identify the table structure: `employees(department, salary)`.\",\n    \"Determine the need for a `GROUP BY` clause to group the results by department.\",\n    \"Use an `AVG(salary)` function to calculate the average salary for each department.\",\n    \"Apply a `HAVING` clause to filter departments with more than three employees.\",\n    \"Order the results by the average salary in descending order.\",\n    \"Construct the SQL query based on the above steps.\"\n  ],\n  \"final_answer\": \"$\\\\text{SELECT department, AVG(salary) \\\\text{AS} \\\\text{avg_salary} \\\\text{FROM} \\\\text{employees} \\\\text{GROUP BY} \\\\text{department} \\\\text{HAVING} COUNT(department) > 3 \\\\text{ORDER BY} \\\\text{avg_salary} \\\\text{DESC};$\",\n  \"uncertainty\": \"None.\",\n  \"status\": \"ok\"\n}"
+          },
+          "generation_trace": [
+            {
+              "attempt": 1,
+              "response": "{\n  \"concept\": \"To find departments with more than three employees and display each department name and its average salary, ordered by average salary descending. The table structure is assumed to be `employees(department, salary)`.\",\n  \"steps\": [\n    \"Identify the table structure: `employees(department, salary)`.\",\n    \"Determine the need for a `GROUP BY` clause to group the results by department.\",\n    \"Use an `AVG(salary)` function to calculate the average salary for each department.\",\n    \"Apply a `HAVING` clause to filter departments with more than three employees.\",\n    \"Order the results by the average salary in descending order.\",\n    \"Construct the SQL query based on the above steps.\"\n  ],\n  \"final_answer\": \"$\\\\text{SELECT department, AVG(salary) \\\\text{AS} \\\\text{avg_salary} \\\\text{FROM} \\\\text{employees} \\\\text{GROUP BY} \\\\text{department} \\\\text{HAVING} COUNT(department) > 3 \\\\text{ORDER BY} \\\\text{avg_salary} \\\\text{DESC};$\",\n  \"uncertainty\": \"None.\",\n  \"status\": \"ok\"\n}",
+              "error": null,
+              "kind": "ollama",
+              "metadata": {
+                "done": true,
+                "done_reason": "stop",
+                "prompt_eval_count": 515,
+                "eval_count": 248,
+                "total_duration": 27900614900,
+                "load_duration": 19628500,
+                "prompt_eval_duration": 175543000,
+                "eval_duration": 27495506000,
+                "elapsed_seconds": 29.97363319993019,
+                "model": "qwen2.5:3b",
+                "options": {
+                  "temperature": 0,
+                  "seed": 42,
+                  "num_ctx": 4096,
+                  "num_predict": 900
+                },
+                "prompt_chars": 2486,
+                "queue_wait_seconds": 1.4499993994832039e-05
+              },
+              "issues": [
+                {
+                  "code": "sql_missing",
+                  "message": "Preserve one complete SQL query in the final answer."
+                }
+              ]
+            },
+            {
+              "attempt": 2,
+              "response": "{\n  \"concept\": \"To find departments with more than three employees and display each department name and its average salary, ordered by average salary descending, given a table named 'employees' with columns 'department' and 'salary'.\",\n  \"steps\": [\n    \"Identify the table and columns: The table is 'employees' with columns 'department' and 'salary'.\",\n    \"Projection: We need to project the 'department' and the average 'salary' for each department.\",\n    \"Grouping: We need to group the results by 'department'.\",\n    \"Filtering: We need to filter departments with more than three employees. This is done using the HAVING clause.\",\n    \"Ordering: The results should be ordered by the average salary in descending order.\",\n    \"Assumption: The 'salary' column is in the correct units (e.g., currency).\"\n  ],\n  \"final_answer\": \"$\\\\text{SELECT department, AVG(salary) \\\\text{AS} \\\\text{avg_salary} \\\\text{FROM} \\\\text{employees} \\\\text{GROUP BY} \\\\text{department} \\\\text{HAVING COUNT(department) > 3 \\\\text{ORDER BY} \\\\text{avg_salary} \\\\text{DESC}}$\",\n  \"uncertainty\": \"None\",\n  \"status\": \"ok\"\n}",
+              "error": null,
+              "kind": "ollama",
+              "metadata": {
+                "done": true,
+                "done_reason": "stop",
+                "prompt_eval_count": 562,
+                "eval_count": 278,
+                "total_duration": 34987895300,
+                "load_duration": 197762100,
+                "prompt_eval_duration": 1703265000,
+                "eval_duration": 33058055000,
+                "elapsed_seconds": 37.050744400010444,
+                "model": "qwen2.5:3b",
+                "options": {
+                  "temperature": 0,
+                  "seed": 42,
+                  "num_ctx": 4096,
+                  "num_predict": 900
+                },
+                "prompt_chars": 2719,
+                "queue_wait_seconds": 1.2599979527294636e-05
+              },
+              "issues": [
+                {
+                  "code": "sql_missing",
+                  "message": "Preserve one complete SQL query in the final answer."
+                }
+              ]
+            }
+          ],
+          "answer_source": "Ollama with bounded verification/repair",
+          "question_type": "sql",
+          "requested_outputs": [
+            {
+              "id": "sql_query",
+              "request": "Complete executable SQL query"
+            }
+          ],
+          "reference_notes": [],
+          "verification": {
+            "status": "failed",
+            "checks_applied": [
+              "sql"
+            ],
+            "issues": [
+              {
+                "code": "sql_missing",
+                "message": "Preserve one complete SQL query in the final answer."
+              }
+            ],
+            "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+          },
+          "timings": {
+            "generation_ms": 67025.25080007035,
+            "verification_ms": 14.063599985092878,
+            "setup_ms": 4.580800072290003,
+            "answer_total_ms": 67044.33080006856
+          }
+        },
+        "error": null,
+        "classification_revision": "phase2-20261022+validated-context-20261027",
+        "answer_revision": "answer-reliability-20261031",
+        "generation_ms": 67044.64279999956
+      },
+      "errors": [],
+      "exceptions": [],
+      "images": 0,
+      "downloads": 0,
+      "calls": 4,
+      "visual_expected": false
+    }
+  ],
+  "educator": {
+    "errors": [],
+    "exceptions": [],
+    "isolated_database": "C:\\Users\\vansh\\OneDrive\\Desktop\\robovaani-model-research\\01_educational_models\\experiments\\phase6b_20261031\\live_streamlit_final\\educator_ui_probe.sqlite3",
+    "actual_database_unchanged": true
+  },
+  "ollama_calls": [
+    {
+      "answer": false,
+      "seconds": 10.942116299993359,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 239,
+        "eval_count": 57,
+        "total_duration": 8839509600,
+        "load_duration": 56006800,
+        "prompt_eval_duration": 1468381000,
+        "eval_duration": 7111324000,
+        "elapsed_seconds": 10.941571800038218,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 160
+        },
+        "prompt_chars": 1052,
+        "queue_wait_seconds": 1.0999967344105244e-05
+      }
+    },
+    {
+      "answer": false,
+      "seconds": 9.16122499993071,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 260,
+        "eval_count": 11,
+        "total_duration": 7119371900,
+        "load_duration": 29136700,
+        "prompt_eval_duration": 5343957000,
+        "eval_duration": 1539129000,
+        "elapsed_seconds": 9.16075510007795,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 120
+        },
+        "prompt_chars": 1107,
+        "queue_wait_seconds": 1.4499993994832039e-05
+      }
+    },
+    {
+      "answer": false,
+      "seconds": 19.839465099968947,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 353,
+        "eval_count": 131,
+        "total_duration": 17775122900,
+        "load_duration": 29251500,
+        "prompt_eval_duration": 3189773000,
+        "eval_duration": 14330394000,
+        "elapsed_seconds": 19.83889460004866,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 180
+        },
+        "prompt_chars": 1642,
+        "queue_wait_seconds": 1.6200006939470768e-05
+      }
+    },
+    {
+      "answer": true,
+      "seconds": 85.85802809998859,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 1138,
+        "eval_count": 471,
+        "total_duration": 83767521300,
+        "load_duration": 28681300,
+        "prompt_eval_duration": 24605357000,
+        "eval_duration": 58315106000,
+        "elapsed_seconds": 85.85754150000867,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 900
+        },
+        "prompt_chars": 5277,
+        "queue_wait_seconds": 1.4999997802078724e-05
+      }
+    },
+    {
+      "answer": true,
+      "seconds": 66.51498410000931,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 1211,
+        "eval_count": 476,
+        "total_duration": 64346813100,
+        "load_duration": 39991800,
+        "prompt_eval_duration": 2988315000,
+        "eval_duration": 61280778000,
+        "elapsed_seconds": 66.51445130002685,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 900
+        },
+        "prompt_chars": 5645,
+        "queue_wait_seconds": 1.7300015315413475e-05
+      }
+    },
+    {
+      "answer": false,
+      "seconds": 7.69119290006347,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 252,
+        "eval_count": 11,
+        "total_duration": 5631203800,
+        "load_duration": 39059000,
+        "prompt_eval_duration": 4452471000,
+        "eval_duration": 998542000,
+        "elapsed_seconds": 7.690770299988799,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 120
+        },
+        "prompt_chars": 1052,
+        "queue_wait_seconds": 9.899958968162537e-06
+      }
+    },
+    {
+      "answer": false,
+      "seconds": 16.622922600014135,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 353,
+        "eval_count": 107,
+        "total_duration": 14571971400,
+        "load_duration": 25100800,
+        "prompt_eval_duration": 2985662000,
+        "eval_duration": 11361864000,
+        "elapsed_seconds": 16.622469400055707,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 180
+        },
+        "prompt_chars": 1640,
+        "queue_wait_seconds": 1.98000343516469e-05
+      }
+    },
+    {
+      "answer": true,
+      "seconds": 73.18025159998797,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 847,
+        "eval_count": 449,
+        "total_duration": 71099222300,
+        "load_duration": 27647900,
+        "prompt_eval_duration": 330445000,
+        "eval_duration": 70130730000,
+        "elapsed_seconds": 73.1796377999708,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 900
+        },
+        "prompt_chars": 4025,
+        "queue_wait_seconds": 1.1500087566673756e-05
+      }
+    },
+    {
+      "answer": true,
+      "seconds": 64.01546940009575,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 926,
+        "eval_count": 466,
+        "total_duration": 61926217000,
+        "load_duration": 56523400,
+        "prompt_eval_duration": 3423218000,
+        "eval_duration": 58395080000,
+        "elapsed_seconds": 64.01489550003316,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 900
+        },
+        "prompt_chars": 4467,
+        "queue_wait_seconds": 2.2600055672228336e-05
+      }
+    },
+    {
+      "answer": false,
+      "seconds": 3.1799638000084087,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 461,
+        "eval_count": 7,
+        "total_duration": 1123588500,
+        "load_duration": 41739200,
+        "prompt_eval_duration": 100862000,
+        "eval_duration": 616777000,
+        "elapsed_seconds": 3.1795061000157148,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 120
+        },
+        "prompt_chars": 2237,
+        "queue_wait_seconds": 1.1100084520876408e-05
+      }
+    },
+    {
+      "answer": false,
+      "seconds": 10.453876700019464,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 357,
+        "eval_count": 80,
+        "total_duration": 8388160900,
+        "load_duration": 27680000,
+        "prompt_eval_duration": 110807000,
+        "eval_duration": 8127803000,
+        "elapsed_seconds": 10.453523100004531,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 180
+        },
+        "prompt_chars": 1731,
+        "queue_wait_seconds": 2.010003663599491e-05
+      }
+    },
+    {
+      "answer": true,
+      "seconds": 29.974005199968815,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 515,
+        "eval_count": 248,
+        "total_duration": 27900614900,
+        "load_duration": 19628500,
+        "prompt_eval_duration": 175543000,
+        "eval_duration": 27495506000,
+        "elapsed_seconds": 29.97363319993019,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 900
+        },
+        "prompt_chars": 2486,
+        "queue_wait_seconds": 1.4499993994832039e-05
+      }
+    },
+    {
+      "answer": true,
+      "seconds": 37.05119169992395,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 562,
+        "eval_count": 278,
+        "total_duration": 34987895300,
+        "load_duration": 197762100,
+        "prompt_eval_duration": 1703265000,
+        "eval_duration": 33058055000,
+        "elapsed_seconds": 37.050744400010444,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 900
+        },
+        "prompt_chars": 2719,
+        "queue_wait_seconds": 1.2599979527294636e-05
+      }
+    }
+  ],
+  "model_load_seconds": 19.151431899983436,
+  "failures": []
+}

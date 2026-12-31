@@ -1,0 +1,367 @@
+{
+  "simulated_not_real_ollama": true,
+  "question": "In an Aa x aa testcross with complete dominance and independent offspring, what is the probability that at least one of two offspring is recessive aa? Show the probability reasoning.",
+  "single_child_reference": {
+    "labels": [
+      "AA",
+      "Aa",
+      "aa"
+    ],
+    "cells": [
+      "Aa",
+      "Aa",
+      "aa",
+      "aa"
+    ],
+    "genotype_ratio": [
+      0,
+      1,
+      1
+    ],
+    "phenotype_ratio": [
+      1,
+      1
+    ],
+    "recessive_probability": 0.5,
+    "parents": [
+      "Aa",
+      "aa"
+    ],
+    "assumptions": "Mendelian segregation, equal gamete probabilities and complete dominance of A; recessive phenotype requires aa."
+  },
+  "supplied_correct_draft": {
+    "concept": "Independent offspring probabilities.",
+    "steps": [
+      "Each offspring is recessive with probability 1/2.",
+      "The probability of no recessive offspring among two is (1/2)^2=1/4.",
+      "The complement is 1-1/4=3/4."
+    ],
+    "final_answer": "The probability is 3/4 = 75%.",
+    "uncertainty": "",
+    "status": "ok"
+  },
+  "displayed_answer": {
+    "concept": "The generated draft failed validation; it is not a corrected complete solution.",
+    "steps": [
+      "Review the unresolved checks. Any verified reference below covers only the supported single-locus cross."
+    ],
+    "final_answer": "No complete verified replacement was obtained. The invalid generated draft is kept separately for inspection.",
+    "uncertainty": "Unresolved after one bounded correction attempt: Supply an actual final result for: Phenotype ratio under stated complete-dominance assumption Supply an actual final result for: Punnett square with the four offspring combinations Correct Phenotype ratio under stated complete-dominance assumption: expected [1, 1]. State genotype/phenotype label order and dominance assumptions. Correct Punnett square with the four offspring combinations: expected ['Aa', 'Aa', 'aa', 'aa']. State genotype/phenotype label order and dominance assumptions.",
+    "status": "uncertain",
+    "presentation_safety": {
+      "issues": []
+    },
+    "markdown": "### Concept\n\nThe generated draft failed validation; it is not a corrected complete solution.\n\n### Step-by-step solution\n\n1. Review the unresolved checks. Any verified reference below covers only the supported single-locus cross.\n\n### Final answer\n\nNo complete verified replacement was obtained. The invalid generated draft is kept separately for inspection.\n\n**Uncertainty:** Unresolved after one bounded correction attempt: Supply an actual final result for: Phenotype ratio under stated complete-dominance assumption Supply an actual final result for: Punnett square with the four offspring combinations Correct Phenotype ratio under stated complete-dominance assumption: expected [1, 1]. State genotype/phenotype label order and dominance assumptions. Correct Punnett square with the four offspring combinations: expected ['Aa', 'Aa', 'aa', 'aa']. State genotype/phenotype label order and dominance assumptions.\n\n### Verified reference \u2014 supported cross only\n\nMendelian segregation, equal gamete probabilities and complete dominance of A; recessive phenotype requires aa.\n\nComputed results for every requested output:\n\n**Phenotype ratio:**\n\nDominant:recessive = 1:1, assuming complete dominance.\n\n**Punnett square:**\n\n| | A | a |\n|---|---|---|\n| a | Aa | aa |\n| a | Aa | aa |\n\nThe invalid generated draft is stored separately; it is not the final solution.",
+    "math_validation": {
+      "checks": [],
+      "incorrect": false,
+      "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+      "task_check": {
+        "checked": false,
+        "reason": "No supported explicit polynomial derivative task."
+      },
+      "scalar_check": {
+        "checked": false,
+        "reason": "No supported unambiguous scalar calculation was recognized."
+      }
+    },
+    "content_validation": {
+      "issues": []
+    },
+    "fact_validation": {
+      "reference_ids": [],
+      "issues": [],
+      "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+    },
+    "presentation_validation": {
+      "checked": false,
+      "issues": []
+    },
+    "completeness": {
+      "checked": true,
+      "covered": [
+        "genetics_probability"
+      ],
+      "requested": [
+        "phenotype_ratio",
+        "genetics_probability",
+        "punnett_square"
+      ],
+      "issues": [
+        {
+          "code": "missing_output",
+          "message": "Supply an actual final result for: Phenotype ratio under stated complete-dominance assumption",
+          "task_id": "phenotype_ratio"
+        },
+        {
+          "code": "missing_output",
+          "message": "Supply an actual final result for: Punnett square with the four offspring combinations",
+          "task_id": "punnett_square"
+        }
+      ],
+      "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+    },
+    "task_verification": {
+      "checks": {
+        "concepts": {
+          "checked": false,
+          "valid": true,
+          "issues": [],
+          "topics": [],
+          "gas_equilibrium_context": null,
+          "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+        },
+        "quantity_equalities": {
+          "checked": false,
+          "valid": true,
+          "checks": [],
+          "issues": [],
+          "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+        },
+        "monohybrid": {
+          "checked": true,
+          "valid": false,
+          "checks": [
+            {
+              "task_id": "phenotype_ratio",
+              "valid": false,
+              "expected": [
+                1,
+                1
+              ],
+              "actual": []
+            },
+            {
+              "task_id": "punnett_square",
+              "valid": false,
+              "expected": [
+                "Aa",
+                "Aa",
+                "aa",
+                "aa"
+              ],
+              "actual": []
+            }
+          ],
+          "issues": [
+            {
+              "code": "monohybrid_result",
+              "message": "Correct Phenotype ratio under stated complete-dominance assumption: expected [1, 1]. State genotype/phenotype label order and dominance assumptions."
+            },
+            {
+              "code": "monohybrid_result",
+              "message": "Correct Punnett square with the four offspring combinations: expected ['Aa', 'Aa', 'aa', 'aa']. State genotype/phenotype label order and dominance assumptions."
+            }
+          ],
+          "assumptions": "Mendelian segregation, equal gamete probabilities and complete dominance of A; recessive phenotype requires aa.",
+          "coverage": "One autosomal locus under complete dominance and equal gamete probabilities; not non-Mendelian inheritance."
+        }
+      },
+      "issues": [
+        {
+          "code": "monohybrid_result",
+          "message": "Correct Phenotype ratio under stated complete-dominance assumption: expected [1, 1]. State genotype/phenotype label order and dominance assumptions."
+        },
+        {
+          "code": "monohybrid_result",
+          "message": "Correct Punnett square with the four offspring combinations: expected ['Aa', 'Aa', 'aa', 'aa']. State genotype/phenotype label order and dominance assumptions."
+        }
+      ],
+      "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+    },
+    "unit_validation": {
+      "checked": false,
+      "issues": []
+    },
+    "visual_validation": {
+      "checked": false,
+      "issues": []
+    },
+    "quality_repair": {
+      "generation_attempts": 2,
+      "correction_attempts": 1,
+      "method": "ollama",
+      "initial_issues": [
+        {
+          "code": "missing_output",
+          "message": "Supply an actual final result for: Phenotype ratio under stated complete-dominance assumption",
+          "task_id": "phenotype_ratio"
+        },
+        {
+          "code": "missing_output",
+          "message": "Supply an actual final result for: Punnett square with the four offspring combinations",
+          "task_id": "punnett_square"
+        },
+        {
+          "code": "monohybrid_result",
+          "message": "Correct Phenotype ratio under stated complete-dominance assumption: expected [1, 1]. State genotype/phenotype label order and dominance assumptions."
+        },
+        {
+          "code": "monohybrid_result",
+          "message": "Correct Punnett square with the four offspring combinations: expected ['Aa', 'Aa', 'aa', 'aa']. State genotype/phenotype label order and dominance assumptions."
+        }
+      ],
+      "initial_response": "{\"concept\": \"Independent offspring probabilities.\", \"steps\": [\"Each offspring is recessive with probability 1/2.\", \"The probability of no recessive offspring among two is (1/2)^2=1/4.\", \"The complement is 1-1/4=3/4.\"], \"final_answer\": \"The probability is 3/4 = 75%.\", \"uncertainty\": \"\", \"status\": \"ok\"}"
+    },
+    "generation_trace": [
+      {
+        "attempt": 1,
+        "response": "{\"concept\": \"Independent offspring probabilities.\", \"steps\": [\"Each offspring is recessive with probability 1/2.\", \"The probability of no recessive offspring among two is (1/2)^2=1/4.\", \"The complement is 1-1/4=3/4.\"], \"final_answer\": \"The probability is 3/4 = 75%.\", \"uncertainty\": \"\", \"status\": \"ok\"}",
+        "error": null,
+        "kind": "ollama",
+        "metadata": {},
+        "issues": [
+          {
+            "code": "missing_output",
+            "message": "Supply an actual final result for: Phenotype ratio under stated complete-dominance assumption",
+            "task_id": "phenotype_ratio"
+          },
+          {
+            "code": "missing_output",
+            "message": "Supply an actual final result for: Punnett square with the four offspring combinations",
+            "task_id": "punnett_square"
+          },
+          {
+            "code": "monohybrid_result",
+            "message": "Correct Phenotype ratio under stated complete-dominance assumption: expected [1, 1]. State genotype/phenotype label order and dominance assumptions."
+          },
+          {
+            "code": "monohybrid_result",
+            "message": "Correct Punnett square with the four offspring combinations: expected ['Aa', 'Aa', 'aa', 'aa']. State genotype/phenotype label order and dominance assumptions."
+          }
+        ]
+      },
+      {
+        "attempt": 2,
+        "response": "{\"concept\": \"Independent offspring probabilities.\", \"steps\": [\"Each offspring is recessive with probability 1/2.\", \"The probability of no recessive offspring among two is (1/2)^2=1/4.\", \"The complement is 1-1/4=3/4.\"], \"final_answer\": \"The probability is 3/4 = 75%.\", \"uncertainty\": \"\", \"status\": \"ok\"}",
+        "error": null,
+        "kind": "ollama",
+        "metadata": {},
+        "issues": [
+          {
+            "code": "missing_output",
+            "message": "Supply an actual final result for: Phenotype ratio under stated complete-dominance assumption",
+            "task_id": "phenotype_ratio"
+          },
+          {
+            "code": "missing_output",
+            "message": "Supply an actual final result for: Punnett square with the four offspring combinations",
+            "task_id": "punnett_square"
+          },
+          {
+            "code": "monohybrid_result",
+            "message": "Correct Phenotype ratio under stated complete-dominance assumption: expected [1, 1]. State genotype/phenotype label order and dominance assumptions."
+          },
+          {
+            "code": "monohybrid_result",
+            "message": "Correct Punnett square with the four offspring combinations: expected ['Aa', 'Aa', 'aa', 'aa']. State genotype/phenotype label order and dominance assumptions."
+          }
+        ]
+      }
+    ],
+    "answer_source": "Ollama with bounded verification/repair",
+    "question_type": "conceptual",
+    "requested_outputs": [
+      {
+        "id": "phenotype_ratio",
+        "request": "Phenotype ratio under stated complete-dominance assumption"
+      },
+      {
+        "id": "genetics_probability",
+        "request": "Requested offspring probability (identify the target phenotype or genotype)"
+      },
+      {
+        "id": "punnett_square",
+        "request": "Punnett square with the four offspring combinations"
+      }
+    ],
+    "reference_notes": [],
+    "verification": {
+      "status": "failed",
+      "checks_applied": [
+        "monohybrid"
+      ],
+      "issues": [
+        {
+          "code": "missing_output",
+          "message": "Supply an actual final result for: Phenotype ratio under stated complete-dominance assumption",
+          "task_id": "phenotype_ratio"
+        },
+        {
+          "code": "missing_output",
+          "message": "Supply an actual final result for: Punnett square with the four offspring combinations",
+          "task_id": "punnett_square"
+        },
+        {
+          "code": "monohybrid_result",
+          "message": "Correct Phenotype ratio under stated complete-dominance assumption: expected [1, 1]. State genotype/phenotype label order and dominance assumptions."
+        },
+        {
+          "code": "monohybrid_result",
+          "message": "Correct Punnett square with the four offspring combinations: expected ['Aa', 'Aa', 'aa', 'aa']. State genotype/phenotype label order and dominance assumptions."
+        }
+      ],
+      "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+    },
+    "rejected_draft": {
+      "concept": "Independent offspring probabilities.",
+      "steps": [
+        "Each offspring is recessive with probability 1/2.",
+        "The probability of no recessive offspring among two is (1/2)^2=1/4.",
+        "The complement is 1-1/4=3/4."
+      ],
+      "final_answer": "The probability is 3/4 = 75%.\n\n**Phenotype ratio under stated complete-dominance assumption:** Unresolved; no reliable result was obtained after the bounded correction.\n\n**Punnett square with the four offspring combinations:** Unresolved; no reliable result was obtained after the bounded correction."
+    },
+    "verified_reference": {
+      "final_answer": "Computed results for every requested output:\n\n**Phenotype ratio:**\n\nDominant:recessive = 1:1, assuming complete dominance.\n\n**Punnett square:**\n\n| | A | a |\n|---|---|---|\n| a | Aa | aa |\n| a | Aa | aa |",
+      "validation": {
+        "checked": true,
+        "valid": true,
+        "checks": [
+          {
+            "task_id": "phenotype_ratio",
+            "valid": true,
+            "expected": [
+              1,
+              1
+            ],
+            "actual": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "task_id": "punnett_square",
+            "valid": true,
+            "expected": [
+              "Aa",
+              "Aa",
+              "aa",
+              "aa"
+            ],
+            "actual": [
+              "Aa",
+              "aa",
+              "Aa",
+              "aa"
+            ]
+          }
+        ],
+        "issues": [],
+        "assumptions": "Mendelian segregation, equal gamete probabilities and complete dominance of A; recessive phenotype requires aa.",
+        "coverage": "One autosomal locus under complete dominance and equal gamete probabilities; not non-Mendelian inheritance."
+      },
+      "scope": "Mendelian segregation, equal gamete probabilities and complete dominance of A; recessive phenotype requires aa."
+    },
+    "timings": {
+      "generation_ms": 0.3904000004695263,
+      "verification_ms": 96.14820000024338,
+      "setup_ms": 649.4763999999122,
+      "answer_total_ms": 749.2576999993616,
+      "retrieval_ms": 0.0
+    }
+  },
+  "model_calls": 2
+}

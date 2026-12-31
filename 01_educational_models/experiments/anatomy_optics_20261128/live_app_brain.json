@@ -1,0 +1,294 @@
+{
+  "mode": "app",
+  "key": "brain",
+  "question": "Show the human brain and highlight the thalamus.",
+  "requested_subject_hint": "Biology",
+  "qualification": "Development smoke; no educator accuracy metric and no microphone recording.",
+  "result": {
+    "question": "Show the human brain and highlight the thalamus.",
+    "classification": {
+      "question": "Show the human brain and highlight the thalamus.",
+      "subject": "Biology",
+      "confidence": 0.983465313911438,
+      "chapter": "Neural Control and Coordination",
+      "classification_revision": "phase2-20261022+validated-context-20261027",
+      "subject_review_policy": "top_two_margin",
+      "subject_candidates": [
+        [
+          "Biology",
+          0.983465313911438
+        ],
+        [
+          "Mathematics",
+          0.00608598068356514
+        ],
+        [
+          "Computer Science",
+          0.004457029979676008
+        ],
+        [
+          "Chemistry",
+          0.003422443987801671
+        ],
+        [
+          "Physics",
+          0.0025692733470350504
+        ]
+      ],
+      "subject_reviewed": false,
+      "subject_margin": 0.9773793332278728,
+      "raw_subject": "Biology",
+      "subject_method": "DistilBERT",
+      "subject_review_reason": "",
+      "visual_consistency": {},
+      "routing_uncertainty": {
+        "subject": false,
+        "chapter": false,
+        "reason": ""
+      },
+      "chapter_method": "Curriculum-corrected shortlist (4) + Qwen review",
+      "difficulty": "Moderate",
+      "raw_difficulty": "Moderate",
+      "difficulty_method": "Qwen learning-demand rubric (Class 11-12)",
+      "difficulty_reason": "The question asks for a description of the human brain and specifically to highlight the thalamus, which is a standard educational task for students in Class 11-12. It does not require any complex reasoning or derivation, but rather a straightforward description and identification.",
+      "scope_review": "educational",
+      "warnings": [
+        "Difficulty is experimental and relative to Class 11-12. Subject confidence is uncalibrated and does not detect unsupported topics.",
+        "Difficulty training data contains no Biology or Computer Science examples."
+      ],
+      "timings": {
+        "subject_ms": 373.07120001059957,
+        "chapter_ms": 7651.180299988482,
+        "difficulty_ms": 15366.812299995217
+      }
+    },
+    "answer": {
+      "concept": "The human brain processes information and helps coordinate thoughts, movement and body functions. A midsagittal section reveals selected internal structures.",
+      "steps": [
+        "Thalamus: Deep in the diencephalon, above the brainstem. Relays and processes much sensory information on its way to the cerebral cortex.",
+        "The small central feature in this section is the interthalamic adhesion, not the whole thalamus."
+      ],
+      "final_answer": "**Selected structure: Thalamus**\n\n- Location: Deep in the diencephalon, above the brainstem.\n- Function: Relays and processes much sensory information on its way to the cerebral cortex.\n- The small central feature in this section is the interthalamic adhesion, not the whole thalamus.\n- Related structures: Hypothalamus, Cerebrum.\n\n**Cerebrum and connections**\n\n- Cerebrum, Corpus callosum.\n\n**Deep regions**\n\n- Thalamus, Hypothalamus.\n\n**Brainstem and spinal connection**\n\n- Brainstem, Midbrain, Pons, Medulla oblongata, Spinal cord.\n\n**Coordination**\n\n- Cerebellum.",
+      "uncertainty": "These notes describe normal anatomy. Independent educator review is pending. Limited checks applied: validated visual facts. The complete explanation is not certified.",
+      "status": "ok",
+      "outputs": {
+        "anatomy_1": "**Selected structure: Thalamus**\n\n- Location: Deep in the diencephalon, above the brainstem.\n- Function: Relays and processes much sensory information on its way to the cerebral cortex.\n- The small central feature in this section is the interthalamic adhesion, not the whole thalamus.\n- Related structures: Hypothalamus, Cerebrum.\n\n**Cerebrum and connections**\n\n- Cerebrum, Corpus callosum.\n\n**Deep regions**\n\n- Thalamus, Hypothalamus.\n\n**Brainstem and spinal connection**\n\n- Brainstem, Midbrain, Pons, Medulla oblongata, Spinal cord.\n\n**Coordination**\n\n- Cerebellum."
+      },
+      "presentation_safety": {
+        "issues": []
+      },
+      "unverified_source_links": [],
+      "markdown": "### Concept\n\nThe human brain processes information and helps coordinate thoughts, movement and body functions. A midsagittal section reveals selected internal structures.\n\n### Step-by-step solution\n\n1. Thalamus: Deep in the diencephalon, above the brainstem. Relays and processes much sensory information on its way to the cerebral cortex.\n\n2. The small central feature in this section is the interthalamic adhesion, not the whole thalamus.\n\n### Final answer\n\n**Selected structure: Thalamus**\n\n- Location: Deep in the diencephalon, above the brainstem.\n- Function: Relays and processes much sensory information on its way to the cerebral cortex.\n- The small central feature in this section is the interthalamic adhesion, not the whole thalamus.\n- Related structures: Hypothalamus, Cerebrum.\n\n**Cerebrum and connections**\n\n- Cerebrum, Corpus callosum.\n\n**Deep regions**\n\n- Thalamus, Hypothalamus.\n\n**Brainstem and spinal connection**\n\n- Brainstem, Midbrain, Pons, Medulla oblongata, Spinal cord.\n\n**Coordination**\n\n- Cerebellum.\n\n**Uncertainty:** These notes describe normal anatomy. Independent educator review is pending. Limited checks applied: validated visual facts. The complete explanation is not certified.",
+      "math_validation": {
+        "checks": [],
+        "incorrect": false,
+        "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+        "task_check": {
+          "checked": false,
+          "reason": "No supported explicit polynomial derivative task."
+        },
+        "scalar_check": {
+          "checked": false,
+          "reason": "No supported unambiguous scalar calculation was recognized."
+        }
+      },
+      "content_validation": {
+        "issues": []
+      },
+      "fact_validation": {
+        "reference_ids": [],
+        "issues": [],
+        "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+      },
+      "presentation_validation": {
+        "checked": false,
+        "issues": []
+      },
+      "completeness": {
+        "checked": true,
+        "covered": [
+          "anatomy_1"
+        ],
+        "requested": [
+          "anatomy_1"
+        ],
+        "issues": [],
+        "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+      },
+      "task_verification": {
+        "checks": {
+          "concepts": {
+            "checked": false,
+            "valid": true,
+            "issues": [],
+            "topics": [],
+            "gas_equilibrium_context": null,
+            "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+          },
+          "quantity_equalities": {
+            "checked": false,
+            "valid": true,
+            "checks": [],
+            "issues": [],
+            "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+          },
+          "chemical_equation": {
+            "checked": false,
+            "valid": null,
+            "issues": [],
+            "coverage": "Element conservation in one explicit simple neutral final equation only; no product, mechanism, condition, charge or feasibility certification.",
+            "reason": "No explicit balancing request or final balanced-equation claim."
+          },
+          "physics_results": {
+            "checked": false,
+            "issues": [],
+            "coverage": "Only final labelled values and SI units for the explicitly gated mechanics model; no full derivation or general dimensional proof."
+          }
+        },
+        "issues": [],
+        "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+      },
+      "unit_validation": {
+        "checked": false,
+        "issues": []
+      },
+      "visual_validation": {
+        "checked": true,
+        "valid": true,
+        "issues": [],
+        "kind": "anatomy",
+        "coverage": "Only the specified visual task and listed output facts are checked; full prose reasoning is not certified."
+      },
+      "quality_repair": {
+        "generation_attempts": 0,
+        "correction_attempts": 0,
+        "method": "deterministic_reference",
+        "initial_issues": []
+      },
+      "generation_trace": [
+        {
+          "attempt": 1,
+          "response": "{\"concept\": \"The human brain processes information and helps coordinate thoughts, movement and body functions. A midsagittal section reveals selected internal structures.\", \"steps\": [\"Thalamus: Deep in the diencephalon, above the brainstem. Relays and processes much sensory information on its way to the cerebral cortex.\", \"The small central feature in this section is the interthalamic adhesion, not the whole thalamus.\"], \"final_answer\": \"**Selected structure: Thalamus**\\n\\n- Location: Deep in the diencephalon, above the brainstem.\\n- Function: Relays and processes much sensory information on its way to the cerebral cortex.\\n- The small central feature in this section is the interthalamic adhesion, not the whole thalamus.\\n- Related structures: Hypothalamus, Cerebrum.\\n\\n**Cerebrum and connections**\\n\\n- Cerebrum, Corpus callosum.\\n\\n**Deep regions**\\n\\n- Thalamus, Hypothalamus.\\n\\n**Brainstem and spinal connection**\\n\\n- Brainstem, Midbrain, Pons, Medulla oblongata, Spinal cord.\\n\\n**Coordination**\\n\\n- Cerebellum.\", \"outputs\": {\"anatomy_1\": \"**Selected structure: Thalamus**\\n\\n- Location: Deep in the diencephalon, above the brainstem.\\n- Function: Relays and processes much sensory information on its way to the cerebral cortex.\\n- The small central feature in this section is the interthalamic adhesion, not the whole thalamus.\\n- Related structures: Hypothalamus, Cerebrum.\\n\\n**Cerebrum and connections**\\n\\n- Cerebrum, Corpus callosum.\\n\\n**Deep regions**\\n\\n- Thalamus, Hypothalamus.\\n\\n**Brainstem and spinal connection**\\n\\n- Brainstem, Midbrain, Pons, Medulla oblongata, Spinal cord.\\n\\n**Coordination**\\n\\n- Cerebellum.\"}, \"status\": \"ok\", \"uncertainty\": \"These notes describe normal anatomy. Independent educator review is pending.\"}",
+          "error": null,
+          "kind": "deterministic_reference",
+          "metadata": {},
+          "issues": []
+        }
+      ],
+      "answer_source": "Fixed anatomy reference",
+      "learning_assumptions": [
+        "Normal educational anatomy; region halos are approximate, not tissue segmentation. Not for diagnosis.",
+        "Specifications cross-checked against references; no independent educator approval is claimed."
+      ],
+      "question_type": "conceptual",
+      "requested_outputs": [
+        {
+          "id": "anatomy_1",
+          "request": "Human brain: midsagittal section"
+        }
+      ],
+      "reference_notes": [],
+      "verification": {
+        "status": "passed_limited",
+        "checks_applied": [
+          "validated visual facts"
+        ],
+        "issues": [],
+        "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+      },
+      "visual_reference": {
+        "question_sha256": "f918a5d93caa77c212bce48bb7d772aacc0730ffcbead0c41cb436da20e05c17",
+        "spec": "{\"assumptions\": [\"Normal educational anatomy; region halos are approximate, not tissue segmentation. Not for diagnosis.\", \"Specifications cross-checked against references; no independent educator approval is claimed.\"], \"caption\": \"Licensed detailed illustrations where available; otherwise explicitly simplified diagrams. Independent educator review is pending.\", \"kind\": \"anatomy\", \"payload\": \"{\\\"diagrams\\\": [\\\"brain_sagittal\\\"], \\\"highlights\\\": [\\\"Thalamus\\\"]}\", \"sources\": [\"https://commons.wikimedia.org/wiki/File:Brain_human_sagittal_section.svg\", \"https://creativecommons.org/licenses/by/2.5/\", \"https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system\"], \"title\": \"Human anatomy: labelled diagrams\"}",
+        "facts": {
+          "brain_sagittal": {
+            "Cerebrum": "Supports conscious perception, thinking and voluntary movement.",
+            "Corpus callosum": "A major bundle of white-matter fibres connecting the cerebral hemispheres.",
+            "Thalamus": "Relays and processes much sensory and motor information for the cerebral cortex.",
+            "Hypothalamus": "Helps regulate homeostasis, autonomic functions and endocrine activity.",
+            "Midbrain": "The upper brainstem participates in motor pathways and visual/auditory reflex circuits.",
+            "Pons": "Relays signals, including connections with the cerebellum, and contributes to respiratory control.",
+            "Medulla oblongata": "Contains pathways and centres contributing to breathing, cardiovascular control and protective reflexes.",
+            "Spinal cord": "Carries signals between brain and body and participates in spinal reflexes.",
+            "Cerebellum": "Helps coordinate movement and balance; its cut surface is visible here.",
+            "Brainstem": "Includes the midbrain, pons and medulla oblongata and connects with the spinal cord."
+          }
+        }
+      },
+      "timings": {
+        "generation_ms": 0.021199986804276705,
+        "verification_ms": 9.48380000772886,
+        "setup_ms": 201.66880000033416,
+        "answer_total_ms": 211.3731999997981,
+        "retrieval_ms": 0.0
+      }
+    },
+    "error": null,
+    "classification_revision": "phase2-20261022+validated-context-20261027",
+    "answer_context_revision": "a77f29fbf7ba97888dff0d6edba458586d36e1f5d6e6cce5d04b9506f27b6f030c31ea8b0956fa30b07ff13f21ed636d689400b6f9faeca796a24554f5d838b8",
+    "answer_revision": "phase8a-plus-anatomy-optics-20261128",
+    "generation_ms": 211.4071999967564
+  },
+  "exceptions": [],
+  "errors": [],
+  "highlight_extra_ollama_calls": 0,
+  "highlight_answer_unchanged": true,
+  "image_count": 1,
+  "download_count": 2,
+  "highlight_exceptions": [],
+  "clear_extra_ollama_calls": 0,
+  "clear_answer_unchanged": true,
+  "mode_details": "Real student Streamlit AppTest with active classifier checkpoints and local Qwen review; headless, not a browser/microphone test.",
+  "seconds": 55.30285790000926,
+  "calls": [
+    {
+      "answer": false,
+      "response": "{\n  \"chapter\": \"Neural Control and Coordination\"\n}",
+      "seconds": 7.507806500012521,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 202,
+        "eval_count": 15,
+        "total_duration": 5458327400,
+        "load_duration": 30965100,
+        "prompt_eval_duration": 4270716999,
+        "eval_duration": 1102797000,
+        "elapsed_seconds": 7.507500299980165,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 120
+        },
+        "prompt_chars": 893,
+        "queue_wait_seconds": 1.0300020221620798e-05
+      }
+    },
+    {
+      "answer": false,
+      "response": "{\n  \"reason\": \"The question asks for a description of the human brain and specifically to highlight the thalamus, which is a standard educational task for students in Class 11-12. It does not require any complex reasoning or derivation, but rather a straightforward description and identification.\",\n  \"difficulty\": \"Moderate\",\n  \"scope\": \"educational\"\n}",
+      "seconds": 15.332306500000414,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 329,
+        "eval_count": 78,
+        "total_duration": 13260152400,
+        "load_duration": 16369300,
+        "prompt_eval_duration": 6608493000,
+        "eval_duration": 6604019000,
+        "elapsed_seconds": 15.331839400023455,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 180
+        },
+        "prompt_chars": 1560,
+        "queue_wait_seconds": 5.4800009820610285e-05
+      }
+    }
+  ]
+}

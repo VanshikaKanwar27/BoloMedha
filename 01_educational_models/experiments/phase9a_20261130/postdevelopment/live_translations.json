@@ -1,0 +1,41 @@
+[
+  {
+    "source": "12 V और 4 ohm प्रतिरोध के लिए धारा निकालो।",
+    "target": "en",
+    "result": {
+      "text": "12 V and 4 ohms for the current.",
+      "target": "en",
+      "seconds": 8.763313199975528,
+      "preservation": "Exact locked technical spans only; semantics and educational translation are not independently verified.",
+      "verified": false,
+      "model": "qwen2.5:3b"
+    },
+    "seconds": 8.766869499988388
+  },
+  {
+    "source": "The current is 3 A. Use Ohm's law: I=V/R=12/4=3 A.",
+    "target": "hi",
+    "result": {
+      "text": "आधार राशि 3 A है। योम्स नीति: I=V/R=12/4=3 A।",
+      "target": "hi",
+      "seconds": 10.174210600031074,
+      "preservation": "Exact locked technical spans only; semantics and educational translation are not independently verified.",
+      "verified": false,
+      "model": "qwen2.5:3b"
+    },
+    "seconds": 10.175753500021528
+  },
+  {
+    "source": "The current is 3 A. Use Ohm's law: I=V/R=12/4=3 A.",
+    "target": "hi-Latn",
+    "result": {
+      "text": "The current is **3 A**. Use Ohm's law: **I=V/R=12/4=3 A**.",
+      "target": "hi-Latn",
+      "seconds": 8.867027700005565,
+      "preservation": "Exact locked technical spans only; semantics and educational translation are not independently verified.",
+      "verified": false,
+      "model": "qwen2.5:3b"
+    },
+    "seconds": 8.868542600015644
+  }
+]

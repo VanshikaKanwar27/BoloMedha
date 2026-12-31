@@ -1,0 +1,6 @@
+2026-11-28 09:18:23.557 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+Loading weights:   0%|          | 0/104 [00:00<?, ?it/s]Loading weights:  20%|██        | 21/104 [00:00<00:00, 199.08it/s]Loading weights:  53%|█████▎    | 55/104 [00:00<00:00, 269.53it/s]Loading weights:  85%|████████▍ | 88/104 [00:00<00:00, 283.37it/s]Loading weights: 100%|██████████| 104/104 [00:00<00:00, 312.07it/s]
+{"id": "M03", "seconds": 109.38781680000102, "software_pass": true, "exceptions": [], "errors": [], "error": null, "rerun_extra_ollama_calls": 0, "rerun_answer_unchanged": true}
+2026-11-28 09:20:12.954 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+{"id": "P06", "seconds": 115.22017740000592, "software_pass": true, "exceptions": [], "errors": [], "error": null, "rerun_extra_ollama_calls": 0, "rerun_answer_unchanged": true}
+2026-11-28 09:22:08.182 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.

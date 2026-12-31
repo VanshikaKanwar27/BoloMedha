@@ -1,0 +1,79 @@
+{
+  "brain": {
+    "labels": [
+      "Cerebrum",
+      "Frontal lobe",
+      "Parietal lobe",
+      "Temporal lobe",
+      "Occipital lobe",
+      "Cerebellum",
+      "Brainstem",
+      "Cerebral cortex"
+    ],
+    "functions": {
+      "Cerebrum": "Supports conscious perception, thinking and voluntary movement.",
+      "Frontal lobe": "Contributes to planning, decision-making and voluntary motor control.",
+      "Parietal lobe": "Integrates somatic sensory information and contributes to spatial awareness.",
+      "Temporal lobe": "Contributes to auditory processing and memory.",
+      "Occipital lobe": "Contains cortex important for visual processing.",
+      "Cerebellum": "Helps coordinate movement and balance.",
+      "Brainstem": "Connects higher brain regions with the spinal cord. Only its exposed inferior portion is visible in this lateral asset.",
+      "Cerebral cortex": "Supports perception, cognition and voluntary motor control through specialized interconnected areas."
+    },
+    "related": {
+      "Cerebrum": [
+        "Frontal lobe",
+        "Parietal lobe",
+        "Temporal lobe",
+        "Occipital lobe"
+      ],
+      "Frontal lobe": [
+        "Cerebrum"
+      ],
+      "Parietal lobe": [
+        "Cerebrum"
+      ],
+      "Temporal lobe": [
+        "Cerebrum"
+      ],
+      "Occipital lobe": [
+        "Cerebrum"
+      ],
+      "Cerebellum": [
+        "Brainstem"
+      ],
+      "Brainstem": [
+        "Cerebrum",
+        "Cerebellum"
+      ],
+      "Cerebral cortex": [
+        "Cerebrum"
+      ]
+    },
+    "quality": "licensed_shaded_illustration",
+    "attribution": {
+      "title": "Human brain: lateral view",
+      "author": "Ryan Kissinger, NIAID Visual & Medical Arts",
+      "source_url": "https://bioart.niaid.nih.gov/bioart/60",
+      "license": "public-domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Foreign editor metadata removed; anatomical drawing retained. RoboVaani adds original labels, leader lines, approximate visually reviewed location halos and attribution. No new anatomical pathways or tissue boundaries are drawn."
+    },
+    "review": "source_and_regions_visually_checked_educator_pending",
+    "layout": {
+      "label_font": 19,
+      "labels": [],
+      "drawing_box": [
+        160,
+        110,
+        679.2555,
+        544.5329999999999
+      ],
+      "canvas": [
+        1000,
+        820
+      ]
+    },
+    "limitation": "Advanced individually mapped gyri and sulci are unavailable on this shaded source. Region halos are approximate."
+  }
+}

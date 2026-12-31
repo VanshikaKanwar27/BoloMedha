@@ -1,0 +1,67 @@
+- banner:
+  - button "Main menu":
+- heading "BoloMedha" [level=1]:
+  - text: BoloMedha
+  - link "Link to heading":
+    - /url: "#bolo-medha"
+- paragraph: India's Multilingual Voice AI-Powered Intelligent Tutoring Platform for K-12 Students
+- paragraph: Mathematics · Physics · Chemistry · Biology · Computer Science
+- paragraph: Speak. Explore. Understand.
+- generic "keyboard_arrow_right Current language support":
+  - generic: keyboard_arrow_right
+  - paragraph: Current language support
+- generic "keyboard_arrow_down Language preferences / भाषा प्राथमिकताएँ":
+  - generic: keyboard_arrow_down
+  - paragraph: Language preferences / भाषा प्राथमिकताएँ
+- paragraph: Input language
+- combobox "Input language": Auto (heuristic)
+- button "Open":
+- paragraph: Explanation language
+- combobox "Explanation language": English
+- button "Open":
+- paragraph: Interface language
+- combobox "Interface language": English
+- button "Open":
+- paragraph: Speech recognition language
+- combobox "Speech recognition language": English
+- button "Open":
+- paragraph: Speech synthesis
+- combobox "Speech synthesis": Unavailable — no TTS model configured
+- button "Open":
+- paragraph: Hindi/Hinglish text is experimental. Non-English questions require your confirmation of an English interpretation. Scientific checks apply to that English question and answer, not to translation meaning. Voice currently uses the existing English Vosk model only. No model downloads occur.
+- paragraph: Ask a question to see its subject, chapter and difficulty, followed by a worked solution.
+- checkbox "Use local curriculum notes (prototype)"
+- paragraph: Use local curriculum notes (prototype)
+- generic "keyboard_arrow_right Learn from your PDFs":
+  - generic: keyboard_arrow_right
+  - paragraph: Learn from your PDFs
+- paragraph: Your educational question
+- textbox "Your educational question":
+  - /placeholder: Include the complete problem, known values and any answer choices.
+  - text: Ohm's law explain karo. I=V/R ka meaning batao.
+- paragraph: "Detected/input language: Hinglish. Curated Roman-Hindi markers; manual language selection can correct this hint."
+- generic "keyboard_arrow_down English interpretation for classifiers and scientific tools":
+  - generic: keyboard_arrow_down
+  - paragraph: English interpretation for classifiers and scientific tools
+- status:
+  - paragraph: The original question is preserved. Translation may change meaning even when numbers match. Read and confirm the English interpretation before solving; no classifier runs on an unconfirmed translation.
+- button "Prepare English interpretation" [active]:
+  - paragraph: Prepare English interpretation
+- alert:
+  - paragraph: The local English interpretation was rejected or unavailable. Enter an English question or retry explicitly.
+- button "✨ Classify & Generate Answer" [disabled]:
+  - generic "✨ Classify & Generate Answer":
+    - paragraph: ✨ Classify & Generate Answer
+- button "↺ New question":
+  - generic "↺ New question":
+    - paragraph: ↺ New question
+- separator
+- paragraph: BoloMedha · Runs on your computer · DistilBERT + trained classifiers + Ollama Qwen2.5 · AI answers can contain errors
+- status:
+  - generic: auto_awesome
+  - generic: Help agents write better apps
+  - generic: Install the official Streamlit skills so AI coding agents can build and debug your apps.
+  - button "Install"
+  - button "Don't show again"
+  - button "Close":
+    - generic: close

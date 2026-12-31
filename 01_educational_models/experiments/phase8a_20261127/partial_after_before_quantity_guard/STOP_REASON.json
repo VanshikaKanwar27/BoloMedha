@@ -1,0 +1,4 @@
+{
+  "reason": "False unit-equality failure on a symbolic F=ma substitution. All 12 completed rows retained, excluded from final paired comparison. In-flight next call was interrupted and is not counted.",
+  "counts_as_final_arm": false
+}

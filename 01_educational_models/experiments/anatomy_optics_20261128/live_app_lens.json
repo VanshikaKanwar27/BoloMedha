@@ -1,0 +1,312 @@
+{
+  "mode": "app",
+  "key": "lens",
+  "question": "Draw a ray diagram of image formation through a convex lens with the object beyond 2F.",
+  "requested_subject_hint": "Physics",
+  "qualification": "Development smoke; no educator accuracy metric and no microphone recording.",
+  "result": {
+    "question": "Draw a ray diagram of image formation through a convex lens with the object beyond 2F.",
+    "classification": {
+      "question": "Draw a ray diagram of image formation through a convex lens with the object beyond 2F.",
+      "subject": "Physics",
+      "confidence": 0.9717274308204651,
+      "chapter": "Ray Optics",
+      "classification_revision": "phase2-20261022+validated-context-20261027",
+      "subject_review_policy": "top_two_margin",
+      "subject_candidates": [
+        [
+          "Physics",
+          0.9717274308204651
+        ],
+        [
+          "Mathematics",
+          0.01316841971129179
+        ],
+        [
+          "Chemistry",
+          0.006062168162316084
+        ],
+        [
+          "Computer Science",
+          0.005304560996592045
+        ],
+        [
+          "Biology",
+          0.0037373839877545834
+        ]
+      ],
+      "subject_reviewed": false,
+      "subject_margin": 0.9585590111091733,
+      "raw_subject": "Physics",
+      "subject_method": "DistilBERT",
+      "subject_review_reason": "",
+      "visual_consistency": {},
+      "routing_uncertainty": {
+        "subject": false,
+        "chapter": false,
+        "reason": ""
+      },
+      "chapter_method": "ML + Qwen agreement",
+      "difficulty": "Moderate",
+      "raw_difficulty": "Moderate",
+      "difficulty_method": "Qwen learning-demand rubric (Class 11-12)",
+      "difficulty_reason": "The question asks for a ray diagram of image formation through a convex lens with the object beyond 2F. This requires understanding the behavior of light rays through a convex lens, which is a fundamental concept in optics. Drawing a ray diagram involves applying the rules of refraction and reflection, which is a moderate level of reasoning.",
+      "scope_review": "educational",
+      "warnings": [
+        "Difficulty is experimental and relative to Class 11-12. Subject confidence is uncalibrated and does not detect unsupported topics."
+      ],
+      "timings": {
+        "subject_ms": 180.73559999174904,
+        "chapter_ms": 19243.49149999034,
+        "difficulty_ms": 29607.722900007502
+      }
+    },
+    "answer": {
+      "concept": "Convex lens image formation under the ideal paraxial model.",
+      "steps": [
+        "Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances.",
+        "Illustrative (not student-supplied): focal length, object distance, object height. f=10 cm; d_o=30 cm; h_o=1.5 cm.",
+        "Use 1/f = 1/d_o + 1/d_i and m = -d_i/d_o = h_i/h_o.",
+        "Ray 1: parallel to the principal axis; a converging element sends it through its image-side real focus, while a diverging element makes it appear to come from its virtual focus.",
+        "Ray 2: the incident line passes through the object-side (left) focal point, or its backward extension does so when the object is inside F; after refraction it is parallel to the principal axis.",
+        "Ray 3: passes through the optical centre without deviation under the ideal thin-lens approximation.",
+        "d_i=1/(1/(10)-1/(30))=15 cm; m=-(15)/(30)=-0.5; h_i=-0.75 cm."
+      ],
+      "final_answer": "Validated image formation and ray construction:\n\n**Image properties:**\n\nThe image forms between F and 2F, opposite side of the lens. It is real, inverted and diminished. For the explicitly illustrative distance example: signed image distance d_i=15 cm; magnification m=-0.5. Marked illustrative inputs: focal length, object distance, object height. They are not student-supplied values.\n\n**Principal rays:**\n\nRay 1: parallel to the principal axis; a converging element sends it through its image-side real focus, while a diverging element makes it appear to come from its virtual focus.\nRay 2: the incident line passes through the object-side (left) focal point, or its backward extension does so when the object is inside F; after refraction it is parallel to the principal axis.\nRay 3: passes through the optical centre without deviation under the ideal thin-lens approximation.",
+      "uncertainty": "The calculation uses the stated assumptions. It has not been reviewed by an educator. Limited checks applied: validated visual facts. The complete explanation is not certified.",
+      "status": "ok",
+      "outputs": {
+        "image_properties": "The image forms between F and 2F, opposite side of the lens. It is real, inverted and diminished. For the explicitly illustrative distance example: signed image distance d_i=15 cm; magnification m=-0.5. Marked illustrative inputs: focal length, object distance, object height. They are not student-supplied values.",
+        "principal_rays": "Ray 1: parallel to the principal axis; a converging element sends it through its image-side real focus, while a diverging element makes it appear to come from its virtual focus.\nRay 2: the incident line passes through the object-side (left) focal point, or its backward extension does so when the object is inside F; after refraction it is parallel to the principal axis.\nRay 3: passes through the optical centre without deviation under the ideal thin-lens approximation."
+      },
+      "presentation_safety": {
+        "issues": []
+      },
+      "unverified_source_links": [],
+      "markdown": "### Concept\n\nConvex lens image formation under the ideal paraxial model.\n\n### Step-by-step solution\n\n1. Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances.\n\n2. Illustrative (not student-supplied): focal length, object distance, object height. f=10 cm; d_o=30 cm; h_o=1.5 cm.\n\n3. Use 1/f = 1/d_o + 1/d_i and m = -d_i/d_o = h_i/h_o.\n\n4. Ray 1: parallel to the principal axis; a converging element sends it through its image-side real focus, while a diverging element makes it appear to come from its virtual focus.\n\n5. Ray 2: the incident line passes through the object-side (left) focal point, or its backward extension does so when the object is inside F; after refraction it is parallel to the principal axis.\n\n6. Ray 3: passes through the optical centre without deviation under the ideal thin-lens approximation.\n\n7. d_i=1/(1/(10)-1/(30))=15 cm; m=-(15)/(30)=-0.5; h_i=-0.75 cm.\n\n### Final answer\n\nValidated image formation and ray construction:\n\n**Image properties:**\n\nThe image forms between F and 2F, opposite side of the lens. It is real, inverted and diminished. For the explicitly illustrative distance example: signed image distance d_i=15 cm; magnification m=-0.5. Marked illustrative inputs: focal length, object distance, object height. They are not student-supplied values.\n\n**Principal rays:**\n\nRay 1: parallel to the principal axis; a converging element sends it through its image-side real focus, while a diverging element makes it appear to come from its virtual focus.\nRay 2: the incident line passes through the object-side (left) focal point, or its backward extension does so when the object is inside F; after refraction it is parallel to the principal axis.\nRay 3: passes through the optical centre without deviation under the ideal thin-lens approximation.\n\n**Uncertainty:** The calculation uses the stated assumptions. It has not been reviewed by an educator. Limited checks applied: validated visual facts. The complete explanation is not certified.",
+      "math_validation": {
+        "checks": [],
+        "incorrect": false,
+        "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+        "task_check": {
+          "checked": false,
+          "reason": "No supported explicit polynomial derivative task."
+        },
+        "scalar_check": {
+          "checked": false,
+          "reason": "No supported unambiguous scalar calculation was recognized."
+        }
+      },
+      "content_validation": {
+        "issues": []
+      },
+      "fact_validation": {
+        "reference_ids": [],
+        "issues": [],
+        "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+      },
+      "presentation_validation": {
+        "checked": false,
+        "issues": []
+      },
+      "completeness": {
+        "checked": true,
+        "covered": [
+          "image_properties",
+          "principal_rays"
+        ],
+        "requested": [
+          "image_properties",
+          "principal_rays"
+        ],
+        "issues": [],
+        "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+      },
+      "task_verification": {
+        "checks": {
+          "concepts": {
+            "checked": false,
+            "valid": true,
+            "issues": [],
+            "topics": [],
+            "gas_equilibrium_context": null,
+            "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+          },
+          "quantity_equalities": {
+            "checked": false,
+            "valid": true,
+            "checks": [],
+            "issues": [],
+            "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+          },
+          "chemical_equation": {
+            "checked": false,
+            "valid": null,
+            "issues": [],
+            "coverage": "Element conservation in one explicit simple neutral final equation only; no product, mechanism, condition, charge or feasibility certification.",
+            "reason": "No explicit balancing request or final balanced-equation claim."
+          },
+          "physics_results": {
+            "checked": false,
+            "issues": [],
+            "coverage": "Only final labelled values and SI units for the explicitly gated mechanics model; no full derivation or general dimensional proof."
+          }
+        },
+        "issues": [],
+        "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+      },
+      "unit_validation": {
+        "checked": false,
+        "issues": []
+      },
+      "visual_validation": {
+        "checked": true,
+        "valid": true,
+        "issues": [],
+        "kind": "ray_optics",
+        "coverage": "Only the specified visual task and listed output facts are checked; full prose reasoning is not certified."
+      },
+      "quality_repair": {
+        "generation_attempts": 0,
+        "correction_attempts": 0,
+        "method": "deterministic_reference",
+        "initial_issues": []
+      },
+      "generation_trace": [
+        {
+          "attempt": 1,
+          "response": "{\"concept\": \"Convex lens image formation under the ideal paraxial model.\", \"steps\": [\"Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances.\", \"Illustrative (not student-supplied): focal length, object distance, object height. f=10 cm; d_o=30 cm; h_o=1.5 cm.\", \"Use 1/f = 1/d_o + 1/d_i and m = -d_i/d_o = h_i/h_o.\", \"Ray 1: parallel to the principal axis; a converging element sends it through its image-side real focus, while a diverging element makes it appear to come from its virtual focus.\", \"Ray 2: the incident line passes through the object-side (left) focal point, or its backward extension does so when the object is inside F; after refraction it is parallel to the principal axis.\", \"Ray 3: passes through the optical centre without deviation under the ideal thin-lens approximation.\", \"d_i=1/(1/(10)-1/(30))=15 cm; m=-(15)/(30)=-0.5; h_i=-0.75 cm.\"], \"final_answer\": \"Validated image formation and ray construction:\", \"uncertainty\": \"Validated ideal-model geometry and image properties; this is not a thick-lens, aberration or experimental ray-tracing calculation.\", \"status\": \"ok\", \"outputs\": {\"image_properties\": \"The image forms between F and 2F, opposite side of the lens. It is real, inverted and diminished. For the explicitly illustrative distance example: signed image distance d_i=15 cm; magnification m=-0.5. Marked illustrative inputs: focal length, object distance, object height. They are not student-supplied values.\", \"principal_rays\": \"Ray 1: parallel to the principal axis; a converging element sends it through its image-side real focus, while a diverging element makes it appear to come from its virtual focus.\\nRay 2: the incident line passes through the object-side (left) focal point, or its backward extension does so when the object is inside F; after refraction it is parallel to the principal axis.\\nRay 3: passes through the optical centre without deviation under the ideal thin-lens approximation.\"}}",
+          "error": null,
+          "kind": "deterministic_reference",
+          "metadata": {},
+          "issues": []
+        }
+      ],
+      "answer_source": "validated local calculation",
+      "learning_assumptions": [
+        "Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances.",
+        "Single ideal thin lens or paraxial spherical mirror; no aberrations or finite-aperture prediction.",
+        "At infinity uses an on-axis parallel-ray/point-object limit, not a finite extended object."
+      ],
+      "question_type": "conceptual",
+      "requested_outputs": [
+        {
+          "id": "image_properties",
+          "request": "Validated image position, orientation, size and nature"
+        },
+        {
+          "id": "principal_rays",
+          "request": "Principal-ray construction under the stated ideal model"
+        }
+      ],
+      "reference_notes": [],
+      "verification": {
+        "status": "passed_limited",
+        "checks_applied": [
+          "validated visual facts"
+        ],
+        "issues": [],
+        "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+      },
+      "visual_reference": {
+        "question_sha256": "b251861db66d5b737f0fc59cd635a8f55ab02b23e40aa2cbb3215311a45c616f",
+        "spec": "{\"assumptions\": [\"Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances.\", \"Single ideal thin lens or paraxial spherical mirror; no aberrations or finite-aperture prediction.\", \"At infinity uses an on-axis parallel-ray/point-object limit, not a finite extended object.\"], \"caption\": \"Illustrative example: between F and 2F; real; inverted; diminished. Illustrative scale values are individually labelled and were not supplied by the student.\", \"kind\": \"ray_optics\", \"payload\": \"{\\\"category\\\": \\\"beyond_2f\\\", \\\"family\\\": \\\"convex_lens\\\", \\\"focal_length\\\": 10.0, \\\"illustrative\\\": [\\\"focal_length\\\", \\\"object_distance\\\", \\\"object_height\\\"], \\\"object_distance\\\": 30.0, \\\"object_height\\\": 1.5, \\\"unit\\\": \\\"cm\\\"}\", \"sources\": [\"https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses\"], \"title\": \"Convex lens: image formation\"}",
+        "facts": {
+          "focal_length": 10.0,
+          "object_distance": 30.0,
+          "image_distance": 14.999999999999996,
+          "magnification": -0.4999999999999999,
+          "object_height": 1.5,
+          "image_height": -0.7499999999999998,
+          "image_x": 14.999999999999996,
+          "object_x": -30.0,
+          "image_at_infinity": false,
+          "object_at_infinity": false,
+          "nature": "real",
+          "orientation": "inverted",
+          "size": "diminished",
+          "position": "between F and 2F",
+          "side": "opposite side of the lens",
+          "category": "beyond_2f",
+          "family": "convex_lens",
+          "convention": "Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances."
+        }
+      },
+      "timings": {
+        "generation_ms": 0.0771999912103638,
+        "verification_ms": 38.313600001856685,
+        "setup_ms": 42.51709999516606,
+        "answer_total_ms": 81.53729999321513,
+        "retrieval_ms": 0.0
+      }
+    },
+    "error": null,
+    "classification_revision": "phase2-20261022+validated-context-20261027",
+    "answer_context_revision": "a77f29fbf7ba97888dff0d6edba458586d36e1f5d6e6cce5d04b9506f27b6f0330e533520e3c7eedac3259b4335145caa1b807062be60a0b45a90acff3b09ceb",
+    "answer_revision": "phase8a-plus-anatomy-optics-20261128",
+    "generation_ms": 81.63119999517221
+  },
+  "exceptions": [],
+  "errors": [],
+  "highlight_extra_ollama_calls": 0,
+  "highlight_answer_unchanged": true,
+  "image_count": 1,
+  "download_count": 2,
+  "highlight_exceptions": [],
+  "clear_extra_ollama_calls": 0,
+  "clear_answer_unchanged": true,
+  "mode_details": "Real student Streamlit AppTest with active classifier checkpoints and local Qwen review; headless, not a browser/microphone test.",
+  "seconds": 95.43859370000428,
+  "calls": [
+    {
+      "answer": false,
+      "response": "{\"chapter\": \"Ray Optics\"}",
+      "seconds": 19.137345299997833,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 484,
+        "eval_count": 9,
+        "total_duration": 17084071100,
+        "load_duration": 28717400,
+        "prompt_eval_duration": 15914734000,
+        "eval_duration": 1083268000,
+        "elapsed_seconds": 19.136833299999125,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 120
+        },
+        "prompt_chars": 2122,
+        "queue_wait_seconds": 1.4699995517730713e-05
+      }
+    },
+    {
+      "answer": false,
+      "response": "{\n  \"reason\": \"The question asks for a ray diagram of image formation through a convex lens with the object beyond 2F. This requires understanding the behavior of light rays through a convex lens, which is a fundamental concept in optics. Drawing a ray diagram involves applying the rules of refraction and reflection, which is a moderate level of reasoning.\",\n  \"difficulty\": \"Moderate\",\n  \"scope\": \"educational\"\n}",
+      "seconds": 29.586263300006976,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 337,
+        "eval_count": 89,
+        "total_duration": 27512081700,
+        "load_duration": 16241700,
+        "prompt_eval_duration": 11133609000,
+        "eval_duration": 16335889000,
+        "elapsed_seconds": 29.58557340000698,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 180
+        },
+        "prompt_chars": 1598,
+        "queue_wait_seconds": 1.5199999324977398e-05
+      }
+    }
+  ]
+}

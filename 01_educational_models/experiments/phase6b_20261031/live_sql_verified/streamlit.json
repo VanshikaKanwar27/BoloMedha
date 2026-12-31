@@ -1,0 +1,326 @@
+{
+  "student": [
+    {
+      "id": "sql",
+      "question": "Write an SQL query to find departments with more than three employees and display each department name and its average salary, ordered by average salary descending. Assume a table employees(department, salary).",
+      "seconds": 104.4453076000791,
+      "workflow": {
+        "question": "Write an SQL query to find departments with more than three employees and display each department name and its average salary, ordered by average salary descending. Assume a table employees(department, salary).",
+        "classification": {
+          "question": "Write an SQL query to find departments with more than three employees and display each department name and its average salary, ordered by average salary descending. Assume a table employees(department, salary).",
+          "subject": "Computer Science",
+          "confidence": 0.9645425081253052,
+          "chapter": "SQL",
+          "classification_revision": "phase2-20261022+validated-context-20261027",
+          "subject_review_policy": "top_two_margin",
+          "subject_candidates": [
+            [
+              "Computer Science",
+              0.9645425081253052
+            ],
+            [
+              "Mathematics",
+              0.011880740523338318
+            ],
+            [
+              "Biology",
+              0.009180326946079731
+            ],
+            [
+              "Physics",
+              0.007841292768716812
+            ],
+            [
+              "Chemistry",
+              0.006555052008479834
+            ]
+          ],
+          "subject_reviewed": false,
+          "subject_margin": 0.9526617676019669,
+          "raw_subject": "Computer Science",
+          "subject_method": "DistilBERT",
+          "subject_review_reason": "",
+          "visual_consistency": {},
+          "routing_uncertainty": {
+            "subject": false,
+            "chapter": false,
+            "reason": ""
+          },
+          "chapter_method": "Qwen zero-shot classifier",
+          "difficulty": "Moderate",
+          "raw_difficulty": "Moderate",
+          "difficulty_method": "Qwen learning-demand rubric (Class 11-12)",
+          "difficulty_reason": "The question requires understanding of SQL syntax, the use of aggregate functions, and the concept of ordering results based on a calculated value. It also involves the application of a condition to filter the results. These are standard SQL operations that a prepared Class 11-12 learner should be able to handle.",
+          "scope_review": "educational",
+          "warnings": [
+            "Difficulty is experimental and relative to Class 11-12. Subject confidence is uncalibrated and does not detect unsupported topics.",
+            "Difficulty training data contains no Biology or Computer Science examples."
+          ],
+          "timings": {
+            "subject_ms": 191.28749996889383,
+            "chapter_ms": 22170.27720005717,
+            "difficulty_ms": 25715.53759998642
+          }
+        },
+        "answer": {
+          "concept": "To find departments with more than three employees and display each department name and its average salary, ordered by average salary descending. The table structure is assumed to be employees(department, salary).",
+          "steps": [
+            "Identify the table structure: employees(department, salary).",
+            "Determine the need for a GROUP BY clause to aggregate the average salary by department.",
+            "Determine the need for a HAVING clause to filter departments with more than three employees.",
+            "Order the result by the average salary in descending order.",
+            "Construct the SQL query."
+          ],
+          "final_answer": "```sql\nSELECT department, AVG(salary) AS average_salary FROM employees GROUP BY department HAVING COUNT(department) > 3 ORDER BY average_salary DESC;\n```",
+          "uncertainty": "Limited checks applied: sql. The complete explanation is not certified. SQL result semantics were not independently verified for this request.",
+          "status": "ok",
+          "presentation_safety": {
+            "issues": []
+          },
+          "markdown": "### Concept\n\nTo find departments with more than three employees and display each department name and its average salary, ordered by average salary descending. The table structure is assumed to be employees(department, salary).\n\n### Step-by-step solution\n\n1. Identify the table structure: employees(department, salary).\n\n2. Determine the need for a GROUP BY clause to aggregate the average salary by department.\n\n3. Determine the need for a HAVING clause to filter departments with more than three employees.\n\n4. Order the result by the average salary in descending order.\n\n5. Construct the SQL query.\n\n### Final answer\n\n```sql\nSELECT department, AVG(salary) AS average_salary FROM employees GROUP BY department HAVING COUNT(department) > 3 ORDER BY average_salary DESC;\n```\n\n**Uncertainty:** Limited checks applied: sql. The complete explanation is not certified. SQL result semantics were not independently verified for this request.",
+          "math_validation": {
+            "checks": [],
+            "incorrect": false,
+            "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+            "task_check": {
+              "checked": false,
+              "reason": "No supported explicit polynomial derivative task."
+            },
+            "scalar_check": {
+              "checked": false,
+              "reason": "No supported unambiguous scalar calculation was recognized."
+            }
+          },
+          "presentation_normalization": {
+            "kind": "Math text wrappers removed after restricted read-only SQL validation",
+            "original_final_answer": "$\\text{SELECT department, AVG(salary) \\text{AS} \\text{average_salary} \\text{FROM} \\text{employees} \\text{GROUP BY} \\text{department} \\text{HAVING} COUNT(department) > 3 \\text{ORDER BY} \\text{average_salary} \\text{DESC};$"
+          },
+          "content_validation": {
+            "issues": []
+          },
+          "fact_validation": {
+            "reference_ids": [],
+            "issues": [],
+            "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+          },
+          "presentation_validation": {
+            "checked": true,
+            "issues": [],
+            "coverage": "Solution stages, math delimiters and SQL code formatting only; these do not certify concepts, reasoning or general code correctness."
+          },
+          "completeness": {
+            "checked": true,
+            "covered": [
+              "sql_query"
+            ],
+            "requested": [
+              "sql_query"
+            ],
+            "issues": [],
+            "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+          },
+          "task_verification": {
+            "checks": {
+              "concepts": {
+                "checked": false,
+                "valid": true,
+                "issues": [],
+                "topics": [],
+                "gas_equilibrium_context": null,
+                "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+              },
+              "quantity_equalities": {
+                "checked": false,
+                "valid": true,
+                "checks": [],
+                "issues": [],
+                "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+              },
+              "sql": {
+                "checked": true,
+                "valid": true,
+                "semantics_checked": false,
+                "issues": [],
+                "checks": [
+                  {
+                    "valid": true,
+                    "syntax_execution_only": true
+                  },
+                  {
+                    "valid": true,
+                    "syntax_execution_only": true
+                  }
+                ],
+                "query": "SELECT department, AVG(salary) AS average_salary FROM employees GROUP BY department HAVING COUNT(department) > 3 ORDER BY average_salary DESC;",
+                "coverage": "Restricted SQLite syntax/execution; semantic comparison only for recognized fixture tasks, on two finite datasets."
+              }
+            },
+            "issues": [],
+            "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+          },
+          "unit_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "visual_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "quality_repair": {
+            "generation_attempts": 1,
+            "correction_attempts": 0,
+            "method": "ollama",
+            "initial_issues": []
+          },
+          "generation_trace": [
+            {
+              "attempt": 1,
+              "response": "{\n  \"concept\": \"To find departments with more than three employees and display each department name and its average salary, ordered by average salary descending. The table structure is assumed to be employees(department, salary).\",\n  \"steps\": [\n    \"Identify the table structure: employees(department, salary).\",\n    \"Determine the need for a GROUP BY clause to aggregate the average salary by department.\",\n    \"Determine the need for a HAVING clause to filter departments with more than three employees.\",\n    \"Order the result by the average salary in descending order.\",\n    \"Construct the SQL query.\"\n  ],\n  \"final_answer\": \"$\\\\text{SELECT department, AVG(salary) \\\\text{AS} \\\\text{average_salary} \\\\text{FROM} \\\\text{employees} \\\\text{GROUP BY} \\\\text{department} \\\\text{HAVING} COUNT(department) > 3 \\\\text{ORDER BY} \\\\text{average_salary} \\\\text{DESC};$\",\n  \"uncertainty\": \"None\",\n  \"status\": \"ok\"\n}",
+              "error": null,
+              "kind": "ollama",
+              "metadata": {
+                "done": true,
+                "done_reason": "stop",
+                "prompt_eval_count": 515,
+                "eval_count": 222,
+                "total_duration": 52622341100,
+                "load_duration": 47195500,
+                "prompt_eval_duration": 16777806000,
+                "eval_duration": 35718723000,
+                "elapsed_seconds": 54.76457580004353,
+                "model": "qwen2.5:3b",
+                "options": {
+                  "temperature": 0,
+                  "seed": 42,
+                  "num_ctx": 4096,
+                  "num_predict": 900
+                },
+                "prompt_chars": 2486,
+                "queue_wait_seconds": 1.5600002370774746e-05
+              },
+              "issues": []
+            }
+          ],
+          "retained_sql_drafts": [
+            "SELECT department, AVG(salary) AS average_salary FROM employees GROUP BY department HAVING COUNT(department) > 3 ORDER BY average_salary DESC;"
+          ],
+          "answer_source": "Ollama with bounded verification/repair",
+          "question_type": "sql",
+          "requested_outputs": [
+            {
+              "id": "sql_query",
+              "request": "Complete executable SQL query"
+            }
+          ],
+          "reference_notes": [],
+          "verification": {
+            "status": "passed_limited",
+            "checks_applied": [
+              "sql"
+            ],
+            "issues": [],
+            "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+          },
+          "timings": {
+            "generation_ms": 54765.13319998048,
+            "verification_ms": 48.5259999986738,
+            "setup_ms": 16.70200005173683,
+            "answer_total_ms": 54831.07349998318
+          }
+        },
+        "error": null,
+        "classification_revision": "phase2-20261022+validated-context-20261027",
+        "answer_revision": "answer-reliability-20261031.2",
+        "generation_ms": 54831.33680000901
+      },
+      "errors": [],
+      "exceptions": [],
+      "images": 0,
+      "downloads": 0,
+      "calls": 3,
+      "visual_expected": false
+    }
+  ],
+  "educator": {
+    "errors": [],
+    "exceptions": [],
+    "isolated_database": "C:\\Users\\vansh\\OneDrive\\Desktop\\robovaani-model-research\\01_educational_models\\experiments\\phase6b_20261031\\live_sql_verified\\educator_ui_probe.sqlite3",
+    "actual_database_unchanged": true
+  },
+  "ollama_calls": [
+    {
+      "answer": false,
+      "seconds": 22.166410300065763,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 461,
+        "eval_count": 7,
+        "total_duration": 20056704600,
+        "load_duration": 53463800,
+        "prompt_eval_duration": 18711733000,
+        "eval_duration": 1105786000,
+        "elapsed_seconds": 22.16578230005689,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 120
+        },
+        "prompt_chars": 2237,
+        "queue_wait_seconds": 1.1400086805224419e-05
+      }
+    },
+    {
+      "answer": false,
+      "seconds": 25.620272700092755,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 357,
+        "eval_count": 85,
+        "total_duration": 23543899600,
+        "load_duration": 33847800,
+        "prompt_eval_duration": 10859360000,
+        "eval_duration": 12591508000,
+        "elapsed_seconds": 25.619793699937873,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 180
+        },
+        "prompt_chars": 1731,
+        "queue_wait_seconds": 1.8200022168457508e-05
+      }
+    },
+    {
+      "answer": true,
+      "seconds": 54.76510540000163,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 515,
+        "eval_count": 222,
+        "total_duration": 52622341100,
+        "load_duration": 47195500,
+        "prompt_eval_duration": 16777806000,
+        "eval_duration": 35718723000,
+        "elapsed_seconds": 54.76457580004353,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 900
+        },
+        "prompt_chars": 2486,
+        "queue_wait_seconds": 1.5600002370774746e-05
+      }
+    }
+  ],
+  "model_load_seconds": 28.220564399962313,
+  "failures": []
+}

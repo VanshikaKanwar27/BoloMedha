@@ -1,0 +1,1708 @@
+{
+  "student": [
+    {
+      "id": "math",
+      "question": "Plot y=x^2-6*x+8 with roots, vertex and tangent at x=4.",
+      "seconds": 112.24705530004576,
+      "workflow": {
+        "question": "Plot y=x^2-6*x+8 with roots, vertex and tangent at x=4.",
+        "classification": {
+          "question": "Plot y=x^2-6*x+8 with roots, vertex and tangent at x=4.",
+          "subject": "Mathematics",
+          "confidence": 0.9579434394836426,
+          "chapter": "Differentiation",
+          "classification_revision": "phase2-20261022+validated-context-20261027",
+          "subject_review_policy": "top_two_margin",
+          "subject_candidates": [
+            [
+              "Mathematics",
+              0.9579434394836426
+            ],
+            [
+              "Physics",
+              0.026398679241538048
+            ],
+            [
+              "Computer Science",
+              0.0065697613172233105
+            ],
+            [
+              "Biology",
+              0.004584412090480328
+            ],
+            [
+              "Chemistry",
+              0.004503725562244654
+            ]
+          ],
+          "subject_reviewed": false,
+          "subject_margin": 0.9315447602421045,
+          "raw_subject": "Mathematics",
+          "subject_method": "DistilBERT",
+          "subject_review_reason": "",
+          "visual_consistency": {},
+          "routing_uncertainty": {
+            "subject": false,
+            "chapter": false,
+            "reason": ""
+          },
+          "chapter_method": "Qwen-reviewed Mathematics classifier",
+          "difficulty": "Moderate",
+          "raw_difficulty": "Moderate",
+          "difficulty_method": "Qwen learning-demand rubric (Class 11-12)",
+          "difficulty_reason": "The question requires plotting a quadratic function, identifying its roots, vertex, and tangent at a specific point. This involves understanding the quadratic formula, completing the square, and applying the concept of derivatives to find the tangent. These are all standard methods in mathematics that are typically covered in a Class 11-12 curriculum.",
+          "scope_review": "educational",
+          "warnings": [
+            "Difficulty is experimental and relative to Class 11-12. Subject confidence is uncalibrated and does not detect unsupported topics."
+          ],
+          "timings": {
+            "subject_ms": 475.34090001136065,
+            "chapter_ms": 49533.1135999877,
+            "difficulty_ms": 55573.92220001202
+          }
+        },
+        "answer": {
+          "concept": "Use algebra to locate graph features and the derivative to find a tangent slope.",
+          "steps": [
+            "The supplied function is $f(x)=x^{2} - 6 x + 8$.",
+            "Factor and set to zero: $x^{2} - 6 x + 8=\\left(x - 4\\right) \\left(x - 2\\right)=0$. Each zero factor gives a root.",
+            "The real roots are 2, 4. Markers outside the supplied plotting bounds are not drawn.",
+            "Vertex: $h=-b/(2a)=-(-6)/(2(1))=3$; substitute $k=f(3)=(1)(3)^2+(-6)(3)+(8)=-1$.",
+            "Differentiate the first function: $f'(x)=2 x - 6$.",
+            "Substitute $x_0=4$: $y_0=f(4)=0$ and $m=f'(4)=2$.",
+            "Point-slope equation: $y-y_0=m(x-x_0)$, so $y-(0)=2(x-(4))$; hence $y=2 x - 8$."
+          ],
+          "final_answer": "Results:\n\n**Real roots of f:**\n\n2, 4\n\n**Vertex of f:**\n\n(3, -1)\n\n**Tangent point:**\n\n(4, 0)\n\n**Tangent equation:**\n\n$y=2 x - 8$",
+          "uncertainty": "The calculation uses the stated assumptions. It has not been reviewed by an educator. Limited checks applied: validated visual facts. The complete explanation is not certified.",
+          "status": "ok",
+          "outputs": {
+            "real_roots": "2, 4",
+            "vertex": "(3, -1)",
+            "tangent_point": "(4, 0)",
+            "tangent_equation": "$y=2 x - 8$"
+          },
+          "presentation_safety": {
+            "issues": []
+          },
+          "markdown": "### Concept\n\nUse algebra to locate graph features and the derivative to find a tangent slope.\n\n### Step-by-step solution\n\n1. The supplied function is $f(x)=x^{2} - 6 x + 8$.\n\n2. Factor and set to zero: $x^{2} - 6 x + 8=\\left(x - 4\\right) \\left(x - 2\\right)=0$. Each zero factor gives a root.\n\n3. The real roots are 2, 4. Markers outside the supplied plotting bounds are not drawn.\n\n4. Vertex: $h=-b/(2a)=-(-6)/(2(1))=3$; substitute $k=f(3)=(1)(3)^2+(-6)(3)+(8)=-1$.\n\n5. Differentiate the first function: $f'(x)=2 x - 6$.\n\n6. Substitute $x_0=4$: $y_0=f(4)=0$ and $m=f'(4)=2$.\n\n7. Point-slope equation: $y-y_0=m(x-x_0)$, so $y-(0)=2(x-(4))$; hence $y=2 x - 8$.\n\n### Final answer\n\nResults:\n\n**Real roots of f:**\n\n2, 4\n\n**Vertex of f:**\n\n(3, -1)\n\n**Tangent point:**\n\n(4, 0)\n\n**Tangent equation:**\n\n$y=2 x - 8$\n\n**Uncertainty:** The calculation uses the stated assumptions. It has not been reviewed by an educator. Limited checks applied: validated visual facts. The complete explanation is not certified.",
+          "math_validation": {
+            "checks": [],
+            "incorrect": false,
+            "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+            "task_check": {
+              "checked": false,
+              "reason": "No supported explicit polynomial derivative task."
+            },
+            "scalar_check": {
+              "checked": false,
+              "reason": "No supported unambiguous scalar calculation was recognized."
+            }
+          },
+          "fact_validation": {
+            "reference_ids": [],
+            "issues": [],
+            "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+          },
+          "presentation_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "completeness": {
+            "checked": true,
+            "covered": [
+              "real_roots",
+              "vertex",
+              "tangent_point",
+              "tangent_equation"
+            ],
+            "requested": [
+              "real_roots",
+              "vertex",
+              "tangent_point",
+              "tangent_equation"
+            ],
+            "issues": [],
+            "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+          },
+          "task_verification": {
+            "checks": {
+              "concepts": {
+                "checked": false,
+                "valid": true,
+                "issues": [],
+                "topics": [],
+                "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+              },
+              "quantity_equalities": {
+                "checked": false,
+                "valid": true,
+                "checks": [],
+                "issues": [],
+                "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+              }
+            },
+            "issues": [],
+            "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+          },
+          "unit_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "visual_validation": {
+            "checked": true,
+            "valid": true,
+            "issues": [],
+            "kind": "function",
+            "coverage": "Only the specified visual task and listed output facts are checked; full prose reasoning is not certified."
+          },
+          "quality_repair": {
+            "generation_attempts": 0,
+            "correction_attempts": 0,
+            "method": "deterministic_reference",
+            "initial_issues": []
+          },
+          "generation_trace": [
+            {
+              "attempt": 1,
+              "response": "{\"concept\": \"Use algebra to locate graph features and the derivative to find a tangent slope.\", \"steps\": [\"The supplied function is $f(x)=x^{2} - 6 x + 8$.\", \"Factor and set to zero: $x^{2} - 6 x + 8=\\\\left(x - 4\\\\right) \\\\left(x - 2\\\\right)=0$. Each zero factor gives a root.\", \"The real roots are 2, 4. Markers outside the supplied plotting bounds are not drawn.\", \"Vertex: $h=-b/(2a)=-(-6)/(2(1))=3$; substitute $k=f(3)=(1)(3)^2+(-6)(3)+(8)=-1$.\", \"Differentiate the first function: $f'(x)=2 x - 6$.\", \"Substitute $x_0=4$: $y_0=f(4)=0$ and $m=f'(4)=2$.\", \"Point-slope equation: $y-y_0=m(x-x_0)$, so $y-(0)=2(x-(4))$; hence $y=2 x - 8$.\"], \"outputs\": {\"real_roots\": \"2, 4\", \"vertex\": \"(3, -1)\", \"tangent_point\": \"(4, 0)\", \"tangent_equation\": \"$y=2 x - 8$\"}, \"final_answer\": \"Results:\", \"status\": \"ok\", \"uncertainty\": \"Coordinates use the supplied functions. Only markers inside the stated plotting window are drawn.\"}",
+              "error": null,
+              "kind": "deterministic_reference",
+              "metadata": {},
+              "issues": []
+            }
+          ],
+          "answer_source": "validated local calculation",
+          "learning_assumptions": [
+            "x is real; trigonometric arguments are in radians. Default windows are illustrative, not given measurements.",
+            "Polynomials are limited to degree two."
+          ],
+          "question_type": "conceptual",
+          "requested_outputs": [
+            {
+              "id": "real_roots",
+              "request": "Real roots of f"
+            },
+            {
+              "id": "vertex",
+              "request": "Vertex of f"
+            },
+            {
+              "id": "tangent_point",
+              "request": "Tangent point"
+            },
+            {
+              "id": "tangent_equation",
+              "request": "Tangent equation"
+            }
+          ],
+          "reference_notes": [],
+          "verification": {
+            "status": "passed_limited",
+            "checks_applied": [
+              "validated visual facts"
+            ],
+            "issues": [],
+            "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+          },
+          "visual_reference": {
+            "question_sha256": "f8aef5976bd9822850ac6164d1d4927c707fadc1d9c2e6f4685f22a3c9723e4f",
+            "spec": "{\"assumptions\": [\"x is real; trigonometric arguments are in radians. Default windows are illustrative, not given measurements.\", \"Polynomials are limited to degree two.\"], \"caption\": \"Curves, real roots and intersections inside the displayed window are computed from the supplied expressions.\", \"kind\": \"function\", \"payload\": \"{\\\"derivative\\\": false, \\\"domain\\\": [-5.0, 5.0], \\\"expressions\\\": [\\\"x^2-6*x+8\\\"], \\\"tangent\\\": 4.0}\", \"sources\": [], \"title\": \"Function graph\"}",
+            "facts": {
+              "roots": [
+                [
+                  0,
+                  2.0,
+                  0.0
+                ],
+                [
+                  0,
+                  4.0,
+                  0.0
+                ]
+              ],
+              "vertices": [
+                [
+                  0,
+                  3.0,
+                  -1.0
+                ]
+              ],
+              "intersections": [],
+              "tangent": {
+                "x": 4.0,
+                "y": 0.0,
+                "slope": 2.0,
+                "expression": "2*x - 8"
+              }
+            }
+          },
+          "timings": {
+            "generation_ms": 0.030099996365606785,
+            "verification_ms": 17.541599925607443,
+            "setup_ms": 48.40299999341369,
+            "answer_total_ms": 66.73900003079325
+          }
+        },
+        "error": null,
+        "classification_revision": "phase2-20261022+validated-context-20261027",
+        "answer_revision": "teaching-runtime-20261029",
+        "generation_ms": 66.9564000563696
+      },
+      "errors": [],
+      "exceptions": [],
+      "images": 1,
+      "downloads": 2,
+      "calls": 2,
+      "visual_facts": {
+        "roots": [
+          [
+            0,
+            2.0,
+            0.0
+          ],
+          [
+            0,
+            4.0,
+            0.0
+          ]
+        ],
+        "vertices": [
+          [
+            0,
+            3.0,
+            -1.0
+          ]
+        ],
+        "intersections": [],
+        "tangent": {
+          "x": 4.0,
+          "y": 0.0,
+          "slope": 2.0
+        }
+      }
+    },
+    {
+      "id": "physics",
+      "question": "Draw three resistors of 4 ohm, 6 ohm and 2 ohm in series across 24 V.",
+      "seconds": 80.53233309998177,
+      "workflow": {
+        "question": "Draw three resistors of 4 ohm, 6 ohm and 2 ohm in series across 24 V.",
+        "classification": {
+          "question": "Draw three resistors of 4 ohm, 6 ohm and 2 ohm in series across 24 V.",
+          "subject": "Physics",
+          "confidence": 0.9322371482849121,
+          "chapter": "Current Electricity",
+          "classification_revision": "phase2-20261022+validated-context-20261027",
+          "subject_review_policy": "top_two_margin",
+          "subject_candidates": [
+            [
+              "Physics",
+              0.9322371482849121
+            ],
+            [
+              "Chemistry",
+              0.03875825181603432
+            ],
+            [
+              "Mathematics",
+              0.01474558375775814
+            ],
+            [
+              "Computer Science",
+              0.008264398202300072
+            ],
+            [
+              "Biology",
+              0.005994628649204969
+            ]
+          ],
+          "subject_reviewed": false,
+          "subject_margin": 0.8934788964688778,
+          "raw_subject": "Physics",
+          "subject_method": "DistilBERT",
+          "subject_review_reason": "",
+          "visual_consistency": {
+            "status": "matched",
+            "conflict_scope": null,
+            "kind": "circuit",
+            "expected_subject": "Physics",
+            "initial_route": "Physics",
+            "reviewed": false,
+            "review_subject": null,
+            "reason": "",
+            "revision": "validated-task-review-20261027-v1"
+          },
+          "routing_uncertainty": {
+            "subject": false,
+            "chapter": false,
+            "reason": ""
+          },
+          "chapter_method": "Qwen-reviewed Physics classifier",
+          "difficulty": "Easy",
+          "raw_difficulty": "Easy",
+          "difficulty_method": "Qwen learning-demand rubric (Class 11-12)",
+          "difficulty_reason": "The question asks for a visual representation of resistors in series, which does not require any complex reasoning or calculations. It is simply about drawing a diagram based on the given values.",
+          "scope_review": "educational",
+          "warnings": [
+            "Difficulty is experimental and relative to Class 11-12. Subject confidence is uncalibrated and does not detect unsupported topics."
+          ],
+          "timings": {
+            "subject_ms": 87.5444000121206,
+            "chapter_ms": 42931.99520010967,
+            "difficulty_ms": 35349.635799997486
+          }
+        },
+        "answer": {
+          "concept": "Series resistor circuit",
+          "steps": [
+            "Student resistor values: [4.0, 6.0, 2.0] ohm, connected in series.",
+            "Equivalent resistance: $R_{eq}=4+6+2=12\\,\\Omega$.",
+            "Total current: $I=V/R_{eq}=24/12=2\\,\\mathrm{A}$.",
+            "Resistor 1: $I_1=2\\,\\mathrm{A}$, $V_1=I_1R_1=2\\times 4=8\\,\\mathrm{V}$.",
+            "Resistor 2: $I_2=2\\,\\mathrm{A}$, $V_2=I_2R_2=2\\times 6=12\\,\\mathrm{V}$.",
+            "Resistor 3: $I_3=2\\,\\mathrm{A}$, $V_3=I_3R_3=2\\times 2=4\\,\\mathrm{V}$.",
+            "In series the current is common and voltage drops sum to the supply."
+          ],
+          "final_answer": "Results:\n\n**Equivalent resistance:**\n\n12 ohm\n\n**Total current:**\n\n2 A\n\n**Current through R1:**\n\n2 A\n\n**Voltage across R1:**\n\n8 V\n\n**Current through R2:**\n\n2 A\n\n**Voltage across R2:**\n\n12 V\n\n**Current through R3:**\n\n2 A\n\n**Voltage across R3:**\n\n4 V",
+          "uncertainty": "The calculation uses the stated assumptions. It has not been reviewed by an educator. Limited checks applied: validated visual facts. The complete explanation is not certified.",
+          "status": "ok",
+          "outputs": {
+            "equivalent_resistance": "12 ohm",
+            "total_current": "2 A",
+            "branch_current_1": "2 A",
+            "voltage_drop_1": "8 V",
+            "branch_current_2": "2 A",
+            "voltage_drop_2": "12 V",
+            "branch_current_3": "2 A",
+            "voltage_drop_3": "4 V"
+          },
+          "presentation_safety": {
+            "issues": []
+          },
+          "markdown": "### Concept\n\nSeries resistor circuit\n\n### Step-by-step solution\n\n1. Student resistor values: [4.0, 6.0, 2.0] ohm, connected in series.\n\n2. Equivalent resistance: $R_{eq}=4+6+2=12\\,\\Omega$.\n\n3. Total current: $I=V/R_{eq}=24/12=2\\,\\mathrm{A}$.\n\n4. Resistor 1: $I_1=2\\,\\mathrm{A}$, $V_1=I_1R_1=2\\times 4=8\\,\\mathrm{V}$.\n\n5. Resistor 2: $I_2=2\\,\\mathrm{A}$, $V_2=I_2R_2=2\\times 6=12\\,\\mathrm{V}$.\n\n6. Resistor 3: $I_3=2\\,\\mathrm{A}$, $V_3=I_3R_3=2\\times 2=4\\,\\mathrm{V}$.\n\n7. In series the current is common and voltage drops sum to the supply.\n\n### Final answer\n\nResults:\n\n**Equivalent resistance:**\n\n12 ohm\n\n**Total current:**\n\n2 A\n\n**Current through R1:**\n\n2 A\n\n**Voltage across R1:**\n\n8 V\n\n**Current through R2:**\n\n2 A\n\n**Voltage across R2:**\n\n12 V\n\n**Current through R3:**\n\n2 A\n\n**Voltage across R3:**\n\n4 V\n\n**Uncertainty:** The calculation uses the stated assumptions. It has not been reviewed by an educator. Limited checks applied: validated visual facts. The complete explanation is not certified.",
+          "math_validation": {
+            "checks": [],
+            "incorrect": false,
+            "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+            "task_check": {
+              "checked": false,
+              "reason": "No supported explicit polynomial derivative task."
+            },
+            "scalar_check": {
+              "checked": false,
+              "reason": "No supported unambiguous scalar calculation was recognized."
+            }
+          },
+          "fact_validation": {
+            "reference_ids": [],
+            "issues": [],
+            "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+          },
+          "presentation_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "completeness": {
+            "checked": true,
+            "covered": [
+              "equivalent_resistance",
+              "total_current",
+              "branch_current_1",
+              "voltage_drop_1",
+              "branch_current_2",
+              "voltage_drop_2",
+              "branch_current_3",
+              "voltage_drop_3"
+            ],
+            "requested": [
+              "equivalent_resistance",
+              "total_current",
+              "branch_current_1",
+              "voltage_drop_1",
+              "branch_current_2",
+              "voltage_drop_2",
+              "branch_current_3",
+              "voltage_drop_3"
+            ],
+            "issues": [],
+            "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+          },
+          "task_verification": {
+            "checks": {
+              "concepts": {
+                "checked": false,
+                "valid": true,
+                "issues": [],
+                "topics": [],
+                "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+              },
+              "quantity_equalities": {
+                "checked": false,
+                "valid": true,
+                "checks": [],
+                "issues": [],
+                "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+              }
+            },
+            "issues": [],
+            "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+          },
+          "unit_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "visual_validation": {
+            "checked": true,
+            "valid": true,
+            "issues": [],
+            "kind": "circuit",
+            "coverage": "Only the specified visual task and listed output facts are checked; full prose reasoning is not certified."
+          },
+          "quality_repair": {
+            "generation_attempts": 0,
+            "correction_attempts": 0,
+            "method": "deterministic_reference",
+            "initial_issues": []
+          },
+          "generation_trace": [
+            {
+              "attempt": 1,
+              "response": "{\"concept\": \"Series resistor circuit\", \"steps\": [\"Student resistor values: [4.0, 6.0, 2.0] ohm, connected in series.\", \"Equivalent resistance: $R_{eq}=4+6+2=12\\\\,\\\\Omega$.\", \"Total current: $I=V/R_{eq}=24/12=2\\\\,\\\\mathrm{A}$.\", \"Resistor 1: $I_1=2\\\\,\\\\mathrm{A}$, $V_1=I_1R_1=2\\\\times 4=8\\\\,\\\\mathrm{V}$.\", \"Resistor 2: $I_2=2\\\\,\\\\mathrm{A}$, $V_2=I_2R_2=2\\\\times 6=12\\\\,\\\\mathrm{V}$.\", \"Resistor 3: $I_3=2\\\\,\\\\mathrm{A}$, $V_3=I_3R_3=2\\\\times 2=4\\\\,\\\\mathrm{V}$.\", \"In series the current is common and voltage drops sum to the supply.\"], \"final_answer\": \"Results:\", \"outputs\": {\"equivalent_resistance\": \"12 ohm\", \"total_current\": \"2 A\", \"branch_current_1\": \"2 A\", \"voltage_drop_1\": \"8 V\", \"branch_current_2\": \"2 A\", \"voltage_drop_2\": \"12 V\", \"branch_current_3\": \"2 A\", \"voltage_drop_3\": \"4 V\"}, \"status\": \"ok\", \"uncertainty\": \"Reference calculations cover the stated visual assumptions, not every possible interpretation.\"}",
+              "error": null,
+              "kind": "deterministic_reference",
+              "metadata": {},
+              "issues": []
+            }
+          ],
+          "answer_source": "validated local calculation",
+          "learning_assumptions": [
+            "Ideal resistors, ideal wires and one DC source; resistor numbering follows question order.",
+            "Currents and voltage drops follow Ohm’s law and Kirchhoff’s laws."
+          ],
+          "question_type": "multipart_numerical",
+          "requested_outputs": [
+            {
+              "id": "equivalent_resistance",
+              "request": "Equivalent resistance"
+            },
+            {
+              "id": "total_current",
+              "request": "Total current"
+            },
+            {
+              "id": "branch_current_1",
+              "request": "Current through R1"
+            },
+            {
+              "id": "voltage_drop_1",
+              "request": "Voltage across R1"
+            },
+            {
+              "id": "branch_current_2",
+              "request": "Current through R2"
+            },
+            {
+              "id": "voltage_drop_2",
+              "request": "Voltage across R2"
+            },
+            {
+              "id": "branch_current_3",
+              "request": "Current through R3"
+            },
+            {
+              "id": "voltage_drop_3",
+              "request": "Voltage across R3"
+            }
+          ],
+          "reference_notes": [],
+          "verification": {
+            "status": "passed_limited",
+            "checks_applied": [
+              "validated visual facts"
+            ],
+            "issues": [],
+            "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+          },
+          "visual_reference": {
+            "question_sha256": "75e0eb8d94f6a2a246ff06dde2eac2eae848367960a863157f22ff16f4793e62",
+            "spec": "{\"assumptions\": [\"Ideal resistors, ideal wires and one DC source; resistor numbering follows question order.\", \"Currents and voltage drops follow Ohm\\u2019s law and Kirchhoff\\u2019s laws.\"], \"caption\": \"IEC rectangular resistor symbols show the specified topology. Labels use ideal DC circuit calculations from the question.\", \"kind\": \"circuit\", \"payload\": \"{\\\"resistors\\\": [4.0, 6.0, 2.0], \\\"topology\\\": \\\"series\\\", \\\"voltage\\\": 24.0}\", \"sources\": [], \"title\": \"Series resistor circuit\"}",
+            "facts": {
+              "equivalent_resistance": 12.0,
+              "total_current": 2.0,
+              "currents": [
+                2.0,
+                2.0,
+                2.0
+              ],
+              "voltage_drops": [
+                8.0,
+                12.0,
+                4.0
+              ],
+              "edges": [
+                [
+                  "n0",
+                  "n1"
+                ],
+                [
+                  "n1",
+                  "n2"
+                ],
+                [
+                  "n2",
+                  "n3"
+                ]
+              ]
+            }
+          },
+          "timings": {
+            "generation_ms": 0.03830005880445242,
+            "verification_ms": 3.8616000674664974,
+            "setup_ms": 1.6642000991851091,
+            "answer_total_ms": 5.911000072956085
+          }
+        },
+        "error": null,
+        "classification_revision": "phase2-20261022+validated-context-20261027",
+        "answer_revision": "teaching-runtime-20261029",
+        "generation_ms": 6.117899902164936
+      },
+      "errors": [],
+      "exceptions": [],
+      "images": 1,
+      "downloads": 2,
+      "calls": 2,
+      "visual_facts": {
+        "equivalent_resistance": 12.0,
+        "total_current": 2.0,
+        "currents": [
+          2.0,
+          2.0,
+          2.0
+        ],
+        "voltage_drops": [
+          8.0,
+          12.0,
+          4.0
+        ],
+        "edges": [
+          [
+            "n0",
+            "n1"
+          ],
+          [
+            "n1",
+            "n2"
+          ],
+          [
+            "n2",
+            "n3"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "chemistry",
+      "question": "Show a reaction-energy diagram with reactants=-15 kJ/mol, products=25 kJ/mol, transition state=85 kJ/mol.",
+      "seconds": 24.59320620005019,
+      "workflow": {
+        "question": "Show a reaction-energy diagram with reactants=-15 kJ/mol, products=25 kJ/mol, transition state=85 kJ/mol.",
+        "classification": {
+          "question": "Show a reaction-energy diagram with reactants=-15 kJ/mol, products=25 kJ/mol, transition state=85 kJ/mol.",
+          "subject": "Chemistry",
+          "confidence": 0.9755105972290039,
+          "chapter": "Thermodynamics",
+          "classification_revision": "phase2-20261022+validated-context-20261027",
+          "subject_review_policy": "top_two_margin",
+          "subject_candidates": [
+            [
+              "Chemistry",
+              0.9755105972290039
+            ],
+            [
+              "Physics",
+              0.008321070112287998
+            ],
+            [
+              "Biology",
+              0.006642770953476429
+            ],
+            [
+              "Mathematics",
+              0.005804142449051142
+            ],
+            [
+              "Computer Science",
+              0.003721439279615879
+            ]
+          ],
+          "subject_reviewed": false,
+          "subject_margin": 0.9671895271167159,
+          "raw_subject": "Chemistry",
+          "subject_method": "DistilBERT",
+          "subject_review_reason": "",
+          "visual_consistency": {
+            "status": "matched",
+            "conflict_scope": null,
+            "kind": "reaction_energy",
+            "expected_subject": "Chemistry",
+            "initial_route": "Chemistry",
+            "reviewed": false,
+            "review_subject": null,
+            "reason": "",
+            "revision": "validated-task-review-20261027-v1"
+          },
+          "routing_uncertainty": {
+            "subject": false,
+            "chapter": false,
+            "reason": ""
+          },
+          "chapter_method": "Curriculum-description shortlist + Qwen review",
+          "difficulty": "Easy",
+          "raw_difficulty": "Moderate",
+          "difficulty_method": "Qwen learning-demand rubric (Class 11-12)",
+          "difficulty_reason": "The question asks to show a reaction-energy diagram with specific values for reactants, products, and transition state energies, but does not require any calculation or derivation of these values. It simply asks to represent them graphically.",
+          "scope_review": "educational",
+          "warnings": [
+            "Difficulty is experimental and relative to Class 11-12. Subject confidence is uncalibrated and does not detect unsupported topics."
+          ],
+          "timings": {
+            "subject_ms": 49.48579997289926,
+            "chapter_ms": 7426.6752999974415,
+            "difficulty_ms": 15427.71439999342
+          }
+        },
+        "answer": {
+          "concept": "Single-step reaction energy profile",
+          "steps": [
+            "Reaction energy change is the product-minus-reactant level. Activation energy is the rise from each starting level to the transition state; these differences describe a single specified barrier.",
+            "Supplied energies: reactants -15, products 25, transition state 85 kJ/mol.",
+            "ΔH = 25 − -15 = 40 kJ/mol.",
+            "Forward Ea = 85 − -15 = 100 kJ/mol; reverse Ea = 85 − 25 = 60 kJ/mol.",
+            "The local plot uses these exact levels; horizontal reaction-coordinate spacing and curve shape are schematic, not time or a predicted mechanism."
+          ],
+          "final_answer": "Results:\n\n**Reaction energy change ΔH:**\n\n40 kJ/mol\n\n**Forward activation energy:**\n\n100 kJ/mol\n\n**Reverse activation energy:**\n\n60 kJ/mol",
+          "uncertainty": "The calculation uses the stated assumptions. It has not been reviewed by an educator. Limited checks applied: validated visual facts. The complete explanation is not certified.",
+          "status": "ok",
+          "outputs": {
+            "delta_h": "40 kJ/mol",
+            "activation_forward": "100 kJ/mol",
+            "activation_reverse": "60 kJ/mol"
+          },
+          "presentation_safety": {
+            "issues": []
+          },
+          "markdown": "### Concept\n\nSingle-step reaction energy profile\n\n### Step-by-step solution\n\n1. Reaction energy change is the product-minus-reactant level. Activation energy is the rise from each starting level to the transition state; these differences describe a single specified barrier.\n\n2. Supplied energies: reactants -15, products 25, transition state 85 kJ/mol.\n\n3. ΔH = 25 − -15 = 40 kJ/mol.\n\n4. Forward Ea = 85 − -15 = 100 kJ/mol; reverse Ea = 85 − 25 = 60 kJ/mol.\n\n5. The local plot uses these exact levels; horizontal reaction-coordinate spacing and curve shape are schematic, not time or a predicted mechanism.\n\n### Final answer\n\nResults:\n\n**Reaction energy change ΔH:**\n\n40 kJ/mol\n\n**Forward activation energy:**\n\n100 kJ/mol\n\n**Reverse activation energy:**\n\n60 kJ/mol\n\n**Uncertainty:** The calculation uses the stated assumptions. It has not been reviewed by an educator. Limited checks applied: validated visual facts. The complete explanation is not certified.",
+          "math_validation": {
+            "checks": [],
+            "incorrect": false,
+            "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+            "task_check": {
+              "checked": false,
+              "reason": "No supported explicit polynomial derivative task."
+            },
+            "scalar_check": {
+              "checked": false,
+              "reason": "No supported unambiguous scalar calculation was recognized."
+            }
+          },
+          "fact_validation": {
+            "reference_ids": [],
+            "issues": [],
+            "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+          },
+          "presentation_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "completeness": {
+            "checked": true,
+            "covered": [
+              "delta_h",
+              "activation_forward",
+              "activation_reverse"
+            ],
+            "requested": [
+              "delta_h",
+              "activation_forward",
+              "activation_reverse"
+            ],
+            "issues": [],
+            "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+          },
+          "task_verification": {
+            "checks": {
+              "concepts": {
+                "checked": false,
+                "valid": true,
+                "issues": [],
+                "topics": [],
+                "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+              },
+              "quantity_equalities": {
+                "checked": false,
+                "valid": true,
+                "checks": [],
+                "issues": [],
+                "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+              }
+            },
+            "issues": [],
+            "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+          },
+          "unit_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "visual_validation": {
+            "checked": true,
+            "valid": true,
+            "issues": [],
+            "kind": "reaction_energy",
+            "coverage": "Only the specified visual task and listed output facts are checked; full prose reasoning is not certified."
+          },
+          "quality_repair": {
+            "generation_attempts": 0,
+            "correction_attempts": 0,
+            "method": "deterministic_reference",
+            "initial_issues": []
+          },
+          "generation_trace": [
+            {
+              "attempt": 1,
+              "response": "{\"concept\": \"Single-step reaction energy profile\", \"steps\": [\"Reaction energy change is the product-minus-reactant level. Activation energy is the rise from each starting level to the transition state; these differences describe a single specified barrier.\", \"Supplied energies: reactants -15, products 25, transition state 85 kJ/mol.\", \"\\u0394H = 25 \\u2212 -15 = 40 kJ/mol.\", \"Forward Ea = 85 \\u2212 -15 = 100 kJ/mol; reverse Ea = 85 \\u2212 25 = 60 kJ/mol.\", \"The local plot uses these exact levels; horizontal reaction-coordinate spacing and curve shape are schematic, not time or a predicted mechanism.\"], \"final_answer\": \"Results:\", \"outputs\": {\"delta_h\": \"40 kJ/mol\", \"activation_forward\": \"100 kJ/mol\", \"activation_reverse\": \"60 kJ/mol\"}, \"status\": \"ok\", \"uncertainty\": \"Reference calculations cover the stated visual assumptions, not every possible interpretation.\"}",
+              "error": null,
+              "kind": "deterministic_reference",
+              "metadata": {},
+              "issues": []
+            }
+          ],
+          "answer_source": "validated local calculation",
+          "learning_assumptions": [
+            "One specified transition state; reaction-coordinate spacing and curve shape are schematic, not a predicted mechanism."
+          ],
+          "question_type": "conceptual",
+          "requested_outputs": [
+            {
+              "id": "delta_h",
+              "request": "Reaction energy change ΔH"
+            },
+            {
+              "id": "activation_forward",
+              "request": "Forward activation energy"
+            },
+            {
+              "id": "activation_reverse",
+              "request": "Reverse activation energy"
+            }
+          ],
+          "reference_notes": [],
+          "verification": {
+            "status": "passed_limited",
+            "checks_applied": [
+              "validated visual facts"
+            ],
+            "issues": [],
+            "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+          },
+          "visual_reference": {
+            "question_sha256": "3d1e76291ea365798b712a51296fc2f8ee6fc241249712b6f5572547de745805",
+            "spec": "{\"assumptions\": [\"One specified transition state; reaction-coordinate spacing and curve shape are schematic, not a predicted mechanism.\"], \"caption\": \"A schematic curve through supplied energy levels; barrier heights and \\u0394H are calculated from those levels.\", \"kind\": \"reaction_energy\", \"payload\": \"{\\\"products\\\": 25.0, \\\"reactants\\\": -15.0, \\\"transition\\\": 85.0, \\\"unit\\\": \\\"kJ/mol\\\"}\", \"sources\": [], \"title\": \"Single-step reaction energy profile\"}",
+            "facts": {
+              "delta_h": 40.0,
+              "activation_forward": 100.0,
+              "activation_reverse": 60.0
+            }
+          },
+          "timings": {
+            "generation_ms": 0.020200037397444248,
+            "verification_ms": 1.803999999538064,
+            "setup_ms": 0.6685999687761068,
+            "answer_total_ms": 2.700999961234629
+          }
+        },
+        "error": null,
+        "classification_revision": "phase2-20261022+validated-context-20261027",
+        "answer_revision": "teaching-runtime-20261029",
+        "generation_ms": 2.8093999717384577
+      },
+      "errors": [],
+      "exceptions": [],
+      "images": 1,
+      "downloads": 2,
+      "calls": 2,
+      "visual_facts": {
+        "delta_h": 40.0,
+        "activation_forward": 100.0,
+        "activation_reverse": 60.0
+      }
+    },
+    {
+      "id": "biology",
+      "question": "Show the Bb × bb Punnett square and genotype and phenotype ratios.",
+      "seconds": 27.652565800002776,
+      "workflow": {
+        "question": "Show the Bb × bb Punnett square and genotype and phenotype ratios.",
+        "classification": {
+          "question": "Show the Bb × bb Punnett square and genotype and phenotype ratios.",
+          "subject": "Biology",
+          "confidence": 0.9816789031028748,
+          "chapter": "Principles of Inheritance and Variation",
+          "classification_revision": "phase2-20261022+validated-context-20261027",
+          "subject_review_policy": "top_two_margin",
+          "subject_candidates": [
+            [
+              "Biology",
+              0.9816789031028748
+            ],
+            [
+              "Mathematics",
+              0.006267439108341932
+            ],
+            [
+              "Chemistry",
+              0.005565531551837921
+            ],
+            [
+              "Computer Science",
+              0.004547402262687683
+            ],
+            [
+              "Physics",
+              0.001940830727107823
+            ]
+          ],
+          "subject_reviewed": false,
+          "subject_margin": 0.9754114639945328,
+          "raw_subject": "Biology",
+          "subject_method": "DistilBERT",
+          "subject_review_reason": "",
+          "visual_consistency": {
+            "status": "matched",
+            "conflict_scope": null,
+            "kind": "punnett",
+            "expected_subject": "Biology",
+            "initial_route": "Biology",
+            "reviewed": false,
+            "review_subject": null,
+            "reason": "",
+            "revision": "validated-task-review-20261027-v1"
+          },
+          "routing_uncertainty": {
+            "subject": false,
+            "chapter": false,
+            "reason": ""
+          },
+          "chapter_method": "Curriculum-corrected shortlist (4) + Qwen review",
+          "difficulty": "Moderate",
+          "raw_difficulty": "Tough",
+          "difficulty_method": "Qwen learning-demand rubric (Class 11-12)",
+          "difficulty_reason": "The question asks for the construction of a Punnett square for the cross Bb × bb, which involves applying a standard genetic method. It also requires identifying the genotypes and phenotype ratios based on the Punnett square. This task requires understanding of genetic principles and the ability to apply a standard method in a straightforward manner.",
+          "scope_review": "educational",
+          "warnings": [
+            "Difficulty is experimental and relative to Class 11-12. Subject confidence is uncalibrated and does not detect unsupported topics.",
+            "Difficulty training data contains no Biology or Computer Science examples."
+          ],
+          "timings": {
+            "subject_ms": 29.72999995108694,
+            "chapter_ms": 9509.137799963355,
+            "difficulty_ms": 16697.238499997184
+          }
+        },
+        "answer": {
+          "concept": "Mendelian segregation, equal gamete probabilities and complete dominance of B; recessive phenotype requires bb.",
+          "steps": [
+            "Parental alleles: B, b and b, b; each parental allele entry has probability one half.",
+            "Combine one allele from each parent; the four equally likely cells are Bb, Bb, bb, bb.",
+            "Count genotype classes in the stated order, then combine dominant homozygotes and heterozygotes for the dominant phenotype.",
+            "The recessive phenotype requires bb; its expected probability is 50%. These are probabilities, not guaranteed family counts.",
+            "Count the four cells in BB:Bb:bb order: 0:2:2.",
+            "The recessive phenotype has 2 of 4 equally likely combinations: 2/4 = 0.5 = 50%. The other 2/4 combinations express the dominant phenotype under complete dominance."
+          ],
+          "final_answer": "Computed results for every requested output:\n\n**Genotype ratio:**\n\nBB:Bb:bb = 0:1:1\n\n**Phenotype ratio under complete dominance:**\n\nDominant:recessive = 1:1, assuming complete dominance.\n\n**Recessive offspring probability:**\n\nRecessive offspring (bb): 50%.\n\n**Punnett square:**\n\n| | B | b |\n|---|---|---|\n| b | Bb | bb |\n| b | Bb | bb |",
+          "uncertainty": "The calculation uses the stated assumptions. It has not been reviewed by an educator. Limited checks applied: monohybrid, validated visual facts. The complete explanation is not certified.",
+          "status": "ok",
+          "outputs": {
+            "phenotype_ratio": "Dominant:recessive = 1:1, assuming complete dominance.",
+            "genotype_ratio": "BB:Bb:bb = 0:1:1",
+            "recessive_probability": "Recessive offspring (bb): 50%.",
+            "punnett_square": "| | B | b |\n|---|---|---|\n| b | Bb | bb |\n| b | Bb | bb |"
+          },
+          "presentation_safety": {
+            "issues": []
+          },
+          "markdown": "### Concept\n\nMendelian segregation, equal gamete probabilities and complete dominance of B; recessive phenotype requires bb.\n\n### Step-by-step solution\n\n1. Parental alleles: B, b and b, b; each parental allele entry has probability one half.\n\n2. Combine one allele from each parent; the four equally likely cells are Bb, Bb, bb, bb.\n\n3. Count genotype classes in the stated order, then combine dominant homozygotes and heterozygotes for the dominant phenotype.\n\n4. The recessive phenotype requires bb; its expected probability is 50%. These are probabilities, not guaranteed family counts.\n\n5. Count the four cells in BB:Bb:bb order: 0:2:2.\n\n6. The recessive phenotype has 2 of 4 equally likely combinations: 2/4 = 0.5 = 50%. The other 2/4 combinations express the dominant phenotype under complete dominance.\n\n### Final answer\n\nComputed results for every requested output:\n\n**Genotype ratio:**\n\nBB:Bb:bb = 0:1:1\n\n**Phenotype ratio under complete dominance:**\n\nDominant:recessive = 1:1, assuming complete dominance.\n\n**Recessive offspring probability:**\n\nRecessive offspring (bb): 50%.\n\n**Punnett square:**\n\n| | B | b |\n|---|---|---|\n| b | Bb | bb |\n| b | Bb | bb |\n\n**Uncertainty:** The calculation uses the stated assumptions. It has not been reviewed by an educator. Limited checks applied: monohybrid, validated visual facts. The complete explanation is not certified.\n\n### Local reference context\n\n- [OpenStax: laws of inheritance](https://openstax.org/books/concepts-biology/pages/8-2-laws-of-inheritance)\n\nThese locally stored notes support specific concepts; they do not certify the complete generated answer.",
+          "math_validation": {
+            "checks": [],
+            "incorrect": false,
+            "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+            "task_check": {
+              "checked": false,
+              "reason": "No supported explicit polynomial derivative task."
+            },
+            "scalar_check": {
+              "checked": false,
+              "reason": "No supported unambiguous scalar calculation was recognized."
+            }
+          },
+          "fact_validation": {
+            "reference_ids": [],
+            "issues": [],
+            "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+          },
+          "presentation_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "completeness": {
+            "checked": true,
+            "covered": [
+              "genotype_ratio",
+              "phenotype_ratio",
+              "recessive_probability",
+              "punnett_square"
+            ],
+            "requested": [
+              "genotype_ratio",
+              "phenotype_ratio",
+              "recessive_probability",
+              "punnett_square"
+            ],
+            "issues": [],
+            "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+          },
+          "task_verification": {
+            "checks": {
+              "concepts": {
+                "checked": false,
+                "valid": true,
+                "issues": [],
+                "topics": [],
+                "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+              },
+              "quantity_equalities": {
+                "checked": false,
+                "valid": true,
+                "checks": [],
+                "issues": [],
+                "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+              },
+              "monohybrid": {
+                "checked": true,
+                "valid": true,
+                "checks": [
+                  {
+                    "task_id": "genotype_ratio",
+                    "valid": true,
+                    "expected": [
+                      0,
+                      1,
+                      1
+                    ],
+                    "actual": [
+                      [
+                        0,
+                        1,
+                        1
+                      ]
+                    ]
+                  },
+                  {
+                    "task_id": "phenotype_ratio",
+                    "valid": true,
+                    "expected": [
+                      1,
+                      1
+                    ],
+                    "actual": [
+                      [
+                        1,
+                        1
+                      ]
+                    ]
+                  },
+                  {
+                    "task_id": "recessive_probability",
+                    "valid": true,
+                    "expected": 0.5,
+                    "actual": [
+                      0.5
+                    ]
+                  },
+                  {
+                    "task_id": "punnett_square",
+                    "valid": true,
+                    "expected": [
+                      "Bb",
+                      "Bb",
+                      "bb",
+                      "bb"
+                    ],
+                    "actual": [
+                      "Bb",
+                      "bb",
+                      "Bb",
+                      "bb"
+                    ]
+                  }
+                ],
+                "issues": [],
+                "assumptions": "Mendelian segregation, equal gamete probabilities and complete dominance of B; recessive phenotype requires bb.",
+                "coverage": "One autosomal locus under complete dominance and equal gamete probabilities; not non-Mendelian inheritance."
+              }
+            },
+            "issues": [],
+            "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+          },
+          "unit_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "visual_validation": {
+            "checked": true,
+            "valid": true,
+            "issues": [],
+            "kind": "punnett",
+            "coverage": "Only the specified visual task and listed output facts are checked; full prose reasoning is not certified."
+          },
+          "quality_repair": {
+            "generation_attempts": 0,
+            "correction_attempts": 0,
+            "method": "deterministic_reference",
+            "initial_issues": []
+          },
+          "generation_trace": [
+            {
+              "attempt": 1,
+              "response": "{\"concept\": \"Mendelian segregation, equal gamete probabilities and complete dominance of B; recessive phenotype requires bb.\", \"steps\": [\"Parental alleles: B, b and b, b; each parental allele entry has probability one half.\", \"Combine one allele from each parent; the four equally likely cells are Bb, Bb, bb, bb.\", \"Count genotype classes in the stated order, then combine dominant homozygotes and heterozygotes for the dominant phenotype.\", \"The recessive phenotype requires bb; its expected probability is 50%. These are probabilities, not guaranteed family counts.\", \"Count the four cells in BB:Bb:bb order: 0:2:2.\", \"The recessive phenotype has 2 of 4 equally likely combinations: 2/4 = 0.5 = 50%. The other 2/4 combinations express the dominant phenotype under complete dominance.\"], \"final_answer\": \"Computed results for every requested output:\", \"outputs\": {\"phenotype_ratio\": \"Dominant:recessive = 1:1, assuming complete dominance.\", \"genotype_ratio\": \"BB:Bb:bb = 0:1:1\", \"recessive_probability\": \"Recessive offspring (bb): 50%.\", \"punnett_square\": \"| | B | b |\\n|---|---|---|\\n| b | Bb | bb |\\n| b | Bb | bb |\"}, \"status\": \"ok\", \"uncertainty\": \"A deterministic calculation replaced the failed model draft; its scope and assumptions are stated.\"}",
+              "error": null,
+              "kind": "deterministic_reference",
+              "metadata": {},
+              "issues": []
+            }
+          ],
+          "answer_source": "validated local calculation",
+          "learning_assumptions": [
+            "One autosomal biallelic locus; equal segregation; uppercase allele is dominant; no viability or penetrance effects.",
+            "Probabilities are expectations, not guaranteed counts in four offspring."
+          ],
+          "question_type": "genetics",
+          "requested_outputs": [
+            {
+              "id": "genotype_ratio",
+              "request": "Genotype ratio"
+            },
+            {
+              "id": "phenotype_ratio",
+              "request": "Phenotype ratio under complete dominance"
+            },
+            {
+              "id": "recessive_probability",
+              "request": "Recessive offspring probability"
+            },
+            {
+              "id": "punnett_square",
+              "request": "Punnett square"
+            }
+          ],
+          "reference_notes": [
+            {
+              "id": "monohybrid_segregation_v1",
+              "fact": "For a single autosomal locus with equal segregation, form offspring by combining each parental allele. Phenotypes additionally require a dominance model: under complete dominance, heterozygotes express the dominant trait. State this assumption and the mapping of alleles to named traits. Ratios are expected probabilities, not guaranteed counts in a small family.",
+              "sources": [
+                {
+                  "title": "OpenStax: laws of inheritance",
+                  "url": "https://openstax.org/books/concepts-biology/pages/8-2-laws-of-inheritance"
+                }
+              ]
+            }
+          ],
+          "verification": {
+            "status": "passed_limited",
+            "checks_applied": [
+              "monohybrid",
+              "validated visual facts"
+            ],
+            "issues": [],
+            "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+          },
+          "visual_reference": {
+            "question_sha256": "c9a68938a4f68e0f965225eb4173a55220447e9a8b85445bbc659d91a2151671",
+            "spec": "{\"assumptions\": [\"One autosomal biallelic locus; equal segregation; uppercase allele is dominant; no viability or penetrance effects.\", \"Probabilities are expectations, not guaranteed counts in four offspring.\"], \"caption\": \"Four equally likely allele combinations determine genotype probabilities; phenotype probabilities additionally use complete dominance.\", \"kind\": \"punnett\", \"payload\": \"{\\\"parents\\\": [\\\"Bb\\\", \\\"bb\\\"]}\", \"sources\": [], \"title\": \"Monohybrid cross: Bb \\u00d7 bb\"}",
+            "facts": {
+              "cells": [
+                "Bb",
+                "bb",
+                "Bb",
+                "bb"
+              ],
+              "labels": [
+                "BB",
+                "Bb",
+                "bb"
+              ],
+              "genotypes": [
+                0.0,
+                0.5,
+                0.5
+              ],
+              "phenotypes": [
+                0.5,
+                0.5
+              ]
+            }
+          },
+          "timings": {
+            "generation_ms": 0.02629996743053198,
+            "verification_ms": 9.176600025966763,
+            "setup_ms": 2.3999999975785613,
+            "answer_total_ms": 11.894499999471009
+          }
+        },
+        "error": null,
+        "classification_revision": "phase2-20261022+validated-context-20261027",
+        "answer_revision": "teaching-runtime-20261029",
+        "generation_ms": 12.043299968354404
+      },
+      "errors": [],
+      "exceptions": [],
+      "images": 1,
+      "downloads": 2,
+      "calls": 2,
+      "visual_facts": {
+        "cells": [
+          "Bb",
+          "bb",
+          "Bb",
+          "bb"
+        ],
+        "labels": [
+          "BB",
+          "Bb",
+          "bb"
+        ],
+        "genotypes": [
+          0.0,
+          0.5,
+          0.5
+        ],
+        "phenotypes": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "id": "computing",
+      "question": "Visualize binary search for 7 in [1,3,5,7,9].",
+      "seconds": 30.93514140008483,
+      "workflow": {
+        "question": "Visualize binary search for 7 in [1,3,5,7,9].",
+        "classification": {
+          "question": "Visualize binary search for 7 in [1,3,5,7,9].",
+          "subject": "Computer Science",
+          "confidence": 0.9461519718170166,
+          "chapter": "Algorithms",
+          "classification_revision": "phase2-20261022+validated-context-20261027",
+          "subject_review_policy": "top_two_margin",
+          "subject_candidates": [
+            [
+              "Computer Science",
+              0.9461519718170166
+            ],
+            [
+              "Mathematics",
+              0.032508980482816696
+            ],
+            [
+              "Biology",
+              0.007966037839651108
+            ],
+            [
+              "Physics",
+              0.006863192655146122
+            ],
+            [
+              "Chemistry",
+              0.006509927101433277
+            ]
+          ],
+          "subject_reviewed": false,
+          "subject_margin": 0.9136429913341999,
+          "raw_subject": "Computer Science",
+          "subject_method": "DistilBERT",
+          "subject_review_reason": "",
+          "visual_consistency": {
+            "status": "matched",
+            "conflict_scope": null,
+            "kind": "binary_search",
+            "expected_subject": "Computer Science",
+            "initial_route": "Computer Science",
+            "reviewed": false,
+            "review_subject": null,
+            "reason": "",
+            "revision": "validated-task-review-20261027-v1"
+          },
+          "routing_uncertainty": {
+            "subject": false,
+            "chapter": false,
+            "reason": ""
+          },
+          "chapter_method": "Qwen zero-shot classifier",
+          "difficulty": "Moderate",
+          "raw_difficulty": "Easy",
+          "difficulty_method": "Qwen learning-demand rubric (Class 11-12)",
+          "difficulty_reason": "The question asks for a visualization of binary search for a specific value (7) in a given array, which is a conceptual understanding task. However, binary search visualization is more about explaining the process rather than a complex derivation or algorithm design.",
+          "scope_review": "educational",
+          "warnings": [
+            "Difficulty is experimental and relative to Class 11-12. Subject confidence is uncalibrated and does not detect unsupported topics.",
+            "Difficulty training data contains no Biology or Computer Science examples."
+          ],
+          "timings": {
+            "subject_ms": 42.168599902652204,
+            "chapter_ms": 12452.051499974914,
+            "difficulty_ms": 17293.024500017054
+          }
+        },
+        "answer": {
+          "concept": "Binary search trace",
+          "steps": [
+            "Student array: [1, 3, 5, 7, 9]; target: 7. Indices are zero-based.",
+            "Comparison 1: low=0, high=4, mid=2, value=5.",
+            "Comparison 2: low=3, high=4, mid=3, value=7.",
+            "At comparison 1, 5 is less than target 7; continue with indices above 2.",
+            "At comparison 2, 7 equals target 7; stop at this index.",
+            "At each unsuccessful comparison retain only the half that can contain the target. Target 7 found at zero-based index 3."
+          ],
+          "final_answer": "Results:\n\n**Binary search result:**\n\nTarget 7 found at zero-based index 3.",
+          "uncertainty": "The calculation uses the stated assumptions. It has not been reviewed by an educator. Limited checks applied: validated visual facts. The complete explanation is not certified.",
+          "status": "ok",
+          "outputs": {
+            "search_result": "Target 7 found at zero-based index 3."
+          },
+          "presentation_safety": {
+            "issues": []
+          },
+          "markdown": "### Concept\n\nBinary search trace\n\n### Step-by-step solution\n\n1. Student array: [1, 3, 5, 7, 9]; target: 7. Indices are zero-based.\n\n2. Comparison 1: low=0, high=4, mid=2, value=5.\n\n3. Comparison 2: low=3, high=4, mid=3, value=7.\n\n4. At comparison 1, 5 is less than target 7; continue with indices above 2.\n\n5. At comparison 2, 7 equals target 7; stop at this index.\n\n6. At each unsuccessful comparison retain only the half that can contain the target. Target 7 found at zero-based index 3.\n\n### Final answer\n\nResults:\n\n**Binary search result:**\n\nTarget 7 found at zero-based index 3.\n\n**Uncertainty:** The calculation uses the stated assumptions. It has not been reviewed by an educator. Limited checks applied: validated visual facts. The complete explanation is not certified.",
+          "math_validation": {
+            "checks": [],
+            "incorrect": false,
+            "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+            "task_check": {
+              "checked": false,
+              "reason": "No supported explicit polynomial derivative task."
+            },
+            "scalar_check": {
+              "checked": false,
+              "reason": "No supported unambiguous scalar calculation was recognized."
+            }
+          },
+          "fact_validation": {
+            "reference_ids": [],
+            "issues": [],
+            "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+          },
+          "presentation_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "completeness": {
+            "checked": true,
+            "covered": [
+              "search_result"
+            ],
+            "requested": [
+              "search_result"
+            ],
+            "issues": [],
+            "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+          },
+          "task_verification": {
+            "checks": {
+              "concepts": {
+                "checked": false,
+                "valid": true,
+                "issues": [],
+                "topics": [],
+                "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+              },
+              "quantity_equalities": {
+                "checked": false,
+                "valid": true,
+                "checks": [],
+                "issues": [],
+                "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+              }
+            },
+            "issues": [],
+            "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+          },
+          "unit_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "visual_validation": {
+            "checked": true,
+            "valid": true,
+            "issues": [],
+            "kind": "binary_search",
+            "coverage": "Only the specified visual task and listed output facts are checked; full prose reasoning is not certified."
+          },
+          "quality_repair": {
+            "generation_attempts": 0,
+            "correction_attempts": 0,
+            "method": "deterministic_reference",
+            "initial_issues": []
+          },
+          "generation_trace": [
+            {
+              "attempt": 1,
+              "response": "{\"concept\": \"Binary search trace\", \"steps\": [\"Student array: [1, 3, 5, 7, 9]; target: 7. Indices are zero-based.\", \"Comparison 1: low=0, high=4, mid=2, value=5.\", \"Comparison 2: low=3, high=4, mid=3, value=7.\", \"At comparison 1, 5 is less than target 7; continue with indices above 2.\", \"At comparison 2, 7 equals target 7; stop at this index.\", \"At each unsuccessful comparison retain only the half that can contain the target. Target 7 found at zero-based index 3.\"], \"final_answer\": \"Results:\", \"outputs\": {\"search_result\": \"Target 7 found at zero-based index 3.\"}, \"status\": \"ok\", \"uncertainty\": \"Reference calculations cover the stated visual assumptions, not every possible interpretation.\"}",
+              "error": null,
+              "kind": "deterministic_reference",
+              "metadata": {},
+              "issues": []
+            }
+          ],
+          "answer_source": "validated local calculation",
+          "learning_assumptions": [
+            "Ascending sorted input; duplicates may return any matching midpoint, not necessarily the first occurrence."
+          ],
+          "question_type": "conceptual",
+          "requested_outputs": [
+            {
+              "id": "search_result",
+              "request": "Binary search result"
+            }
+          ],
+          "reference_notes": [],
+          "verification": {
+            "status": "passed_limited",
+            "checks_applied": [
+              "validated visual facts"
+            ],
+            "issues": [],
+            "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+          },
+          "visual_reference": {
+            "question_sha256": "2ae99f9e83302831c62897851a671b2c3da67bd70c774371e7dd46c3f57f6dc5",
+            "spec": "{\"assumptions\": [\"Ascending sorted input; duplicates may return any matching midpoint, not necessarily the first occurrence.\"], \"caption\": \"Each frame shows the actual candidate interval and midpoint comparison; indices are zero-based.\", \"kind\": \"binary_search\", \"payload\": \"{\\\"target\\\": 7.0, \\\"values\\\": [1, 3, 5, 7, 9]}\", \"sources\": [], \"title\": \"Binary search trace\"}",
+            "facts": {
+              "states": [
+                {
+                  "lo": 0,
+                  "hi": 4,
+                  "mid": 2,
+                  "value": 5,
+                  "found": false
+                },
+                {
+                  "lo": 3,
+                  "hi": 4,
+                  "mid": 3,
+                  "value": 7,
+                  "found": true
+                }
+              ],
+              "found": true,
+              "index": 3
+            }
+          },
+          "timings": {
+            "generation_ms": 0.025399960577487946,
+            "verification_ms": 1.096599968150258,
+            "setup_ms": 1.776200020685792,
+            "answer_total_ms": 3.1364000169560313
+          }
+        },
+        "error": null,
+        "classification_revision": "phase2-20261022+validated-context-20261027",
+        "answer_revision": "teaching-runtime-20261029",
+        "generation_ms": 3.307300037704408
+      },
+      "errors": [],
+      "exceptions": [],
+      "images": 1,
+      "downloads": 2,
+      "calls": 2,
+      "slider_errors": [],
+      "slider_extra_calls": 0,
+      "slider_retains_answer": true,
+      "visual_facts": {
+        "states": [
+          {
+            "lo": 0,
+            "hi": 4,
+            "mid": 2,
+            "value": 5,
+            "found": false
+          },
+          {
+            "lo": 3,
+            "hi": 4,
+            "mid": 3,
+            "value": 7,
+            "found": true
+          }
+        ],
+        "current": {
+          "lo": 3,
+          "hi": 4,
+          "mid": 3,
+          "value": 7,
+          "found": true
+        }
+      }
+    }
+  ],
+  "educator": {
+    "errors": [],
+    "exceptions": [],
+    "isolated_database": "C:\\Users\\vansh\\OneDrive\\Desktop\\robovaani-model-research\\01_educational_models\\experiments\\phase6_20261029_streamlit\\educator_ui_probe.sqlite3",
+    "actual_database_unchanged": true
+  },
+  "ollama_calls": [
+    {
+      "answer": false,
+      "seconds": 49.44287349993829,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 611,
+        "eval_count": 8,
+        "total_duration": 47361530200,
+        "load_duration": 46513100,
+        "prompt_eval_duration": 14844777000,
+        "eval_duration": 750656000,
+        "elapsed_seconds": 49.442376299994066,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 120
+        },
+        "prompt_chars": 2674,
+        "queue_wait_seconds": 6.079999729990959e-05
+      }
+    },
+    {
+      "answer": false,
+      "seconds": 55.549396399990655,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 339,
+        "eval_count": 89,
+        "total_duration": 53493355600,
+        "load_duration": 62150800,
+        "prompt_eval_duration": 7366237000,
+        "eval_duration": 7493599000,
+        "elapsed_seconds": 55.54896819998976,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 180
+        },
+        "prompt_chars": 1571,
+        "queue_wait_seconds": 2.2499938495457172e-05
+      }
+    },
+    {
+      "answer": false,
+      "seconds": 42.92736630002037,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 492,
+        "eval_count": 8,
+        "total_duration": 40867685100,
+        "load_duration": 44944500,
+        "prompt_eval_duration": 11109867000,
+        "eval_duration": 678030000,
+        "elapsed_seconds": 42.92696790001355,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 120
+        },
+        "prompt_chars": 2105,
+        "queue_wait_seconds": 1.8699909560382366e-05
+      }
+    },
+    {
+      "answer": false,
+      "seconds": 35.34569849993568,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 345,
+        "eval_count": 59,
+        "total_duration": 33289966400,
+        "load_duration": 35943100,
+        "prompt_eval_duration": 8213246999,
+        "eval_duration": 5824233000,
+        "elapsed_seconds": 35.34532379999291,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 180
+        },
+        "prompt_chars": 1581,
+        "queue_wait_seconds": 1.9099912606179714e-05
+      }
+    },
+    {
+      "answer": false,
+      "seconds": 7.401453800033778,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 247,
+        "eval_count": 12,
+        "total_duration": 5350604000,
+        "load_duration": 18812600,
+        "prompt_eval_duration": 4429631000,
+        "eval_duration": 870892000,
+        "elapsed_seconds": 7.401161200017668,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 120
+        },
+        "prompt_chars": 1016,
+        "queue_wait_seconds": 8.999952115118504e-06
+      }
+    },
+    {
+      "answer": false,
+      "seconds": 15.425619399989955,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 350,
+        "eval_count": 67,
+        "total_duration": 13390457000,
+        "load_duration": 10094600,
+        "prompt_eval_duration": 7453847000,
+        "eval_duration": 5911543000,
+        "elapsed_seconds": 15.42532779998146,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 180
+        },
+        "prompt_chars": 1619,
+        "queue_wait_seconds": 7.899943739175797e-06
+      }
+    },
+    {
+      "answer": false,
+      "seconds": 9.489493799977936,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 302,
+        "eval_count": 17,
+        "total_duration": 7449223400,
+        "load_duration": 15575900,
+        "prompt_eval_duration": 6074913000,
+        "eval_duration": 1329730000,
+        "elapsed_seconds": 9.489138299948536,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 120
+        },
+        "prompt_chars": 1371,
+        "queue_wait_seconds": 8.200062438845634e-06
+      }
+    },
+    {
+      "answer": false,
+      "seconds": 16.69440639996901,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 333,
+        "eval_count": 88,
+        "total_duration": 14599646100,
+        "load_duration": 13206700,
+        "prompt_eval_duration": 6748118000,
+        "eval_duration": 7822509000,
+        "elapsed_seconds": 16.694072400103323,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 180
+        },
+        "prompt_chars": 1578,
+        "queue_wait_seconds": 1.2399978004395962e-05
+      }
+    },
+    {
+      "answer": false,
+      "seconds": 12.451831900049001,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 443,
+        "eval_count": 8,
+        "total_duration": 10392932200,
+        "load_duration": 9926300,
+        "prompt_eval_duration": 9681050000,
+        "eval_duration": 643791000,
+        "elapsed_seconds": 12.45143380004447,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 120
+        },
+        "prompt_chars": 2072,
+        "queue_wait_seconds": 8.999952115118504e-06
+      }
+    },
+    {
+      "answer": false,
+      "seconds": 17.289278199896216,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 339,
+        "eval_count": 72,
+        "total_duration": 15244314700,
+        "load_duration": 15595300,
+        "prompt_eval_duration": 8109802000,
+        "eval_duration": 7100496000,
+        "elapsed_seconds": 17.288851400022395,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 180
+        },
+        "prompt_chars": 1566,
+        "queue_wait_seconds": 1.610000617802143e-05
+      }
+    }
+  ],
+  "model_load_seconds": 51.32306399999652,
+  "failures": []
+}

@@ -1,0 +1,57 @@
+{
+  "qualification": "Controlled equivalent-draft software probe only. Not a model response or educator gold.",
+  "question": "For CO(g) + Cl2(g) <=> COCl2(g), compress an ideal gas mixture at equilibrium at constant temperature. State the shift and whether K changes.",
+  "implicit_label": {
+    "checked": true,
+    "valid": false,
+    "issues": [
+      {
+        "code": "equilibrium_constant",
+        "message": "For this school-level ideal-gas model, pressure/volume may shift position, but K is unchanged at constant temperature. Distinguish K from Q."
+      }
+    ],
+    "topics": [
+      "ideal-gas equilibrium at fixed temperature"
+    ],
+    "gas_equilibrium_context": {
+      "status": "supported",
+      "reason": "",
+      "reference": {
+        "reactant_gas_moles": 2,
+        "product_gas_moles": 1,
+        "all_species_gaseous": true,
+        "assumption": "Ideal gases at fixed temperature; pure condensed-phase activities unchanged, with both phases present. K is unchanged. Initial equilibrium and eventual re-equilibration are assumed.",
+        "expected_shift": "products",
+        "mechanism": "compression",
+        "partial_pressure_change": "increased",
+        "initial_reaction_quotient_change": "decreased",
+        "mechanics": "Before re-equilibration, uniform partial-pressure scaling s gives Q_new/Q_old = s^(product gas coefficients - reactant gas coefficients). Stoichiometric coefficients do not supply mixture mole fractions."
+      }
+    },
+    "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+  },
+  "explicit_label": {
+    "checked": true,
+    "valid": true,
+    "issues": [],
+    "topics": [
+      "ideal-gas equilibrium at fixed temperature"
+    ],
+    "gas_equilibrium_context": {
+      "status": "supported",
+      "reason": "",
+      "reference": {
+        "reactant_gas_moles": 2,
+        "product_gas_moles": 1,
+        "all_species_gaseous": true,
+        "assumption": "Ideal gases at fixed temperature; pure condensed-phase activities unchanged, with both phases present. K is unchanged. Initial equilibrium and eventual re-equilibration are assumed.",
+        "expected_shift": "products",
+        "mechanism": "compression",
+        "partial_pressure_change": "increased",
+        "initial_reaction_quotient_change": "decreased",
+        "mechanics": "Before re-equilibration, uniform partial-pressure scaling s gives Q_new/Q_old = s^(product gas coefficients - reactant gas coefficients). Stoichiometric coefficients do not supply mixture mole fractions."
+      }
+    },
+    "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+  }
+}

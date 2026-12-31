@@ -1,0 +1,110 @@
+- generic: BoloMedha
+- paragraph: Speak. Explore. Understand.
+- paragraph: Your learning space
+- button "Help for Your learning space":
+- radiogroup "Your learning space":
+  - radio "Explore" [checked]
+  - paragraph: Explore
+  - radio "Tutor"
+  - paragraph: Tutor
+- paragraph: Appearance
+- button "Help for Appearance":
+- radiogroup "Appearance":
+  - radio "Light" [checked]
+  - paragraph: Light
+  - radio "Dark"
+  - paragraph: Dark
+- separator
+- paragraph: English tutoring · Hindi & Hinglish text experimental
+- paragraph: Offline English voice commands are available inside supported visuals. Spoken questions and read-aloud answers are not configured.
+- generic "keyboard_arrow_right Learning resources":
+  - generic: keyboard_arrow_right
+  - paragraph: Learning resources
+- generic "keyboard_arrow_right Current language support":
+  - generic: keyboard_arrow_right
+  - paragraph: Current language support
+- generic "keyboard_arrow_right Language preferences / भाषा प्राथमिकताएँ":
+  - generic: keyboard_arrow_right
+  - paragraph: Language preferences / भाषा प्राथमिकताएँ
+- generic "keyboard_arrow_right Recent prompts · this session":
+  - generic: keyboard_arrow_right
+  - paragraph: Recent prompts · this session
+- banner:
+  - button "Main menu":
+- heading "BoloMedha" [level=1]:
+  - text: BoloMedha
+  - link "Link to heading":
+    - /url: "#bolo-medha"
+- paragraph: India's Multilingual Voice AI-Powered Intelligent Tutoring Platform for K-12 Students
+- paragraph: Mathematics · Physics · Chemistry · Biology · Computer Science
+- paragraph: LEARNING, AT YOUR PACE
+- heading "Let curiosity lead the way." [level=2]:
+  - text: Let curiosity lead the way.
+  - link "Link to heading":
+    - /url: "#let-curiosity-lead-the-way"
+- paragraph: Ask a question. Follow the reasoning. Explore it visually.
+- generic: Five subjects
+- generic: Interactive visuals
+- generic: Your language preferences
+- heading "Where shall we begin?" [level=3]:
+  - text: Where shall we begin?
+  - link "Link to heading":
+    - /url: "#where-shall-we-begin"
+- paragraph: Choose a subject for question ideas. You can ask about any of the five subjects in the tutor.
+- generic: ∑
+- button "Mathematics":
+  - paragraph: Mathematics
+- paragraph: Patterns, proofs & possibilities
+- generic: φ
+- button "Physics":
+  - paragraph: Physics
+- paragraph: Discover how the world works
+- generic: ⌬
+- button "Chemistry":
+  - paragraph: Chemistry
+- paragraph: Explore matter & molecules
+- generic: ✧
+- button "Biology":
+  - paragraph: Biology
+- paragraph: Look closer at living systems
+- generic: "{ }"
+- button "Computer Science":
+  - paragraph: Computer Science
+- paragraph: Think in steps, build ideas
+- paragraph:
+  - strong: Try a question in Mathematics
+- button "Plot y = x² − 4 and explain its vertex and roots.":
+  - paragraph: Plot y = x² − 4 and explain its vertex and roots.
+- button "Solve x^2-5*x+6=0 and explain the factorization.":
+  - paragraph: Solve x^2-5*x+6=0 and explain the factorization.
+- heading "Ask BoloMedha" [level=3]:
+  - text: Ask BoloMedha
+  - link "Link to heading":
+    - /url: "#ask-bolo-medha"
+- paragraph: Explanation language
+- button "Help for Explanation language":
+- combobox "Explanation language": English
+- button "Open":
+- paragraph: English supported · हिन्दी / Hinglish experimental
+- paragraph: Your educational question
+- textbox "Your educational question":
+  - /placeholder: What are you curious about? Include the known values, complete question and any answer choices.
+  - text: Human heart ka diagram dikhao.
+- paragraph: "Detected/input language: Hinglish. Curated Roman-Hindi markers; manual language selection can correct this hint."
+- generic "keyboard_arrow_down English interpretation for classifiers and scientific tools" [active]:
+  - generic: keyboard_arrow_down
+  - paragraph: English interpretation for classifiers and scientific tools
+- status:
+  - paragraph: The original question is preserved. Translation may change meaning even when numbers match. Read and confirm the English interpretation before solving; no classifier runs on an unconfirmed translation.
+- button "Prepare English interpretation":
+  - paragraph: Prepare English interpretation
+- button "✨ Classify & Generate Answer" [disabled]:
+  - generic "✨ Classify & Generate Answer":
+    - paragraph: ✨ Classify & Generate Answer
+- button "↺ New question":
+  - generic "↺ New question":
+    - paragraph: ↺ New question
+- paragraph: English microphone commands are inside supported visuals. Voice question dictation and read-aloud are not configured.
+- separator
+- paragraph: BoloMedha · Speak. Explore. Understand.
+- paragraph: AI explanations can contain mistakes. Checks cover supported calculations and facts, not every statement. Ask a teacher when you are unsure.

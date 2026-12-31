@@ -1,0 +1,11 @@
+{
+  "01_educational_models\\experiments\\phase9a_20261130\\full_responses.jsonl": "754dce502757c94facfb6e75a43e595570db4dc3d2d8229ec99e19aa5a38394c",
+  "01_educational_models\\experiments\\phase9a_20261130\\benchmark_150.json": "14f717290dce71ca7a7464162978e27c4ae42d162b077c9fe959df69bd8a2c12",
+  "01_educational_models\\experiments\\phase9a_20261130\\benchmark_manifest.json": "6d55fc5ebf1b382a21025ef94240ba6de7425f0184b8bdc4b8e786b33b85c383",
+  "01_educational_models\\experiments\\phase9a_20261130\\pilot_responses.jsonl": "67b2f48fbd9d65c9b5383c1a6fafa778248676a8c857bf0736296abe8f46e188",
+  "01_educational_models\\experiments\\phase9a_20261130\\full_metrics.json": "5642708c401f6060eb1501920b59e3c04c2b7e44e7160e918caf4293202ce6f2",
+  "01_educational_models\\src\\multilingual\\translation.py": "de9ca1c769f62b1641cbfec9e02c49aba07b90f6d969fbe97115f4d1cda35dd0",
+  "01_educational_models\\src\\multilingual\\streamlit_ui.py": "7628b713e3314f7ab0e19e56e3aa3f5eeaa13d68cd368ad9da89ac5bccf10671",
+  "01_educational_models\\src\\multilingual\\config.py": "062601e533da1931864250224168860b088fde9c2da5dc4ade8507f0e07a6150",
+  "tests\\test_multilingual_phase9a.py": "7b71672d038a5843e1b8d44b8e295765d63dd9f9ffeca48a04c1bc55fabf6d90"
+}

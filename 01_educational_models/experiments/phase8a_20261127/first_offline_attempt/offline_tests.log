@@ -1,0 +1,51 @@
+..........F............................................................. [  5%]
+........................................................................ [ 10%]
+........................................................................ [ 16%]
+........................................................................ [ 21%]
+........................................................................ [ 27%]
+........................................................................ [ 32%]
+........................................................................ [ 38%]
+........................................................................ [ 43%]
+........................................................................ [ 49%]
+........................................................................ [ 54%]
+........................................................................ [ 60%]
+........................................................................ [ 65%]
+........................................................................ [ 70%]
+........................................................................ [ 76%]
+........................................................................ [ 81%]
+........................................................................ [ 87%]
+........................................................................ [ 92%]
+........................................................................ [ 98%]
+.......................                                                  [100%]
+================================== FAILURES ===================================
+_ test_local_first_uses_same_checks_and_supplied_facts_without_ollama[Draw two resistors of 6 ohm and 3 ohm in series across 12 V.] _
+
+q = 'Draw two resistors of 6 ohm and 3 ohm in series across 12 V.'
+
+    @pytest.mark.parametrize('q',[
+        'Plot y=x^2-4 with roots and tangent at x=1.',
+        'Show a Punnett square for Aa × Aa.',
+        'Draw two resistors of 6 ohm and 3 ohm in parallel across 12 V.',
+        'Draw two resistors of 6 ohm and 3 ohm in series across 12 V.',
+        'Draw three resistors of 2 ohm and 4 ohm and 6 ohm in parallel across 12 V.',
+        'Draw two resistors of 6 ohm and 3 ohm in series.',
+        'Visualize bubble sort on [9,3,7,1] after every pass.',
+        'Visualize selection sort on [1e2,2e1,3] after every pass.',
+        'Visualize binary search for target=8 in [1,3,5,8,10].',
+        'Visualize binary search for target=9 in [1,3,5,8,10].',
+        'Show a reaction-energy diagram with reactants=10 kJ/mol, products=-20 kJ/mol, transition state=50 kJ/mol.',
+    ])
+    def test_local_first_uses_same_checks_and_supplied_facts_without_ollama(q):
+        client=Mock(side_effect=AssertionError('No model answer required'))
+        result=generate_answer_result(q,client=client,prefer_local=True)
+>       assert result['status']=='ok',result.get('verification')
+E       AssertionError: {'status': 'failed', 'checks_applied': ['explicit equations', 'validated visual facts'], 'issues': [{'code': 'arithmet...rministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified.'}
+E       assert 'uncertain' == 'ok'
+E         
+E         - ok
+E         + uncertain
+
+tests\test_active_development.py:68: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_active_development.py::test_local_first_uses_same_checks_and_supplied_facts_without_ollama[Draw two resistors of 6 ohm and 3 ohm in series across 12 V.]
+1 failed, 1318 passed, 20 deselected in 380.70s (0:06:20)

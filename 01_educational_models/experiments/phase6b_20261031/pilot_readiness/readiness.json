@@ -1,0 +1,52 @@
+{
+  "status": "blocked_insufficient_eligible_records",
+  "requested_total": 100,
+  "target_per_subject": 20,
+  "seed": 42,
+  "reviewable_under_existing_pilot_policy": {
+    "Biology": 443,
+    "Chemistry": 2,
+    "Computer Science": 1,
+    "Mathematics": 2,
+    "Physics": 3
+  },
+  "eligible_complete_items": {
+    "Biology": 442,
+    "Chemistry": 0,
+    "Computer Science": 0,
+    "Mathematics": 0,
+    "Physics": 0
+  },
+  "eligible_unique_families": {
+    "Biology": 345,
+    "Chemistry": 0,
+    "Computer Science": 0,
+    "Mathematics": 0,
+    "Physics": 0
+  },
+  "feasible_places_by_subject": {
+    "Biology": 20,
+    "Chemistry": 0,
+    "Computer Science": 0,
+    "Mathematics": 0,
+    "Physics": 0
+  },
+  "shortages": {
+    "Biology": 0,
+    "Chemistry": 20,
+    "Computer Science": 20,
+    "Mathematics": 20,
+    "Physics": 20
+  },
+  "exclusions": {
+    "not_training_candidate": 4046,
+    "missing_or_ambiguous_context": 22,
+    "original_options_missing_without_completeness_approval": 9
+  },
+  "selected": 0,
+  "gold_labels_created": 0,
+  "approvals_created": 0,
+  "release_fingerprint": "cc75894f8310efcd6f222c89c779597b80251129ce49d8faa8d6c7b8278ed83d",
+  "provenance_caveat": "Declared source/license metadata permits review, not a certification of underlying rights, educator labels or training eligibility.",
+  "completeness_policy": "Missing original options require explicit completeness approval; no approval is invented. Protected and validation/test records are excluded."
+}

@@ -1,0 +1,43 @@
+{
+  "question": "Draw a ray diagram of image formation through a convex lens with the object beyond 2F.",
+  "status": "unsupported",
+  "reason": "No validated template supports this requested visual. Try an explicit function, ideal resistor circuit, specified motion/energy data, balanced stoichiometry, monohybrid cross or supported algorithm.",
+  "spec_present": false,
+  "brain_facts": {
+    "brain": {
+      "labels": [
+        "Cerebrum",
+        "Diencephalon",
+        "Brainstem",
+        "Cerebellum"
+      ],
+      "functions": {
+        "Cerebrum": "Supports perception, voluntary actions and higher cognitive functions.",
+        "Diencephalon": "Includes the thalamus and hypothalamus.",
+        "Brainstem": "Connects brain regions to the spinal cord.",
+        "Cerebellum": "Contributes to coordination and balance."
+      },
+      "links": [],
+      "quality": "simplified_schematic",
+      "review": "source_checked_educator_pending"
+    }
+  },
+  "original_visual_kinds": [
+    "anatomy",
+    "binary_search",
+    "chemical_equation",
+    "circuit",
+    "flowchart",
+    "function",
+    "information_flow",
+    "molecule",
+    "motion",
+    "ohm",
+    "organic_reaction",
+    "periodic_trend",
+    "punnett",
+    "reaction_energy",
+    "sorting",
+    "stoichiometry"
+  ]
+}

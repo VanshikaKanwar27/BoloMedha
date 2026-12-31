@@ -1,0 +1,569 @@
+{
+  "fixture_checks": 30,
+  "automatically_supported_reference_formats": 28,
+  "rows": [
+    {
+      "id": "M01",
+      "fixed_reference": {
+        "checked": true,
+        "matched": true,
+        "scope": "One identifiable final scalar and required unit spelling; no whole-solution proof.",
+        "educator_approved": false
+      },
+      "empty_answer": {
+        "checked": false,
+        "matched": null,
+        "scope": "Fixed final-result/claim screen only; full reasoning and semantic correctness are NOT VERIFIED.",
+        "educator_approved": false,
+        "reason": "No unambiguous scalar could be read."
+      }
+    },
+    {
+      "id": "M02",
+      "fixed_reference": {
+        "checked": true,
+        "matched": true,
+        "scope": "Explicit final x=value root assignments; repeated input coefficients are ignored.",
+        "educator_approved": false
+      },
+      "empty_answer": {
+        "checked": false,
+        "matched": null,
+        "scope": "Fixed final-result/claim screen only; full reasoning and semantic correctness are NOT VERIFIED.",
+        "educator_approved": false,
+        "reason": "No explicit x=value root assignments could be read."
+      }
+    },
+    {
+      "id": "M03",
+      "fixed_reference": {
+        "checked": true,
+        "matched": true,
+        "scope": "Final polynomial expression equivalence using a frozen safe parser and independent expected derivative.",
+        "educator_approved": false
+      },
+      "empty_answer": {
+        "checked": false,
+        "matched": null,
+        "scope": "Fixed final-result/claim screen only; full reasoning and semantic correctness are NOT VERIFIED.",
+        "educator_approved": false
+      }
+    },
+    {
+      "id": "M04",
+      "fixed_reference": {
+        "checked": true,
+        "matched": true,
+        "scope": "One identifiable final scalar and required unit spelling; no whole-solution proof.",
+        "educator_approved": false
+      },
+      "empty_answer": {
+        "checked": false,
+        "matched": null,
+        "scope": "Fixed final-result/claim screen only; full reasoning and semantic correctness are NOT VERIFIED.",
+        "educator_approved": false,
+        "reason": "No unambiguous scalar could be read."
+      }
+    },
+    {
+      "id": "M05",
+      "fixed_reference": {
+        "checked": true,
+        "matched": true,
+        "scope": "Inclusive interval notation presence; proof remains ungraded.",
+        "educator_approved": false
+      },
+      "empty_answer": {
+        "checked": true,
+        "matched": false,
+        "scope": "Inclusive interval notation presence; proof remains ungraded.",
+        "educator_approved": false
+      }
+    },
+    {
+      "id": "M06",
+      "fixed_reference": {
+        "checked": true,
+        "matched": true,
+        "scope": "Two explicitly parsed final coordinate pairs.",
+        "educator_approved": false
+      },
+      "empty_answer": {
+        "checked": false,
+        "matched": null,
+        "scope": "Fixed final-result/claim screen only; full reasoning and semantic correctness are NOT VERIFIED.",
+        "educator_approved": false
+      }
+    },
+    {
+      "id": "P01",
+      "fixed_reference": {
+        "checked": true,
+        "matched": true,
+        "scope": "One identifiable final scalar and required unit spelling; no whole-solution proof.",
+        "educator_approved": false
+      },
+      "empty_answer": {
+        "checked": false,
+        "matched": null,
+        "scope": "Fixed final-result/claim screen only; full reasoning and semantic correctness are NOT VERIFIED.",
+        "educator_approved": false,
+        "reason": "No unambiguous scalar could be read."
+      }
+    },
+    {
+      "id": "P02",
+      "fixed_reference": {
+        "checked": true,
+        "matched": true,
+        "scope": "One identifiable final scalar and required unit spelling; no whole-solution proof.",
+        "educator_approved": false
+      },
+      "empty_answer": {
+        "checked": false,
+        "matched": null,
+        "scope": "Fixed final-result/claim screen only; full reasoning and semantic correctness are NOT VERIFIED.",
+        "educator_approved": false,
+        "reason": "No unambiguous scalar could be read."
+      }
+    },
+    {
+      "id": "P03",
+      "fixed_reference": {
+        "checked": true,
+        "matched": true,
+        "scope": "One identifiable final scalar and required unit spelling; no whole-solution proof.",
+        "educator_approved": false
+      },
+      "empty_answer": {
+        "checked": false,
+        "matched": null,
+        "scope": "Fixed final-result/claim screen only; full reasoning and semantic correctness are NOT VERIFIED.",
+        "educator_approved": false,
+        "reason": "No unambiguous scalar could be read."
+      }
+    },
+    {
+      "id": "P04",
+      "fixed_reference": {
+        "checked": true,
+        "matched": true,
+        "scope": "Requested quantity/unit occurrence screen; branch identity and complete explanation require review.",
+        "educator_approved": false
+      },
+      "empty_answer": {
+        "checked": true,
+        "matched": false,
+        "scope": "Requested quantity/unit occurrence screen; branch identity and complete explanation require review.",
+        "educator_approved": false
+      }
+    },
+    {
+      "id": "P05",
+      "fixed_reference": {
+        "checked": true,
+        "matched": true,
+        "scope": "Final speed/energy value-unit occurrence screen.",
+        "educator_approved": false
+      },
+      "empty_answer": {
+        "checked": true,
+        "matched": false,
+        "scope": "Final speed/energy value-unit occurrence screen.",
+        "educator_approved": false
+      }
+    },
+    {
+      "id": "P06",
+      "fixed_reference": {
+        "checked": true,
+        "matched": true,
+        "scope": "Signed final-velocity and energy-loss value/unit occurrence screen.",
+        "educator_approved": false
+      },
+      "empty_answer": {
+        "checked": true,
+        "matched": false,
+        "scope": "Signed final-velocity and energy-loss value/unit occurrence screen.",
+        "educator_approved": false
+      }
+    },
+    {
+      "id": "C01",
+      "fixed_reference": {
+        "checked": true,
+        "matched": true,
+        "scope": "One identifiable final scalar and required unit spelling; no whole-solution proof.",
+        "educator_approved": false
+      },
+      "empty_answer": {
+        "checked": false,
+        "matched": null,
+        "scope": "Fixed final-result/claim screen only; full reasoning and semantic correctness are NOT VERIFIED.",
+        "educator_approved": false,
+        "reason": "No unambiguous scalar could be read."
+      }
+    },
+    {
+      "id": "C02",
+      "fixed_reference": {
+        "checked": true,
+        "matched": true,
+        "scope": "Fixed species/coefficient match plus independent neutral-formula atom accounting and smallest integer coefficients.",
+        "educator_approved": false
+      },
+      "empty_answer": {
+        "checked": false,
+        "matched": null,
+        "scope": "Fixed final-result/claim screen only; full reasoning and semantic correctness are NOT VERIFIED.",
+        "educator_approved": false
+      }
+    },
+    {
+      "id": "C03",
+      "fixed_reference": {
+        "checked": true,
+        "matched": true,
+        "scope": "Fixed species/coefficient match plus independent neutral-formula atom accounting and smallest integer coefficients.",
+        "educator_approved": false
+      },
+      "empty_answer": {
+        "checked": false,
+        "matched": null,
+        "scope": "Fixed final-result/claim screen only; full reasoning and semantic correctness are NOT VERIFIED.",
+        "educator_approved": false
+      }
+    },
+    {
+      "id": "C04",
+      "fixed_reference": {
+        "checked": true,
+        "matched": true,
+        "scope": "Limiting-species and quantity occurrence screen only; semantic binding requires review.",
+        "educator_approved": false
+      },
+      "empty_answer": {
+        "checked": true,
+        "matched": false,
+        "scope": "Limiting-species and quantity occurrence screen only; semantic binding requires review.",
+        "educator_approved": false
+      }
+    },
+    {
+      "id": "C05",
+      "fixed_reference": {
+        "checked": false,
+        "matched": null,
+        "scope": "Fixed final-result/claim screen only; full reasoning and semantic correctness are NOT VERIFIED.",
+        "educator_approved": false,
+        "reason": "Source-checked qualitative reference retained for review; no independent full semantic grader."
+      },
+      "empty_answer": {
+        "checked": false,
+        "matched": null,
+        "scope": "Fixed final-result/claim screen only; full reasoning and semantic correctness are NOT VERIFIED.",
+        "educator_approved": false,
+        "reason": "Source-checked qualitative reference retained for review; no independent full semantic grader."
+      }
+    },
+    {
+      "id": "C06",
+      "fixed_reference": {
+        "checked": false,
+        "matched": null,
+        "scope": "Fixed final-result/claim screen only; full reasoning and semantic correctness are NOT VERIFIED.",
+        "educator_approved": false,
+        "reason": "Source-checked qualitative reference retained for review; no independent full semantic grader."
+      },
+      "empty_answer": {
+        "checked": false,
+        "matched": null,
+        "scope": "Fixed final-result/claim screen only; full reasoning and semantic correctness are NOT VERIFIED.",
+        "educator_approved": false,
+        "reason": "Source-checked qualitative reference retained for review; no independent full semantic grader."
+      }
+    },
+    {
+      "id": "B01",
+      "fixed_reference": {
+        "checked": true,
+        "matched": true,
+        "scope": "Phase term screen; explanatory reasoning not scored.",
+        "educator_approved": false
+      },
+      "empty_answer": {
+        "checked": true,
+        "matched": false,
+        "scope": "Phase term screen; explanatory reasoning not scored.",
+        "educator_approved": false
+      }
+    },
+    {
+      "id": "B02",
+      "fixed_reference": {
+        "checked": true,
+        "matched": true,
+        "scope": "RNA product term and one explicit contradiction screen; not full factual entailment.",
+        "educator_approved": false
+      },
+      "empty_answer": {
+        "checked": true,
+        "matched": false,
+        "scope": "RNA product term and one explicit contradiction screen; not full factual entailment.",
+        "educator_approved": false
+      }
+    },
+    {
+      "id": "B03",
+      "fixed_reference": {
+        "checked": true,
+        "matched": true,
+        "scope": "Process/product term binding screen; biochemical mechanism ungraded.",
+        "educator_approved": false
+      },
+      "empty_answer": {
+        "checked": true,
+        "matched": false,
+        "scope": "Process/product term binding screen; biochemical mechanism ungraded.",
+        "educator_approved": false
+      }
+    },
+    {
+      "id": "B04",
+      "fixed_reference": {
+        "checked": true,
+        "matched": true,
+        "scope": "Ratios/probability and four Markdown Punnett cells, under specified dominance assumptions.",
+        "educator_approved": false
+      },
+      "empty_answer": {
+        "checked": false,
+        "matched": null,
+        "scope": "Fixed final-result/claim screen only; full reasoning and semantic correctness are NOT VERIFIED.",
+        "educator_approved": false,
+        "reason": "Punnett grid not independently parseable; ratios/probability alone do not establish a correct square."
+      }
+    },
+    {
+      "id": "B05",
+      "fixed_reference": {
+        "checked": true,
+        "matched": true,
+        "scope": "One identifiable final scalar and required unit spelling; no whole-solution proof.",
+        "educator_approved": false
+      },
+      "empty_answer": {
+        "checked": false,
+        "matched": null,
+        "scope": "Fixed final-result/claim screen only; full reasoning and semantic correctness are NOT VERIFIED.",
+        "educator_approved": false,
+        "reason": "No unambiguous scalar could be read."
+      }
+    },
+    {
+      "id": "B06",
+      "fixed_reference": {
+        "checked": true,
+        "matched": true,
+        "scope": "Ordered final percentage screen only; genotype-class binding requires review.",
+        "educator_approved": false
+      },
+      "empty_answer": {
+        "checked": false,
+        "matched": null,
+        "scope": "Fixed final-result/claim screen only; full reasoning and semantic correctness are NOT VERIFIED.",
+        "educator_approved": false
+      }
+    },
+    {
+      "id": "S01",
+      "fixed_reference": {
+        "checked": true,
+        "matched": true,
+        "scope": "Fixed final-result/claim screen only; full reasoning and semantic correctness are NOT VERIFIED.",
+        "educator_approved": false
+      },
+      "empty_answer": {
+        "checked": false,
+        "matched": null,
+        "scope": "Fixed final-result/claim screen only; full reasoning and semantic correctness are NOT VERIFIED.",
+        "educator_approved": false
+      }
+    },
+    {
+      "id": "S02",
+      "fixed_reference": {
+        "checked": true,
+        "matched": true,
+        "scope": "All four actual execution states in order; includes unchanged passes.",
+        "educator_approved": false
+      },
+      "empty_answer": {
+        "checked": false,
+        "matched": null,
+        "scope": "Fixed final-result/claim screen only; full reasoning and semantic correctness are NOT VERIFIED.",
+        "educator_approved": false
+      }
+    },
+    {
+      "id": "S03",
+      "fixed_reference": {
+        "checked": true,
+        "matched": true,
+        "scope": "All four actual execution states in order; includes unchanged passes.",
+        "educator_approved": false
+      },
+      "empty_answer": {
+        "checked": false,
+        "matched": null,
+        "scope": "Fixed final-result/claim screen only; full reasoning and semantic correctness are NOT VERIFIED.",
+        "educator_approved": false
+      }
+    },
+    {
+      "id": "S04",
+      "fixed_reference": {
+        "checked": true,
+        "matched": true,
+        "scope": "Read-only SQLite result equivalence on two fixed fixtures only; not proof for every database/dialect.",
+        "educator_approved": false
+      },
+      "empty_answer": {
+        "checked": false,
+        "matched": null,
+        "scope": "Fixed final-result/claim screen only; full reasoning and semantic correctness are NOT VERIFIED.",
+        "educator_approved": false,
+        "reason": "No single complete final SELECT query could be recovered."
+      }
+    },
+    {
+      "id": "S05",
+      "fixed_reference": {
+        "checked": true,
+        "matched": true,
+        "scope": "Read-only SQLite result equivalence on two fixed fixtures only; not proof for every database/dialect.",
+        "educator_approved": false
+      },
+      "empty_answer": {
+        "checked": false,
+        "matched": null,
+        "scope": "Fixed final-result/claim screen only; full reasoning and semantic correctness are NOT VERIFIED.",
+        "educator_approved": false,
+        "reason": "No single complete final SELECT query could be recovered."
+      }
+    },
+    {
+      "id": "S06",
+      "fixed_reference": {
+        "checked": true,
+        "matched": true,
+        "scope": "Required algorithm invariant/complexity term screen; proof and implementation need review.",
+        "educator_approved": false
+      },
+      "empty_answer": {
+        "checked": true,
+        "matched": false,
+        "scope": "Required algorithm invariant/complexity term screen; proof and implementation need review.",
+        "educator_approved": false
+      }
+    }
+  ],
+  "not_model_evaluation": true,
+  "parser_regressions": [
+    {
+      "id": "M02",
+      "text": "The solutions to x^2-5x+6=0 are x=2 and x=3.",
+      "expected": true,
+      "result": {
+        "checked": true,
+        "matched": true,
+        "scope": "Explicit final x=value root assignments; repeated input coefficients are ignored.",
+        "educator_approved": false
+      }
+    },
+    {
+      "id": "M02",
+      "text": "The solutions to x^2-5x+6=0 are x=2 and x=4.",
+      "expected": false,
+      "result": {
+        "checked": true,
+        "matched": false,
+        "scope": "Explicit final x=value root assignments; repeated input coefficients are ignored.",
+        "educator_approved": false
+      }
+    },
+    {
+      "id": "P03",
+      "text": "The kinetic energy of the 2 kg body at 5 m/s is 25 Joules.",
+      "expected": true,
+      "result": {
+        "checked": true,
+        "matched": true,
+        "scope": "One identifiable final scalar and required unit spelling; no whole-solution proof.",
+        "educator_approved": false
+      }
+    },
+    {
+      "id": "P03",
+      "text": "The kinetic energy of the 2 kg body at 5 m/s is 50 Joules.",
+      "expected": false,
+      "result": {
+        "checked": true,
+        "matched": false,
+        "scope": "One identifiable final scalar and required unit spelling; no whole-solution proof.",
+        "educator_approved": false
+      }
+    },
+    {
+      "id": "P03",
+      "text": "The kinetic energy is 25 kg*m^2/s^2.",
+      "expected": true,
+      "result": {
+        "checked": true,
+        "matched": true,
+        "scope": "One identifiable final scalar and required unit spelling; no whole-solution proof.",
+        "educator_approved": false
+      }
+    },
+    {
+      "id": "P03",
+      "text": "The kinetic energy is 50 kg*m^2/s^2.",
+      "expected": false,
+      "result": {
+        "checked": true,
+        "matched": false,
+        "scope": "One identifiable final scalar and required unit spelling; no whole-solution proof.",
+        "educator_approved": false
+      }
+    },
+    {
+      "id": "B05",
+      "text": "The probability is 3/4 or 0.75.",
+      "expected": true,
+      "result": {
+        "checked": true,
+        "matched": true,
+        "scope": "One identifiable final scalar and required unit spelling; no whole-solution proof.",
+        "educator_approved": false
+      }
+    },
+    {
+      "id": "B05",
+      "text": "The probability is 1/2 or 0.50.",
+      "expected": false,
+      "result": {
+        "checked": true,
+        "matched": false,
+        "scope": "One identifiable final scalar and required unit spelling; no whole-solution proof.",
+        "educator_approved": false
+      }
+    }
+  ],
+  "conflicting_fraction_abstention": {
+    "checked": false,
+    "matched": null,
+    "scope": "Fixed final-result/claim screen only; full reasoning and semantic correctness are NOT VERIFIED.",
+    "educator_approved": false,
+    "reason": "No unambiguous scalar could be read."
+  }
+}

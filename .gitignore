@@ -1,0 +1,32 @@
+venv/
+.env
+.env.*
+!.env.*.example
+.streamlit/secrets.toml
+**/secrets.toml
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+pytest-cache-files-*/
+01_educational_models/rag_index/
+01_educational_models/training/.venv-sft/
+01_educational_models/training/acquired/
+01_educational_models/training/prepared/
+01_educational_models/training/candidates/
+01_educational_models/training/tokenizers/
+01_educational_models/training/pilots/
+01_educational_models/training/.venv-gpu/
+# Local trained models: hosted separately
+01_educational_models/models/
+# Local datasets and generated artifacts
+01_educational_models/datasets/
+01_educational_models/rag_index/
+reports/
+backups/
+# Pytest temporary directories
+.pytest_*/
+# Local environments and caches
+.venv/
+venv/
+__pycache__/

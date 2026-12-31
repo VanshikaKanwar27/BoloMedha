@@ -1,0 +1,977 @@
+{
+  "protected": [
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\jee_difficulty_balanced.joblib",
+      "unchanged": true,
+      "expected": "83ca904a0cfb4c2555a551b8dce405d06ca06dcc18808f12a3c53c4003636126",
+      "actual": "83ca904a0cfb4c2555a551b8dce405d06ca06dcc18808f12a3c53c4003636126",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\jee_difficulty_baseline.joblib",
+      "unchanged": true,
+      "expected": "126274e12b14c79878823395faefc7f616a50c96fb8eb5a52dc22c49e86ca9b0",
+      "actual": "126274e12b14c79878823395faefc7f616a50c96fb8eb5a52dc22c49e86ca9b0",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\jee_difficulty_mlp.joblib",
+      "unchanged": true,
+      "expected": "e8176479d97be203c9a1f1065c0f6ee911631742e24386f30e112c453ff72668",
+      "actual": "e8176479d97be203c9a1f1065c0f6ee911631742e24386f30e112c453ff72668",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\jee_math_topic_balanced_logistic_regression.joblib",
+      "unchanged": true,
+      "expected": "7f5723a323b44623beb75228aad3d7a38cbbb3a814fee9df47ca109a0bbcbc70",
+      "actual": "7f5723a323b44623beb75228aad3d7a38cbbb3a814fee9df47ca109a0bbcbc70",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\jee_math_topic_baseline.joblib",
+      "unchanged": true,
+      "expected": "bb699a2d16d70dbf804ec2440385881ee297617d63f4a0dc43dd9f09026fcc68",
+      "actual": "bb699a2d16d70dbf804ec2440385881ee297617d63f4a0dc43dd9f09026fcc68",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\jee_math_topic_mlp.joblib",
+      "unchanged": true,
+      "expected": "f0597f5a7458b5aa4d3fddf6439b92005edcd709938506588a6adcfcf60bcbbe",
+      "actual": "f0597f5a7458b5aa4d3fddf6439b92005edcd709938506588a6adcfcf60bcbbe",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\jee_physics_topic_balanced.joblib",
+      "unchanged": true,
+      "expected": "3892fea6ce2f2efcc6933f8ff9eeab1a65aa2cbf0326a503192d46ba87e4b711",
+      "actual": "3892fea6ce2f2efcc6933f8ff9eeab1a65aa2cbf0326a503192d46ba87e4b711",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\jee_physics_topic_baseline.joblib",
+      "unchanged": true,
+      "expected": "5b2266ada5563359aeaec404735523668f7ae8424bd2d3c8332cdee9cb618180",
+      "actual": "5b2266ada5563359aeaec404735523668f7ae8424bd2d3c8332cdee9cb618180",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\jee_physics_topic_mlp.joblib",
+      "unchanged": true,
+      "expected": "b762fa41e96a0ea856fea6cf2bce45f00e99afbd373e5f2d5bf45fa899fbac56",
+      "actual": "b762fa41e96a0ea856fea6cf2bce45f00e99afbd373e5f2d5bf45fa899fbac56",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\mmlu_subject_classifier_balanced.joblib",
+      "unchanged": true,
+      "expected": "7669d7ffed6fd2769091964db0cda656b1e5d1703d9c72c2cbd76a70d5c39200",
+      "actual": "7669d7ffed6fd2769091964db0cda656b1e5d1703d9c72c2cbd76a70d5c39200",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\mmlu_subject_classifier_baseline.joblib",
+      "unchanged": true,
+      "expected": "3cc8dd6c63822b7798454fc8737d143e6810553174977e130c82d777039b8c34",
+      "actual": "3cc8dd6c63822b7798454fc8737d143e6810553174977e130c82d777039b8c34",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\mmlu_subject_classifier_mlp.joblib",
+      "unchanged": true,
+      "expected": "20ecf9b39ee826c80cd838671349457fd6b9da4a306494c215e69e84b552e33d",
+      "actual": "20ecf9b39ee826c80cd838671349457fd6b9da4a306494c215e69e84b552e33d",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\subject_classifier_baseline.joblib",
+      "unchanged": true,
+      "expected": "89b3db1aa501d99df2f16b7aa8d0667919407669b607df0dd1c1c7092f663698",
+      "actual": "89b3db1aa501d99df2f16b7aa8d0667919407669b607df0dd1c1c7092f663698",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\jee_difficulty_distilbert\\config.json",
+      "unchanged": true,
+      "expected": "1924bbf76f3fbb0b8818a1398a2bafc8295bfc9a2d28445505c731e9da6712e0",
+      "actual": "1924bbf76f3fbb0b8818a1398a2bafc8295bfc9a2d28445505c731e9da6712e0",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\jee_difficulty_distilbert\\model.safetensors",
+      "unchanged": true,
+      "expected": "60571ab126e0c332b90b012da28a29731d2512da42aefff096b214ac91b88488",
+      "actual": "60571ab126e0c332b90b012da28a29731d2512da42aefff096b214ac91b88488",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\jee_difficulty_distilbert\\tokenizer.json",
+      "unchanged": true,
+      "expected": "2fc687b11de0bc1b3d8348f92e3b49ef1089a621506c7661fbf3248fcd54947e",
+      "actual": "2fc687b11de0bc1b3d8348f92e3b49ef1089a621506c7661fbf3248fcd54947e",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\jee_difficulty_distilbert\\tokenizer_config.json",
+      "unchanged": true,
+      "expected": "71cd48543bec670f50e0c9c3556df16b1f58ea720ead6a1b4675f08870c60b17",
+      "actual": "71cd48543bec670f50e0c9c3556df16b1f58ea720ead6a1b4675f08870c60b17",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\jee_physics_topic_distilbert\\config.json",
+      "unchanged": true,
+      "expected": "b99d452fea309c3baac9155de1071b7e8ae1aed609dc3b3f95d8698a75aea79e",
+      "actual": "b99d452fea309c3baac9155de1071b7e8ae1aed609dc3b3f95d8698a75aea79e",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\jee_physics_topic_distilbert\\model.safetensors",
+      "unchanged": true,
+      "expected": "7ed5749e2940a95c4aec772c9d41015376998365eec4e7739617a17e12d6b466",
+      "actual": "7ed5749e2940a95c4aec772c9d41015376998365eec4e7739617a17e12d6b466",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\jee_physics_topic_distilbert\\tokenizer.json",
+      "unchanged": true,
+      "expected": "f83a7f24eee69f73e1a5cad5a09dac6e3c6731c461540cb3498b22285d3ca6ed",
+      "actual": "f83a7f24eee69f73e1a5cad5a09dac6e3c6731c461540cb3498b22285d3ca6ed",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\jee_physics_topic_distilbert\\tokenizer_config.json",
+      "unchanged": true,
+      "expected": "71cd48543bec670f50e0c9c3556df16b1f58ea720ead6a1b4675f08870c60b17",
+      "actual": "71cd48543bec670f50e0c9c3556df16b1f58ea720ead6a1b4675f08870c60b17",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\jee_physics_topic_distilbert\\training_args.bin",
+      "unchanged": true,
+      "expected": "39cd12ba644a40fefb6942ced7b0d8f34696ef34b25f127880937e3ba451798d",
+      "actual": "39cd12ba644a40fefb6942ced7b0d8f34696ef34b25f127880937e3ba451798d",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\mmlu_distilbert\\config.json",
+      "unchanged": true,
+      "expected": "bfed883f714d051991c12cf541fbc5396c4b1a85d0e73abee9ba6c47e332e295",
+      "actual": "bfed883f714d051991c12cf541fbc5396c4b1a85d0e73abee9ba6c47e332e295",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\mmlu_distilbert\\label_mapping.json",
+      "unchanged": true,
+      "expected": "0f19c4ac2078d7f195452e5eab533817dce813e19144cbb378a120bd7741ba55",
+      "actual": "0f19c4ac2078d7f195452e5eab533817dce813e19144cbb378a120bd7741ba55",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\mmlu_distilbert\\model.safetensors",
+      "unchanged": true,
+      "expected": "0b848c55824038e055526db787cd632c10254c8fd726fbc7bfb320fcb64e05eb",
+      "actual": "0b848c55824038e055526db787cd632c10254c8fd726fbc7bfb320fcb64e05eb",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\mmlu_distilbert\\tokenizer.json",
+      "unchanged": true,
+      "expected": "da0e79933b9ed51798a3ae27893d3c5fa4a201126cef75586296df9b4d2c62a0",
+      "actual": "da0e79933b9ed51798a3ae27893d3c5fa4a201126cef75586296df9b4d2c62a0",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\mmlu_distilbert\\tokenizer_config.json",
+      "unchanged": true,
+      "expected": "71cd48543bec670f50e0c9c3556df16b1f58ea720ead6a1b4675f08870c60b17",
+      "actual": "71cd48543bec670f50e0c9c3556df16b1f58ea720ead6a1b4675f08870c60b17",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\robovaani_chapter_pilot_30.csv",
+      "unchanged": true,
+      "expected": "4ba34756d4f8b9e16d82df2c3e43e675ff22adf2b56eb61db3b9c92542a4007f",
+      "actual": "4ba34756d4f8b9e16d82df2c3e43e675ff22adf2b56eb61db3b9c92542a4007f",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\sample_questions.csv",
+      "unchanged": true,
+      "expected": "3e70f778a5f78c1f9d553001f0985f56c385c0c3a4bb66140dd2a7ac03470923",
+      "actual": "3e70f778a5f78c1f9d553001f0985f56c385c0c3a4bb66140dd2a7ac03470923",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\evaluation\\annotation_template.csv",
+      "unchanged": true,
+      "expected": "2422f8610492fe5548cf4842f35676a56291ce8f8aa58aa30bb6ab9e94a4f6a6",
+      "actual": "2422f8610492fe5548cf4842f35676a56291ce8f8aa58aa30bb6ab9e94a4f6a6",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\evaluation\\DATASET_CARD.md",
+      "unchanged": true,
+      "expected": "b6bc6d3ac4509807e9873516507f4d34b5b3546435e6b60b8140471851b4b7c2",
+      "actual": "b6bc6d3ac4509807e9873516507f4d34b5b3546435e6b60b8140471851b4b7c2",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\evaluation\\educational_v1.csv",
+      "unchanged": true,
+      "expected": "8e2096546dcfa899dad20cc937fd6694fc9a098d9ab2b688b19afb5cf5cbfcab",
+      "actual": "8e2096546dcfa899dad20cc937fd6694fc9a098d9ab2b688b19afb5cf5cbfcab",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\expanded\\protected_evaluation_questions.csv",
+      "unchanged": true,
+      "expected": "a2ce2c6da36f243c17273096308cb297f1b3d22eb6deac331c9c8ca3c2ba1f52",
+      "actual": "a2ce2c6da36f243c17273096308cb297f1b3d22eb6deac331c9c8ca3c2ba1f52",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\expanded\\robovaani_master_backup_20261013_230158.csv",
+      "unchanged": true,
+      "expected": "7a83b9892aa682a466927826f54ae5368744f1bdec95911c96b1833141f93556",
+      "actual": "7a83b9892aa682a466927826f54ae5368744f1bdec95911c96b1833141f93556",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\expanded\\robovaani_master_dataset.csv",
+      "unchanged": true,
+      "expected": "520aef0c31410b9e01129ae779ff4696b31e6db78e800306b4ddf09df45ae8cc",
+      "actual": "520aef0c31410b9e01129ae779ff4696b31e6db78e800306b4ddf09df45ae8cc",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\expanded\\robovaani_training_candidates.csv",
+      "unchanged": true,
+      "expected": "38e55dcb2e4369dba7fd376ca2c698872ff4d5fd3d7d1d4c0ef40351aa3afc9a",
+      "actual": "38e55dcb2e4369dba7fd376ca2c698872ff4d5fd3d7d1d4c0ef40351aa3afc9a",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\jee\\jee_difficulty_clean.csv",
+      "unchanged": true,
+      "expected": "2fd0a81e3e0f92512aee833879de0fad49aa74f8fec81d65bb413c388563df74",
+      "actual": "2fd0a81e3e0f92512aee833879de0fad49aa74f8fec81d65bb413c388563df74",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\jee\\jee_master.csv",
+      "unchanged": true,
+      "expected": "b9e26793d639e5d5c1554579849c467e6dddf2f1a93db2bbd1498dbf84bc3021",
+      "actual": "b9e26793d639e5d5c1554579849c467e6dddf2f1a93db2bbd1498dbf84bc3021",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\mmlu\\mmlu_5_subjects.csv",
+      "unchanged": true,
+      "expected": "ef60fe6a29416aaa9a2093203cfdda8e8f9eec0ac32116bf81e02bde495b2300",
+      "actual": "ef60fe6a29416aaa9a2093203cfdda8e8f9eec0ac32116bf81e02bde495b2300",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\mmlu\\mmlu_5_subjects_clean.csv",
+      "unchanged": true,
+      "expected": "d0e07ecd469bf2e984694435ef27c5483995e050bb9990cbf9a9ee6c5b1287b4",
+      "actual": "d0e07ecd469bf2e984694435ef27c5483995e050bb9990cbf9a9ee6c5b1287b4",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\evaluation\\prototype_v2\\DATASET_CARD.md",
+      "unchanged": true,
+      "expected": "ba6ddfce449521d88b86dda2ef600fcb2485ca254b706ca5850e529ad15aa048",
+      "actual": "ba6ddfce449521d88b86dda2ef600fcb2485ca254b706ca5850e529ad15aa048",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\evaluation\\prototype_v2\\freeze.json",
+      "unchanged": true,
+      "expected": "e592806e3f55b0018c5884de80555c0083e6a666257327d0088a177ebb9b329d",
+      "actual": "e592806e3f55b0018c5884de80555c0083e6a666257327d0088a177ebb9b329d",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\evaluation\\prototype_v2\\heldout_v2.csv",
+      "unchanged": true,
+      "expected": "f0d1ac5eafadd24882ef816c9e72ce70a1eeefdc4d4d233b8630f1ced60b0f0f",
+      "actual": "f0d1ac5eafadd24882ef816c9e72ce70a1eeefdc4d4d233b8630f1ced60b0f0f",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\expanded\\chemistry\\chemistry_mapped_candidates.csv",
+      "unchanged": true,
+      "expected": "6b5c9c99420f6eaa9f664f8396efc19cd3792823b030a72ddf7963e4ae62f3ad",
+      "actual": "6b5c9c99420f6eaa9f664f8396efc19cd3792823b030a72ddf7963e4ae62f3ad",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\expanded\\chemistry\\chemistry_review_required.csv",
+      "unchanged": true,
+      "expected": "9646c63d6b395afc90dde46e6e4dfb64577e20282121e7a6f32ff8f315e7404b",
+      "actual": "9646c63d6b395afc90dde46e6e4dfb64577e20282121e7a6f32ff8f315e7404b",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\expanded\\chemistry\\chemistry_v4_evaluation_candidates.csv",
+      "unchanged": true,
+      "expected": "c94585d120f7488f7ae9de62a17e0ee7ac36624c2038d05cffa2385341b02c48",
+      "actual": "c94585d120f7488f7ae9de62a17e0ee7ac36624c2038d05cffa2385341b02c48",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\expanded\\chemistry\\chemistry_v4_excluded.csv",
+      "unchanged": true,
+      "expected": "cd41e7d807961847c4a0e9398c4745c4182f703597ac095b1169368e931a6230",
+      "actual": "cd41e7d807961847c4a0e9398c4745c4182f703597ac095b1169368e931a6230",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\expanded\\chemistry\\chemistry_v4_manual_review.csv",
+      "unchanged": true,
+      "expected": "8c8b18f439c4fd63a9264c8bb4e1b9808cded256a6a94d81ed23d42057f0d5be",
+      "actual": "8c8b18f439c4fd63a9264c8bb4e1b9808cded256a6a94d81ed23d42057f0d5be",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\expanded\\chemistry\\chemistry_v4_reviewed_suggestions (4).csv",
+      "unchanged": true,
+      "expected": "0ccc022257bf116f898dda7dd9c86d61fdc34e7ff3ee25b7eb90467995b141fc",
+      "actual": "0ccc022257bf116f898dda7dd9c86d61fdc34e7ff3ee25b7eb90467995b141fc",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\expanded\\chemistry\\chemistry_v4_reviewed_suggestions.csv",
+      "unchanged": true,
+      "expected": "0ccc022257bf116f898dda7dd9c86d61fdc34e7ff3ee25b7eb90467995b141fc",
+      "actual": "0ccc022257bf116f898dda7dd9c86d61fdc34e7ff3ee25b7eb90467995b141fc",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\expanded\\chemistry\\chemistry_v4_review_sample.csv",
+      "unchanged": true,
+      "expected": "78ba7b133a78facd0fa9929605be721ea0464726c0b97f98949c46f05d34808d",
+      "actual": "78ba7b133a78facd0fa9929605be721ea0464726c0b97f98949c46f05d34808d",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\expanded\\chemistry\\chemistry_v6_fresh_manual_review.csv",
+      "unchanged": true,
+      "expected": "57979be05b9955e0e630cbf313a6364658327a4ad8f03200a39ba89cd57c82da",
+      "actual": "57979be05b9955e0e630cbf313a6364658327a4ad8f03200a39ba89cd57c82da",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\expanded\\external_sources\\biology_conflict_report.txt",
+      "unchanged": true,
+      "expected": "c734a7d9b8b92e92fb94f1ee67134361211b6aa7fcdb77b738d2b735d2ec79f5",
+      "actual": "c734a7d9b8b92e92fb94f1ee67134361211b6aa7fcdb77b738d2b735d2ec79f5",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\expanded\\external_sources\\neet_biology_chapter_pilot.csv",
+      "unchanged": true,
+      "expected": "5cea6dca98a0e16ed060ee22f0181674859948b20ee79d5e449954a7b4ff34e8",
+      "actual": "5cea6dca98a0e16ed060ee22f0181674859948b20ee79d5e449954a7b4ff34e8",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\expanded\\external_sources\\neet_biology_chapter_pilot_v2.csv",
+      "unchanged": true,
+      "expected": "4583b4ebcaa7f89fb6f4d4eceab97eb2c93786a2a60229b03d99d150cc167325",
+      "actual": "4583b4ebcaa7f89fb6f4d4eceab97eb2c93786a2a60229b03d99d150cc167325",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\expanded\\external_sources\\neet_biology_chapter_pilot_v3.csv",
+      "unchanged": true,
+      "expected": "d85d9166fc285c974459eeefc5cfaa34ab00d0b3283cd1d4f834848f3c461ab4",
+      "actual": "d85d9166fc285c974459eeefc5cfaa34ab00d0b3283cd1d4f834848f3c461ab4",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\expanded\\external_sources\\neet_biology_chapter_pilot_v4.csv",
+      "unchanged": true,
+      "expected": "95dc7b83990d923f90c9a6f382c61f143206d072aa7a5e48b5342366e8be4ef3",
+      "actual": "95dc7b83990d923f90c9a6f382c61f143206d072aa7a5e48b5342366e8be4ef3",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\expanded\\external_sources\\neet_biology_clean.csv",
+      "unchanged": true,
+      "expected": "0e2dc0adb68abf2d46d485255435c2429f74130e1b0a22b0a61321f37aa430c7",
+      "actual": "0e2dc0adb68abf2d46d485255435c2429f74130e1b0a22b0a61321f37aa430c7",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\expanded\\external_sources\\neet_biology_conflicts.csv",
+      "unchanged": true,
+      "expected": "01f220a2a9c4a91f1a25b8f751303bf517da8777b6d4f6a586c338af1ef6f2ea",
+      "actual": "01f220a2a9c4a91f1a25b8f751303bf517da8777b6d4f6a586c338af1ef6f2ea",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\expanded\\external_sources\\neet_biology_manual_review.csv",
+      "unchanged": true,
+      "expected": "247bffb6269bbd8caa1a88651f6b915fc0cd40079ed2d3f636dab651301f9374",
+      "actual": "247bffb6269bbd8caa1a88651f6b915fc0cd40079ed2d3f636dab651301f9374",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\expanded\\external_sources\\neet_biology_resolved.csv",
+      "unchanged": true,
+      "expected": "0ece1267ae52e3a27ecb107a8cee75b3a51e6e6cc5dbfa106870840f273b058d",
+      "actual": "0ece1267ae52e3a27ecb107a8cee75b3a51e6e6cc5dbfa106870840f273b058d",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\expanded\\external_sources\\neet_biology_review.csv",
+      "unchanged": true,
+      "expected": "c1752c57b9ab1673ae050f9c24f1a81ebacd42db95c3e098211c1959810bfc02",
+      "actual": "c1752c57b9ab1673ae050f9c24f1a81ebacd42db95c3e098211c1959810bfc02",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\jee\\difficulty_splits\\jee_difficulty_final_clean.csv",
+      "unchanged": true,
+      "expected": "77e09c1ab78d7cd93795d14b956be959e06f5587676ecb4902bd4801ebef92d8",
+      "actual": "77e09c1ab78d7cd93795d14b956be959e06f5587676ecb4902bd4801ebef92d8",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\jee\\difficulty_splits\\test.csv",
+      "unchanged": true,
+      "expected": "2c5c072f704d5a37041c8602615ca0032fac068862a9212b0f1d9979fbdf3d4d",
+      "actual": "2c5c072f704d5a37041c8602615ca0032fac068862a9212b0f1d9979fbdf3d4d",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\jee\\difficulty_splits\\train.csv",
+      "unchanged": true,
+      "expected": "21b28d9130e94e51b35888685b4cdd5f28b9bb63a8e8dbb69a45bbe237308400",
+      "actual": "21b28d9130e94e51b35888685b4cdd5f28b9bb63a8e8dbb69a45bbe237308400",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\jee\\difficulty_splits\\train_final.csv",
+      "unchanged": true,
+      "expected": "b8fd5272a95d03b9c1861b6cfa2a5aace1b0f51e001341e21546bb4974bcea65",
+      "actual": "b8fd5272a95d03b9c1861b6cfa2a5aace1b0f51e001341e21546bb4974bcea65",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\jee\\difficulty_splits\\validation.csv",
+      "unchanged": true,
+      "expected": "02e342c41c38a9523b1826d4a555d602f9a3ab384fe940e8afe43afba9141637",
+      "actual": "02e342c41c38a9523b1826d4a555d602f9a3ab384fe940e8afe43afba9141637",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\jee\\topic\\jee_topic_normalized.csv",
+      "unchanged": true,
+      "expected": "276c050dfb3b17e0173a9881166071c3a8434f667c527dd7b35d49ba11bf60ab",
+      "actual": "276c050dfb3b17e0173a9881166071c3a8434f667c527dd7b35d49ba11bf60ab",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\jee\\topic\\clean\\jee_topic_clean_before_eligibility.csv",
+      "unchanged": true,
+      "expected": "5b0f6c5aceeda7bb3d6cae1a966b049af32737ec031fa0dc478ad5686b59d043",
+      "actual": "5b0f6c5aceeda7bb3d6cae1a966b049af32737ec031fa0dc478ad5686b59d043",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\jee\\topic\\clean\\jee_topic_final.csv",
+      "unchanged": true,
+      "expected": "93dfe0f6521af165e99d3501c7665cb467fa76618cf8d0b17b8d0162b39b83e4",
+      "actual": "93dfe0f6521af165e99d3501c7665cb467fa76618cf8d0b17b8d0162b39b83e4",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\jee\\topic\\clean\\test.csv",
+      "unchanged": true,
+      "expected": "a45eeea1697bab90ac65db9c422e4d4fe1bc66ded4a435901ceebcce2c4a9bbc",
+      "actual": "a45eeea1697bab90ac65db9c422e4d4fe1bc66ded4a435901ceebcce2c4a9bbc",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\jee\\topic\\clean\\train_original.csv",
+      "unchanged": true,
+      "expected": "0c35a3b65ebda447e28f98b6f06340c0c1cf34bddf3cfeb9eef5bf400e2ddd33",
+      "actual": "0c35a3b65ebda447e28f98b6f06340c0c1cf34bddf3cfeb9eef5bf400e2ddd33",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\jee\\topic\\clean\\physics_original_backup\\test.csv",
+      "unchanged": true,
+      "expected": "45408918476d550a6991efed7e04912e852841e8f30be7cc5e6b6342b6cdcfab",
+      "actual": "45408918476d550a6991efed7e04912e852841e8f30be7cc5e6b6342b6cdcfab",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\jee\\topic\\clean\\physics_original_backup\\train.csv",
+      "unchanged": true,
+      "expected": "bb2d016e1bf80a5c023598a8ef5a5064296225435efa48ddd49c39a849753fa0",
+      "actual": "bb2d016e1bf80a5c023598a8ef5a5064296225435efa48ddd49c39a849753fa0",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\jee\\topic\\clean\\physics_original_backup\\validation.csv",
+      "unchanged": true,
+      "expected": "1c52ed62c9880383ac28c7c12475f39177adfcca8999f2b673a8a691cc9ce649",
+      "actual": "1c52ed62c9880383ac28c7c12475f39177adfcca8999f2b673a8a691cc9ce649",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\jee\\topic\\clean\\physics_v2\\leakage_review.csv",
+      "unchanged": true,
+      "expected": "c2be7ac3d59e1816cd6e5e337885f2ace9618b56838263ec38b8262d5ee24209",
+      "actual": "c2be7ac3d59e1816cd6e5e337885f2ace9618b56838263ec38b8262d5ee24209",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\jee\\topic\\clean\\physics_v2\\leakage_row_mapping.csv",
+      "unchanged": true,
+      "expected": "8a1d7c20110530de70ae94c024bb5c31c74d311540b523b152fb0828a122d828",
+      "actual": "8a1d7c20110530de70ae94c024bb5c31c74d311540b523b152fb0828a122d828",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\jee\\topic\\clean\\physics_v2\\test.csv",
+      "unchanged": true,
+      "expected": "45408918476d550a6991efed7e04912e852841e8f30be7cc5e6b6342b6cdcfab",
+      "actual": "45408918476d550a6991efed7e04912e852841e8f30be7cc5e6b6342b6cdcfab",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\jee\\topic\\clean\\physics_v2\\train.csv",
+      "unchanged": true,
+      "expected": "bb2d016e1bf80a5c023598a8ef5a5064296225435efa48ddd49c39a849753fa0",
+      "actual": "bb2d016e1bf80a5c023598a8ef5a5064296225435efa48ddd49c39a849753fa0",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\jee\\topic\\clean\\physics_v2\\validation.csv",
+      "unchanged": true,
+      "expected": "1c52ed62c9880383ac28c7c12475f39177adfcca8999f2b673a8a691cc9ce649",
+      "actual": "1c52ed62c9880383ac28c7c12475f39177adfcca8999f2b673a8a691cc9ce649",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\jee\\topic\\clean\\splits\\mathematics\\test.csv",
+      "unchanged": true,
+      "expected": "88559e943cfc3a9ab424c86532ead4cc5e592dcbec88e84ef9568198c944c136",
+      "actual": "88559e943cfc3a9ab424c86532ead4cc5e592dcbec88e84ef9568198c944c136",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\jee\\topic\\clean\\splits\\mathematics\\train.csv",
+      "unchanged": true,
+      "expected": "f3f506fd3954b385a6e2104d900013f4cc6a49f19d0208bb54cc62683c8472e3",
+      "actual": "f3f506fd3954b385a6e2104d900013f4cc6a49f19d0208bb54cc62683c8472e3",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\jee\\topic\\clean\\splits\\mathematics\\validation.csv",
+      "unchanged": true,
+      "expected": "792b292f0b4b7a8f8242f6095d5ade1ba6cf9472bbbbe4eadd91a11c354f668e",
+      "actual": "792b292f0b4b7a8f8242f6095d5ade1ba6cf9472bbbbe4eadd91a11c354f668e",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\jee\\topic\\clean\\splits\\physics\\test.csv",
+      "unchanged": true,
+      "expected": "45408918476d550a6991efed7e04912e852841e8f30be7cc5e6b6342b6cdcfab",
+      "actual": "45408918476d550a6991efed7e04912e852841e8f30be7cc5e6b6342b6cdcfab",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\jee\\topic\\clean\\splits\\physics\\train.csv",
+      "unchanged": true,
+      "expected": "bb2d016e1bf80a5c023598a8ef5a5064296225435efa48ddd49c39a849753fa0",
+      "actual": "bb2d016e1bf80a5c023598a8ef5a5064296225435efa48ddd49c39a849753fa0",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\jee\\topic\\clean\\splits\\physics\\validation.csv",
+      "unchanged": true,
+      "expected": "1c52ed62c9880383ac28c7c12475f39177adfcca8999f2b673a8a691cc9ce649",
+      "actual": "1c52ed62c9880383ac28c7c12475f39177adfcca8999f2b673a8a691cc9ce649",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\mmlu\\classifier_splits\\test.csv",
+      "unchanged": true,
+      "expected": "0bc6208d6178b469f737564bbba4594a122e4cdcd341e26be1d5c4c876bc6647",
+      "actual": "0bc6208d6178b469f737564bbba4594a122e4cdcd341e26be1d5c4c876bc6647",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\mmlu\\classifier_splits\\train.csv",
+      "unchanged": true,
+      "expected": "98fc1694fbab5098019256bba7f0cb7e6365e3ae30374fda9591e0a19f22496d",
+      "actual": "98fc1694fbab5098019256bba7f0cb7e6365e3ae30374fda9591e0a19f22496d",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\data\\mmlu\\classifier_splits\\validation.csv",
+      "unchanged": true,
+      "expected": "934e5e89a0f848dd41ff952519756740f3298939c9c02f6418c41e79b2a48a1c",
+      "actual": "934e5e89a0f848dd41ff952519756740f3298939c9c02f6418c41e79b2a48a1c",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\visual_learning\\anatomy_assets\\ear.svg",
+      "unchanged": true,
+      "expected": "22754980075f7db3576361618a23471726db66bb6dfc69c5aacea35f289a22cc",
+      "actual": "22754980075f7db3576361618a23471726db66bb6dfc69c5aacea35f289a22cc",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\visual_learning\\anatomy_assets\\heart.svg",
+      "unchanged": true,
+      "expected": "0205df35886c44fb2ecde3f1d3416f943b8c3212256fd96a87a8b43d06c89793",
+      "actual": "0205df35886c44fb2ecde3f1d3416f943b8c3212256fd96a87a8b43d06c89793",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\visual_learning\\anatomy_assets\\nervous.svg",
+      "unchanged": true,
+      "expected": "270de5b360f83c97a37ed5395a3abaf80b914718a2d693fd32b8e7eeb3e3c0ba",
+      "actual": "270de5b360f83c97a37ed5395a3abaf80b914718a2d693fd32b8e7eeb3e3c0ba",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\visual_learning\\anatomy_assets\\registry.json",
+      "unchanged": false,
+      "expected": "84a11199b81be380a292515bfdbc42eb7a9cafd833dbb7aaaff1945b6f35548b",
+      "actual": "59b9beb41ea13469850473de72370fb4be2a5412eb0133e6d77e6473a4aaeea9",
+      "authorized_registry_extension": true
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\visual_learning\\anatomy_assets\\originals\\ear.svg",
+      "unchanged": true,
+      "expected": "c973ff64808a84e4a961b2df05206ceef8e2ebfafc4e4a0a33186a47dea09900",
+      "actual": "c973ff64808a84e4a961b2df05206ceef8e2ebfafc4e4a0a33186a47dea09900",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\visual_learning\\anatomy_assets\\originals\\heart.svg",
+      "unchanged": true,
+      "expected": "f0d4641f56f6c63e143bed38916a8d7df9f7d304148e03aae1f4050a38db1ab6",
+      "actual": "f0d4641f56f6c63e143bed38916a8d7df9f7d304148e03aae1f4050a38db1ab6",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\visual_learning\\anatomy_assets\\originals\\nervous.svg",
+      "unchanged": true,
+      "expected": "b00d41038bcc56551028b8e6526a70828bf1382b452bc0ba7836f8c238a6e496",
+      "actual": "b00d41038bcc56551028b8e6526a70828bf1382b452bc0ba7836f8c238a6e496",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\additional_audit.json",
+      "unchanged": true,
+      "expected": "e0d0a75ec7249ed65ef78e6c28a5e4acd292b1ecd3ff819136f61651db16951b",
+      "actual": "e0d0a75ec7249ed65ef78e6c28a5e4acd292b1ecd3ff819136f61651db16951b",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\all_review_candidates.csv",
+      "unchanged": true,
+      "expected": "43c1bf84b492e1d19576b5d50f781823ceb2298d87b0aaa6e2602781430f0469",
+      "actual": "43c1bf84b492e1d19576b5d50f781823ceb2298d87b0aaa6e2602781430f0469",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\candidate_counts_by_chapter.csv",
+      "unchanged": true,
+      "expected": "35c4d407eda4b91c76f2f661fbbfcad86e1469cf10fcaef4b5cafd922158ce1e",
+      "actual": "35c4d407eda4b91c76f2f661fbbfcad86e1469cf10fcaef4b5cafd922158ce1e",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\candidate_counts_by_difficulty.csv",
+      "unchanged": true,
+      "expected": "0e65cba6338cf458cf456aa4163542909cfcea79795fd5dfc7b52d94d9dbb4b9",
+      "actual": "0e65cba6338cf458cf456aa4163542909cfcea79795fd5dfc7b52d94d9dbb4b9",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\candidate_counts_by_subject.csv",
+      "unchanged": true,
+      "expected": "0f7f83b46ee0913448535c93f69c9ffb69b35c1ffd65e82598f66b49588157d5",
+      "actual": "0f7f83b46ee0913448535c93f69c9ffb69b35c1ffd65e82598f66b49588157d5",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\checkpoint_label_mappings.json",
+      "unchanged": true,
+      "expected": "620db7e20d9f323bd69945532b7502619a8926de79b3a2b5feb337aec9130a2d",
+      "actual": "620db7e20d9f323bd69945532b7502619a8926de79b3a2b5feb337aec9130a2d",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\duplicate_occurrences.csv",
+      "unchanged": true,
+      "expected": "1b2ee0b0766f4bc930ded1cb2c1ddcb4a3c54b3f5ad19930f49fe8d504ff9dd6",
+      "actual": "1b2ee0b0766f4bc930ded1cb2c1ddcb4a3c54b3f5ad19930f49fe8d504ff9dd6",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\family_label_disagreements.csv",
+      "unchanged": true,
+      "expected": "0f4bd673ab5ef049555540998e8d975b028ac66bd6e7f7ec86cba3733517f9d8",
+      "actual": "0f4bd673ab5ef049555540998e8d975b028ac66bd6e7f7ec86cba3733517f9d8",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\historical_split_leakage.csv",
+      "unchanged": true,
+      "expected": "066efdf7d1217f9977f45a1e2a319a5df7ea544fb92e765926694c05258b6853",
+      "actual": "066efdf7d1217f9977f45a1e2a319a5df7ea544fb92e765926694c05258b6853",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\human_review_queue.csv",
+      "unchanged": true,
+      "expected": "ec009ede695e4651a66e96ea77a48300c7e3e95234c264cd0a772b136c3d406a",
+      "actual": "ec009ede695e4651a66e96ea77a48300c7e3e95234c264cd0a772b136c3d406a",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\identical_file_groups.csv",
+      "unchanged": true,
+      "expected": "736d110d266ecdc575e6e775501c7f609208508f66432bc765e110c2fc784f1c",
+      "actual": "736d110d266ecdc575e6e775501c7f609208508f66432bc765e110c2fc784f1c",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\integrity_checks.json",
+      "unchanged": true,
+      "expected": "218fdda40cbec1ae40b0e73294de59c792127128ad3c9736632cd0a6f67132da",
+      "actual": "218fdda40cbec1ae40b0e73294de59c792127128ad3c9736632cd0a6f67132da",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\inventory.csv",
+      "unchanged": true,
+      "expected": "224d1db7ca6f5d720a2408d8ae227cabd813b3e46913001c43d4176f6a85d292",
+      "actual": "224d1db7ca6f5d720a2408d8ae227cabd813b3e46913001c43d4176f6a85d292",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\inventory.json",
+      "unchanged": true,
+      "expected": "3895afac5e657e962a0ce0b65db2ba8b6bf5753cd3426b81f34862c3a0904f8f",
+      "actual": "3895afac5e657e962a0ce0b65db2ba8b6bf5753cd3426b81f34862c3a0904f8f",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\inventory_label_counts.csv",
+      "unchanged": true,
+      "expected": "7610471855ea317e32f5c4e681174d616fc054097ca3d70b9cfffda1e1b1d486",
+      "actual": "7610471855ea317e32f5c4e681174d616fc054097ca3d70b9cfffda1e1b1d486",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\label_conflicts.csv",
+      "unchanged": true,
+      "expected": "7a1faa79ec3471dc7315e647efd7c9a91a5c468a0db2a66619f4aa32b860232c",
+      "actual": "7a1faa79ec3471dc7315e647efd7c9a91a5c468a0db2a66619f4aa32b860232c",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\leakage_edges.csv",
+      "unchanged": true,
+      "expected": "e893434cb1c09bdf36f3aa7b329fb5d7cf53010dd1fe9bc0687d4577593bb754",
+      "actual": "e893434cb1c09bdf36f3aa7b329fb5d7cf53010dd1fe9bc0687d4577593bb754",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\legacy_checkpoint_crosswalk.csv",
+      "unchanged": true,
+      "expected": "7547a055ae07338173bbe3899c78c2e0f2b5f355fc00a54eb59dad3088e47049",
+      "actual": "7547a055ae07338173bbe3899c78c2e0f2b5f355fc00a54eb59dad3088e47049",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\manifest.json",
+      "unchanged": true,
+      "expected": "791b5ecad05395c39d3edec1f24f4ae4b88fb34519d4010ca8fbd21bedcd1efd",
+      "actual": "791b5ecad05395c39d3edec1f24f4ae4b88fb34519d4010ca8fbd21bedcd1efd",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\missing_labels_by_file.csv",
+      "unchanged": true,
+      "expected": "e74b0dd7ef6920f5a37b06f5b65168819102428511dd71f605133be946f5d0b8",
+      "actual": "e74b0dd7ef6920f5a37b06f5b65168819102428511dd71f605133be946f5d0b8",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\near_duplicate_pairs.csv",
+      "unchanged": true,
+      "expected": "0826fa104a80ce87af4f21e234924d34edddba06600a5faad3158ed4da4567f0",
+      "actual": "0826fa104a80ce87af4f21e234924d34edddba06600a5faad3158ed4da4567f0",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\protected_legacy_evaluation.csv",
+      "unchanged": true,
+      "expected": "4ff726d89a36fe7a997329e6e1ae32aaaa5ecaa331d29b00000fc2cbe42db7d2",
+      "actual": "4ff726d89a36fe7a997329e6e1ae32aaaa5ecaa331d29b00000fc2cbe42db7d2",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\question_families.csv",
+      "unchanged": true,
+      "expected": "cae07bb185fef8eb829a99a95e753818e16c6b9f28a341f5c1461bdaae7b82bf",
+      "actual": "cae07bb185fef8eb829a99a95e753818e16c6b9f28a341f5c1461bdaae7b82bf",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\raw_occurrences.jsonl",
+      "unchanged": true,
+      "expected": "2c2b3c92af0f97d5c06ebb8482f0364b47c7e60d86e6c4e30119a4aee03e0f09",
+      "actual": "2c2b3c92af0f97d5c06ebb8482f0364b47c7e60d86e6c4e30119a4aee03e0f09",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\raw_row_issues.csv",
+      "unchanged": true,
+      "expected": "9e410d54d133480d59ca226a2f780a1082b412738a2c63a0170b3cde49efdcdd",
+      "actual": "9e410d54d133480d59ca226a2f780a1082b412738a2c63a0170b3cde49efdcdd",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\schema.json",
+      "unchanged": true,
+      "expected": "f2b822ff28bad8c119a148eb42b807d6bb7da7b9a843ea2188b1dbceb01074ba",
+      "actual": "f2b822ff28bad8c119a148eb42b807d6bb7da7b9a843ea2188b1dbceb01074ba",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\split_groups.csv",
+      "unchanged": true,
+      "expected": "1eefeff0b28245f7acc4c91f430da360cb0da65bf57538b4d6d4e8efce31cca6",
+      "actual": "1eefeff0b28245f7acc4c91f430da360cb0da65bf57538b4d6d4e8efce31cca6",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\summary.json",
+      "unchanged": true,
+      "expected": "1828fe97e2f292f342f46f66860ac704f18a6cb94c85b8b3e0608df1c9100a6d",
+      "actual": "1828fe97e2f292f342f46f66860ac704f18a6cb94c85b8b3e0608df1c9100a6d",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\taxonomy.csv",
+      "unchanged": true,
+      "expected": "3780ebe1e43e1ae7e17b6da0d295f752239187e508dde8cdecdecbad6a5f79c8",
+      "actual": "3780ebe1e43e1ae7e17b6da0d295f752239187e508dde8cdecdecbad6a5f79c8",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\taxonomy.json",
+      "unchanged": true,
+      "expected": "aa68546d866d4b61bbd586b0930a25bb3244d8a438dbfbd005934fa8bbf97010",
+      "actual": "aa68546d866d4b61bbd586b0930a25bb3244d8a438dbfbd005934fa8bbf97010",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\taxonomy_coverage_and_collection.csv",
+      "unchanged": true,
+      "expected": "b22772e883a61612d703e278dbd2fe118f042fb15b3e9a4fe54d9d9aed288f21",
+      "actual": "b22772e883a61612d703e278dbd2fe118f042fb15b3e9a4fe54d9d9aed288f21",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\taxonomy_extensions_provisional.csv",
+      "unchanged": true,
+      "expected": "6b421a6e8dbea5e0a66f22cff0c22b6ffae4369a4a7e6eaba09a408782434231",
+      "actual": "6b421a6e8dbea5e0a66f22cff0c22b6ffae4369a4a7e6eaba09a408782434231",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\test_pending_review.csv",
+      "unchanged": true,
+      "expected": "a2321001f1685818b07f3859adf5f3b020c01c1f0c6c9a1ca152f2cd42f3006b",
+      "actual": "a2321001f1685818b07f3859adf5f3b020c01c1f0c6c9a1ca152f2cd42f3006b",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\train_pending_review.csv",
+      "unchanged": true,
+      "expected": "28d97459aa497db5ac0142f9b808b1c0282c4e08bff56b51960518df33a2cdbd",
+      "actual": "28d97459aa497db5ac0142f9b808b1c0282c4e08bff56b51960518df33a2cdbd",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\validation_pending_review.csv",
+      "unchanged": true,
+      "expected": "71ed7610f6f4329cfb632c639a76649eb1934ff281eebe07d9bed7ccd61fda5d",
+      "actual": "71ed7610f6f4329cfb632c639a76649eb1934ff281eebe07d9bed7ccd61fda5d",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\gold\\test.csv",
+      "unchanged": true,
+      "expected": "137f48aa463a3c510c8cfa5b8be14bdd031d2857eaff876a33aac837af7278b3",
+      "actual": "137f48aa463a3c510c8cfa5b8be14bdd031d2857eaff876a33aac837af7278b3",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\gold\\train.csv",
+      "unchanged": true,
+      "expected": "137f48aa463a3c510c8cfa5b8be14bdd031d2857eaff876a33aac837af7278b3",
+      "actual": "137f48aa463a3c510c8cfa5b8be14bdd031d2857eaff876a33aac837af7278b3",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3_dataset\\versions\\phase3a_20261022_v1\\gold\\validation.csv",
+      "unchanged": true,
+      "expected": "137f48aa463a3c510c8cfa5b8be14bdd031d2857eaff876a33aac837af7278b3",
+      "actual": "137f48aa463a3c510c8cfa5b8be14bdd031d2857eaff876a33aac837af7278b3",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\reports\\phase3b_20261023\\annotation\\reviews.sqlite3",
+      "unchanged": true,
+      "expected": "64c61faa390edaaa87e9aa9462de748cfd82ec2d30bd44044a418a5214e8cd14",
+      "actual": "64c61faa390edaaa87e9aa9462de748cfd82ec2d30bd44044a418a5214e8cd14",
+      "authorized_registry_extension": false
+    },
+    {
+      "path": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\inference_policy.py",
+      "unchanged": true,
+      "expected": "8fd4643b0a1aaca5e721a45f463268f0d75820de3fabb45c3628f17743e0c109",
+      "actual": "8fd4643b0a1aaca5e721a45f463268f0d75820de3fabb45c3628f17743e0c109",
+      "authorized_registry_extension": false
+    }
+  ],
+  "unchanged_count": 135,
+  "authorized_registry_changes": 1,
+  "unexpected_protected_changes": [],
+  "preserved_asset_entries": {
+    "heart": true,
+    "nervous": true,
+    "ear": true
+  },
+  "existing_source_files_modified": [
+    "01_educational_models/src/workflow.py",
+    "01_educational_models/src/visual_learning/anatomy.py",
+    "01_educational_models/src/visual_learning/anatomy_teaching.py",
+    "01_educational_models/src/visual_learning/context.py",
+    "01_educational_models/src/visual_learning/contracts.py",
+    "01_educational_models/src/visual_learning/detailed_anatomy.py",
+    "01_educational_models/src/visual_learning/engine.py",
+    "01_educational_models/src/visual_learning/rendering.py",
+    "01_educational_models/src/visual_learning/specs.py",
+    "01_educational_models/src/visual_learning/visual_elements.py",
+    "01_educational_models/src/visual_learning/anatomy_assets/registry.json"
+  ]
+}

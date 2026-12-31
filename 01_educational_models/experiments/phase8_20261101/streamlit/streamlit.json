@@ -1,0 +1,349 @@
+{
+  "default_rag": false,
+  "workflow": {
+    "question": "Why can a recessive allele be hidden in a heterozygote?",
+    "classification": {
+      "question": "Why can a recessive allele be hidden in a heterozygote?",
+      "subject": "Biology",
+      "confidence": 0.9869824647903442,
+      "chapter": "Principles of Inheritance and Variation",
+      "classification_revision": "phase2-20261022+validated-context-20261027",
+      "subject_review_policy": "top_two_margin",
+      "subject_candidates": [
+        [
+          "Biology",
+          0.9869824647903442
+        ],
+        [
+          "Mathematics",
+          0.004320590756833553
+        ],
+        [
+          "Computer Science",
+          0.00358058069832623
+        ],
+        [
+          "Chemistry",
+          0.003373054787516594
+        ],
+        [
+          "Physics",
+          0.0017433007014915347
+        ]
+      ],
+      "subject_reviewed": false,
+      "subject_margin": 0.9826618740335107,
+      "raw_subject": "Biology",
+      "subject_method": "DistilBERT",
+      "subject_review_reason": "",
+      "visual_consistency": {},
+      "routing_uncertainty": {
+        "subject": false,
+        "chapter": false,
+        "reason": ""
+      },
+      "chapter_method": "Curriculum-corrected shortlist (4) + Qwen review",
+      "difficulty": "Moderate",
+      "raw_difficulty": "Easy",
+      "difficulty_method": "Qwen learning-demand rubric (Class 11-12)",
+      "difficulty_reason": "A recessive allele can be hidden in a heterozygote because the presence of a dominant allele masks the expression of the recessive allele. In a heterozygote (Aa), the individual will express the phenotype associated with the dominant allele (A) and not the recessive allele (a).",
+      "scope_review": "educational",
+      "warnings": [
+        "Difficulty is experimental and relative to Class 11-12. Subject confidence is uncalibrated and does not detect unsupported topics.",
+        "Difficulty training data contains no Biology or Computer Science examples."
+      ],
+      "timings": {
+        "subject_ms": 167.4873000010848,
+        "chapter_ms": 22357.2439000709,
+        "difficulty_ms": 18042.69940010272
+      }
+    },
+    "answer": {
+      "concept": "A recessive allele can be hidden in a heterozygote due to the principle of incomplete dominance and the random nature of gamete formation.",
+      "steps": [
+        "Assume a heterozygote genotype is represented as Aa, where A is the dominant allele and a is the recessive allele. In a heterozygote, the organism has one dominant allele and one recessive allele.",
+        "Under the principle of incomplete dominance, the recessive allele does not fully express its phenotype. Instead, the heterozygote expresses a phenotype that is a blend of both alleles.",
+        "Random segregation of alleles during gamete formation means that each gamete has an equal chance of carrying either the dominant or recessive allele. In a heterozygote, the probability of producing a gamete with the dominant allele (A) is 50%, and the probability of producing a gamete with the recessive allele (a) is also 50%.",
+        "When a heterozygote (Aa) produces gametes, the possible combinations are AA, Aa, and aa. The probability of each combination is 25% for AA, 50% for Aa, and 25% for aa. The heterozygote (Aa) can produce gametes with either the dominant allele (A) or the recessive allele (a).",
+        "In a population, the frequency of the recessive allele (a) is not necessarily higher than the frequency of the dominant allele (A). The frequency of the heterozygote (Aa) is the product of the frequencies of the two alleles, assuming Hardy-Weinberg equilibrium.",
+        "The random nature of gamete formation means that even if the recessive allele (a) is present in the population, it may not be expressed in the heterozygote (Aa) because the dominant allele (A) masks the recessive allele (a). This is why a recessive allele can be hidden in a heterozygote."
+      ],
+      "final_answer": "A recessive allele can be hidden in a heterozygote due to the principle of incomplete dominance and the random nature of gamete formation. In a heterozygote (Aa), the recessive allele (a) does not fully express its phenotype, and the random segregation of alleles during gamete formation means that the heterozygote can produce gametes with either the dominant allele (A) or the recessive allele (a). This random nature of gamete formation ensures that the recessive allele (a) may not be expressed in the heterozygote (Aa), thus hiding the recessive allele.",
+      "uncertainty": "The explanation is based on the assumption of incomplete dominance and the random nature of gamete formation. The frequency of the recessive allele (a) in the population is not necessarily higher than the frequency of the dominant allele (A). Limited checks applied: retrieved citation IDs (membership only). The complete explanation is not certified.",
+      "status": "ok",
+      "citations": [
+        "R1"
+      ],
+      "presentation_safety": {
+        "issues": []
+      },
+      "markdown": "### Concept\n\nA recessive allele can be hidden in a heterozygote due to the principle of incomplete dominance and the random nature of gamete formation.\n\n### Step-by-step solution\n\n1. Assume a heterozygote genotype is represented as Aa, where A is the dominant allele and a is the recessive allele. In a heterozygote, the organism has one dominant allele and one recessive allele.\n\n2. Under the principle of incomplete dominance, the recessive allele does not fully express its phenotype. Instead, the heterozygote expresses a phenotype that is a blend of both alleles.\n\n3. Random segregation of alleles during gamete formation means that each gamete has an equal chance of carrying either the dominant or recessive allele. In a heterozygote, the probability of producing a gamete with the dominant allele (A) is 50%, and the probability of producing a gamete with the recessive allele (a) is also 50%.\n\n4. When a heterozygote (Aa) produces gametes, the possible combinations are AA, Aa, and aa. The probability of each combination is 25% for AA, 50% for Aa, and 25% for aa. The heterozygote (Aa) can produce gametes with either the dominant allele (A) or the recessive allele (a).\n\n5. In a population, the frequency of the recessive allele (a) is not necessarily higher than the frequency of the dominant allele (A). The frequency of the heterozygote (Aa) is the product of the frequencies of the two alleles, assuming Hardy-Weinberg equilibrium.\n\n6. The random nature of gamete formation means that even if the recessive allele (a) is present in the population, it may not be expressed in the heterozygote (Aa) because the dominant allele (A) masks the recessive allele (a). This is why a recessive allele can be hidden in a heterozygote.\n\n### Final answer\n\nA recessive allele can be hidden in a heterozygote due to the principle of incomplete dominance and the random nature of gamete formation. In a heterozygote (Aa), the recessive allele (a) does not fully express its phenotype, and the random segregation of alleles during gamete formation means that the heterozygote can produce gametes with either the dominant allele (A) or the recessive allele (a). This random nature of gamete formation ensures that the recessive allele (a) may not be expressed in the heterozygote (Aa), thus hiding the recessive allele.\n\n**Uncertainty:** The explanation is based on the assumption of incomplete dominance and the random nature of gamete formation. The frequency of the recessive allele (a) in the population is not necessarily higher than the frequency of the dominant allele (A). Limited checks applied: retrieved citation IDs (membership only). The complete explanation is not certified.",
+      "math_validation": {
+        "checks": [],
+        "incorrect": false,
+        "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+        "task_check": {
+          "checked": false,
+          "reason": "No supported explicit polynomial derivative task."
+        },
+        "scalar_check": {
+          "checked": false,
+          "reason": "No supported unambiguous scalar calculation was recognized."
+        }
+      },
+      "content_validation": {
+        "issues": []
+      },
+      "fact_validation": {
+        "reference_ids": [],
+        "issues": [],
+        "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+      },
+      "presentation_validation": {
+        "checked": false,
+        "issues": []
+      },
+      "completeness": {
+        "checked": true,
+        "covered": [
+          "answer"
+        ],
+        "requested": [
+          "answer"
+        ],
+        "issues": [],
+        "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+      },
+      "task_verification": {
+        "checks": {
+          "concepts": {
+            "checked": false,
+            "valid": true,
+            "issues": [],
+            "topics": [],
+            "gas_equilibrium_context": null,
+            "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+          },
+          "quantity_equalities": {
+            "checked": false,
+            "valid": true,
+            "checks": [],
+            "issues": [],
+            "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+          }
+        },
+        "issues": [],
+        "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+      },
+      "unit_validation": {
+        "checked": false,
+        "issues": []
+      },
+      "visual_validation": {
+        "checked": false,
+        "issues": []
+      },
+      "citation_validation": {
+        "issues": [],
+        "coverage": "Retrieved identifier membership only, not factual entailment or educator verification."
+      },
+      "quality_repair": {
+        "generation_attempts": 1,
+        "correction_attempts": 0,
+        "method": "ollama",
+        "initial_issues": []
+      },
+      "generation_trace": [
+        {
+          "attempt": 1,
+          "response": "{\n  \"concept\": \"A recessive allele can be hidden in a heterozygote due to the principle of incomplete dominance and the random nature of gamete formation.\",\n  \"steps\": [\n    \"Assume a heterozygote genotype is represented as Aa, where A is the dominant allele and a is the recessive allele. In a heterozygote, the organism has one dominant allele and one recessive allele.\",\n    \"Under the principle of incomplete dominance, the recessive allele does not fully express its phenotype. Instead, the heterozygote expresses a phenotype that is a blend of both alleles.\",\n    \"Random segregation of alleles during gamete formation means that each gamete has an equal chance of carrying either the dominant or recessive allele. In a heterozygote, the probability of producing a gamete with the dominant allele (A) is 50%, and the probability of producing a gamete with the recessive allele (a) is also 50%.\",\n    \"When a heterozygote (Aa) produces gametes, the possible combinations are AA, Aa, and aa. The probability of each combination is 25% for AA, 50% for Aa, and 25% for aa. The heterozygote (Aa) can produce gametes with either the dominant allele (A) or the recessive allele (a).\",\n    \"In a population, the frequency of the recessive allele (a) is not necessarily higher than the frequency of the dominant allele (A). The frequency of the heterozygote (Aa) is the product of the frequencies of the two alleles, assuming Hardy-Weinberg equilibrium.\",\n    \"The random nature of gamete formation means that even if the recessive allele (a) is present in the population, it may not be expressed in the heterozygote (Aa) because the dominant allele (A) masks the recessive allele (a). This is why a recessive allele can be hidden in a heterozygote.\"\n  ],\n  \"final_answer\": \"A recessive allele can be hidden in a heterozygote due to the principle of incomplete dominance and the random nature of gamete formation. In a heterozygote (Aa), the recessive allele (a) does not fully express its phenotype, and the random segregation of alleles during gamete formation means that the heterozygote can produce gametes with either the dominant allele (A) or the recessive allele (a). This random nature of gamete formation ensures that the recessive allele (a) may not be expressed in the heterozygote (Aa), thus hiding the recessive allele.\",\n  \"uncertainty\": \"The explanation is based on the assumption of incomplete dominance and the random nature of gamete formation. The frequency of the recessive allele (a) in the population is not necessarily higher than the frequency of the dominant allele (A).\",\n  \"status\": \"ok\",\n  \"citations\": [\"R1\"]\n}",
+          "error": null,
+          "kind": "ollama",
+          "metadata": {
+            "done": true,
+            "done_reason": "stop",
+            "prompt_eval_count": 741,
+            "eval_count": 632,
+            "total_duration": 90473459800,
+            "load_duration": 16126700,
+            "prompt_eval_duration": 18750712000,
+            "eval_duration": 71674432000,
+            "elapsed_seconds": 92.58297930005938,
+            "model": "qwen2.5:3b",
+            "options": {
+              "temperature": 0,
+              "seed": 42,
+              "num_ctx": 4096,
+              "num_predict": 900
+            },
+            "prompt_chars": 3543,
+            "queue_wait_seconds": 1.6200006939470768e-05
+          },
+          "issues": []
+        }
+      ],
+      "answer_source": "Ollama with bounded verification/repair",
+      "question_type": "conceptual",
+      "requested_outputs": [
+        {
+          "id": "answer",
+          "request": "Why can a recessive allele be hidden in a heterozygote?"
+        }
+      ],
+      "reference_notes": [],
+      "verification": {
+        "status": "passed_limited",
+        "checks_applied": [
+          "retrieved citation IDs (membership only)"
+        ],
+        "issues": [],
+        "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+      },
+      "rag": {
+        "status": "used",
+        "evidence": [
+          {
+            "id": "bio12_monohybrid_0",
+            "title": "Segregation and complete dominance",
+            "subject": "Biology",
+            "class": "12",
+            "chapter_id": "ncert.bio.12.04",
+            "text": "At a single autosomal locus in a diploid organism, a heterozygote has two different alleles. Under equal segregation each gamete carries one allele from that parent. Combining parental gamete probabilities gives expected offspring genotype probabilities. Complete dominance is an additional phenotype assumption: a heterozygote expresses the dominant phenotype, so a recessive allele can be present without the recessive phenotype appearing. Dominance does not mean an allele is more frequent in a population. Small families need not reproduce exact theoretical ratios.",
+            "section_id": "bio12_monohybrid",
+            "chapter": "Principles of Inheritance and Variation",
+            "source_id": "rv_original_fixtures_v1",
+            "source_title": "RoboVaani original educational prototype fixtures",
+            "author": "Original AI-assisted passages drafted for this project; not educator-reviewed",
+            "publisher": "RoboVaani project original prototype fixtures",
+            "attribution": "RoboVaani project original AI-assisted prototype fixtures, version 1. Draft educational material; no educator approval or NCERT endorsement.",
+            "license_identifier": "LicenseRef-RoboVaani-Original-Prototype-Fixture",
+            "license_url": "file:///C:/Users/vansh/OneDrive/Desktop/robovaani-model-research/01_educational_models/rag_resources/source_registry.json#rv_original_fixtures_v1",
+            "source_url": "file:///C:/Users/vansh/OneDrive/Desktop/robovaani-model-research/01_educational_models/rag_resources/fixtures.jsonl#bio12_monohybrid",
+            "locator": "fixtures.jsonl#bio12_monohybrid:0",
+            "sha256": "3db0d93a300e8c2d6f28ef92ffe22ee20714d884e64ad9c90935e93ed20984b6",
+            "educator_verified": false,
+            "citation_id": "R1",
+            "relevance": 0.29469611610604424,
+            "index_version": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+            "citation_url": "?rag_source=bio12_monohybrid_0&rag_index=f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127"
+          }
+        ],
+        "fingerprint": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+        "blocked_sources": [
+          {
+            "source_id": "openstax_chemistry2e_candidate",
+            "status": "blocked_pending_written_ai_permission"
+          },
+          {
+            "source_id": "ncert_textbooks_not_authorized",
+            "status": "blocked_no_content_authorization"
+          }
+        ],
+        "index_status": "loaded_persistent",
+        "coverage": "Small original AI-assisted fixture collection; not NCERT textbook content or educator gold.",
+        "score_meaning": "TF-IDF lexical relevance, not classifier confidence or factual correctness.",
+        "cited_ids": [
+          "R1"
+        ],
+        "assurance": "Original AI-assisted fixture evidence; no educator approval. Citation validity does not prove factual entailment."
+      },
+      "timings": {
+        "generation_ms": 92583.62120005768,
+        "verification_ms": 89.24469992052764,
+        "setup_ms": 77.63620000332594,
+        "answer_total_ms": 92821.70750002842,
+        "retrieval_ms": 61.96219997946173
+      }
+    },
+    "error": null,
+    "classification_revision": "phase2-20261022+validated-context-20261027",
+    "answer_context_revision": "14378f26738c87d148297f52a1a33ffbbca48df23ef1f573a7770eb2791f8a66",
+    "answer_revision": "phase7-permission-rag-v1",
+    "generation_ms": 92822.16380001046
+  },
+  "calls": [
+    {
+      "answer": false,
+      "seconds": 22.28458540001884,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 212,
+        "eval_count": 17,
+        "total_duration": 20199703700,
+        "load_duration": 12610139800,
+        "prompt_eval_duration": 5853461000,
+        "eval_duration": 1700227000,
+        "elapsed_seconds": 22.284102200064808,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 120
+        },
+        "prompt_chars": 958,
+        "queue_wait_seconds": 1.309998333454132e-05
+      }
+    },
+    {
+      "answer": false,
+      "seconds": 18.03609539999161,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 333,
+        "eval_count": 87,
+        "total_duration": 15966819900,
+        "load_duration": 26458400,
+        "prompt_eval_duration": 8118604000,
+        "eval_duration": 7807134000,
+        "elapsed_seconds": 18.03563290007878,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 180
+        },
+        "prompt_chars": 1567,
+        "queue_wait_seconds": 1.71000137925148e-05
+      }
+    },
+    {
+      "answer": true,
+      "seconds": 92.5835232998943,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 741,
+        "eval_count": 632,
+        "total_duration": 90473459800,
+        "load_duration": 16126700,
+        "prompt_eval_duration": 18750712000,
+        "eval_duration": 71674432000,
+        "elapsed_seconds": 92.58297930005938,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 900
+        },
+        "prompt_chars": 3543,
+        "queue_wait_seconds": 1.6200006939470768e-05
+      }
+    }
+  ],
+  "seconds": 135.92666779994033,
+  "model_load_seconds": 16.558931599953212,
+  "source_view_extra_calls": 0,
+  "source_view_visible": true,
+  "errors": [],
+  "exceptions": [],
+  "educator": {
+    "errors": [],
+    "exceptions": [],
+    "isolated_database": "C:\\Users\\vansh\\OneDrive\\Desktop\\robovaani-model-research\\01_educational_models\\experiments\\phase8_20261101\\streamlit\\educator_probe.sqlite3"
+  }
+}

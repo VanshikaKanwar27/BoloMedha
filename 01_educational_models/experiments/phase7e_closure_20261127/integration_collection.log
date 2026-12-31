@@ -1,0 +1,22 @@
+tests/test_active_development.py::test_real_local_models_with_refused_ollama_connection
+tests/test_integration.py::test_installed_subject_and_chapter_models
+tests/test_integration.py::test_live_answer_generation
+tests/test_integration.py::test_live_complete_workflow[E01]
+tests/test_integration.py::test_live_complete_workflow[E02]
+tests/test_integration.py::test_live_complete_workflow[E03]
+tests/test_integration.py::test_live_complete_workflow[E04]
+tests/test_integration.py::test_live_complete_workflow[E05]
+tests/test_integration.py::test_live_complete_workflow[E06]
+tests/test_integration.py::test_live_complete_workflow[E07]
+tests/test_integration.py::test_live_complete_workflow[E08]
+tests/test_integration.py::test_live_complete_workflow[E09]
+tests/test_integration.py::test_live_complete_workflow[E10]
+tests/test_integration.py::test_live_complete_workflow[E11]
+tests/test_integration.py::test_live_complete_workflow[E12]
+tests/test_integration.py::test_live_complete_workflow[E13]
+tests/test_integration.py::test_live_complete_workflow[E14]
+tests/test_integration.py::test_live_complete_workflow[E15]
+tests/test_integration.py::test_live_complete_workflow[E16]
+tests/test_integration.py::test_real_connection_failure_and_recovery
+
+20/1277 tests collected (1257 deselected) in 18.85s

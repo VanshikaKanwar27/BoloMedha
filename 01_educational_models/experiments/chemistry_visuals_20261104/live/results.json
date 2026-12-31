@@ -1,0 +1,583 @@
+{
+  "rows": [
+    {
+      "question": "Draw the molecular structure of ethanol.",
+      "workflow": {
+        "question": "Draw the molecular structure of ethanol.",
+        "classification": {
+          "question": "Draw the molecular structure of ethanol.",
+          "subject": "Chemistry",
+          "confidence": 0.9724545478820801,
+          "chapter": "Chemical Bonding and Molecular Structure",
+          "classification_revision": "phase2-20261022+validated-context-20261027",
+          "subject_review_policy": "top_two_margin",
+          "subject_candidates": [
+            [
+              "Chemistry",
+              0.9724545478820801
+            ],
+            [
+              "Biology",
+              0.01226920634508133
+            ],
+            [
+              "Mathematics",
+              0.006312190089374781
+            ],
+            [
+              "Physics",
+              0.00500506954267621
+            ],
+            [
+              "Computer Science",
+              0.003958966117352247
+            ]
+          ],
+          "subject_reviewed": false,
+          "subject_margin": 0.9601853415369987,
+          "raw_subject": "Chemistry",
+          "subject_method": "DistilBERT",
+          "subject_review_reason": "",
+          "visual_consistency": {},
+          "routing_uncertainty": {
+            "subject": false,
+            "chapter": false,
+            "reason": ""
+          },
+          "chapter_method": "Curriculum-description shortlist + Qwen review",
+          "difficulty": "Moderate",
+          "raw_difficulty": "Moderate",
+          "difficulty_method": "Qwen learning-demand rubric (Class 11-12)",
+          "difficulty_reason": "Drawing the molecular structure of ethanol requires understanding the structure of ethane and the addition of a hydroxyl group to the carbon chain. This involves basic knowledge of organic chemistry and the ability to visualize molecular structures.",
+          "scope_review": "educational",
+          "warnings": [
+            "Difficulty is experimental and relative to Class 11-12. Subject confidence is uncalibrated and does not detect unsupported topics."
+          ],
+          "timings": {
+            "subject_ms": 1150.2275000093505,
+            "chapter_ms": 14035.663699993165,
+            "difficulty_ms": 10663.397999975132
+          }
+        },
+        "answer": {
+          "concept": "Draw the molecular structure of ethanol.",
+          "steps": [
+            "Assuming the provided validated facts are correct, ethanol (C2H6O) can be represented in a 2D molecular structure.",
+            "The ethanol molecule consists of a central carbon atom bonded to two carbon atoms (one of which is bonded to an oxygen atom), and six hydrogen atoms.",
+            "The structure can be visualized as a trigonal planar arrangement with the oxygen atom bonded to the central carbon atom, and the two carbon atoms bonded to the two carbon atoms of the central carbon atom.",
+            "The oxygen atom is bonded to the central carbon atom with a single bond, and the two carbon atoms are each bonded to the central carbon atom with a single bond.",
+            "The two carbon atoms of the central carbon atom are each bonded to one hydrogen atom with a single bond."
+          ],
+          "final_answer": "The molecular structure of ethanol can be represented as follows:\n\n$$\\text{H}_2\\text{C}^-\\text{O}^-\\text{C}_2\\text{H}_5$$\n\nWhere the double bond indicates the single bond between the oxygen and the central carbon, and the single bonds indicate the bonds between the central carbon and the two carbon atoms, and between the two carbon atoms and the hydrogen atoms.",
+          "uncertainty": "The structure is based on the provided facts and does not account for any potential isomers or other structural variations. Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+          "status": "ok",
+          "presentation_safety": {
+            "issues": []
+          },
+          "markdown": "### Concept\n\nDraw the molecular structure of ethanol.\n\n### Step-by-step solution\n\n1. Assuming the provided validated facts are correct, ethanol (C2H6O) can be represented in a 2D molecular structure.\n\n2. The ethanol molecule consists of a central carbon atom bonded to two carbon atoms (one of which is bonded to an oxygen atom), and six hydrogen atoms.\n\n3. The structure can be visualized as a trigonal planar arrangement with the oxygen atom bonded to the central carbon atom, and the two carbon atoms bonded to the two carbon atoms of the central carbon atom.\n\n4. The oxygen atom is bonded to the central carbon atom with a single bond, and the two carbon atoms are each bonded to the central carbon atom with a single bond.\n\n5. The two carbon atoms of the central carbon atom are each bonded to one hydrogen atom with a single bond.\n\n### Final answer\n\nThe molecular structure of ethanol can be represented as follows:\n\n$$\\text{H}_2\\text{C}^-\\text{O}^-\\text{C}_2\\text{H}_5$$\n\nWhere the double bond indicates the single bond between the oxygen and the central carbon, and the single bonds indicate the bonds between the central carbon and the two carbon atoms, and between the two carbon atoms and the hydrogen atoms.\n\n**Uncertainty:** The structure is based on the provided facts and does not account for any potential isomers or other structural variations. Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+          "math_validation": {
+            "checks": [],
+            "incorrect": false,
+            "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+            "task_check": {
+              "checked": false,
+              "reason": "No supported explicit polynomial derivative task."
+            },
+            "scalar_check": {
+              "checked": false,
+              "reason": "No supported unambiguous scalar calculation was recognized."
+            }
+          },
+          "content_validation": {
+            "issues": []
+          },
+          "fact_validation": {
+            "reference_ids": [],
+            "issues": [],
+            "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+          },
+          "presentation_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "completeness": {
+            "checked": true,
+            "covered": [
+              "answer"
+            ],
+            "requested": [
+              "answer"
+            ],
+            "issues": [],
+            "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+          },
+          "task_verification": {
+            "checks": {
+              "concepts": {
+                "checked": false,
+                "valid": true,
+                "issues": [],
+                "topics": [],
+                "gas_equilibrium_context": null,
+                "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+              },
+              "quantity_equalities": {
+                "checked": false,
+                "valid": true,
+                "checks": [],
+                "issues": [],
+                "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+              }
+            },
+            "issues": [],
+            "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+          },
+          "unit_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "visual_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "quality_repair": {
+            "generation_attempts": 1,
+            "correction_attempts": 0,
+            "method": "ollama",
+            "initial_issues": []
+          },
+          "generation_trace": [
+            {
+              "attempt": 1,
+              "response": "{\n  \"concept\": \"Draw the molecular structure of ethanol.\",\n  \"steps\": [\n    \"Assuming the provided validated facts are correct, ethanol (C2H6O) can be represented in a 2D molecular structure.\",\n    \"The ethanol molecule consists of a central carbon atom bonded to two carbon atoms (one of which is bonded to an oxygen atom), and six hydrogen atoms.\",\n    \"The structure can be visualized as a trigonal planar arrangement with the oxygen atom bonded to the central carbon atom, and the two carbon atoms bonded to the two carbon atoms of the central carbon atom.\",\n    \"The oxygen atom is bonded to the central carbon atom with a single bond, and the two carbon atoms are each bonded to the central carbon atom with a single bond.\",\n    \"The two carbon atoms of the central carbon atom are each bonded to one hydrogen atom with a single bond.\"\n  ],\n  \"final_answer\": \"The molecular structure of ethanol can be represented as follows:\\n\\n$$\\\\text{H}_2\\\\text{C}^-\\\\text{O}^-\\\\text{C}_2\\\\text{H}_5$$\\n\\nWhere the double bond indicates the single bond between the oxygen and the central carbon, and the single bonds indicate the bonds between the central carbon and the two carbon atoms, and between the two carbon atoms and the hydrogen atoms.\",\n  \"uncertainty\": \"The structure is based on the provided facts and does not account for any potential isomers or other structural variations.\",\n  \"status\": \"ok\"\n}",
+              "error": null,
+              "kind": "ollama",
+              "metadata": {
+                "done": true,
+                "done_reason": "stop",
+                "prompt_eval_count": 634,
+                "eval_count": 318,
+                "total_duration": 45760668500,
+                "load_duration": 20299400,
+                "prompt_eval_duration": 15755232000,
+                "eval_duration": 29959558000,
+                "elapsed_seconds": 47.83329810001305,
+                "model": "qwen2.5:3b",
+                "options": {
+                  "temperature": 0,
+                  "seed": 42,
+                  "num_ctx": 4096,
+                  "num_predict": 900
+                },
+                "prompt_chars": 2768,
+                "queue_wait_seconds": 2.1299987565726042e-05
+              },
+              "issues": []
+            }
+          ],
+          "answer_source": "Ollama with bounded verification/repair",
+          "question_type": "conceptual",
+          "requested_outputs": [
+            {
+              "id": "answer",
+              "request": "Draw the molecular structure of ethanol."
+            }
+          ],
+          "reference_notes": [],
+          "verification": {
+            "status": "not_checked",
+            "checks_applied": [],
+            "issues": [],
+            "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+          },
+          "timings": {
+            "generation_ms": 47833.95970001584,
+            "verification_ms": 24.890400003641844,
+            "setup_ms": 33.40109999408014,
+            "answer_total_ms": 47892.684599995846,
+            "retrieval_ms": 0.0
+          }
+        },
+        "error": null,
+        "classification_revision": "phase2-20261022+validated-context-20261027",
+        "answer_context_revision": "a77f29fbf7ba97888dff0d6edba458586d36e1f5d6e6cce5d04b9506f27b6f03",
+        "answer_revision": "phase7-permission-rag-v1",
+        "generation_ms": 47892.9463000095
+      },
+      "seconds": 77.9890625999833,
+      "visual_kind": "molecule",
+      "images": 1,
+      "downloads": 2,
+      "exceptions": [],
+      "errors": []
+    },
+    {
+      "question": "Draw two resistors of 6 ohm and 3 ohm in parallel across 12 V.",
+      "workflow": {
+        "question": "Draw two resistors of 6 ohm and 3 ohm in parallel across 12 V.",
+        "classification": {
+          "question": "Draw two resistors of 6 ohm and 3 ohm in parallel across 12 V.",
+          "subject": "Physics",
+          "confidence": 0.9546138644218445,
+          "chapter": "Current Electricity",
+          "classification_revision": "phase2-20261022+validated-context-20261027",
+          "subject_review_policy": "top_two_margin",
+          "subject_candidates": [
+            [
+              "Physics",
+              0.9546138644218445
+            ],
+            [
+              "Chemistry",
+              0.020123884081840515
+            ],
+            [
+              "Mathematics",
+              0.012406962923705578
+            ],
+            [
+              "Computer Science",
+              0.00749693438410759
+            ],
+            [
+              "Biology",
+              0.005358443129807711
+            ]
+          ],
+          "subject_reviewed": false,
+          "subject_margin": 0.934489980340004,
+          "raw_subject": "Physics",
+          "subject_method": "DistilBERT",
+          "subject_review_reason": "",
+          "visual_consistency": {
+            "status": "matched",
+            "conflict_scope": null,
+            "kind": "circuit",
+            "expected_subject": "Physics",
+            "initial_route": "Physics",
+            "reviewed": false,
+            "review_subject": null,
+            "reason": "",
+            "revision": "validated-task-review-20261027-v1"
+          },
+          "routing_uncertainty": {
+            "subject": false,
+            "chapter": false,
+            "reason": ""
+          },
+          "chapter_method": "ML + Qwen agreement",
+          "difficulty": "Easy",
+          "raw_difficulty": "Easy",
+          "difficulty_method": "Qwen learning-demand rubric (Class 11-12)",
+          "difficulty_reason": "The question asks for a drawing of resistors in parallel, which does not require any calculation or reasoning beyond understanding the basic concept of parallel circuits. It is more about visualizing the circuit rather than solving a problem.",
+          "scope_review": "educational",
+          "warnings": [
+            "Difficulty is experimental and relative to Class 11-12. Subject confidence is uncalibrated and does not detect unsupported topics."
+          ],
+          "timings": {
+            "subject_ms": 156.28530000685714,
+            "chapter_ms": 12714.62079999037,
+            "difficulty_ms": 13921.371200005524
+          }
+        },
+        "answer": {
+          "concept": "Parallel resistor circuit",
+          "steps": [
+            "The supply is an ideal 12 V voltage source. Both parallel branches connect to the same two nodes, so each has 12 V.",
+            "Equivalent resistance: $R_{eq}=1/(1/6+1/3)=2\\,\\Omega$.",
+            "Total current: $I_{total}=V/R_{eq}=12/2=6\\,\\mathrm{A}$.",
+            "First branch: $I_1=V/R_1=12/6=2\\,\\mathrm{A}$.",
+            "Second branch: $I_2=V/R_2=12/3=4\\,\\mathrm{A}$.",
+            "Current conservation: 2 A + 4 A = 6 A."
+          ],
+          "final_answer": "Results:\n\n**Equivalent resistance:**\n\n2 ohm\n\n**Total current:**\n\n6 A\n\n**Current through resistor R1:**\n\n2 A\n\n**Current through resistor R2:**\n\n4 A\n\n**Voltage across both parallel branches:**\n\nR1 and R2 each have 12 V.",
+          "uncertainty": "The calculation uses the stated assumptions. It has not been reviewed by an educator. Limited checks applied: parallel, validated visual facts. The complete explanation is not certified.",
+          "status": "ok",
+          "outputs": {
+            "equivalent_resistance": "2 ohm",
+            "total_current": "6 A",
+            "branch_current_1": "2 A",
+            "branch_current_2": "4 A",
+            "branch_voltages": "R1 and R2 each have 12 V."
+          },
+          "presentation_safety": {
+            "issues": []
+          },
+          "markdown": "### Concept\n\nParallel resistor circuit\n\n### Step-by-step solution\n\n1. The supply is an ideal 12 V voltage source. Both parallel branches connect to the same two nodes, so each has 12 V.\n\n2. Equivalent resistance: $R_{eq}=1/(1/6+1/3)=2\\,\\Omega$.\n\n3. Total current: $I_{total}=V/R_{eq}=12/2=6\\,\\mathrm{A}$.\n\n4. First branch: $I_1=V/R_1=12/6=2\\,\\mathrm{A}$.\n\n5. Second branch: $I_2=V/R_2=12/3=4\\,\\mathrm{A}$.\n\n6. Current conservation: 2 A + 4 A = 6 A.\n\n### Final answer\n\nResults:\n\n**Equivalent resistance:**\n\n2 ohm\n\n**Total current:**\n\n6 A\n\n**Current through resistor R1:**\n\n2 A\n\n**Current through resistor R2:**\n\n4 A\n\n**Voltage across both parallel branches:**\n\nR1 and R2 each have 12 V.\n\n**Uncertainty:** The calculation uses the stated assumptions. It has not been reviewed by an educator. Limited checks applied: parallel, validated visual facts. The complete explanation is not certified.",
+          "math_validation": {
+            "checks": [],
+            "incorrect": false,
+            "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+            "task_check": {
+              "checked": false,
+              "reason": "No supported explicit polynomial derivative task."
+            },
+            "scalar_check": {
+              "checked": false,
+              "reason": "No supported unambiguous scalar calculation was recognized."
+            }
+          },
+          "content_validation": {
+            "issues": []
+          },
+          "fact_validation": {
+            "reference_ids": [],
+            "issues": [],
+            "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+          },
+          "presentation_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "completeness": {
+            "checked": true,
+            "covered": [
+              "equivalent_resistance",
+              "total_current",
+              "branch_current_1",
+              "branch_current_2",
+              "branch_voltages"
+            ],
+            "requested": [
+              "equivalent_resistance",
+              "total_current",
+              "branch_current_1",
+              "branch_current_2",
+              "branch_voltages"
+            ],
+            "issues": [],
+            "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+          },
+          "task_verification": {
+            "checks": {
+              "concepts": {
+                "checked": false,
+                "valid": true,
+                "issues": [],
+                "topics": [],
+                "gas_equilibrium_context": null,
+                "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+              },
+              "quantity_equalities": {
+                "checked": false,
+                "valid": true,
+                "checks": [],
+                "issues": [],
+                "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+              },
+              "parallel": {
+                "checked": true,
+                "valid": true,
+                "checks": [
+                  {
+                    "task_id": "equivalent_resistance",
+                    "valid": true,
+                    "expected": {
+                      "value": 2.0,
+                      "dimension": "resistance",
+                      "unit": "ohm"
+                    },
+                    "actual": [
+                      {
+                        "value": 2.0,
+                        "dimension": "resistance",
+                        "unit": "ohm"
+                      }
+                    ]
+                  },
+                  {
+                    "task_id": "total_current",
+                    "valid": true,
+                    "expected": {
+                      "value": 6.0,
+                      "dimension": "current",
+                      "unit": "A"
+                    },
+                    "actual": [
+                      {
+                        "value": 6.0,
+                        "dimension": "current",
+                        "unit": "A"
+                      }
+                    ]
+                  },
+                  {
+                    "task_id": "branch_current_1",
+                    "valid": true,
+                    "expected": {
+                      "value": 2.0,
+                      "dimension": "current",
+                      "unit": "A",
+                      "resistance": 6.0,
+                      "voltage": 12.0
+                    },
+                    "actual": [
+                      {
+                        "value": 2.0,
+                        "dimension": "current",
+                        "unit": "A"
+                      }
+                    ]
+                  },
+                  {
+                    "task_id": "branch_current_2",
+                    "valid": true,
+                    "expected": {
+                      "value": 4.0,
+                      "dimension": "current",
+                      "unit": "A",
+                      "resistance": 3.0,
+                      "voltage": 12.0
+                    },
+                    "actual": [
+                      {
+                        "value": 4.0,
+                        "dimension": "current",
+                        "unit": "A"
+                      }
+                    ]
+                  }
+                ],
+                "issues": [],
+                "coverage": "Two ideal parallel resistors with one explicit DC voltage; requested values and units, not every reasoning step."
+              }
+            },
+            "issues": [],
+            "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+          },
+          "unit_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "visual_validation": {
+            "checked": true,
+            "valid": true,
+            "issues": [],
+            "kind": "circuit",
+            "coverage": "Only the specified visual task and listed output facts are checked; full prose reasoning is not certified."
+          },
+          "quality_repair": {
+            "generation_attempts": 0,
+            "correction_attempts": 0,
+            "method": "deterministic_reference",
+            "initial_issues": []
+          },
+          "generation_trace": [
+            {
+              "attempt": 1,
+              "response": "{\"concept\": \"Parallel resistor circuit\", \"steps\": [\"The supply is an ideal 12 V voltage source. Both parallel branches connect to the same two nodes, so each has 12 V.\", \"Equivalent resistance: $R_{eq}=1/(1/6+1/3)=2\\\\,\\\\Omega$.\", \"Total current: $I_{total}=V/R_{eq}=12/2=6\\\\,\\\\mathrm{A}$.\", \"First branch: $I_1=V/R_1=12/6=2\\\\,\\\\mathrm{A}$.\", \"Second branch: $I_2=V/R_2=12/3=4\\\\,\\\\mathrm{A}$.\", \"Current conservation: 2 A + 4 A = 6 A.\"], \"final_answer\": \"Results:\", \"outputs\": {\"equivalent_resistance\": \"2 ohm\", \"total_current\": \"6 A\", \"branch_current_1\": \"2 A\", \"branch_current_2\": \"4 A\", \"branch_voltages\": \"R1 and R2 each have 12 V.\"}, \"status\": \"ok\", \"uncertainty\": \"Reference calculations cover the stated visual assumptions, not every possible interpretation.\"}",
+              "error": null,
+              "kind": "deterministic_reference",
+              "metadata": {},
+              "issues": []
+            }
+          ],
+          "answer_source": "validated local calculation",
+          "learning_assumptions": [
+            "Ideal resistors, ideal wires and one DC source; resistor numbering follows question order.",
+            "Currents and voltage drops follow Ohm’s law and Kirchhoff’s laws."
+          ],
+          "question_type": "multipart_numerical",
+          "requested_outputs": [
+            {
+              "id": "equivalent_resistance",
+              "request": "Equivalent resistance"
+            },
+            {
+              "id": "total_current",
+              "request": "Total current"
+            },
+            {
+              "id": "branch_current_1",
+              "request": "Current through resistor R1"
+            },
+            {
+              "id": "branch_current_2",
+              "request": "Current through resistor R2"
+            },
+            {
+              "id": "branch_voltages",
+              "request": "Voltage across both parallel branches"
+            }
+          ],
+          "reference_notes": [],
+          "verification": {
+            "status": "passed_limited",
+            "checks_applied": [
+              "parallel",
+              "validated visual facts"
+            ],
+            "issues": [],
+            "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+          },
+          "visual_reference": {
+            "question_sha256": "638cc6023fed32cb7169652d69df963591420da7c4e5d56af6e2a20f0df9edae",
+            "spec": "{\"assumptions\": [\"Ideal resistors, ideal wires and one DC source; resistor numbering follows question order.\", \"Currents and voltage drops follow Ohm\\u2019s law and Kirchhoff\\u2019s laws.\"], \"caption\": \"IEC rectangular resistor symbols show the specified topology. Labels use ideal DC circuit calculations from the question.\", \"kind\": \"circuit\", \"payload\": \"{\\\"resistors\\\": [6.0, 3.0], \\\"topology\\\": \\\"parallel\\\", \\\"voltage\\\": 12.0}\", \"sources\": [], \"title\": \"Parallel resistor circuit\"}",
+            "facts": {
+              "equivalent_resistance": 2.0,
+              "total_current": 6.0,
+              "currents": [
+                2.0,
+                4.0
+              ],
+              "voltage_drops": [
+                12.0,
+                12.0
+              ],
+              "edges": [
+                [
+                  "A",
+                  "B"
+                ],
+                [
+                  "A",
+                  "B"
+                ]
+              ]
+            }
+          },
+          "timings": {
+            "generation_ms": 0.051700015319511294,
+            "verification_ms": 24.239899998065084,
+            "setup_ms": 9.992200008127838,
+            "answer_total_ms": 38.37400002521463,
+            "retrieval_ms": 0.0
+          }
+        },
+        "error": null,
+        "classification_revision": "phase2-20261022+validated-context-20261027",
+        "answer_context_revision": "a77f29fbf7ba97888dff0d6edba458586d36e1f5d6e6cce5d04b9506f27b6f03",
+        "answer_revision": "phase7-permission-rag-v1",
+        "generation_ms": 38.98290000506677
+      },
+      "seconds": 30.549929200002225,
+      "visual_kind": "circuit",
+      "images": 1,
+      "downloads": 2,
+      "exceptions": [],
+      "errors": []
+    }
+  ],
+  "calls": [
+    {
+      "answer": false,
+      "seconds": 13.884477500017965
+    },
+    {
+      "answer": false,
+      "seconds": 10.656807299994398
+    },
+    {
+      "answer": true,
+      "seconds": 47.833935700007714
+    },
+    {
+      "answer": false,
+      "seconds": 12.710794500017073
+    },
+    {
+      "answer": false,
+      "seconds": 13.915771400002996
+    }
+  ]
+}

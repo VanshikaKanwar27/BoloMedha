@@ -1,0 +1,2 @@
+2026-12-01 20:35:24.034 Uvicorn server started on 127.0.0.1:8533
+Loading weights:   0%|          | 0/104 [00:00<?, ?it/s]Loading weights:  16%|█▋        | 17/104 [00:00<00:00, 144.78it/s]Loading weights:  31%|███       | 32/104 [00:00<00:00, 140.68it/s]Loading weights: 100%|██████████| 104/104 [00:00<00:00, 386.32it/s]

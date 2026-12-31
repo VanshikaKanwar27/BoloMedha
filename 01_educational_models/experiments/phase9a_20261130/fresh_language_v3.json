@@ -1,0 +1,100 @@
+[
+  {
+    "source": "12 V और 4 ohm प्रतिरोध के लिए धारा निकालो।",
+    "target": "en",
+    "revision": "phase9a-20261201-v3-citations",
+    "result": {
+      "text": "12 V and 4 ohm provide the current for the flow. ",
+      "target": "en",
+      "seconds": 8.190947700000834,
+      "preservation": "Exact locked technical spans only; semantics and educational translation are not independently verified.",
+      "verified": false,
+      "model": "qwen2.5:3b"
+    },
+    "raw_response": "{\n  \"text\": \"__BM_LOCK_0000__ and __BM_LOCK_0001__ provide the current for the flow. \"\n}",
+    "metadata": {
+      "done": true,
+      "done_reason": "stop",
+      "prompt_eval_count": 201,
+      "eval_count": 34,
+      "total_duration": 6133905700,
+      "load_duration": 15899900,
+      "prompt_eval_duration": 3112813000,
+      "eval_duration": 2977435000,
+      "elapsed_seconds": 8.189526900008786,
+      "model": "qwen2.5:3b",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_ctx": 4096,
+        "num_predict": 1500
+      },
+      "prompt_chars": 697,
+      "queue_wait_seconds": 7.90000194683671e-06
+    },
+    "seconds": 8.196385100018233
+  },
+  {
+    "source": "The current is 3 A. Use Ohm's law: I=V/R=12/4=3 A.",
+    "target": "hi",
+    "revision": "phase9a-20261201-v3-citations",
+    "result": {
+      "text": "निम्न का current है 3 A. Ohm's law उपयोग करें: I=V/R=12/4=3 A।",
+      "target": "hi",
+      "seconds": 10.965190099959727,
+      "preservation": "Exact locked technical spans only; semantics and educational translation are not independently verified.",
+      "verified": false,
+      "model": "qwen2.5:3b"
+    },
+    "raw_response": "{\n  \"text\": \"निम्न का __BM_LOCK_0000__ है __BM_LOCK_0001__. __BM_LOCK_0002__ उपयोग करें: __BM_LOCK_0003__।\"\n}",
+    "metadata": {
+      "done": true,
+      "done_reason": "stop",
+      "prompt_eval_count": 204,
+      "eval_count": 67,
+      "total_duration": 8911553600,
+      "load_duration": 9685600,
+      "prompt_eval_duration": 3213750000,
+      "eval_duration": 5673779000,
+      "elapsed_seconds": 10.96466810000129,
+      "model": "qwen2.5:3b",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_ctx": 4096,
+        "num_predict": 1500
+      },
+      "prompt_chars": 765,
+      "queue_wait_seconds": 1.3899989426136017e-05
+    },
+    "seconds": 10.966369000030681
+  },
+  {
+    "source": "The current is 3 A. Use Ohm's law: I=V/R=12/4=3 A.",
+    "target": "hi-Latn",
+    "revision": "phase9a-20261201-v3-citations",
+    "error": "ValueError: Roman-Hindi markers were absent or Devanagari appeared; Hinglish rendering rejected.",
+    "raw_response": "{\n  \"text\": \"The __BM_LOCK_0000__ is __BM_LOCK_0001__. Use __BM_LOCK_0002__: __BM_LOCK_0003__.\"\n}",
+    "metadata": {
+      "done": true,
+      "done_reason": "stop",
+      "prompt_eval_count": 205,
+      "eval_count": 48,
+      "total_duration": 7955135700,
+      "load_duration": 17539500,
+      "prompt_eval_duration": 3435113000,
+      "eval_duration": 4480806000,
+      "elapsed_seconds": 10.006131600006483,
+      "model": "qwen2.5:3b",
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_ctx": 4096,
+        "num_predict": 1500
+      },
+      "prompt_chars": 777,
+      "queue_wait_seconds": 1.0999967344105244e-05
+    },
+    "seconds": 10.00845979998121
+  }
+]

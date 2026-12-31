@@ -1,0 +1,55 @@
+[
+  {
+    "key": "coronal",
+    "file": "Brain_human_coronal_section.svg",
+    "bytes": 108254,
+    "sha256": "56d23b744250175396f59ce5830b4fd53bddeb386ec5437b63cc261146a272dd",
+    "sha1": "6964954e0013a37f5af3c43d859561b7416867db",
+    "matched_primary_checksum": true,
+    "groups": [
+      {
+        "id": null,
+        "label": null,
+        "children": 88
+      }
+    ],
+    "texts": [],
+    "viewBox": "0 0 233.00001 275"
+  },
+  {
+    "key": "inferior",
+    "file": "Brain_human_normal_inferior_view_without_label.svg",
+    "bytes": 170623,
+    "sha256": "e2641d64910c7859d27e673c694aa7bc99f0aaf17f3c86b5235d8b0d3f77b419",
+    "sha1": "a0332b4896354ea9547b4bf59bd0d2cbb455c13d",
+    "matched_primary_checksum": false,
+    "groups": [
+      {
+        "id": "g3494",
+        "label": null,
+        "children": 27
+      }
+    ],
+    "texts": [],
+    "viewBox": "0 0 423.722 504.979"
+  },
+  {
+    "key": "lateral",
+    "file": "Gehirn,_lateral_-_Hauptgyri_+_Hauptsulci.svg",
+    "bytes": 56867,
+    "sha256": "921269b5a88103ee549766fb73d9e1742fde7731629a983043d419ffafa22f0e",
+    "sha1": "46a1c02ba68abbccd025cb476a884b74d42ffc9f",
+    "matched_primary_checksum": true,
+    "groups": [],
+    "texts": [],
+    "viewBox": "0 0 623.904 497.808"
+  },
+  {
+    "key": "superior",
+    "file": "Superior_View_of_the_Brain.jpg",
+    "bytes": 57620,
+    "sha256": "fc88075598dd9f9a6f11bed282656e28c9b20a71f4397ccca1d88855b4727ad0",
+    "sha1": "6724f41e8ac91d12845fd7f02f90766e645c8e8e",
+    "matched_primary_checksum": true
+  }
+]

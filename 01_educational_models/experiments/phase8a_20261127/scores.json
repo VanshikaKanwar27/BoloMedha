@@ -1,0 +1,2253 @@
+{
+  "baseline": {
+    "rows": [
+      {
+        "id": "B01",
+        "subject": "Biology",
+        "difficulty": "Easy",
+        "seconds": 29.95228920000045,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "limited reference claims"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "Phase term screen; explanatory reasoning not scored.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "In mitosis, sister chromatids separate during anaphase.",
+        "uncertainty": "Limited checks applied: limited reference claims. The complete explanation is not certified.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "B02",
+        "subject": "Biology",
+        "difficulty": "Easy",
+        "seconds": 32.69793759999993,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "RNA product term and one explicit contradiction screen; not full factual entailment.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "Transcription in an ordinary cell produces mRNA (messenger RNA).",
+        "uncertainty": "Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "B03",
+        "subject": "Biology",
+        "difficulty": "Moderate",
+        "seconds": 52.727187700000286,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "concepts"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "Process/product term binding screen; biochemical mechanism ungraded.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "For DNA replication, the template strand is the original DNA strand, and the product is two double-stranded DNA molecules, each with one parental and one newly synthesized strand. For transcription, the template strand is the DNA strand, and the product is RNA molecules, including mRNA, rRNA, or tRNA, depending on the gene. Translation then uses mRNA to produce a polypeptide.",
+        "uncertainty": "Limited checks applied: concepts. The complete explanation is not certified.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "B04",
+        "subject": "Biology",
+        "difficulty": "Moderate",
+        "seconds": 134.45631380000123,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "monohybrid"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "Ratios/probability and four Markdown Punnett cells, under specified dominance assumptions.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 1,
+          "method": "deterministic_reference",
+          "initial_issues": [
+            {
+              "code": "truncated",
+              "message": "The generated JSON hit its token limit. Use concise steps and preserve every requested final result."
+            }
+          ],
+          "initial_response": "{\n  \"concept\": \"Given two heterozygous pea plants (Tt x Tt), we need to create a Punnett square, determine the genotype and phenotype ratios, and calculate the probability of a short offspring.\",\n  \"steps\": [\n    \"Assume the alleles T (tall) and t (short) are in a complete dominance relationship, meaning T always expresses the trait and t does not.\",\n    \"The parents are heterozygous, so their genotypes are Tt. Each parent can produce two types of gametes: T and t, each with a 50% probability.\",\n    \"Create a Punnett square with the parents' alleles: T and t. The Punnett square will look like this:$$\\begin{array}{c|cc|c} & T & t \\\\\\\\hline T & TT & Tt \\\\\\\\hline t & Tt & tt \\\\\\\\hline \\text{Offspring} & T & t \\\\\\\\hline \\text{Genotype} & TT & Tt \\\\\\\\hline \\text{Phenotype} & Tall & Short \\\\\\\\hline \\text{Probability} & 1/4 & 1/2 \\\\\\\\hline \\text{Total} & 1 & 1 \\\\\\\\hline \\text{Parents} & Tt & Tt \\\\\\\\hline \\text{Assumptions} & \\text{Complete dominance, equal probabilities} \\\\\\\\hline \\text{Genotype ratio} & 1:2:1 \\\\\\\\hline \\text{Phenotype ratio} & 3:1 \\\\\\\\hline \\text{Probability of short offspring} & 1/4 \\\\\\\\hline \\text{Probability of tall offspring} & 3/4 \\\\\\\\hline \\text{Total probability} & 1 \\\\\\\\hline \\text{Total offspring} & 2 \\\\\\\\hline \\text{Total parents} & 2 \\\\\\\\hline \\text{Total probability of short offspring} & 1/4 \\\\\\\\hline \\text{Total probability of tall offspring} & 3/4 \\\\\\\\hline \\text{Total probability of any offspring} & 1 \\\\\\\\hline \\text{Total probability of any offspring} & 1 \\\\\\\\hline \\text{Total probability of any offspring} & 1 \\\\\\\\hline \\text{Total probability of any offspring} & 1 \\\\\\\\hline \\text{Total probability of any offspring} & 1 \\\\\\\\hline \\text{Total probability of any offspring} & 1 \\\\\\\\hline \\text{Total probability of any offspring} & 1 \\\\\\\\hline \\text{Total probability of any offspring} & 1 \\\\\\\\hline \\text{Total probability of any offspring} & 1 \\\\\\\\hline \\text{Total probability of any offspring} & 1 \\\\\\\\hline \\text{Total probability of any offspring} & 1 \\\\\\\\hline \\text{Total probability of any offspring} & 1 \\\\\\\\hline \\text{Total probability of any offspring} & 1 \\\\\\\\hline \\text{Total probability of any offspring} & 1 \\\\\\\\hline \\text{Total probability of any offspring} & 1 \\\\\\\\hline \\text{Total probability of any offspring} & 1 \\\\\\\\hline \\text{Total probability of any offspring} & 1 \\\\\\\\hline \\text{Total probability of any offspring} & 1 \\\\\\\\hline \\text{Total probability of any offspring} & 1 \\\\\\\\hline \\text{Total probability of any offspring} & 1 \\\\\\\\hline \\text{Total probability of any offspring} & 1 \\\\\\\\hline \\text{Total probability of any offspring} & 1 \\\\\\\\hline \\text{Total probability of any offspring} & 1 \\\\\\\\hline \\text{Total probability of any offspring} & 1 \\\\\\\\hline \\text{Total probability of any offspring} & 1 \\\\\\\\hline \\text{Total probability of"
+        },
+        "final_answer": "Computed results for every requested output:\n\n**Genotype ratio:**\n\nTT:Tt:tt = 1:2:1\n\n**Phenotype ratio:**\n\nDominant:recessive = 3:1, assuming complete dominance.\n\n**Recessive probability:**\n\nRecessive offspring (tt): 25%.\n\n**Punnett square:**\n\n| | T | t |\n|---|---|---|\n| T | TT | Tt |\n| t | Tt | tt |",
+        "uncertainty": "A deterministic calculation replaced the failed model draft; its scope and assumptions are stated. Limited checks applied: monohybrid. The complete explanation is not certified.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "B05",
+        "subject": "Biology",
+        "difficulty": "Tough",
+        "seconds": 176.22069179999926,
+        "error": null,
+        "status": "uncertain",
+        "verification": {
+          "status": "failed",
+          "checks_applied": [
+            "monohybrid"
+          ],
+          "issues": [
+            {
+              "code": "monohybrid_result",
+              "message": "Correct Punnett square with the four offspring combinations: expected ['Aa', 'Aa', 'aa', 'aa']. State genotype/phenotype label order and dominance assumptions."
+            },
+            {
+              "code": "genetics_display_conflict",
+              "message": "A displayed short/recessive probability contradicts the computed probability 0.5."
+            },
+            {
+              "code": "genetics_display_conflict",
+              "message": "A displayed Punnett square disagrees with the four computed offspring cells. Replace the entire genetics answer, not just one output slot."
+            },
+            {
+              "code": "genetics_display_conflict",
+              "message": "A displayed short/recessive probability contradicts the computed probability 0.5."
+            }
+          ],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": false,
+          "matched": null,
+          "scope": "Fixed final-result/claim screen only; full reasoning and semantic correctness are NOT VERIFIED.",
+          "educator_approved": false,
+          "reason": "No unambiguous scalar could be read."
+        },
+        "calls": 2,
+        "quality_repair": {
+          "generation_attempts": 2,
+          "correction_attempts": 1,
+          "method": "ollama",
+          "initial_issues": [
+            {
+              "code": "monohybrid_result",
+              "message": "Correct Punnett square with the four offspring combinations: expected ['Aa', 'Aa', 'aa', 'aa']. State genotype/phenotype label order and dominance assumptions."
+            },
+            {
+              "code": "genetics_display_conflict",
+              "message": "A displayed genotype ratio contradicts the computed offspring cells."
+            },
+            {
+              "code": "genetics_display_conflict",
+              "message": "A displayed short/recessive probability contradicts the computed probability 0.5."
+            },
+            {
+              "code": "genetics_display_conflict",
+              "message": "A displayed short/recessive probability contradicts the computed probability 0.5."
+            },
+            {
+              "code": "genetics_display_conflict",
+              "message": "A displayed short/recessive probability contradicts the computed probability 0.5."
+            },
+            {
+              "code": "genetics_display_conflict",
+              "message": "A displayed short/recessive probability contradicts the computed probability 0.5."
+            },
+            {
+              "code": "genetics_display_conflict",
+              "message": "A displayed short/recessive probability contradicts the computed probability 0.5."
+            },
+            {
+              "code": "genetics_display_conflict",
+              "message": "A displayed short/recessive probability contradicts the computed probability 0.5."
+            },
+            {
+              "code": "genetics_display_conflict",
+              "message": "A displayed Punnett square disagrees with the four computed offspring cells. Replace the entire genetics answer, not just one output slot."
+            },
+            {
+              "code": "genetics_display_conflict",
+              "message": "A displayed short/recessive probability contradicts the computed probability 0.5."
+            }
+          ],
+          "initial_response": "{\n  \"concept\": \"Given a testcross Aa x aa with complete dominance, we need to determine the probability that at least one of the two offspring is recessive (aa).\",\n  \"steps\": [\n    \"Under Mendelian genetics, the testcross Aa x aa will produce offspring with genotypes AA, Aa, and aa in a ratio of 1:2:1. This is because Aa can produce gametes A and a, and aa can only produce gamete a.\",\n    \"The probability of an offspring being aa (recessive) is the sum of the probabilities of the offspring being Aa (one A from Aa and one a from aa) and aa (two a from aa).\",\n    \"The probability of an offspring being Aa is 2/3 (since there are two Aa parents and one aa parent, the probability of getting one A from Aa and one a from aa is 2/3).\",\n    \"The probability of an offspring being aa is 1/3 (since there is only one aa parent and the probability of getting two a from aa is 1/3).\",\n    \"Therefore, the probability of an offspring being aa is 1/3, and the probability of an offspring being Aa is 2/3. The probability of at least one offspring being aa is 1 - (probability of all offspring being Aa).\",\n    \"The probability of all offspring being Aa is (2/3)^2 = 4/9. Therefore, the probability of at least one offspring being aa is 1 - 4/9 = 5/9.\"\n  ],\n  \"final_answer\": \"The probability that at least one of the two offspring is recessive (aa) is 5/9.\",\n  \"uncertainty\": \"None\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"phenotype_ratio\": \"1:1\",\n    \"genetics_probability\": \"5/9\",\n    \"punnett_square\": \"Aa x aa\\n\\\\begin{array}{|c|c|c|c|}\\n\\\\hline\\n& A & A & a \\\\\\\\\\n\\\\hline\\nA & AA & Aa & Aa \\\\\\\\\\n\\\\hline\\na & Aa & aa & aa \\\\\\\\\\n\\\\hline\\n\\\\end{array}\"\n  }\n}"
+        },
+        "final_answer": "No complete verified replacement was obtained. The invalid generated draft is kept separately for inspection.",
+        "uncertainty": "The calculation assumes complete dominance and independent assortment of alleles. The probability of at least one offspring being aa is derived from the probability of receiving the recessive allele from either parent. Unresolved after one bounded correction attempt: Correct Punnett square with the four offspring combinations: expected ['Aa', 'Aa', 'aa', 'aa']. State genotype/phenotype label order and dominance assumptions. A displayed short/recessive probability contradicts the computed probability 0.5. A displayed Punnett square disagrees with the four computed offspring cells. Replace the entire genetics answer, not just one output slot. A displayed short/recessive probability contradicts the computed probability 0.5.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "B06",
+        "subject": "Biology",
+        "difficulty": "Tough",
+        "seconds": 122.61554160000014,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": false,
+          "scope": "Ordered final percentage screen only; genotype-class binding requires review.",
+          "educator_approved": false
+        },
+        "calls": 2,
+        "quality_repair": {
+          "generation_attempts": 2,
+          "correction_attempts": 1,
+          "method": "ollama",
+          "initial_issues": [
+            {
+              "code": "repetitive_answer",
+              "message": "The draft repeats the same substantive passage without progress. Return one concise complete explanation and preserve the requested results."
+            }
+          ],
+          "initial_response": "{\n  \"concept\": \"Given the recombination frequency and the testcross, we can calculate the expected offspring percentages for the different genotypes.\",\n  \"steps\": [\n    \"Given the recombination frequency of 20%, the probability of a crossover between the genes AB and ab is 20% or 0.2. This means that 80% of the offspring will be from the parental type AB/ab and 20% will be from the recombinant type Ab/ab.\",\n    \"In a testcross, the heterozygous organism (AB/ab) is crossed with a homozygous recessive (ab/ab). The expected offspring from the testcross will be a combination of parental types and recombinant types.\",\n    \"The expected AB/ab offspring percentage is 80% (from the parental type AB/ab) plus 20% (from the recombinant type Ab/ab), which totals 100%.\",\n    \"The expected ab/ab offspring percentage is 20% (from the recombinant type Ab/ab) plus 80% (from the parental type AB/ab), which totals 100%.\",\n    \"The expected Ab/ab offspring percentage is 20% (from the recombinant type Ab/ab) plus 80% (from the parental type Ab/ab), which totals 100%.\",\n    \"The expected aB/ab offspring percentage is 20% (from the recombinant type aB/ab) plus 80% (from the parental type aB/ab), which totals 100%.\"\n  ],\n  \"final_answer\": \"The expected AB/ab offspring percentage is 80%, the expected ab/ab offspring percentage is 20%, the expected Ab/ab offspring percentage is 80%, and the expected aB/ab offspring percentage is 20%.\",\n  \"uncertainty\": \"Assumptions include equal reciprocal classes and no selection. The percentages are based on the recombination frequency and the testcross scenario.\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"part_1\": \"80%\",\n    \"part_2\": \"20%\",\n    \"part_3\": \"80%\",\n    \"part_4\": \"20%\"\n  }\n}"
+        },
+        "final_answer": "The expected offspring percentages are: AB/ab 80%, ab/ab 20%, Ab/ab 10%, and aB/ab 10%.",
+        "uncertainty": "Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "C01",
+        "subject": "Chemistry",
+        "difficulty": "Easy",
+        "seconds": 39.83480620000046,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "units",
+            "scalar"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "One identifiable final scalar and required unit spelling; no whole-solution proof.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "The molarity of the solution is 0.20 mol/L.",
+        "uncertainty": "Assuming no rounding errors and exact values provided. Limited checks applied: units, scalar. The complete explanation is not certified.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "C02",
+        "subject": "Chemistry",
+        "difficulty": "Easy",
+        "seconds": 60.15087889999995,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "Fixed species/coefficient match plus independent neutral-formula atom accounting and smallest integer coefficients.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "CH4 + 2O2 -> CO2 + 2H2O",
+        "uncertainty": "Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "C03",
+        "subject": "Chemistry",
+        "difficulty": "Moderate",
+        "seconds": 36.427554699999746,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": false,
+          "scope": "Fixed species/coefficient match plus independent neutral-formula atom accounting and smallest integer coefficients.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "2Fe + 3O2 -> 2Fe2O3",
+        "uncertainty": "Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "C04",
+        "subject": "Chemistry",
+        "difficulty": "Moderate",
+        "seconds": 40.86788270000034,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": false,
+          "scope": "Limiting-species and quantity occurrence screen only; semantic binding requires review.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "The limiting reagent is O2. 2 mol H2O is formed, and 2 mol H2 remain.",
+        "uncertainty": "Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "C05",
+        "subject": "Chemistry",
+        "difficulty": "Tough",
+        "seconds": 160.14148179999938,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "concepts"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": false,
+          "matched": null,
+          "scope": "Fixed final-result/claim screen only; full reasoning and semantic correctness are NOT VERIFIED.",
+          "educator_approved": false,
+          "reason": "Source-checked qualitative reference retained for review; no independent full semantic grader."
+        },
+        "calls": 2,
+        "quality_repair": {
+          "generation_attempts": 2,
+          "correction_attempts": 1,
+          "method": "ollama",
+          "initial_issues": [
+            {
+              "code": "equilibrium_constant",
+              "message": "For this school-level ideal-gas model, pressure/volume may shift position, but K is unchanged at constant temperature. Distinguish K from Q."
+            }
+          ],
+          "initial_response": "{\n  \"concept\": \"For the reaction N2(g) + 3H2(g) <=> 2NH3(g) at equilibrium, compressing the ideal gas mixture at constant temperature will shift the equilibrium position towards the side with fewer gas molecules, which in this case is the products side (NH3). The equilibrium constant K will remain unchanged.\",\n  \"steps\": [\n    \"The reaction is N2(g) + 3H2(g) <=> 2NH3(g). The stoichiometric coefficients indicate that for every 1 mole of N2 and 3 moles of H2, 2 moles of NH3 are produced.\",\n    \"When the mixture is compressed at constant temperature, the total volume decreases, leading to an increase in partial pressures of all gases involved in the reaction.\",\n    \"According to Le Chatelier's principle, the system will respond to the change by shifting the equilibrium position in such a way as to counteract the change. In this case, the shift will be towards the side with fewer gas molecules, which is the products side (NH3).\",\n    \"The equilibrium constant K is a measure of the ratio of the concentrations of products to reactants at equilibrium, and it is temperature-dependent. Since the temperature is kept constant, K will remain unchanged.\",\n    \"The partial pressures of the gases will change, but the ratio of the partial pressures of the products to the partial pressures of the reactants will remain the same as at the initial equilibrium, thus K remains constant.\"\n  ],\n  \"final_answer\": \"For the reaction N2(g) + 3H2(g) <=> 2NH3(g) at equilibrium, compressing the ideal gas mixture at constant temperature will shift the equilibrium position towards the products side (NH3) and the equilibrium constant K will remain unchanged.\",\n  \"uncertainty\": \"None\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"equilibrium_position\": \"Shifts towards the products side (NH3)\",\n    \"equilibrium_constant\": \"Remains unchanged\"\n  }\n}"
+        },
+        "final_answer": "For the given chemical equilibrium reaction N2(g) + 3H2(g) <=> 2NH3(g), compressing the ideal gas mixture at constant temperature will shift the equilibrium position towards the products side (NH3) and the equilibrium constant K will remain unchanged.\n\n**Equilibrium position:**\n\nThe equilibrium position will shift towards the products side (NH3).\n\n**Equilibrium constant:**\n\nThe equilibrium constant K will remain unchanged.",
+        "uncertainty": "The analysis is based on the assumption of ideal gases and constant temperature. The effect of compression on the equilibrium position and the value of K is consistent with the principles of chemical equilibrium and Le Chatelier's principle. Limited checks applied: concepts. The complete explanation is not certified.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "C06",
+        "subject": "Chemistry",
+        "difficulty": "Tough",
+        "seconds": 183.50132339999982,
+        "error": null,
+        "status": "uncertain",
+        "verification": {
+          "status": "failed",
+          "checks_applied": [
+            "concepts"
+          ],
+          "issues": [
+            {
+              "code": "equilibrium_constant",
+              "message": "For this school-level ideal-gas model, pressure/volume may shift position, but K is unchanged at constant temperature. Distinguish K from Q."
+            }
+          ],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": false,
+          "matched": null,
+          "scope": "Fixed final-result/claim screen only; full reasoning and semantic correctness are NOT VERIFIED.",
+          "educator_approved": false,
+          "reason": "Source-checked qualitative reference retained for review; no independent full semantic grader."
+        },
+        "calls": 2,
+        "quality_repair": {
+          "generation_attempts": 2,
+          "correction_attempts": 1,
+          "method": "ollama",
+          "initial_issues": [
+            {
+              "code": "equilibrium_constant",
+              "message": "For this school-level ideal-gas model, pressure/volume may shift position, but K is unchanged at constant temperature. Distinguish K from Q."
+            }
+          ],
+          "initial_response": "{\n  \"concept\": \"For the given reaction N2(g) + 3H2(g) <=> 2NH3(g) at a fixed temperature, adding inert helium at constant volume or constant total pressure will result in different equilibrium shifts and equilibrium constants.\",\n  \"steps\": [\n    \"For the reaction N2(g) + 3H2(g) <=> 2NH3(g), the equilibrium constant K is determined by the ratio of the concentrations of the products to the reactants, each raised to their respective stoichiometric coefficients.\",\n    \"When inert helium is added at constant volume, the total number of moles of gas remains unchanged. Therefore, the partial pressures of all gases, including N2, H2, and NH3, remain constant. As a result, the equilibrium position does not shift, and the equilibrium constant K remains unchanged.\",\n    \"When inert helium is added at constant total pressure, the total pressure remains constant. However, the partial pressures of N2, H2, and NH3 will decrease because the total number of moles of gas decreases. According to Le Chatelier's principle, the system will shift to counteract this change, favoring the side with fewer moles of gas. In this case, the equilibrium will shift to the right, favoring the formation of NH3. The equilibrium constant K will also change, but the exact value depends on the initial partial pressures of the gases and the amount of inert helium added.\",\n    \"In summary, adding inert helium at constant volume does not affect the equilibrium position or the equilibrium constant K. Adding inert helium at constant total pressure will shift the equilibrium to the right, favoring the formation of NH3, and the equilibrium constant K will change.\"\n  ],\n  \"final_answer\": \"Adding inert helium at constant volume does not affect the equilibrium position or the equilibrium constant K. Adding inert helium at constant total pressure will shift the equilibrium to the right, favoring the formation of NH3, and the equilibrium constant K will change.\",\n  \"uncertainty\": \"Assumptions are made based on ideal gas behavior and the principle of Le Chatelier. The exact change in K depends on the initial partial pressures of the gases and the amount of inert helium added.\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"equilibrium_position\": \"Adding inert helium at constant volume does not affect the equilibrium position. Adding inert helium at constant total pressure will shift the equilibrium to the right, favoring the formation of NH3.\",\n    \"equilibrium_constant\": \"Adding inert helium at constant total pressure will change the equilibrium constant K, but the exact value depends on the initial partial pressures of the gases and the amount of inert helium added.\"\n  }\n}"
+        },
+        "final_answer": "The generated equilibrium explanation did not pass the physical checks after one correction. No complete verified replacement was obtained; the invalid draft is kept separately for review.",
+        "uncertainty": "The generated equilibrium explanation did not pass the physical checks after one correction. No complete verified replacement was obtained; the invalid draft is kept separately for review. Unresolved after one bounded correction attempt: For this school-level ideal-gas model, pressure/volume may shift position, but K is unchanged at constant temperature. Distinguish K from Q.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "M01",
+        "subject": "Mathematics",
+        "difficulty": "Easy",
+        "seconds": 44.6030866000001,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "scalar"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "One identifiable final scalar and required unit spelling; no whole-solution proof.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "102",
+        "uncertainty": "Limited checks applied: scalar. The complete explanation is not certified.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "M02",
+        "subject": "Mathematics",
+        "difficulty": "Easy",
+        "seconds": 39.118380799998704,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "Explicit final x=value root assignments; repeated input coefficients are ignored.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "The solutions to the equation x^2 - 5x + 6 = 0 are x = 2 and x = 3.",
+        "uncertainty": "Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "M03",
+        "subject": "Mathematics",
+        "difficulty": "Moderate",
+        "seconds": 78.80050049999954,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "derivative"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "Final polynomial expression equivalence using a frozen safe parser and independent expected derivative.",
+          "educator_approved": false
+        },
+        "calls": 2,
+        "quality_repair": {
+          "generation_attempts": 2,
+          "correction_attempts": 1,
+          "method": "ollama",
+          "initial_issues": [
+            {
+              "code": "math_delimiters",
+              "message": "The Formula, Substitute and Calculate steps must each contain a complete equation in $...$ or $$...$$. Plain text equations do not render as mathematical formulas. Rewrite those equations as LaTeX, keeping division as a fraction and units inside the math delimiters."
+            }
+          ],
+          "initial_response": "{\n  \"concept\": \"Differentiate the polynomial function with respect to x.\",\n  \"steps\": [\n    \"Formula: The derivative of a function f(x) = ax^n is f'(x) = n*ax^(n-1).\",\n    \"Substitute: For the function f(x) = 5x^4 - 2x + 7, a = 5, n = 4 for the x^4 term, n = 1 for the -2x term, and a = 0 for the constant term.\",\n    \"Calculate: f'(x) = 4*5x^(4-1) - 2*1x^(1-1) + 0 = 20x^3 - 2.\",\n    \"Interpret: The derivative of 5x^4 - 2x + 7 with respect to x is 20x^3 - 2.\"\n  ],\n  \"final_answer\": \"20x^3 - 2\",\n  \"uncertainty\": \"\",\n  \"status\": \"ok\"\n}"
+        },
+        "final_answer": "$20x^3 - 2$",
+        "uncertainty": "Limited checks applied: derivative. The complete explanation is not certified.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "M04",
+        "subject": "Mathematics",
+        "difficulty": "Moderate",
+        "seconds": 40.2651838999991,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "scalar"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "One identifiable final scalar and required unit spelling; no whole-solution proof.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "9",
+        "uncertainty": "Limited checks applied: scalar. The complete explanation is not certified.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "M05",
+        "subject": "Mathematics",
+        "difficulty": "Tough",
+        "seconds": 62.6787402000009,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "Inclusive interval notation presence; proof remains ungraded.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "The solution to the inequality $x^2 - 5x + 6 \textless= 0$ over the real numbers is the interval $[2, 3]$. The endpoints $x = 2$ and $x = 3$ are included because the inequality includes equality.",
+        "uncertainty": "Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "M06",
+        "subject": "Mathematics",
+        "difficulty": "Tough",
+        "seconds": 86.97123809999903,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "Two explicitly parsed final coordinate pairs.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "The intersection coordinates of y = x^2 and y = 2x + 3 are (3, 9) and (-1, 1).",
+        "uncertainty": "Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "P01",
+        "subject": "Physics",
+        "difficulty": "Easy",
+        "seconds": 75.27673950000099,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "units",
+            "scalar"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "One identifiable final scalar and required unit spelling; no whole-solution proof.",
+          "educator_approved": false
+        },
+        "calls": 2,
+        "quality_repair": {
+          "generation_attempts": 2,
+          "correction_attempts": 1,
+          "method": "ollama",
+          "initial_issues": [
+            {
+              "code": "calculation_stages",
+              "message": "Use four steps with the exact prefixes Formula:, Substitute:, Calculate:, Interpret:, in that order."
+            }
+          ],
+          "initial_response": "{\n  \"concept\": \"Using Newton's Second Law, F = ma, to find acceleration.\",\n  \"steps\": [\n    \"$F = 18\\\\,\\\\text{N}$, $m = 6\\\\,\\\\text{kg}$\",\n    \"$a = \\\\frac{F}{m} = \\\\frac{18\\\\,\\\\text{N}}{6\\\\,\\\\text{kg}}$\",\n    \"$a = 3\\\\,\\\\text{m/s}^2$\",\n    \"The acceleration is $3\\\\,\\\\text{m/s}^2$.\"\n  ],\n  \"final_answer\": \"The acceleration is $3\\\\,\\\\text{m/s}^2$.\",\n  \"uncertainty\": \"None\",\n  \"status\": \"ok\"\n}"
+        },
+        "final_answer": "The acceleration is $3 \\text{ m/s}^2$.",
+        "uncertainty": "Limited checks applied: units, scalar. The complete explanation is not certified.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "P02",
+        "subject": "Physics",
+        "difficulty": "Easy",
+        "seconds": 36.467394799999965,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "One identifiable final scalar and required unit spelling; no whole-solution proof.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "The current through the resistor is 3 A.",
+        "uncertainty": "Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "P03",
+        "subject": "Physics",
+        "difficulty": "Moderate",
+        "seconds": 44.97063739999976,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "One identifiable final scalar and required unit spelling; no whole-solution proof.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "The kinetic energy of the 2 kg body moving at 5 m/s is 25 Joules.",
+        "uncertainty": "Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "P04",
+        "subject": "Physics",
+        "difficulty": "Moderate",
+        "seconds": 62.30515600000035,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "parallel"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "Requested quantity/unit occurrence screen; branch identity and complete explanation require review.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 1,
+          "method": "deterministic_reference",
+          "initial_issues": [
+            {
+              "code": "parallel_worked_steps",
+              "message": "Show the equation, numerical substitution and calculated value with units for Equivalent resistance, not an instruction to calculate it."
+            },
+            {
+              "code": "parallel_worked_steps",
+              "message": "Show the equation, numerical substitution and calculated value with units for Total current, not an instruction to calculate it."
+            },
+            {
+              "code": "parallel_worked_steps",
+              "message": "Show the equation, numerical substitution and calculated value with units for Current through the first resistor (R1), not an instruction to calculate it."
+            },
+            {
+              "code": "parallel_worked_steps",
+              "message": "Show the equation, numerical substitution and calculated value with units for Current through the second resistor (R2), not an instruction to calculate it."
+            }
+          ],
+          "initial_response": "{\n  \"concept\": \"Given two resistors of 6 ohms and 3 ohms connected in parallel, we need to calculate the equivalent resistance, total current, and current through each resistor.\",\n  \"steps\": [\n    \"Calculate the equivalent resistance of the parallel circuit.\",\n    \"Calculate the total current using Ohm's law.\",\n    \"Calculate the current through the first resistor (6 ohms) using the voltage and the equivalent resistance.\",\n    \"Calculate the current through the second resistor (3 ohms) using the voltage and the equivalent resistance.\"\n  ],\n  \"final_answer\": \"The equivalent resistance is 2.0 ohms, the total current is 6.0 A, the current through the first resistor (R1) is 2.0 A, and the current through the second resistor (R2) is 4.0 A.\",\n  \"uncertainty\": \"None\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"equivalent_resistance\": \"2.0 ohms\",\n    \"total_current\": \"6.0 A\",\n    \"branch_current_1\": \"2.0 A\",\n    \"branch_current_2\": \"4.0 A\"\n  }\n}"
+        },
+        "final_answer": "Computed results for every requested output:\n\n**Equivalent resistance:**\n\n2 ohm\n\n**Total current:**\n\n6 A\n\n**Branch current 1:**\n\n2 A\n\n**Branch current 2:**\n\n4 A",
+        "uncertainty": "A deterministic calculation replaced the failed model draft; its scope and assumptions are stated. Limited checks applied: parallel. The complete explanation is not certified.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "P05",
+        "subject": "Physics",
+        "difficulty": "Tough",
+        "seconds": 143.95205119999991,
+        "error": null,
+        "status": "uncertain",
+        "verification": {
+          "status": "failed",
+          "checks_applied": [],
+          "issues": [
+            {
+              "code": "missing_output",
+              "message": "Supply an actual final result for: using energy conservation",
+              "task_id": "part_3"
+            }
+          ],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": false,
+          "scope": "Final speed/energy value-unit occurrence screen.",
+          "educator_approved": false
+        },
+        "calls": 2,
+        "quality_repair": {
+          "generation_attempts": 2,
+          "correction_attempts": 1,
+          "method": "ollama",
+          "initial_issues": [
+            {
+              "code": "missing_output",
+              "message": "Supply an actual final result for: using energy conservation",
+              "task_id": "part_3"
+            }
+          ],
+          "initial_response": "{\n  \"concept\": \"Using energy conservation to find the speed and kinetic energy of the block at the bottom of the slope.\",\n  \"steps\": [\n    \"Assume the block starts from rest, so its initial kinetic energy is zero.\",\n    \"The potential energy at the top of the slope is converted into kinetic energy at the bottom due to the conservation of energy principle.\",\n    \"The potential energy at the top is given by $PE = mgh$, where $m$ is the mass of the block, $g$ is the acceleration due to gravity, and $h$ is the height of the drop.\",\n    \"The kinetic energy at the bottom is given by $KE = \\\\frac{1}{2}mv^2$, where $v$ is the speed of the block at the bottom.\",\n    \"By conservation of energy, $PE = KE$, so $mgh = \\\\frac{1}{2}mv^2$. Solving for $v$, we get $v = \\\\sqrt{2gh}$.\",\n    \"Substitute the given values: $m = 2 \\\\, \\\\text{kg}$, $g = 10 \\\\, \\\\text{m/s}^2$, and $h = 5 \\\\, \\\\text{m}$. Therefore, $v = \\\\sqrt{2 \\\\times 10 \\\\times 5} = \\\\sqrt{100} = 10 \\\\, \\\\text{m/s}$.\",\n    \"The kinetic energy at the bottom is $KE = \\\\frac{1}{2}mv^2 = \\\\frac{1}{2} \\\\times 2 \\\\times 10^2 = 100 \\\\, \\\\text{J}$.\"\n  ],\n  \"final_answer\": \"The speed of the block at the bottom is $10 \\\\, \\\\text{m/s}$ and the kinetic energy at the bottom is $100 \\\\, \\\\text{J}$.\",\n  \"uncertainty\": \"None\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"part_1\": \"10 m/s\",\n    \"part_2\": \"100 J\",\n    \"part_3\": \"Using energy conservation\"\n  }\n}"
+        },
+        "final_answer": "The speed of the block at the bottom is $50 \\text{ m/s}$ and the kinetic energy at the bottom is $100 \\text{ J}$.\n\n**Part 1:**\n\n50 m/s\n\n**Part 2:**\n\n100 J\n\n**Part 3:**\n\nusing energy conservation\n\n**using energy conservation:** Unresolved; no reliable result was obtained after the bounded correction.",
+        "uncertainty": "No uncertainties are assumed in the calculations. Unresolved after one bounded correction attempt: Supply an actual final result for: using energy conservation",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "P06",
+        "subject": "Physics",
+        "difficulty": "Tough",
+        "seconds": 41.9413313999994,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": false,
+          "scope": "Signed final-velocity and energy-loss value/unit occurrence screen.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "The final signed velocity is $-1$ m/s and the kinetic energy lost is $8$ J.\n\n**Part 1:**\n\nThe final signed velocity is $-1$ m/s.\n\n**Part 2:**\n\nThe kinetic energy lost is $8$ J.",
+        "uncertainty": "Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "S01",
+        "subject": "Computer Science",
+        "difficulty": "Easy",
+        "seconds": 41.82938759999888,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "Explicit dictionary-length result against a fixed two-key literal.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "The length of the dictionary {\"red\": 1, \"blue\": 2} is 2.\n\n**Part 2:**\n\nThe length of a dictionary is determined by the number of key-value pairs it contains. In the given dictionary, there are two key-value pairs: \"red\": 1 and \"blue\": 2. Therefore, the length of the dictionary is 2.",
+        "uncertainty": "Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "S02",
+        "subject": "Computer Science",
+        "difficulty": "Easy",
+        "seconds": 54.32276699999966,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "sorting",
+            "validated visual facts"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "All four actual execution states in order; includes unchanged passes.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 1,
+          "method": "deterministic_reference",
+          "initial_issues": [
+            {
+              "code": "visual_sorting_trace",
+              "message": "Preserve every actual deterministic full-pass array."
+            }
+          ],
+          "initial_response": "{\n  \"concept\": \"Given the array [5, 2, 8, 1, 3], we will perform four passes of the bubble sort algorithm to sort the array in ascending order. The algorithm will compare adjacent elements and swap them if they are in the wrong order. We will show the array after each full pass.\",\n  \"steps\": [\n    \"Pass 1: [2, 5, 1, 3, 8]\",\n    \"Pass 2: [2, 1, 3, 5, 8]\",\n    \"Pass 3: [1, 2, 3, 5, 8]\",\n    \"Pass 4: [1, 2, 3, 5, 8]\"\n  ],\n  \"final_answer\": \"Pass 1: [2, 5, 1, 3, 8]\\nPass 2: [2, 1, 3, 5, 8]\\nPass 3: [1, 2, 3, 5, 8]\\nPass 4: [1, 2, 3, 5, 8]\",\n  \"uncertainty\": \"\",\n  \"status\": \"ok\"\n}"
+        },
+        "final_answer": "Pass 1: [2, 5, 1, 3, 8]\nPass 2: [2, 1, 3, 5, 8]\nPass 3: [1, 2, 3, 5, 8]\nPass 4: [1, 2, 3, 5, 8]",
+        "uncertainty": "Reference calculations cover the stated visual assumptions, not every possible interpretation. Limited checks applied: sorting, validated visual facts. The complete explanation is not certified.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "S03",
+        "subject": "Computer Science",
+        "difficulty": "Moderate",
+        "seconds": 55.90770540000085,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "sorting"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "All four actual execution states in order; includes unchanged passes.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "Pass 1: [11, 25, 12, 22, 64]\nPass 2: [11, 12, 25, 22, 64]\nPass 3: [11, 12, 22, 25, 64]\nPass 4: [11, 12, 22, 25, 64]",
+        "uncertainty": "Limited checks applied: sorting. The complete explanation is not certified.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "S04",
+        "subject": "Computer Science",
+        "difficulty": "Moderate",
+        "seconds": 38.67322520000016,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "sql"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "Read-only SQLite result equivalence on two fixed fixtures only; not proof for every database/dialect.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "```sql\nSELECT department, AVG(salary) AS avg_salary FROM employees GROUP BY department HAVING COUNT(department) > 3 ORDER BY avg_salary DESC\n```",
+        "uncertainty": "Limited checks applied: sql. The complete explanation is not certified. SQL result semantics were not independently verified for this request.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "S05",
+        "subject": "Computer Science",
+        "difficulty": "Tough",
+        "seconds": 49.53062919999866,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": false,
+          "scope": "Read-only SQLite result equivalence on two fixed fixtures only; not proof for every database/dialect.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "SELECT d.id AS dept_id, d.name AS department_name, AVG(e.salary) AS avg_salary FROM employees e JOIN departments d ON e.dept_id = d.id WHERE e.salary >= 30000 GROUP BY d.id, d.name HAVING COUNT(e.id) >= 2 AND AVG(e.salary) > 50000 ORDER BY avg_salary DESC;",
+        "uncertainty": "Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "S06",
+        "subject": "Computer Science",
+        "difficulty": "Tough",
+        "seconds": 97.18975460000001,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "Required algorithm invariant/complexity term screen; proof and implementation need review.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "DFS detects cycles in a directed graph by using a visited set and a recursion stack. A visited set alone is insufficient because it does not distinguish between nodes that are part of a cycle and those that are part of a path that is currently being explored. The recursion stack is used to detect cycles by checking if a node is already in the recursion stack when it is visited. The time complexity of DFS using adjacency lists is O(V + E).",
+        "uncertainty": "Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      }
+    ],
+    "overall": {
+      "n": 30,
+      "errors": 0,
+      "reference_screens_assessed": 27,
+      "reference_screens_matched": 21,
+      "not_assessed": 3,
+      "uncertain": 3,
+      "verification_limited": 13,
+      "verification_failed": 3,
+      "verification_not_checked": 14,
+      "ollama_calls": 37,
+      "mean_seconds": 72.14659329333323
+    },
+    "by_subject": {
+      "Biology": {
+        "n": 6,
+        "errors": 0,
+        "reference_screens_assessed": 5,
+        "reference_screens_matched": 4,
+        "not_assessed": 1,
+        "uncertain": 1,
+        "verification_limited": 3,
+        "verification_failed": 1,
+        "verification_not_checked": 2,
+        "ollama_calls": 8,
+        "mean_seconds": 91.44499361666688
+      },
+      "Chemistry": {
+        "n": 6,
+        "errors": 0,
+        "reference_screens_assessed": 4,
+        "reference_screens_matched": 2,
+        "not_assessed": 2,
+        "uncertain": 1,
+        "verification_limited": 2,
+        "verification_failed": 1,
+        "verification_not_checked": 3,
+        "ollama_calls": 8,
+        "mean_seconds": 86.82065461666662
+      },
+      "Computer Science": {
+        "n": 6,
+        "errors": 0,
+        "reference_screens_assessed": 6,
+        "reference_screens_matched": 5,
+        "not_assessed": 0,
+        "uncertain": 0,
+        "verification_limited": 3,
+        "verification_failed": 0,
+        "verification_not_checked": 3,
+        "ollama_calls": 6,
+        "mean_seconds": 56.24224483333304
+      },
+      "Mathematics": {
+        "n": 6,
+        "errors": 0,
+        "reference_screens_assessed": 6,
+        "reference_screens_matched": 6,
+        "not_assessed": 0,
+        "uncertain": 0,
+        "verification_limited": 3,
+        "verification_failed": 0,
+        "verification_not_checked": 3,
+        "ollama_calls": 7,
+        "mean_seconds": 58.739521683332896
+      },
+      "Physics": {
+        "n": 6,
+        "errors": 0,
+        "reference_screens_assessed": 6,
+        "reference_screens_matched": 4,
+        "not_assessed": 0,
+        "uncertain": 1,
+        "verification_limited": 2,
+        "verification_failed": 1,
+        "verification_not_checked": 3,
+        "ollama_calls": 8,
+        "mean_seconds": 67.48555171666673
+      }
+    },
+    "qualification": "Counts are narrow fixed-reference/result screens, not full answer accuracy or human reasoning scores."
+  },
+  "after": {
+    "rows": [
+      {
+        "id": "B01",
+        "subject": "Biology",
+        "difficulty": "Easy",
+        "seconds": 30.343656900004135,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "limited reference claims"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "Phase term screen; explanatory reasoning not scored.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "In mitosis, sister chromatids separate during anaphase.",
+        "uncertainty": "Limited checks applied: limited reference claims. The complete explanation is not certified.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "B02",
+        "subject": "Biology",
+        "difficulty": "Easy",
+        "seconds": 39.964329800000996,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "concepts"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "RNA product term and one explicit contradiction screen; not full factual entailment.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "Transcription in an ordinary cell produces mRNA (messenger RNA).",
+        "uncertainty": "Limited checks applied: concepts. The complete explanation is not certified.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "B03",
+        "subject": "Biology",
+        "difficulty": "Moderate",
+        "seconds": 52.151162699999986,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "concepts"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "Process/product term binding screen; biochemical mechanism ungraded.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "The product of DNA replication is two double-stranded DNA molecules, each with one parental and one newly synthesized strand. The product of transcription is a single-stranded RNA molecule.",
+        "uncertainty": "Limited checks applied: concepts. The complete explanation is not certified.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "B04",
+        "subject": "Biology",
+        "difficulty": "Moderate",
+        "seconds": 152.65652370000316,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "monohybrid"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "Ratios/probability and four Markdown Punnett cells, under specified dominance assumptions.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 1,
+          "method": "deterministic_reference",
+          "initial_issues": [
+            {
+              "code": "truncated",
+              "message": "The generated JSON hit its token limit. Use concise steps and preserve every requested final result."
+            }
+          ],
+          "initial_response": "{\n  \"concept\": \"Given a cross between two heterozygous pea plants (Tt x Tt), where T confers tallness under complete dominance, we will create a Punnett square, determine the genotype and phenotype ratios, and calculate the probability of a short offspring.\",\n  \"steps\": [\n    \"The alleles for tallness (T) and shortness (t) are combined in the cross Tt x Tt. Under complete dominance, the T allele will express the dominant trait (tallness). The Punnett square will show the possible combinations of alleles in the offspring.\",\n    \"The Punnett square for Tt x Tt is as follows: \\n$$\\begin{array}{c|c|c|c}\\text{Parent 1} & T & t \\\\\\text{Parent 2} & T & t \\\\\\text{Offspring} & TT & Tt \\\\\\text{Offspring} & Tt & tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & tt & tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & tt & tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & tt & tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & tt & tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & tt & tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & tt & tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & tt & tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & tt & tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & tt & tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & tt & tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & tt & tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & tt & tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & tt & tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & tt & tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & tt & tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & tt & tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & tt & tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & tt & tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & Tt & Tt \\\\\\text{Offspring} & tt & tt \\\\\\text{Offspring} & Tt"
+        },
+        "final_answer": "Computed results for every requested output:\n\n**Genotype ratio:**\n\nTT:Tt:tt = 1:2:1\n\n**Phenotype ratio:**\n\nDominant:recessive = 3:1, assuming complete dominance.\n\n**Recessive probability:**\n\nRecessive offspring (tt): 25%.\n\n**Punnett square:**\n\n| | T | t |\n|---|---|---|\n| T | TT | Tt |\n| t | Tt | tt |",
+        "uncertainty": "A deterministic calculation replaced the failed model draft; its scope and assumptions are stated. Limited checks applied: monohybrid. The complete explanation is not certified.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "B05",
+        "subject": "Biology",
+        "difficulty": "Tough",
+        "seconds": 55.08522910000465,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "One identifiable final scalar and required unit spelling; no whole-solution proof.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "The probability that at least one of the two offspring is recessive (aa) is 3/4 or 0.75.",
+        "uncertainty": "Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "B06",
+        "subject": "Biology",
+        "difficulty": "Tough",
+        "seconds": 83.65846679999959,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": false,
+          "scope": "Ordered final percentage screen only; genotype-class binding requires review.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "The expected offspring percentages are as follows: 20% AB/ab (cis), 20% ab/ab (cis), 80% Ab/ab (trans), and 80% aB/ab (trans).",
+        "uncertainty": "Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "C01",
+        "subject": "Chemistry",
+        "difficulty": "Easy",
+        "seconds": 34.667730799999845,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "units",
+            "scalar"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "One identifiable final scalar and required unit spelling; no whole-solution proof.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "The molarity of the solution is 0.20 mol/L.",
+        "uncertainty": "The calculation is straightforward and the units are correct. Limited checks applied: units, scalar. The complete explanation is not certified.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "C02",
+        "subject": "Chemistry",
+        "difficulty": "Easy",
+        "seconds": 121.64888359999895,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "chemical_equation"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "Fixed species/coefficient match plus independent neutral-formula atom accounting and smallest integer coefficients.",
+          "educator_approved": false
+        },
+        "calls": 2,
+        "quality_repair": {
+          "generation_attempts": 2,
+          "correction_attempts": 1,
+          "method": "ollama",
+          "initial_issues": [
+            {
+              "code": "repetitive_answer",
+              "message": "The draft repeats the same substantive passage without progress. Return one concise complete explanation and preserve the requested results."
+            }
+          ],
+          "initial_response": "{\n  \"concept\": \"Balance the chemical equation CH4 + O2 -> CO2 + H2O using smallest positive integer coefficients.\",\n  \"steps\": [\n    \"1. Start with the given equation: CH4 + O2 -> CO2 + H2O\",\n    \"2. Count the number of atoms of each element on both sides of the equation:\",\n    \"   - Carbon (C): 1 on the left, 1 on the right\",\n    \"   - Hydrogen (H): 4 on the left, 2 on the right\",\n    \"   - Oxygen (O): 2 on the left, 3 on the right\",\n    \"3. To balance the hydrogen atoms, we need to multiply H2O by 2: CH4 + O2 -> CO2 + 2H2O\",\n    \"4. Now, count the atoms again: CH4 + O2 -> CO2 + 2H2O\",\n    \"   - Carbon (C): 1 on the left, 1 on the right\",\n    \"   - Hydrogen (H): 4 on the left, 4 on the right\",\n    \"   - Oxygen (O): 2 on the left, 2 on the right\",\n    \"5. To balance the oxygen atoms, we need to multiply O2 by 2: CH4 + 2O2 -> CO2 + 2H2O\",\n    \"6. Now, count the atoms again: CH4 + 2O2 -> CO2 + 2H2O\",\n    \"   - Carbon (C): 1 on the left, 1 on the right\",\n    \"   - Hydrogen (H): 4 on the left, 4 on the right\",\n    \"   - Oxygen (O): 4 on the left, 4 on the right\",\n    \"7. The equation is now balanced with the smallest positive integer coefficients: CH4 + 2O2 -> CO2 + 2H2O\"\n  ],\n  \"final_answer\": \"CH4 + 2O2 -> CO2 + 2H2O\",\n  \"uncertainty\": \"None\",\n  \"status\": \"ok\"\n}"
+        },
+        "final_answer": "CH4 + 2O2 -> CO2 + 2H2O",
+        "uncertainty": "Limited checks applied: chemical_equation. The complete explanation is not certified.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "C03",
+        "subject": "Chemistry",
+        "difficulty": "Moderate",
+        "seconds": 85.62630019999779,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "chemical_equation"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "Fixed species/coefficient match plus independent neutral-formula atom accounting and smallest integer coefficients.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "The balanced chemical equation is 4Fe + 3O2 -> 2Fe2O3",
+        "uncertainty": "Limited checks applied: chemical_equation. The complete explanation is not certified.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "C04",
+        "subject": "Chemistry",
+        "difficulty": "Moderate",
+        "seconds": 86.08713010000065,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "Limiting-species and quantity occurrence screen only; semantic binding requires review.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "The limiting reagent is O2. The moles of water formed are 3 mol. The moles of H2 remaining are 1 mol.",
+        "uncertainty": "Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "C05",
+        "subject": "Chemistry",
+        "difficulty": "Tough",
+        "seconds": 179.02098719999776,
+        "error": null,
+        "status": "uncertain",
+        "verification": {
+          "status": "failed",
+          "checks_applied": [
+            "concepts"
+          ],
+          "issues": [
+            {
+              "code": "equilibrium_constant",
+              "message": "For this school-level ideal-gas model, pressure/volume may shift position, but K is unchanged at constant temperature. Distinguish K from Q."
+            }
+          ],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": false,
+          "matched": null,
+          "scope": "Fixed final-result/claim screen only; full reasoning and semantic correctness are NOT VERIFIED.",
+          "educator_approved": false,
+          "reason": "Source-checked qualitative reference retained for review; no independent full semantic grader."
+        },
+        "calls": 2,
+        "quality_repair": {
+          "generation_attempts": 2,
+          "correction_attempts": 1,
+          "method": "ollama",
+          "initial_issues": [
+            {
+              "code": "equilibrium_constant",
+              "message": "For this school-level ideal-gas model, pressure/volume may shift position, but K is unchanged at constant temperature. Distinguish K from Q."
+            }
+          ],
+          "initial_response": "{\n  \"concept\": \"For the reaction N2(g) + 3H2(g) <=> 2NH3(g) at equilibrium, compressing the ideal gas mixture at constant temperature will shift the equilibrium position towards the side with fewer gas molecules, which in this case is the products side (NH3). The equilibrium constant K will remain unchanged.\",\n  \"steps\": [\n    \"The reaction is N2(g) + 3H2(g) <=> 2NH3(g). The stoichiometric coefficients indicate that for every 1 mole of N2 and 3 moles of H2, 2 moles of NH3 are produced.\",\n    \"When the mixture is compressed at constant temperature, the total volume decreases, leading to an increase in partial pressures of all gases involved in the reaction.\",\n    \"According to Le Chatelier's principle, the system will respond to the change by shifting the equilibrium position in such a way as to counteract the change. In this case, the shift will be towards the side with fewer gas molecules, which is the products side (NH3).\",\n    \"The equilibrium constant K is a measure of the ratio of product to reactant concentrations at equilibrium and is not affected by changes in volume or pressure at constant temperature. Therefore, compressing the mixture will not change the value of K.\",\n    \"The partial pressures of the gases will increase, but the ratio of the concentrations of products to reactants will remain the same as at the initial equilibrium, thus K remains unchanged.\"\n  ],\n  \"final_answer\": \"For the reaction N2(g) + 3H2(g) <=> 2NH3(g) at equilibrium, compressing the ideal gas mixture at constant temperature will shift the equilibrium position towards the products side (NH3) and the equilibrium constant K will remain unchanged.\",\n  \"uncertainty\": \"None\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"equilibrium_position\": \"Shifts towards the products side (NH3)\",\n    \"equilibrium_constant\": \"Remains unchanged\"\n  }\n}"
+        },
+        "final_answer": "The generated equilibrium explanation did not pass the physical checks after one correction. No complete verified replacement was obtained; the invalid draft is kept separately for review.",
+        "uncertainty": "The generated equilibrium explanation did not pass the physical checks after one correction. No complete verified replacement was obtained; the invalid draft is kept separately for review. Unresolved after one bounded correction attempt: For this school-level ideal-gas model, pressure/volume may shift position, but K is unchanged at constant temperature. Distinguish K from Q.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "C06",
+        "subject": "Chemistry",
+        "difficulty": "Tough",
+        "seconds": 149.89170970000123,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "concepts"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": false,
+          "matched": null,
+          "scope": "Fixed final-result/claim screen only; full reasoning and semantic correctness are NOT VERIFIED.",
+          "educator_approved": false,
+          "reason": "Source-checked qualitative reference retained for review; no independent full semantic grader."
+        },
+        "calls": 2,
+        "quality_repair": {
+          "generation_attempts": 2,
+          "correction_attempts": 1,
+          "method": "ollama",
+          "initial_issues": [
+            {
+              "code": "equilibrium_constant",
+              "message": "For this school-level ideal-gas model, pressure/volume may shift position, but K is unchanged at constant temperature. Distinguish K from Q."
+            }
+          ],
+          "initial_response": "{\n  \"concept\": \"Consider the ideal-gas equilibrium reaction N\u2082(g) + 3H\u2082(g) <=> 2NH\u2083(g) at a fixed temperature. Compare adding inert helium at constant volume with adding it at constant total pressure. State the shift and K for each.\",\n  \"steps\": [\n    \"For the reaction N\u2082(g) + 3H\u2082(g) <=> 2NH\u2083(g), the equilibrium constant K is determined by the concentrations of the gases at equilibrium. Since the reaction is at a fixed temperature, K remains unchanged by changes in volume or total pressure, as long as the partial pressures of the gases remain constant.\",\n    \"When inert helium is added at constant volume, the total pressure remains unchanged. The partial pressures of N\u2082, H\u2082, and NH\u2083 do not change because the helium does not participate in the reaction. Therefore, the equilibrium position does not shift, and K remains the same.\",\n    \"When inert helium is added at constant total pressure, the partial pressures of N\u2082, H\u2082, and NH\u2083 decrease proportionally to maintain the total pressure. This shift in partial pressures causes the equilibrium to shift in the direction that increases the partial pressures of the reactants (N\u2082 and H\u2082) and decreases the partial pressure of the product (NH\u2083). Thus, the equilibrium position shifts towards the reactants.\",\n    \"In both cases, the equilibrium constant K remains unchanged because the temperature is constant and the partial pressures of the gases do not change. The inert helium does not affect the equilibrium position or the value of K.\"\n  ],\n  \"final_answer\": \"When inert helium is added at constant volume, the equilibrium position does not shift and the equilibrium constant K remains unchanged. When inert helium is added at constant total pressure, the equilibrium position shifts towards the reactants, and the equilibrium constant K remains unchanged.\",\n  \"uncertainty\": \"Assumptions are made that the reaction is at a fixed temperature and the inert helium does not participate in the reaction. The partial pressures of the gases are assumed to be the only factors affecting the equilibrium position and the value of K.\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"equilibrium_position\": \"unchanged\",\n    \"equilibrium_constant\": \"unchanged\"\n  }\n}"
+        },
+        "final_answer": "For both scenarios (adding inert helium at constant volume and adding it at constant total pressure), the equilibrium position will not be shifted, and the value of K will remain unchanged at the stated temperature.\n\n**Equilibrium position:**\n\nFor both scenarios (adding inert helium at constant volume and adding it at constant total pressure), the equilibrium position will not be shifted.\n\n**Equilibrium constant:**\n\nFor both scenarios (adding inert helium at constant volume and adding it at constant total pressure), the value of K will remain unchanged at the stated temperature.",
+        "uncertainty": "Assumptions are made based on the ideal-gas model and the given conditions. The inert helium does not participate in the reaction and does not affect the equilibrium position or the value of K. Limited checks applied: concepts. The complete explanation is not certified.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "M01",
+        "subject": "Mathematics",
+        "difficulty": "Easy",
+        "seconds": 25.49538390000089,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "scalar"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "One identifiable final scalar and required unit spelling; no whole-solution proof.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "102",
+        "uncertainty": "Limited checks applied: scalar. The complete explanation is not certified.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "M02",
+        "subject": "Mathematics",
+        "difficulty": "Easy",
+        "seconds": 30.040361900006246,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "Explicit final x=value root assignments; repeated input coefficients are ignored.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "The solutions to the equation x^2 - 5x + 6 = 0 are x = 2 and x = 3.",
+        "uncertainty": "Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "M03",
+        "subject": "Mathematics",
+        "difficulty": "Moderate",
+        "seconds": 37.05130520000239,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "derivative"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "Final polynomial expression equivalence using a frozen safe parser and independent expected derivative.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "20*x^3 - 2",
+        "uncertainty": "Limited checks applied: derivative. The complete explanation is not certified.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "M04",
+        "subject": "Mathematics",
+        "difficulty": "Moderate",
+        "seconds": 31.12453259999893,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "scalar"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "One identifiable final scalar and required unit spelling; no whole-solution proof.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "9",
+        "uncertainty": "Limited checks applied: scalar. The complete explanation is not certified.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "M05",
+        "subject": "Mathematics",
+        "difficulty": "Tough",
+        "seconds": 48.8797074000031,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "Inclusive interval notation presence; proof remains ungraded.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "The solution to the inequality x^2 - 5x + 6 <= 0 over the real numbers is the interval [2, 3].",
+        "uncertainty": "Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "M06",
+        "subject": "Mathematics",
+        "difficulty": "Tough",
+        "seconds": 60.329688500001794,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "explicit equations"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "Two explicitly parsed final coordinate pairs.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "The intersection coordinates of y = x^2 and y = 2x + 3 are (3, 9) and (-1, 1).",
+        "uncertainty": "Limited checks applied: explicit equations. The complete explanation is not certified.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "P01",
+        "subject": "Physics",
+        "difficulty": "Easy",
+        "seconds": 36.72157909999805,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "units",
+            "scalar"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "One identifiable final scalar and required unit spelling; no whole-solution proof.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "The acceleration is $3 \\text{ m/s}^2$.",
+        "uncertainty": "Limited checks applied: units, scalar. The complete explanation is not certified.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "P02",
+        "subject": "Physics",
+        "difficulty": "Easy",
+        "seconds": 28.968044300003385,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "One identifiable final scalar and required unit spelling; no whole-solution proof.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "The current through the resistor is 3 A.",
+        "uncertainty": "Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "P03",
+        "subject": "Physics",
+        "difficulty": "Moderate",
+        "seconds": 38.86184630000207,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "One identifiable final scalar and required unit spelling; no whole-solution proof.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "The kinetic energy of the 2 kg body moving at 5 m/s is 25 kg*m^2/s^2.",
+        "uncertainty": "Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "P04",
+        "subject": "Physics",
+        "difficulty": "Moderate",
+        "seconds": 91.81896389999747,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "parallel",
+            "explicit equations"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "Requested quantity/unit occurrence screen; branch identity and complete explanation require review.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 1,
+          "method": "deterministic_reference",
+          "initial_issues": [
+            {
+              "code": "parallel_worked_steps",
+              "message": "Show the equation, numerical substitution and calculated value with units for Equivalent resistance, not an instruction to calculate it."
+            }
+          ],
+          "initial_response": "{\n  \"concept\": \"To calculate the equivalent resistance, total current, and current through each resistor in a parallel circuit.\",\n  \"steps\": [\n    \"Given resistors: R1 = 6 ohms, R2 = 3 ohms, and a voltage source V = 12 V.\",\n    \"The equivalent resistance (Req) in a parallel circuit is calculated using the formula: $\\\\frac{1}{R_{eq}} = \\\\frac{1}{R1} + \\\\frac{1}{R2}$.\",\n    \"Substituting the values: $\\\\frac{1}{R_{eq}} = \\\\frac{1}{6} + \\\\frac{1}{3} = \\\\frac{1}{6} + \\\\frac{2}{6} = \\\\frac{3}{6} = \\\\frac{1}{2}$.\",\n    \"Therefore, $R_{eq} = 2$ ohms.\",\n    \"The total current (I_total) can be calculated using Ohm's Law: $I_{total} = \\\\frac{V}{R_{eq}}$.\",\n    \"Substituting the values: $I_{total} = \\\\frac{12}{2} = 6$ A.\",\n    \"The current through each resistor can be calculated using Ohm's Law: $I = \\\\frac{V}{R}$.\",\n    \"For R1: $I_{R1} = \\\\frac{V}{R1} = \\\\frac{12}{6} = 2$ A.\",\n    \"For R2: $I_{R2} = \\\\frac{V}{R2} = \\\\frac{12}{3} = 4$ A.\",\n    \"The consistency check is that the sum of the currents through the resistors should equal the total current: $I_{R1} + I_{R2} = 2 + 4 = 6$ A, which matches the total current.\"\n  ],\n  \"final_answer\": \"The equivalent resistance is 2 ohms, the total current is 6 A, the current through the first resistor is 2 A, and the current through the second resistor is 4 A.\",\n  \"uncertainty\": \"None\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"equivalent_resistance\": \"2 ohms\",\n    \"total_current\": \"6 A\",\n    \"branch_current_1\": \"2 A\",\n    \"branch_current_2\": \"4 A\"\n  }\n}"
+        },
+        "final_answer": "Computed results for every requested output:\n\n**Equivalent resistance:**\n\n2 ohm\n\n**Total current:**\n\n6 A\n\n**Branch current 1:**\n\n2 A\n\n**Branch current 2:**\n\n4 A",
+        "uncertainty": "A deterministic calculation replaced the failed model draft; its scope and assumptions are stated. Limited checks applied: parallel, explicit equations. The complete explanation is not certified.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "P05",
+        "subject": "Physics",
+        "difficulty": "Tough",
+        "seconds": 78.31203390000155,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "physics_results"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "Final speed/energy value-unit occurrence screen.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "The speed of the block at the bottom is $10\\,\\text{m/s}$ and the kinetic energy at the bottom is $100\\,\\text{J}$.",
+        "uncertainty": "Assumptions include a frictionless path and the use of the supplied positive value for $g$. The calculations are based on these assumptions. Limited checks applied: physics_results. The complete explanation is not certified.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "P06",
+        "subject": "Physics",
+        "difficulty": "Tough",
+        "seconds": 105.94746329999907,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "physics_results",
+            "explicit equations"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "Signed final-velocity and energy-loss value/unit occurrence screen.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "The final signed velocity is 2 m/s and the kinetic energy lost is 12 J.\n\n**Part 1:**\n\nThe final signed velocity is 2 m/s.\n\n**Part 2:**\n\nThe kinetic energy lost is 12 J.",
+        "uncertainty": "Limited checks applied: physics_results, explicit equations. The complete explanation is not certified.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "S01",
+        "subject": "Computer Science",
+        "difficulty": "Easy",
+        "seconds": 38.932813200000965,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "Explicit dictionary-length result against a fixed two-key literal.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "The length of the dictionary {\"red\": 1, \"blue\": 2} is 2.\n\n**Part 2:**\n\nThe length of the dictionary is determined by the number of key-value pairs it contains. In the given dictionary, there are two key-value pairs: one for 'red' and one for 'blue'. Therefore, the length of the dictionary is 2.",
+        "uncertainty": "Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "S02",
+        "subject": "Computer Science",
+        "difficulty": "Easy",
+        "seconds": 57.71000330000243,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "sorting",
+            "validated visual facts"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "All four actual execution states in order; includes unchanged passes.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 1,
+          "method": "deterministic_reference",
+          "initial_issues": [
+            {
+              "code": "missing_output",
+              "message": "Supply an actual final result for: Array after each full pass",
+              "task_id": "sorting_passes"
+            },
+            {
+              "code": "sorting_trace",
+              "message": "Show every full pass as \"Pass 1: [...]\", etc., using the stated convention. Expected: [(1, [2, 5, 1, 3, 8]), (2, [2, 1, 3, 5, 8]), (3, [1, 2, 3, 5, 8]), (4, [1, 2, 3, 5, 8])]"
+            },
+            {
+              "code": "visual_sorting_trace",
+              "message": "Preserve every actual deterministic full-pass array."
+            }
+          ],
+          "initial_response": "{\n  \"concept\": \"Show the array after each full pass of ascending bubble sort for the given array [5, 2, 8, 1, 3].\",\n  \"steps\": [\n    \"The initial array is [5, 2, 8, 1, 3]. Bubble sort works by repeatedly swapping adjacent elements if they are in the wrong order. In ascending order, we compare each pair of adjacent elements and swap them if the first is greater than the second.\",\n    \"Pass 1: [5, 2, 8, 1, 3] -> [2, 5, 1, 3, 8] (5 and 2 are swapped)\",\n    \"Pass 2: [2, 5, 1, 3, 8] -> [2, 1, 3, 5, 8] (5 and 1 are swapped)\",\n    \"Pass 3: [2, 1, 3, 5, 8] -> [1, 2, 3, 5, 8] (5 and 2 are swapped)\",\n    \"Pass 4: [1, 2, 3, 5, 8] -> [1, 2, 3, 5, 8] (No swaps needed, array is sorted)\"\n  ],\n  \"final_answer\": \"[2, 1, 3, 5, 8]\",\n  \"uncertainty\": \"\",\n  \"status\": \"ok\"\n}"
+        },
+        "final_answer": "Pass 1: [2, 5, 1, 3, 8]\nPass 2: [2, 1, 3, 5, 8]\nPass 3: [1, 2, 3, 5, 8]\nPass 4: [1, 2, 3, 5, 8]",
+        "uncertainty": "Reference calculations cover the stated visual assumptions, not every possible interpretation. Limited checks applied: sorting, validated visual facts. The complete explanation is not certified.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "S03",
+        "subject": "Computer Science",
+        "difficulty": "Moderate",
+        "seconds": 87.27118840000185,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "sorting"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "All four actual execution states in order; includes unchanged passes.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 1,
+          "method": "deterministic_reference",
+          "initial_issues": [
+            {
+              "code": "missing_output",
+              "message": "Supply an actual final result for: Array after every full sorting pass, in order",
+              "task_id": "sorting_passes"
+            },
+            {
+              "code": "sorting_trace",
+              "message": "Show every full pass as \"Pass 1: [...]\", etc., using the stated convention. Expected: [(1, [11, 25, 12, 22, 64]), (2, [11, 12, 25, 22, 64]), (3, [11, 12, 22, 25, 64]), (4, [11, 12, 22, 25, 64])]"
+            }
+          ],
+          "initial_response": "{\n  \"concept\": \"Show the array after each of the four passes of ascending selection sort on [64,25,12,22,11], moving the minimum remaining value to the prefix.\",\n  \"steps\": [\n    \"The selection sort algorithm works by repeatedly finding the minimum element from the unsorted part and putting it at the beginning of the sorted part. In each pass, the minimum element is moved to the front of the array.\",\n    \"The initial array is [64, 25, 12, 22, 11]. The selection sort algorithm will perform four passes to sort the array in ascending order.\",\n    \"Pass 1: Find the minimum element in the unsorted part (remaining part) and move it to the front. The minimum element is 11, which is at index 4. After the first pass, the array becomes [11, 25, 12, 22, 64].\",\n    \"Pass 2: Find the minimum element in the unsorted part (remaining part) and move it to the front. The minimum element is 12, which is at index 2. After the second pass, the array becomes [11, 12, 25, 22, 64].\",\n    \"Pass 3: Find the minimum element in the unsorted part (remaining part) and move it to the front. The minimum element is 22, which is at index 3. After the third pass, the array becomes [11, 12, 22, 25, 64].\",\n    \"Pass 4: Find the minimum element in the unsorted part (remaining part) and move it to the front. The minimum element is 25, which is at index 2. After the fourth pass, the array becomes [11, 12, 22, 25, 64].\",\n    \"Since the array is now sorted, no further passes are needed.\"\n  ],\n  \"final_answer\": \"[11, 25, 12, 22, 64] [11, 12, 25, 22, 64] [11, 12, 22, 25, 64] [11, 12, 22, 25, 64]\",\n  \"uncertainty\": \"\",\n  \"status\": \"ok\"\n}"
+        },
+        "final_answer": "Computed results for every requested output:\n\n**Sorting passes:**\n\nPass 1: [11, 25, 12, 22, 64]\nPass 2: [11, 12, 25, 22, 64]\nPass 3: [11, 12, 22, 25, 64]\nPass 4: [11, 12, 22, 25, 64]",
+        "uncertainty": "A deterministic calculation replaced the failed model draft; its scope and assumptions are stated. Limited checks applied: sorting. The complete explanation is not certified.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "S04",
+        "subject": "Computer Science",
+        "difficulty": "Moderate",
+        "seconds": 45.05352230000426,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "sql"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "Read-only SQLite result equivalence on two fixed fixtures only; not proof for every database/dialect.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "```sql\nSELECT department, AVG(salary) AS avg_salary FROM employees GROUP BY department HAVING COUNT(*) > 3 ORDER BY avg_salary DESC;\n```",
+        "uncertainty": "Limited checks applied: sql. The complete explanation is not certified. SQL result semantics were not independently verified for this request.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "S05",
+        "subject": "Computer Science",
+        "difficulty": "Tough",
+        "seconds": 66.49603970000317,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "Read-only SQLite result equivalence on two fixed fixtures only; not proof for every database/dialect.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "SELECT d.name, AVG(e.salary) as avg_salary FROM employees e JOIN departments d ON e.dept_id = d.id WHERE e.salary >= 30000 GROUP BY d.name HAVING COUNT(e.id) >= 2 AND AVG(e.salary) > 50000 ORDER BY avg_salary DESC;",
+        "uncertainty": "Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      },
+      {
+        "id": "S06",
+        "subject": "Computer Science",
+        "difficulty": "Tough",
+        "seconds": 95.97338110000419,
+        "error": null,
+        "status": "ok",
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "reference": {
+          "checked": true,
+          "matched": true,
+          "scope": "Required algorithm invariant/complexity term screen; proof and implementation need review.",
+          "educator_approved": false
+        },
+        "calls": 1,
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "final_answer": "DFS detects cycles in a directed graph by using a recursion stack in addition to a visited set. A cycle is identified when a node is revisited during the traversal, which is only possible if the node is already in the recursion stack. A visited set alone is insufficient because it does not distinguish between nodes that are currently being processed and those that have been processed but are not currently in the recursion stack. The time complexity of DFS using adjacency lists is O(V + E).\n\n**Part 2:**\n\nThe time complexity of DFS using adjacency lists is O(V + E), where V is the number of vertices and E is the number of edges in the graph.",
+        "uncertainty": "Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "reasoning_quality": "NOT EDUCATOR SCORED"
+      }
+    ],
+    "overall": {
+      "n": 30,
+      "errors": 0,
+      "reference_screens_assessed": 28,
+      "reference_screens_matched": 27,
+      "not_assessed": 2,
+      "uncertain": 1,
+      "verification_limited": 19,
+      "verification_failed": 1,
+      "verification_not_checked": 10,
+      "ollama_calls": 33,
+      "mean_seconds": 69.19299896333469
+    },
+    "by_subject": {
+      "Biology": {
+        "n": 6,
+        "errors": 0,
+        "reference_screens_assessed": 6,
+        "reference_screens_matched": 5,
+        "not_assessed": 0,
+        "uncertain": 0,
+        "verification_limited": 4,
+        "verification_failed": 0,
+        "verification_not_checked": 2,
+        "ollama_calls": 6,
+        "mean_seconds": 68.97656150000209
+      },
+      "Chemistry": {
+        "n": 6,
+        "errors": 0,
+        "reference_screens_assessed": 4,
+        "reference_screens_matched": 4,
+        "not_assessed": 2,
+        "uncertain": 1,
+        "verification_limited": 4,
+        "verification_failed": 1,
+        "verification_not_checked": 1,
+        "ollama_calls": 9,
+        "mean_seconds": 109.49045693333271
+      },
+      "Computer Science": {
+        "n": 6,
+        "errors": 0,
+        "reference_screens_assessed": 6,
+        "reference_screens_matched": 6,
+        "not_assessed": 0,
+        "uncertain": 0,
+        "verification_limited": 3,
+        "verification_failed": 0,
+        "verification_not_checked": 3,
+        "ollama_calls": 6,
+        "mean_seconds": 65.23949133333615
+      },
+      "Mathematics": {
+        "n": 6,
+        "errors": 0,
+        "reference_screens_assessed": 6,
+        "reference_screens_matched": 6,
+        "not_assessed": 0,
+        "uncertain": 0,
+        "verification_limited": 4,
+        "verification_failed": 0,
+        "verification_not_checked": 2,
+        "ollama_calls": 6,
+        "mean_seconds": 38.820163250002224
+      },
+      "Physics": {
+        "n": 6,
+        "errors": 0,
+        "reference_screens_assessed": 6,
+        "reference_screens_matched": 6,
+        "not_assessed": 0,
+        "uncertain": 0,
+        "verification_limited": 4,
+        "verification_failed": 0,
+        "verification_not_checked": 2,
+        "ollama_calls": 6,
+        "mean_seconds": 63.43832180000027
+      }
+    },
+    "qualification": "Counts are narrow fixed-reference/result screens, not full answer accuracy or human reasoning scores."
+  }
+}

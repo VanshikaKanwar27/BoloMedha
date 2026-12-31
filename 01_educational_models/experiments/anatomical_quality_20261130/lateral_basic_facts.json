@@ -1,0 +1,91 @@
+{
+  "brain": {
+    "labels": [
+      "Cerebrum",
+      "Cerebellum",
+      "Brainstem"
+    ],
+    "functions": {
+      "Cerebrum": "Supports conscious perception, thinking and voluntary movement.",
+      "Cerebellum": "Helps coordinate movement and balance.",
+      "Brainstem": "Connects higher brain regions with the spinal cord. Only its exposed inferior portion is visible in this lateral asset."
+    },
+    "related": {
+      "Cerebrum": [
+        "Frontal lobe",
+        "Parietal lobe",
+        "Temporal lobe",
+        "Occipital lobe"
+      ],
+      "Cerebellum": [
+        "Brainstem"
+      ],
+      "Brainstem": [
+        "Cerebrum",
+        "Cerebellum"
+      ]
+    },
+    "quality": "licensed_shaded_illustration",
+    "attribution": {
+      "title": "Human brain: lateral view",
+      "author": "Ryan Kissinger, NIAID Visual & Medical Arts",
+      "source_url": "https://bioart.niaid.nih.gov/bioart/60",
+      "license": "public-domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Foreign editor metadata removed; anatomical drawing retained. RoboVaani adds original labels, leader lines, approximate visually reviewed location halos and attribution. No new anatomical pathways or tissue boundaries are drawn."
+    },
+    "review": "source_and_regions_visually_checked_educator_pending",
+    "layout": {
+      "label_font": 19,
+      "labels": [
+        {
+          "label": "Cerebrum",
+          "position": [
+            510,
+            93
+          ],
+          "anchor": [
+            506.5,
+            167.75
+          ],
+          "leader_length": 66.84169731537344
+        },
+        {
+          "label": "Cerebellum",
+          "position": [
+            850,
+            548
+          ],
+          "anchor": [
+            656.65,
+            529.0999999999999
+          ],
+          "leader_length": 185.79836517041804
+        },
+        {
+          "label": "Brainstem",
+          "position": [
+            550,
+            690
+          ],
+          "anchor": [
+            542.8,
+            573.65
+          ],
+          "leader_length": 96.61864468103454
+        }
+      ],
+      "drawing_box": [
+        160,
+        110,
+        679.2555,
+        544.5329999999999
+      ],
+      "canvas": [
+        1000,
+        820
+      ]
+    },
+    "limitation": "Advanced individually mapped gyri and sulci are unavailable on this shaded source. Region halos are approximate."
+  }
+}

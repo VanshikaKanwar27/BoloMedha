@@ -1,0 +1,1077 @@
+{
+  "subject_architecture": {
+    "architectures": [
+      "DistilBertForSequenceClassification"
+    ],
+    "model_type": "distilbert",
+    "n_layers": 6,
+    "dim": 768,
+    "hidden_dim": 3072,
+    "n_heads": 12,
+    "id2label": {
+      "0": "Biology",
+      "1": "Chemistry",
+      "2": "Computer Science",
+      "3": "Mathematics",
+      "4": "Physics"
+    },
+    "_name_or_path": null
+  },
+  "classifiers": {
+    "mathematics": {
+      "checkpoint": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\jee_math_topic_balanced_logistic_regression.joblib",
+      "sha256": "7f5723a323b44623beb75228aad3d7a38cbbb3a814fee9df47ca109a0bbcbc70",
+      "type": "Pipeline",
+      "steps": [
+        {
+          "name": "tfidf",
+          "architecture": "TfidfVectorizer"
+        },
+        {
+          "name": "classifier",
+          "architecture": "LogisticRegression"
+        }
+      ],
+      "classes": [
+        "Binomial Theorem",
+        "Circles",
+        "Complex Numbers",
+        "Conic Sections",
+        "Definite Integration",
+        "Differential equation",
+        "Differentiation",
+        "Ellipse",
+        "Parabola",
+        "Permutations and Combinations",
+        "Probability",
+        "Quadratic Equations",
+        "Sequences and Series",
+        "Sets",
+        "Straight Lines",
+        "Triangles",
+        "Vectors"
+      ]
+    },
+    "physics": {
+      "checkpoint": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\jee_physics_topic_balanced.joblib",
+      "sha256": "3892fea6ce2f2efcc6933f8ff9eeab1a65aa2cbf0326a503192d46ba87e4b711",
+      "type": "Pipeline",
+      "steps": [
+        {
+          "name": "tfidf",
+          "architecture": "TfidfVectorizer"
+        },
+        {
+          "name": "classifier",
+          "architecture": "LogisticRegression"
+        }
+      ],
+      "classes": [
+        "Centre of Mass",
+        "Current Electricity",
+        "Dual Nature of Matter",
+        "Electronic devices",
+        "Gravitation",
+        "Kinetic Theory of Gases",
+        "Mechanical Properties of Fluids",
+        "Newton's Laws of Motion",
+        "Ray Optics",
+        "Rigid Body Dynamics",
+        "Thermodynamics",
+        "Wave Optics",
+        "Work Power & Energy"
+      ]
+    },
+    "difficulty": {
+      "checkpoint": "C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\models\\jee_difficulty_balanced.joblib",
+      "sha256": "83ca904a0cfb4c2555a551b8dce405d06ca06dcc18808f12a3c53c4003636126",
+      "type": "Pipeline",
+      "steps": [
+        {
+          "name": "tfidf",
+          "architecture": "TfidfVectorizer"
+        },
+        {
+          "name": "classifier",
+          "architecture": "LogisticRegression"
+        }
+      ],
+      "classes": [
+        "Easy",
+        "Moderate",
+        "Tough"
+      ]
+    }
+  },
+  "historical_exposed_metrics": {
+    "subject": {
+      "recomputed": {
+        "n": 173,
+        "accuracy": 0.9190751445086706,
+        "precision_macro": 0.918343619825958,
+        "recall_macro": 0.916166186754422,
+        "macro_f1": 0.9162137651968187,
+        "report": {
+          "Biology": {
+            "precision": 0.9259259259259259,
+            "recall": 0.9615384615384616,
+            "f1-score": 0.9433962264150944,
+            "support": 52.0
+          },
+          "Chemistry": {
+            "precision": 0.9393939393939394,
+            "recall": 0.9117647058823529,
+            "f1-score": 0.9253731343283582,
+            "support": 34.0
+          },
+          "Computer Science": {
+            "precision": 0.9375,
+            "recall": 0.8823529411764706,
+            "f1-score": 0.9090909090909091,
+            "support": 17.0
+          },
+          "Mathematics": {
+            "precision": 0.926829268292683,
+            "recall": 0.8636363636363636,
+            "f1-score": 0.8941176470588236,
+            "support": 44.0
+          },
+          "Physics": {
+            "precision": 0.8620689655172413,
+            "recall": 0.9615384615384616,
+            "f1-score": 0.9090909090909091,
+            "support": 26.0
+          },
+          "accuracy": 0.9190751445086706,
+          "macro avg": {
+            "precision": 0.918343619825958,
+            "recall": 0.916166186754422,
+            "f1-score": 0.9162137651968187,
+            "support": 173.0
+          },
+          "weighted avg": {
+            "precision": 0.9203429074905689,
+            "recall": 0.9190751445086706,
+            "f1-score": 0.9187940803598058,
+            "support": 173.0
+          }
+        },
+        "confusion_labels": [
+          "Biology",
+          "Chemistry",
+          "Computer Science",
+          "Mathematics",
+          "Physics"
+        ],
+        "confusion_matrix": [
+          [
+            50,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            31,
+            0,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            15,
+            1,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            38,
+            3
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            25
+          ]
+        ]
+      },
+      "checkpoint_unchanged": true,
+      "dataset_unchanged": true,
+      "predictions_bound_to_rows": true,
+      "qualification": "Reproduced historical, exposed source-label agreement; not independent educator gold."
+    },
+    "mathematics_chapter": {
+      "recomputed": {
+        "n": 81,
+        "accuracy": 0.7037037037037037,
+        "precision_macro": 0.7398692810457517,
+        "recall_macro": 0.7438757321110262,
+        "macro_f1": 0.7059518528376659,
+        "report": {
+          "Binomial Theorem": {
+            "precision": 0.6666666666666666,
+            "recall": 0.2857142857142857,
+            "f1-score": 0.4,
+            "support": 7.0
+          },
+          "Circles": {
+            "precision": 0.6666666666666666,
+            "recall": 0.75,
+            "f1-score": 0.7058823529411765,
+            "support": 8.0
+          },
+          "Complex Numbers": {
+            "precision": 1.0,
+            "recall": 0.8571428571428571,
+            "f1-score": 0.9230769230769231,
+            "support": 7.0
+          },
+          "Conic Sections": {
+            "precision": 0.25,
+            "recall": 0.2,
+            "f1-score": 0.2222222222222222,
+            "support": 5.0
+          },
+          "Definite Integration": {
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1-score": 0.8571428571428571,
+            "support": 3.0
+          },
+          "Differential equation": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3.0
+          },
+          "Differentiation": {
+            "precision": 0.6,
+            "recall": 1.0,
+            "f1-score": 0.75,
+            "support": 3.0
+          },
+          "Ellipse": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1-score": 0.6666666666666666,
+            "support": 4.0
+          },
+          "Parabola": {
+            "precision": 0.4,
+            "recall": 1.0,
+            "f1-score": 0.5714285714285714,
+            "support": 2.0
+          },
+          "Permutations and Combinations": {
+            "precision": 0.6,
+            "recall": 1.0,
+            "f1-score": 0.75,
+            "support": 6.0
+          },
+          "Probability": {
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.8,
+            "support": 6.0
+          },
+          "Quadratic Equations": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3.0
+          },
+          "Sequences and Series": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1-score": 0.6666666666666666,
+            "support": 2.0
+          },
+          "Sets": {
+            "precision": 0.6666666666666666,
+            "recall": 0.5,
+            "f1-score": 0.5714285714285714,
+            "support": 4.0
+          },
+          "Straight Lines": {
+            "precision": 0.7777777777777778,
+            "recall": 0.6363636363636364,
+            "f1-score": 0.7,
+            "support": 11.0
+          },
+          "Triangles": {
+            "precision": 0.6,
+            "recall": 1.0,
+            "f1-score": 0.75,
+            "support": 3.0
+          },
+          "Vectors": {
+            "precision": 0.6,
+            "recall": 0.75,
+            "f1-score": 0.6666666666666666,
+            "support": 4.0
+          },
+          "accuracy": 0.7037037037037037,
+          "macro avg": {
+            "precision": 0.7398692810457517,
+            "recall": 0.7438757321110262,
+            "f1-score": 0.7059518528376659,
+            "support": 81.0
+          },
+          "weighted avg": {
+            "precision": 0.7422496570644719,
+            "recall": 0.7037037037037037,
+            "f1-score": 0.6936589513931561,
+            "support": 81.0
+          }
+        },
+        "confusion_labels": [
+          "Binomial Theorem",
+          "Circles",
+          "Complex Numbers",
+          "Conic Sections",
+          "Definite Integration",
+          "Differential equation",
+          "Differentiation",
+          "Ellipse",
+          "Parabola",
+          "Permutations and Combinations",
+          "Probability",
+          "Quadratic Equations",
+          "Sequences and Series",
+          "Sets",
+          "Straight Lines",
+          "Triangles",
+          "Vectors"
+        ],
+        "confusion_matrix": [
+          [
+            2,
+            0,
+            0,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            6,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            7,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            3
+          ]
+        ]
+      },
+      "checkpoint_unchanged": true,
+      "dataset_unchanged": true,
+      "predictions_bound_to_rows": true,
+      "qualification": "Reproduced historical, exposed source-label agreement; not independent educator gold."
+    },
+    "physics_chapter": {
+      "recomputed": {
+        "n": 52,
+        "accuracy": 0.8653846153846154,
+        "precision_macro": 0.8583168967784354,
+        "recall_macro": 0.8205128205128205,
+        "macro_f1": 0.8198739027383528,
+        "report": {
+          "Centre of Mass": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1-score": 0.6666666666666666,
+            "support": 4.0
+          },
+          "Current Electricity": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3.0
+          },
+          "Dual Nature of Matter": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 2.0
+          },
+          "Electronic devices": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 2.0
+          },
+          "Gravitation": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 2.0
+          },
+          "Kinetic Theory of Gases": {
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.8,
+            "support": 3.0
+          },
+          "Mechanical Properties of Fluids": {
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1-score": 0.8571428571428571,
+            "support": 6.0
+          },
+          "Newton's Laws of Motion": {
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1-score": 0.8571428571428571,
+            "support": 3.0
+          },
+          "Ray Optics": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1-score": 0.6666666666666666,
+            "support": 4.0
+          },
+          "Rigid Body Dynamics": {
+            "precision": 0.7692307692307693,
+            "recall": 1.0,
+            "f1-score": 0.8695652173913043,
+            "support": 10.0
+          },
+          "Thermodynamics": {
+            "precision": 0.8888888888888888,
+            "recall": 1.0,
+            "f1-score": 0.9411764705882353,
+            "support": 8.0
+          },
+          "Wave Optics": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3.0
+          },
+          "Work Power & Energy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 2.0
+          },
+          "accuracy": 0.8653846153846154,
+          "macro avg": {
+            "precision": 0.8583168967784354,
+            "recall": 0.8205128205128205,
+            "f1-score": 0.8198739027383528,
+            "support": 52.0
+          },
+          "weighted avg": {
+            "precision": 0.8567965154503617,
+            "recall": 0.8653846153846154,
+            "f1-score": 0.839859288196884,
+            "support": 52.0
+          }
+        },
+        "confusion_labels": [
+          "Centre of Mass",
+          "Current Electricity",
+          "Dual Nature of Matter",
+          "Electronic devices",
+          "Gravitation",
+          "Kinetic Theory of Gases",
+          "Mechanical Properties of Fluids",
+          "Newton's Laws of Motion",
+          "Ray Optics",
+          "Rigid Body Dynamics",
+          "Thermodynamics",
+          "Wave Optics",
+          "Work Power & Energy"
+        ],
+        "confusion_matrix": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      "checkpoint_unchanged": true,
+      "dataset_unchanged": true,
+      "predictions_bound_to_rows": true,
+      "qualification": "Reproduced historical, exposed source-label agreement; not independent educator gold."
+    },
+    "difficulty": {
+      "recomputed": {
+        "n": 294,
+        "accuracy": 0.5238095238095238,
+        "precision_macro": 0.42894760987246533,
+        "recall_macro": 0.4467975459473334,
+        "macro_f1": 0.42970061441679297,
+        "report": {
+          "Easy": {
+            "precision": 0.3333333333333333,
+            "recall": 0.27419354838709675,
+            "f1-score": 0.3008849557522124,
+            "support": 62.0
+          },
+          "Moderate": {
+            "precision": 0.6820809248554913,
+            "recall": 0.6243386243386243,
+            "f1-score": 0.6519337016574586,
+            "support": 189.0
+          },
+          "Tough": {
+            "precision": 0.2714285714285714,
+            "recall": 0.4418604651162791,
+            "f1-score": 0.336283185840708,
+            "support": 43.0
+          },
+          "accuracy": 0.5238095238095238,
+          "macro avg": {
+            "precision": 0.42894760987246533,
+            "recall": 0.4467975459473334,
+            "f1-score": 0.42970061441679297,
+            "support": 294.0
+          },
+          "weighted avg": {
+            "precision": 0.5484741157679697,
+            "recall": 0.5238095238095238,
+            "f1-score": 0.5317364417042425,
+            "support": 294.0
+          }
+        },
+        "confusion_labels": [
+          "Easy",
+          "Moderate",
+          "Tough"
+        ],
+        "confusion_matrix": [
+          [
+            17,
+            35,
+            10
+          ],
+          [
+            30,
+            118,
+            41
+          ],
+          [
+            4,
+            20,
+            19
+          ]
+        ]
+      },
+      "checkpoint_unchanged": true,
+      "dataset_unchanged": true,
+      "predictions_bound_to_rows": true,
+      "qualification": "Reproduced historical, exposed source-label agreement; not independent educator gold."
+    }
+  },
+  "recent_integration": {
+    "source": "phase7e_closure_20261127 integration evidence",
+    "initial_passed": 17,
+    "initial_failed": 3,
+    "targeted_failed_checks_passed_after_reporting_fix": 3,
+    "quality_rubric": "No educator scores; schema/status/repeat prevention checks only."
+  }
+}

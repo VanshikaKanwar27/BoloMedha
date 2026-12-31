@@ -1,0 +1,32 @@
+[
+  {
+    "mode": "qwen",
+    "key": "lens",
+    "exit_code": 0,
+    "seconds": 93.01218960000551
+  },
+  {
+    "mode": "qwen",
+    "key": "mirror",
+    "exit_code": 0,
+    "seconds": 93.90363639999123
+  },
+  {
+    "mode": "qwen",
+    "key": "brain",
+    "exit_code": 0,
+    "seconds": 66.23536560000503
+  },
+  {
+    "mode": "app",
+    "key": "lens",
+    "exit_code": 0,
+    "seconds": 99.43481389999215
+  },
+  {
+    "mode": "app",
+    "key": "brain",
+    "exit_code": 0,
+    "seconds": 145.1725082000048
+  }
+]

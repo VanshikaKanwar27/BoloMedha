@@ -1,0 +1,19 @@
+{
+  "protected_files": 92,
+  "changed": [],
+  "passed": true,
+  "source_hashes": {
+    "01_educational_models/src/answer_generator.py": "fbf17957b30d4bc2b18db620e89d459257e04bc2077e05be21501a47987b7a9f",
+    "01_educational_models/src/answer_reliability.py": "831748e115be87e530d66eb3be87d716c4425fe5aa761e68b55399ae4f11b9fd",
+    "01_educational_models/src/answer_verification.py": "36597fc9540984682a4374a513d7b1bbc25029db284c2c23f39d7211f6f8dbc0",
+    "01_educational_models/src/annotation_readiness.py": "eea8ee9d71aaa1c0facaf0e74a62aff6081ae0b5b5698a89461ba18d27346199",
+    "01_educational_models/src/gas_equilibrium.py": "ea3437c07ed37617ef197602082f4b386dc090abadb33095862cf710db67b868",
+    "01_educational_models/src/sql_verification.py": "a5412dca051af8bb0a4e98a9427fe9b76b64372e8369eec50066bc6cebcd9d65",
+    "01_educational_models/src/solution_presentation.py": "a01b86723a4629e59f715aa36c0b7b119d2fc0f3a500e68779ab914aa33b21a9",
+    "01_educational_models/src/ui_components.py": "d0f2fdf63bbecf59e54a91a17e98b97b526fecf3903f1c02d8626de14ad2717d",
+    "01_educational_models/src/workflow.py": "26f5602f8085148808463a5a8700b6b0ce14f262036481c6fa8e6065dbc8e70b",
+    "tests/test_phase6b_reliability.py": "ca15d80de1e48e36b912ba659d264726f0a3445d50aca6a49d3f9cff53cfd587",
+    "tests/test_final_development.py": "3137e4df18fd8f938802b0d8008b49ed2a8c7cae61c2e0f6eb5f085ed960c5f8",
+    "tests/live_phase6_probe.py": "403a4f53a47e09b4fb8c3d155dffcfeeb92da86d23478ddaf85f5d3359b1faf7"
+  }
+}

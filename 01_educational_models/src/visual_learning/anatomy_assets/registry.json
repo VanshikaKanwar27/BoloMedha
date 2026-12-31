@@ -1,0 +1,2582 @@
+{
+  "version": "anatomical-quality-lateral-review-20261129-v1",
+  "assets": {
+    "heart": {
+      "file": "heart.svg",
+      "original_file": "originals/heart.svg",
+      "sha256": "0205df35886c44fb2ecde3f1d3416f943b8c3212256fd96a87a8b43d06c89793",
+      "original_sha256": "f0d4641f56f6c63e143bed38916a8d7df9f7d304148e03aae1f4050a38db1ab6",
+      "title": "Heart diagram-en",
+      "author": "ZooFari",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Heart_diagram-en.svg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Heart_diagram-en.svg",
+      "license": "CC-BY-SA-3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "checked_on": "2026-11-19",
+      "changes": "Editor metadata removed; safe SVG namespaces retained. RoboVaani adds highlight-region overlays, labels, a blood-flow guide and attribution at render time. Derived diagram exports use CC BY-SA 3.0.",
+      "scope": "Anterior cutaway. Highlight halos identify approximate regions, not tissue segmentation. No patient-specific anatomy or organ innervation is inferred.",
+      "reference_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "structures": [
+        {
+          "id": "anatomy-heart-right-atrium",
+          "label": "Right atrium",
+          "function": "Receives venous blood from systemic circulation.",
+          "related": [
+            "Superior vena cava",
+            "Inferior vena cava",
+            "Tricuspid valve"
+          ],
+          "region": [
+            199,
+            193,
+            25,
+            24
+          ]
+        },
+        {
+          "id": "anatomy-heart-right-ventricle",
+          "label": "Right ventricle",
+          "function": "Pumps blood through the pulmonary valve toward the lungs.",
+          "related": [
+            "Tricuspid valve",
+            "Pulmonary valve",
+            "Pulmonary artery"
+          ],
+          "region": [
+            230,
+            263,
+            30,
+            32
+          ]
+        },
+        {
+          "id": "anatomy-heart-left-atrium",
+          "label": "Left atrium",
+          "function": "Receives oxygenated blood from pulmonary veins.",
+          "related": [
+            "Pulmonary veins",
+            "Mitral valve"
+          ],
+          "region": [
+            310,
+            169,
+            14,
+            15
+          ]
+        },
+        {
+          "id": "anatomy-heart-left-ventricle",
+          "label": "Left ventricle",
+          "function": "Pumps blood through the aortic valve into systemic circulation.",
+          "related": [
+            "Mitral valve",
+            "Aortic valve",
+            "Aorta"
+          ],
+          "region": [
+            319,
+            266,
+            16,
+            35
+          ]
+        },
+        {
+          "id": "anatomy-heart-mitral-valve",
+          "label": "Mitral valve",
+          "function": "Limits backflow from the left ventricle into the left atrium during ventricular contraction.",
+          "related": [
+            "Left atrium",
+            "Left ventricle",
+            "Chordae tendineae"
+          ],
+          "region": [
+            311,
+            213,
+            18,
+            17
+          ]
+        },
+        {
+          "id": "anatomy-heart-tricuspid-valve",
+          "label": "Tricuspid valve",
+          "function": "Limits backflow from the right ventricle into the right atrium during ventricular contraction.",
+          "related": [
+            "Right atrium",
+            "Right ventricle",
+            "Chordae tendineae"
+          ],
+          "region": [
+            205,
+            231,
+            19,
+            14
+          ]
+        },
+        {
+          "id": "anatomy-heart-pulmonary-valve",
+          "label": "Pulmonary valve",
+          "function": "Limits backflow from the pulmonary trunk into the right ventricle.",
+          "related": [
+            "Right ventricle",
+            "Pulmonary artery"
+          ],
+          "region": [
+            253,
+            185,
+            22,
+            16
+          ]
+        },
+        {
+          "id": "anatomy-heart-aortic-valve",
+          "label": "Aortic valve",
+          "function": "Limits backflow from the aorta into the left ventricle.",
+          "related": [
+            "Left ventricle",
+            "Aorta"
+          ],
+          "region": [
+            291,
+            195,
+            10,
+            9
+          ]
+        },
+        {
+          "id": "anatomy-heart-aorta",
+          "label": "Aorta",
+          "function": "Carries blood from the left ventricle into systemic circulation.",
+          "related": [
+            "Left ventricle",
+            "Aortic valve"
+          ],
+          "region": [
+            250,
+            95,
+            23,
+            29
+          ]
+        },
+        {
+          "id": "anatomy-heart-pulmonary-artery",
+          "label": "Pulmonary artery",
+          "function": "Carries blood from the right ventricle toward the lungs.",
+          "related": [
+            "Right ventricle",
+            "Pulmonary valve"
+          ],
+          "region": [
+            274,
+            127,
+            33,
+            16
+          ]
+        },
+        {
+          "id": "anatomy-heart-pulmonary-veins",
+          "label": "Pulmonary veins",
+          "function": "Return blood from the lungs to the left atrium.",
+          "related": [
+            "Left atrium"
+          ],
+          "region": [
+            317,
+            154,
+            15,
+            13
+          ]
+        },
+        {
+          "id": "anatomy-heart-superior-vena-cava",
+          "label": "Superior vena cava",
+          "function": "Returns venous blood from the upper body to the right atrium.",
+          "related": [
+            "Right atrium"
+          ],
+          "region": [
+            196,
+            125,
+            14,
+            35
+          ]
+        },
+        {
+          "id": "anatomy-heart-inferior-vena-cava",
+          "label": "Inferior vena cava",
+          "function": "Returns venous blood from the lower body to the right atrium.",
+          "related": [
+            "Right atrium"
+          ],
+          "region": [
+            198,
+            312,
+            13,
+            15
+          ]
+        },
+        {
+          "id": "anatomy-heart-ventricular-septum",
+          "label": "Interventricular septum",
+          "function": "Separates the right and left ventricles.",
+          "related": [
+            "Right ventricle",
+            "Left ventricle"
+          ],
+          "region": [
+            282,
+            269,
+            12,
+            25
+          ]
+        },
+        {
+          "id": "anatomy-heart-chordae-tendineae",
+          "label": "Chordae tendineae",
+          "function": "Help restrain atrioventricular valve leaflets during ventricular contraction.",
+          "related": [
+            "Mitral valve",
+            "Tricuspid valve"
+          ],
+          "region": [
+            223,
+            264,
+            13,
+            19
+          ]
+        }
+      ],
+      "flows": [
+        [
+          "Superior vena cava",
+          "Right atrium",
+          "Tricuspid valve",
+          "Right ventricle",
+          "Pulmonary valve",
+          "Pulmonary artery",
+          "Lungs"
+        ],
+        [
+          "Inferior vena cava",
+          "Right atrium"
+        ],
+        [
+          "Lungs",
+          "Pulmonary veins",
+          "Left atrium",
+          "Mitral valve",
+          "Left ventricle",
+          "Aortic valve",
+          "Aorta",
+          "Body tissues"
+        ]
+      ]
+    },
+    "nervous": {
+      "title": "Nervous system diagram-en",
+      "author": "Medium69; Jmarchn",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nervous_system_diagram-en.svg",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reference_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+      "structures": [
+        {
+          "id": "anatomy-nervous-brain",
+          "label": "Brain",
+          "function": "Integrates sensory information and coordinates many body functions.",
+          "region": [
+            390,
+            158,
+            27,
+            24
+          ],
+          "related": [
+            "Spinal cord"
+          ]
+        },
+        {
+          "id": "anatomy-nervous-cerebrum",
+          "label": "Cerebrum",
+          "function": "Supports perception, voluntary actions and higher cognitive functions.",
+          "region": [
+            389,
+            155,
+            22,
+            16
+          ],
+          "related": [
+            "Brainstem"
+          ]
+        },
+        {
+          "id": "anatomy-nervous-cerebellum",
+          "label": "Cerebellum",
+          "function": "Contributes to coordination and balance.",
+          "region": [
+            377,
+            174,
+            10,
+            6
+          ],
+          "related": [
+            "Brainstem"
+          ]
+        },
+        {
+          "id": "anatomy-nervous-brainstem",
+          "label": "Brainstem",
+          "function": "Connects brain regions to the spinal cord.",
+          "region": [
+            387,
+            181,
+            6,
+            8
+          ],
+          "related": [
+            "Brain",
+            "Spinal cord"
+          ]
+        },
+        {
+          "id": "anatomy-nervous-spinal-cord",
+          "label": "Spinal cord",
+          "function": "Carries signals between brain and peripheral pathways and mediates spinal reflexes. It ends around the upper lumbar vertebral levels in adults; lower spinal roots are not the cord.",
+          "region": [
+            385,
+            256,
+            5,
+            79
+          ],
+          "related": [
+            "Brainstem",
+            "Brachial plexus"
+          ]
+        },
+        {
+          "id": "anatomy-nervous-brachial-plexus",
+          "label": "Brachial plexus",
+          "function": "A network of spinal nerve fibres supplying much of the upper limb.",
+          "region": [
+            374,
+            224,
+            13,
+            12
+          ],
+          "related": [
+            "Spinal cord"
+          ]
+        },
+        {
+          "id": "anatomy-nervous-sciatic-nerve",
+          "label": "Sciatic nerve",
+          "function": "A major nerve supplying the posterior thigh and, through branches, much of the leg and foot.",
+          "region": [
+            414,
+            546,
+            5,
+            9
+          ],
+          "related": [
+            "Spinal cord"
+          ]
+        }
+      ],
+      "scope": "Full-body educational nervous system illustration. Source nerve branches are retained; no additional pathways or organ innervation are inferred. Halos are approximate regions.",
+      "file": "nervous.svg",
+      "original_file": "originals/nervous.svg",
+      "checked_on": "2026-11-19",
+      "sha256": "270de5b360f83c97a37ed5395a3abaf80b914718a2d693fd32b8e7eeb3e3c0ba",
+      "original_sha256": "b00d41038bcc56551028b8e6526a70828bf1382b452bc0ba7836f8c238a6e496",
+      "changes": "Editor metadata removed; English labels retained; RoboVaani adds approximate region halos and a credit footer. Modified exports retain the stated source license.",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Nervous_system_diagram-en.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "ear": {
+      "title": "Anatomy of the Human Ear",
+      "author": "Lars Chittka; Axel Brockmann",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anatomy_of_the_Human_Ear.svg",
+      "license": "CC-BY-2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5/",
+      "reference_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "structures": [
+        {
+          "id": "anatomy-ear-pinna",
+          "label": "Pinna",
+          "function": "Collects sound toward the ear canal.",
+          "region": [
+            82,
+            260,
+            55,
+            210
+          ],
+          "related": []
+        },
+        {
+          "id": "anatomy-ear-ear-canal",
+          "label": "Ear canal",
+          "function": "Conducts sound toward the tympanic membrane.",
+          "region": [
+            240,
+            301,
+            95,
+            36
+          ],
+          "related": []
+        },
+        {
+          "id": "anatomy-ear-tympanic-membrane",
+          "label": "Tympanic membrane",
+          "function": "Vibrates in response to sound.",
+          "region": [
+            376,
+            304,
+            30,
+            39
+          ],
+          "related": []
+        },
+        {
+          "id": "anatomy-ear-ossicles",
+          "label": "Ossicles",
+          "function": "Transmit vibration to the oval window.",
+          "region": [
+            385,
+            247,
+            50,
+            33
+          ],
+          "related": []
+        },
+        {
+          "id": "anatomy-ear-cochlea",
+          "label": "Cochlea",
+          "function": "Contains the sensory apparatus for hearing.",
+          "region": [
+            501,
+            292,
+            46,
+            41
+          ],
+          "related": []
+        },
+        {
+          "id": "anatomy-ear-semicircular-canals",
+          "label": "Semicircular canals",
+          "function": "Sense rotational movements of the head.",
+          "region": [
+            447,
+            211,
+            49,
+            65
+          ],
+          "related": []
+        },
+        {
+          "id": "anatomy-ear-auditory-tube",
+          "label": "Auditory tube",
+          "function": "Connects the middle ear to the nasopharynx.",
+          "region": [
+            494,
+            366,
+            55,
+            54
+          ],
+          "related": []
+        }
+      ],
+      "scope": "Section from outer ear to middle and inner ear; educational proportions and colours. Source vestibular/cochlear nerves retained; no additional innervation inferred.",
+      "file": "ear.svg",
+      "original_file": "originals/ear.svg",
+      "checked_on": "2026-11-19",
+      "sha256": "22754980075f7db3576361618a23471726db66bb6dfc69c5aacea35f289a22cc",
+      "original_sha256": "c973ff64808a84e4a961b2df05206ceef8e2ebfafc4e4a0a33186a47dea09900",
+      "changes": "Editor metadata removed; English labels retained; RoboVaani adds approximate region halos and a credit footer. Modified exports retain the stated source license.",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Anatomy_of_the_Human_Ear.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "brain": {
+      "file": "brain.svg",
+      "original_file": "originals/brain.svg",
+      "sha256": "fb749af6dc0cefadc8d0f8d11dbcb8eaca8b0c2893c6daaefa6031df09c28364",
+      "original_sha256": "08e1fb52acbebcb9c05849a8fe7338a87cd49b2520052800971633a257f591d4",
+      "title": "Human brain: lateral view",
+      "author": "Ryan Kissinger, NIAID Visual & Medical Arts",
+      "source_url": "https://bioart.niaid.nih.gov/bioart/60",
+      "download_url": "https://bioart.niaid.nih.gov/api/bioarts/60/files/628024",
+      "license": "public-domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "checked_on": "2026-11-28",
+      "changes": "Foreign editor metadata removed; anatomical drawing retained. RoboVaani adds original labels, leader lines, approximate visually reviewed location halos and attribution. No new anatomical pathways or tissue boundaries are drawn.",
+      "scope": "External lateral view. Deep thalamus, hypothalamus, corpus callosum and midbrain are not exposed and have no selectable regions here. Brainstem halo identifies only its exposed inferior portion. Lobe halos identify interior locations, not exact lobe boundaries. Independent educator review remains pending.",
+      "reference_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+      "structures": [
+        {
+          "id": "anatomy-brain-cerebrum",
+          "label": "Cerebrum",
+          "function": "Supports conscious perception, thinking and voluntary movement.",
+          "related": [
+            "Frontal lobe",
+            "Parietal lobe",
+            "Temporal lobe",
+            "Occipital lobe"
+          ],
+          "region": [
+            330,
+            155,
+            178,
+            114
+          ],
+          "detail": "basic",
+          "location": "External lateral view."
+        },
+        {
+          "id": "anatomy-brain-frontal-lobe",
+          "label": "Frontal lobe",
+          "function": "Contributes to planning, decision-making and voluntary motor control.",
+          "related": [
+            "Cerebrum"
+          ],
+          "region": [
+            225,
+            125,
+            42,
+            38
+          ],
+          "detail": "intermediate",
+          "location": "External lateral view."
+        },
+        {
+          "id": "anatomy-brain-parietal-lobe",
+          "label": "Parietal lobe",
+          "function": "Integrates somatic sensory information and contributes to spatial awareness.",
+          "related": [
+            "Cerebrum"
+          ],
+          "region": [
+            365,
+            100,
+            38,
+            29
+          ],
+          "detail": "intermediate",
+          "location": "External lateral view."
+        },
+        {
+          "id": "anatomy-brain-temporal-lobe",
+          "label": "Temporal lobe",
+          "function": "Contributes to auditory processing and memory.",
+          "related": [
+            "Cerebrum"
+          ],
+          "region": [
+            290,
+            235,
+            42,
+            25
+          ],
+          "detail": "intermediate",
+          "location": "External lateral view."
+        },
+        {
+          "id": "anatomy-brain-occipital-lobe",
+          "label": "Occipital lobe",
+          "function": "Contains cortex important for visual processing.",
+          "related": [
+            "Cerebrum"
+          ],
+          "region": [
+            480,
+            175,
+            29,
+            34
+          ],
+          "detail": "intermediate",
+          "location": "External lateral view."
+        },
+        {
+          "id": "anatomy-brain-cerebellum",
+          "label": "Cerebellum",
+          "function": "Helps coordinate movement and balance.",
+          "related": [
+            "Brainstem"
+          ],
+          "region": [
+            421,
+            284,
+            59,
+            38
+          ],
+          "detail": "basic",
+          "location": "External lateral view."
+        },
+        {
+          "id": "anatomy-brain-brainstem",
+          "label": "Brainstem",
+          "function": "Connects higher brain regions with the spinal cord. Only its exposed inferior portion is visible in this lateral asset.",
+          "related": [
+            "Cerebrum",
+            "Cerebellum"
+          ],
+          "region": [
+            352,
+            311,
+            20,
+            34
+          ],
+          "detail": "basic",
+          "location": "External lateral view."
+        },
+        {
+          "id": "anatomy-brain-cerebral-cortex",
+          "label": "Cerebral cortex",
+          "region": [
+            350,
+            135,
+            35,
+            22
+          ],
+          "detail": "intermediate",
+          "region_note": "The exposed outer cerebral surface consists of folded cortex; this target identifies a representative cortical region, not cortical layers.",
+          "location": "The outer gray-matter sheet of the cerebrum.",
+          "function": "Supports perception, cognition and voluntary motor control through specialized interconnected areas.",
+          "related": [
+            "Cerebrum"
+          ]
+        }
+      ]
+    },
+    "brain_sagittal": {
+      "file": "brain_sagittal.svg",
+      "original_file": "originals/brain_sagittal.svg",
+      "sha256": "9a9f46a78557391150aa24728e5c8b426ea4dc12481f4f01d0e8267b5c57c548",
+      "original_sha256": "afb9e3e9bfd2b76fa320e3d1880dd089ceec878a70eca3ba3e9ba52871d97605",
+      "title": "Human brain: midsagittal section",
+      "author": "Patrick J. Lynch, medical illustrator; C. Carl Jaffe, MD",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brain_human_sagittal_section.svg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Brain_human_sagittal_section.svg",
+      "license": "CC-BY-2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5/",
+      "checked_on": "2026-11-28",
+      "changes": "Foreign editor metadata removed; anatomical drawing retained. RoboVaani adds original labels, leader lines, approximate visually reviewed location halos and attribution. No new anatomical pathways or tissue boundaries are drawn.",
+      "scope": "Midsagittal educational section exposing deep structures and brainstem. Halos mark approximate visually reviewed structure locations, not tissue segmentation. The small central thalamic feature is the interthalamic adhesion within the thalamic region. No lateral temporal-lobe surface is labelled in this view. Independent educator review remains pending.",
+      "reference_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+      "structures": [
+        {
+          "id": "anatomy-brain-sagittal-cerebrum",
+          "label": "Cerebrum",
+          "function": "Supports conscious perception, thinking and voluntary movement.",
+          "related": [
+            "Corpus callosum"
+          ],
+          "region": [
+            195,
+            90,
+            36,
+            35
+          ],
+          "region_note": "The halo marks a visible anterior cortical region, not the whole cerebrum.",
+          "detail": "basic",
+          "location": "Midsagittal educational section exposing deep structures and brainstem."
+        },
+        {
+          "id": "anatomy-brain-sagittal-corpus-callosum",
+          "label": "Corpus callosum",
+          "function": "A major bundle of white-matter fibres connecting the cerebral hemispheres.",
+          "related": [
+            "Cerebrum"
+          ],
+          "region": [
+            265,
+            95,
+            44,
+            9
+          ],
+          "detail": "intermediate",
+          "location": "Midsagittal educational section exposing deep structures and brainstem."
+        },
+        {
+          "id": "anatomy-brain-sagittal-thalamus",
+          "label": "Thalamus",
+          "function": "Relays and processes much sensory and motor information for the cerebral cortex.",
+          "related": [
+            "Hypothalamus",
+            "Cerebrum"
+          ],
+          "region": [
+            280,
+            142,
+            16,
+            11
+          ],
+          "detail": "intermediate",
+          "location": "Deep in the diencephalon, superior to the brainstem."
+        },
+        {
+          "id": "anatomy-brain-sagittal-hypothalamus",
+          "label": "Hypothalamus",
+          "function": "Helps regulate homeostasis, autonomic functions and endocrine activity.",
+          "related": [
+            "Thalamus"
+          ],
+          "region": [
+            257,
+            166,
+            12,
+            8
+          ],
+          "detail": "intermediate",
+          "location": "Inferior to the thalamus, near the base of the brain."
+        },
+        {
+          "id": "anatomy-brain-sagittal-midbrain",
+          "label": "Midbrain",
+          "function": "The upper brainstem participates in motor pathways and visual/auditory reflex circuits.",
+          "related": [
+            "Pons",
+            "Brainstem"
+          ],
+          "region": [
+            271,
+            173,
+            10,
+            10
+          ],
+          "detail": "intermediate",
+          "location": "Midsagittal educational section exposing deep structures and brainstem."
+        },
+        {
+          "id": "anatomy-brain-sagittal-pons",
+          "label": "Pons",
+          "function": "Relays signals, including connections with the cerebellum, and contributes to respiratory control.",
+          "related": [
+            "Midbrain",
+            "Medulla oblongata",
+            "Cerebellum"
+          ],
+          "region": [
+            270,
+            206,
+            16,
+            21
+          ],
+          "detail": "intermediate",
+          "location": "Between the midbrain and medulla, anterior to the cerebellum."
+        },
+        {
+          "id": "anatomy-brain-sagittal-medulla-oblongata",
+          "label": "Medulla oblongata",
+          "function": "Contains pathways and centres contributing to breathing, cardiovascular control and protective reflexes.",
+          "related": [
+            "Pons",
+            "Spinal cord"
+          ],
+          "region": [
+            284,
+            253,
+            9,
+            25
+          ],
+          "detail": "intermediate",
+          "location": "Midsagittal educational section exposing deep structures and brainstem."
+        },
+        {
+          "id": "anatomy-brain-sagittal-spinal-cord",
+          "label": "Spinal cord",
+          "function": "Carries signals between brain and body and participates in spinal reflexes.",
+          "related": [
+            "Medulla oblongata"
+          ],
+          "region": [
+            277,
+            324,
+            7,
+            24
+          ],
+          "detail": "intermediate",
+          "location": "Midsagittal educational section exposing deep structures and brainstem."
+        },
+        {
+          "id": "anatomy-brain-sagittal-cerebellum",
+          "label": "Cerebellum",
+          "function": "Helps coordinate movement and balance; its cut surface is visible here.",
+          "related": [
+            "Pons",
+            "Brainstem"
+          ],
+          "region": [
+            348,
+            205,
+            30,
+            31
+          ],
+          "detail": "basic",
+          "location": "Midsagittal educational section exposing deep structures and brainstem."
+        },
+        {
+          "id": "anatomy-brain-sagittal-brainstem",
+          "label": "Brainstem",
+          "function": "Includes the midbrain, pons and medulla oblongata and connects with the spinal cord.",
+          "related": [
+            "Midbrain",
+            "Pons",
+            "Medulla oblongata",
+            "Spinal cord"
+          ],
+          "region": [
+            277,
+            217,
+            22,
+            65
+          ],
+          "detail": "basic",
+          "location": "Midsagittal educational section exposing deep structures and brainstem."
+        },
+        {
+          "id": "anatomy-brain-sagittal-pituitary-gland",
+          "label": "Pituitary gland",
+          "region": [
+            234,
+            199,
+            9,
+            10
+          ],
+          "detail": "advanced",
+          "region_note": "The gland suspended inferior to the hypothalamus by its stalk.",
+          "location": "Inferior to the hypothalamus at the brain base.",
+          "function": "Its anterior and posterior parts regulate or release different hormones; the posterior pituitary releases hormones made in the hypothalamus.",
+          "related": [
+            "Hypothalamus"
+          ]
+        },
+        {
+          "id": "anatomy-brain-sagittal-cerebellar-vermis",
+          "label": "Cerebellar vermis",
+          "region": [
+            348,
+            205,
+            23,
+            24
+          ],
+          "detail": "advanced",
+          "region_note": "The midline cerebellar tissue exposed by this midsagittal section; the halo does not segment lobules.",
+          "location": "Midline cerebellum posterior to the brainstem.",
+          "function": "Contributes to coordination of axial posture and gait.",
+          "related": [
+            "Cerebellum",
+            "Brainstem"
+          ]
+        }
+      ]
+    },
+    "digestive": {
+      "file": "digestive_detailed.svg",
+      "original_file": "originals/digestive_source.svg",
+      "title": "Human digestive system",
+      "author": "Mariana Ruiz Villarreal (LadyofHats)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Digestive_system_diagram_en.svg",
+      "license": "public-domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Sanitized editor metadata; retained source illustration and English labels. Added original location halos, attribution and export metadata; nephron numbered labels gain an original name legend. Eye viewBox expanded to avoid clipped source labels. Animal-cell CSS animation removed. Derived eye illustration remains CC BY-SA 3.0.",
+      "sha256": "deb1de0c1577b1b58cda1c157e544288617c71437812533112db36ef9dcbf390",
+      "original_sha256": "dea8b480a212d90b484603737a1e90bd98714d80c1eb3b0395c43b6936eaa127",
+      "checked_on": "2026-11-28",
+      "scope": "Licensed educational illustration; small halos indicate selected visible locations, not complete tissue segmentation. Normal anatomy; no inferred nerves. Independent educator review is pending.",
+      "structures": [
+        {
+          "id": "anatomy-digestive-mouth",
+          "label": "Mouth",
+          "region": [
+            247,
+            139,
+            45,
+            30
+          ],
+          "function": "Takes in food and begins mechanical digestion.",
+          "related": []
+        },
+        {
+          "id": "anatomy-digestive-oesophagus",
+          "label": "Oesophagus",
+          "region": [
+            300,
+            320,
+            10,
+            70
+          ],
+          "function": "Moves a swallowed bolus toward the stomach.",
+          "related": []
+        },
+        {
+          "id": "anatomy-digestive-stomach",
+          "label": "Stomach",
+          "region": [
+            358,
+            476,
+            31,
+            35
+          ],
+          "function": "Mixes food and begins substantial protein digestion.",
+          "related": []
+        },
+        {
+          "id": "anatomy-digestive-liver",
+          "label": "Liver",
+          "region": [
+            235,
+            455,
+            38,
+            24
+          ],
+          "function": "Produces bile, which assists fat digestion.",
+          "related": []
+        },
+        {
+          "id": "anatomy-digestive-pancreas",
+          "label": "Pancreas",
+          "region": [
+            313,
+            524,
+            28,
+            12
+          ],
+          "function": "Supplies digestive enzymes and bicarbonate to the small intestine.",
+          "related": []
+        },
+        {
+          "id": "anatomy-digestive-small-intestine",
+          "label": "Small intestine",
+          "region": [
+            309,
+            660,
+            55,
+            40
+          ],
+          "function": "Carries out digestion and absorbs most nutrients.",
+          "related": []
+        },
+        {
+          "id": "anatomy-digestive-large-intestine",
+          "label": "Large intestine",
+          "region": [
+            205,
+            618,
+            13,
+            49
+          ],
+          "function": "Absorbs water and electrolytes; forms faeces.",
+          "related": [],
+          "region_note": "The halo marks part of the colon, not its entire extent."
+        },
+        {
+          "id": "anatomy-digestive-rectum-and-anus",
+          "label": "Rectum and anus",
+          "region": [
+            297,
+            760,
+            15,
+            34
+          ],
+          "function": "The rectum stores faeces; the anus is the outlet for defaecation.",
+          "related": []
+        }
+      ]
+    },
+    "respiratory": {
+      "file": "respiratory_detailed.svg",
+      "original_file": "originals/respiratory_source.svg",
+      "title": "Human respiratory system",
+      "author": "Mariana Ruiz Villarreal (LadyofHats), Jmarchn",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Respiratory_system_complete_en.svg",
+      "license": "public-domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Sanitized editor metadata; retained source illustration and English labels. Added original location halos, attribution and export metadata; nephron numbered labels gain an original name legend. Eye viewBox expanded to avoid clipped source labels. Animal-cell CSS animation removed. Derived eye illustration remains CC BY-SA 3.0.",
+      "sha256": "d2cf62d641b67951d8f4d1aff4ed26e43d331833a3d5f5d3379e2380b7b48100",
+      "original_sha256": "2544b2013ada84edff87c9d16475da335a1a4161440e5bfb48925b3394f20909",
+      "checked_on": "2026-11-28",
+      "scope": "Licensed educational illustration; small halos indicate selected visible locations, not complete tissue segmentation. Normal anatomy; no inferred nerves. Independent educator review is pending.",
+      "structures": [
+        {
+          "id": "anatomy-respiratory-nasal-cavity",
+          "label": "Nasal cavity",
+          "region": [
+            370,
+            162,
+            50,
+            29
+          ],
+          "function": "Warms, humidifies and filters incoming air.",
+          "related": []
+        },
+        {
+          "id": "anatomy-respiratory-pharynx",
+          "label": "Pharynx",
+          "region": [
+            439,
+            260,
+            12,
+            24
+          ],
+          "function": "Conducts air from nose and mouth toward the larynx.",
+          "related": []
+        },
+        {
+          "id": "anatomy-respiratory-larynx",
+          "label": "Larynx",
+          "region": [
+            407,
+            351,
+            17,
+            24
+          ],
+          "function": "Connects the pharynx to the trachea and contains the vocal folds.",
+          "related": []
+        },
+        {
+          "id": "anatomy-respiratory-trachea",
+          "label": "Trachea",
+          "region": [
+            433,
+            458,
+            12,
+            53
+          ],
+          "function": "Conducts air toward the main bronchi.",
+          "related": []
+        },
+        {
+          "id": "anatomy-respiratory-bronchi",
+          "label": "Bronchi",
+          "region": [
+            454,
+            546,
+            33,
+            28
+          ],
+          "function": "Carry air into each lung.",
+          "related": [],
+          "region_note": "the halo marks the main branching region."
+        },
+        {
+          "id": "anatomy-respiratory-lungs",
+          "label": "Lungs",
+          "region": [
+            438,
+            616,
+            210,
+            142
+          ],
+          "function": "Contain branching airways and gas-exchange surfaces.",
+          "related": []
+        },
+        {
+          "id": "anatomy-respiratory-diaphragm",
+          "label": "Diaphragm",
+          "region": [
+            441,
+            784,
+            185,
+            30
+          ],
+          "function": "Contraction increases thoracic volume during inhalation.",
+          "related": []
+        },
+        {
+          "id": "anatomy-respiratory-alveoli-inset",
+          "label": "Alveoli (inset)",
+          "region": [
+            810,
+            238,
+            35,
+            30
+          ],
+          "function": "Gas exchange occurs across thin alveolar-capillary surfaces. This enlarged inset is not to organ scale.",
+          "related": []
+        }
+      ]
+    },
+    "skeletal": {
+      "file": "skeletal_detailed.svg",
+      "original_file": "originals/skeletal_source.svg",
+      "title": "Human skeleton: anterior view",
+      "author": "Mariana Ruiz Villarreal (LadyofHats)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Human_skeleton_front_en.svg",
+      "license": "public-domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Sanitized editor metadata; retained source illustration and English labels. Added original location halos, attribution and export metadata; nephron numbered labels gain an original name legend. Eye viewBox expanded to avoid clipped source labels. Animal-cell CSS animation removed. Derived eye illustration remains CC BY-SA 3.0.",
+      "sha256": "a3c54295ceabc5b667d96852b884005d8637f6fe8aae4e0d07a7dfad2cbb0d97",
+      "original_sha256": "501752c94533439a31521a929a10ad1dd1b781f588d44fc87144c426a38b8773",
+      "checked_on": "2026-11-28",
+      "scope": "Licensed educational illustration; small halos indicate selected visible locations, not complete tissue segmentation. Normal anatomy; no inferred nerves. Independent educator review is pending.",
+      "structures": [
+        {
+          "id": "anatomy-skeletal-skull",
+          "label": "Skull",
+          "region": [
+            202,
+            73,
+            33,
+            54
+          ],
+          "function": "Protects the brain and supports the face.",
+          "related": []
+        },
+        {
+          "id": "anatomy-skeletal-vertebral-column",
+          "label": "Vertebral column",
+          "region": [
+            200,
+            312,
+            9,
+            59
+          ],
+          "function": "Supports the trunk and protects the spinal cord.",
+          "related": [],
+          "region_note": "the halo identifies the visible lumbar region."
+        },
+        {
+          "id": "anatomy-skeletal-rib-cage-and-sternum",
+          "label": "Rib cage and sternum",
+          "region": [
+            203,
+            219,
+            65,
+            64
+          ],
+          "function": "Protect thoracic organs.",
+          "related": []
+        },
+        {
+          "id": "anatomy-skeletal-pelvis",
+          "label": "Pelvis",
+          "region": [
+            208,
+            380,
+            64,
+            45
+          ],
+          "function": "Transfers trunk weight to the lower limbs.",
+          "related": []
+        },
+        {
+          "id": "anatomy-skeletal-humerus",
+          "label": "Humerus",
+          "region": [
+            301,
+            245,
+            13,
+            49
+          ],
+          "function": "Forms the upper arm.",
+          "related": [],
+          "region_note": "The halo marks the person’s left humerus on the viewer’s right."
+        },
+        {
+          "id": "anatomy-skeletal-radius-and-ulna",
+          "label": "Radius and ulna",
+          "region": [
+            328,
+            361,
+            13,
+            49
+          ],
+          "function": "Form the forearm.",
+          "related": [],
+          "region_note": "The halo marks the person’s left forearm."
+        },
+        {
+          "id": "anatomy-skeletal-femur",
+          "label": "Femur",
+          "region": [
+            245,
+            506,
+            19,
+            70
+          ],
+          "function": "Forms the thigh.",
+          "related": [],
+          "region_note": "the halo marks the person’s left femur."
+        },
+        {
+          "id": "anatomy-skeletal-tibia-and-fibula",
+          "label": "Tibia and fibula",
+          "region": [
+            230,
+            685,
+            16,
+            67
+          ],
+          "function": "Form the lower leg.",
+          "related": [],
+          "region_note": "the halo marks the person’s left lower-leg bones."
+        }
+      ]
+    },
+    "eye": {
+      "file": "eye_detailed.svg",
+      "original_file": "originals/eye_source.svg",
+      "title": "Human eye: section",
+      "author": "Rhcastilhos and Jmarchn",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Schematic_diagram_of_the_human_eye_en.svg",
+      "license": "CC-BY-SA-3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Sanitized editor metadata; retained source illustration and English labels. Added original location halos, attribution and export metadata; nephron numbered labels gain an original name legend. Eye viewBox expanded to avoid clipped source labels. Animal-cell CSS animation removed. Derived eye illustration remains CC BY-SA 3.0.",
+      "sha256": "309b6edfde5e7ab48553f968e7a43219cdc651c9afda462158a2c8d7b286f209",
+      "original_sha256": "52922a188676c317369736c8284904f463e72e0ed418410e614547eef31643dc",
+      "checked_on": "2026-11-28",
+      "scope": "Licensed educational illustration; small halos indicate selected visible locations, not complete tissue segmentation. Normal anatomy; no inferred nerves. Independent educator review is pending.",
+      "structures": [
+        {
+          "id": "anatomy-eye-sclera",
+          "label": "Sclera",
+          "region": [
+            86,
+            138,
+            12,
+            16
+          ],
+          "function": "Forms the tough outer coat.",
+          "related": [],
+          "region_note": "the halo identifies one part of it."
+        },
+        {
+          "id": "anatomy-eye-retina",
+          "label": "Retina",
+          "region": [
+            352,
+            332,
+            12,
+            10
+          ],
+          "function": "Contains light-sensitive neural tissue lining the back of the eye.",
+          "related": []
+        },
+        {
+          "id": "anatomy-eye-cornea",
+          "label": "Cornea",
+          "region": [
+            244,
+            39,
+            30,
+            8
+          ],
+          "function": "The transparent front surface provides much of the eye’s optical refraction.",
+          "related": []
+        },
+        {
+          "id": "anatomy-eye-iris",
+          "label": "Iris",
+          "region": [
+            302,
+            83,
+            17,
+            6
+          ],
+          "function": "Controls pupil size.",
+          "related": []
+        },
+        {
+          "id": "anatomy-eye-pupil",
+          "label": "Pupil",
+          "region": [
+            245,
+            81,
+            19,
+            4
+          ],
+          "function": "The opening in the iris admits light.",
+          "related": []
+        },
+        {
+          "id": "anatomy-eye-lens",
+          "label": "Lens",
+          "region": [
+            244,
+            111,
+            44,
+            19
+          ],
+          "function": "Changes shape to help focus light onto the retina.",
+          "related": []
+        },
+        {
+          "id": "anatomy-eye-optic-nerve",
+          "label": "Optic nerve",
+          "region": [
+            149,
+            421,
+            14,
+            21
+          ],
+          "function": "Carries retinal signals toward the brain.",
+          "related": []
+        }
+      ]
+    },
+    "animal_cell": {
+      "file": "animal_cell_detailed.svg",
+      "original_file": "originals/animal_cell_source.svg",
+      "title": "Illustrative animal cell",
+      "author": "Mariana Ruiz Villarreal (LadyofHats)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Animal_cell_structure_en.svg",
+      "license": "public-domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Sanitized editor metadata; retained source illustration and English labels. Added original location halos, attribution and export metadata; nephron numbered labels gain an original name legend. Eye viewBox expanded to avoid clipped source labels. Animal-cell CSS animation removed. Derived eye illustration remains CC BY-SA 3.0.",
+      "sha256": "fcaa6e964d339192c1e5d929fa7574f2905aba9a08139b18012d783cd3432ee1",
+      "original_sha256": "67e4c8c382a36401ef257e0f2f0429984bbc2410c4b63ed781dc7978937c2e9c",
+      "checked_on": "2026-11-28",
+      "scope": "Licensed educational illustration; small halos indicate selected visible locations, not complete tissue segmentation. Normal anatomy; no inferred nerves. This illustrative animal cell includes a flagellum; most human somatic cells do not have one. Independent educator review is pending.",
+      "structures": [
+        {
+          "id": "anatomy-animal-cell-nucleus",
+          "label": "Nucleus",
+          "region": [
+            238,
+            157,
+            40,
+            29
+          ],
+          "function": "Contains most of the cell’s DNA and supports gene regulation.",
+          "related": []
+        },
+        {
+          "id": "anatomy-animal-cell-nucleolus",
+          "label": "Nucleolus",
+          "region": [
+            233,
+            153,
+            9,
+            9
+          ],
+          "function": "Produces rRNA and assembles ribosomal subunits.",
+          "related": []
+        },
+        {
+          "id": "anatomy-animal-cell-mitochondrion",
+          "label": "Mitochondrion",
+          "region": [
+            392,
+            146,
+            27,
+            14
+          ],
+          "function": "Supports aerobic ATP production.",
+          "related": []
+        },
+        {
+          "id": "anatomy-animal-cell-golgi-apparatus",
+          "label": "Golgi apparatus",
+          "region": [
+            148,
+            139,
+            25,
+            17
+          ],
+          "function": "Modifies and sorts proteins and lipids.",
+          "related": []
+        },
+        {
+          "id": "anatomy-animal-cell-plasma-membrane",
+          "label": "Plasma membrane",
+          "region": [
+            89,
+            140,
+            7,
+            24
+          ],
+          "function": "Controls exchange across the cell boundary.",
+          "related": [],
+          "region_note": "the halo identifies a portion of the membrane."
+        },
+        {
+          "id": "anatomy-animal-cell-rough-endoplasmic-reticulum",
+          "label": "Rough endoplasmic reticulum",
+          "region": [
+            220,
+            212,
+            30,
+            15
+          ],
+          "function": "Its bound ribosomes synthesize proteins entering the secretory pathway.",
+          "related": []
+        },
+        {
+          "id": "anatomy-animal-cell-centrosome",
+          "label": "Centrosome",
+          "region": [
+            313,
+            211,
+            13,
+            13
+          ],
+          "function": "Organizes microtubules and contributes to spindle formation.",
+          "related": []
+        }
+      ]
+    },
+    "plant_cell": {
+      "file": "plant_cell_detailed.svg",
+      "original_file": "originals/plant_cell_source.svg",
+      "title": "Illustrative plant cell",
+      "author": "Mariana Ruiz Villarreal (LadyofHats)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Plant_cell_structure-en.svg",
+      "license": "public-domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Sanitized editor metadata; retained source illustration and English labels. Added original location halos, attribution and export metadata; nephron numbered labels gain an original name legend. Eye viewBox expanded to avoid clipped source labels. Animal-cell CSS animation removed. Derived eye illustration remains CC BY-SA 3.0.",
+      "sha256": "4f5dc0ad1ec0d602b1a0cae07d5fdc9d03e62167207c26210a1b0a4341743e9b",
+      "original_sha256": "f513cf8febe3dee12c954c03c09c05b7ea3149c01bbd23140b5afe3c31560a4c",
+      "checked_on": "2026-11-28",
+      "scope": "Licensed educational illustration; small halos indicate selected visible locations, not complete tissue segmentation. Normal anatomy; no inferred nerves. Photosynthetic plant-cell example; not every plant cell has chloroplasts. Independent educator review is pending.",
+      "structures": [
+        {
+          "id": "anatomy-plant-cell-nucleus",
+          "label": "Nucleus",
+          "region": [
+            386,
+            264,
+            37,
+            37
+          ],
+          "function": "Contains most of the cell’s DNA.",
+          "related": []
+        },
+        {
+          "id": "anatomy-plant-cell-nucleolus",
+          "label": "Nucleolus",
+          "region": [
+            380,
+            264,
+            10,
+            13
+          ],
+          "function": "Produces rRNA and assembles ribosomal subunits.",
+          "related": []
+        },
+        {
+          "id": "anatomy-plant-cell-chloroplast",
+          "label": "Chloroplast",
+          "region": [
+            256,
+            191,
+            15,
+            28
+          ],
+          "function": "Carries out photosynthesis in photosynthetic cells.",
+          "related": []
+        },
+        {
+          "id": "anatomy-plant-cell-central-vacuole",
+          "label": "Central vacuole",
+          "region": [
+            312,
+            216,
+            31,
+            59
+          ],
+          "function": "Stores solutes and helps maintain turgor pressure.",
+          "related": []
+        },
+        {
+          "id": "anatomy-plant-cell-mitochondrion",
+          "label": "Mitochondrion",
+          "region": [
+            266,
+            263,
+            16,
+            11
+          ],
+          "function": "Supports cellular respiration and ATP production.",
+          "related": []
+        },
+        {
+          "id": "anatomy-plant-cell-golgi-apparatus",
+          "label": "Golgi apparatus",
+          "region": [
+            319,
+            306,
+            19,
+            20
+          ],
+          "function": "Modifies and sorts cellular products.",
+          "related": []
+        },
+        {
+          "id": "anatomy-plant-cell-cell-wall",
+          "label": "Cell wall",
+          "region": [
+            545,
+            285,
+            10,
+            35
+          ],
+          "function": "Supports and protects the cell outside the plasma membrane.",
+          "related": []
+        },
+        {
+          "id": "anatomy-plant-cell-plasma-membrane",
+          "label": "Plasma membrane",
+          "region": [
+            231,
+            252,
+            5,
+            31
+          ],
+          "function": "Controls exchange across the cell boundary.",
+          "related": [],
+          "region_note": "the halo marks one visible portion."
+        }
+      ]
+    },
+    "nephron": {
+      "file": "nephron_detailed.svg",
+      "original_file": "originals/nephron_source.svg",
+      "title": "Nephron and collecting system",
+      "author": "Burton Radons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nephron_illustration.svg",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Sanitized editor metadata; retained source illustration and English labels. Added original location halos, attribution and export metadata; nephron numbered labels gain an original name legend. Eye viewBox expanded to avoid clipped source labels. Animal-cell CSS animation removed. Derived eye illustration remains CC BY-SA 3.0.",
+      "sha256": "d398d91ef6a1c290a5fb51d7b7724c15244e44ec80a409406ff2017491220944",
+      "original_sha256": "ce9d7d07f4b8fd249d9502f0e6e42cb124e0bf6b3a1f86463b639e2fc0a52e3c",
+      "checked_on": "2026-11-28",
+      "scope": "Licensed educational illustration; small halos indicate selected visible locations, not complete tissue segmentation. Normal anatomy; no inferred nerves. Independent educator review is pending.",
+      "structures": [
+        {
+          "id": "anatomy-nephron-glomerulus",
+          "label": "Glomerulus",
+          "region": [
+            141,
+            127,
+            25,
+            30
+          ],
+          "function": "A tuft of capillaries supplying the filtration surface.",
+          "related": []
+        },
+        {
+          "id": "anatomy-nephron-bowman-s-capsule",
+          "label": "Bowman’s capsule",
+          "region": [
+            157,
+            124,
+            37,
+            48
+          ],
+          "function": "Receives filtrate formed across the glomerular filtration barrier.",
+          "related": []
+        },
+        {
+          "id": "anatomy-nephron-proximal-convoluted-tubule",
+          "label": "Proximal convoluted tubule",
+          "region": [
+            318,
+            106,
+            43,
+            24
+          ],
+          "function": "Reabsorbs much filtered water and solute.",
+          "related": []
+        },
+        {
+          "id": "anatomy-nephron-distal-convoluted-tubule",
+          "label": "Distal convoluted tubule",
+          "region": [
+            294,
+            181,
+            25,
+            12
+          ],
+          "function": "Adjusts electrolyte and acid–base balance.",
+          "related": []
+        },
+        {
+          "id": "anatomy-nephron-loop-of-henle",
+          "label": "Loop of Henle",
+          "region": [
+            310,
+            478,
+            44,
+            35
+          ],
+          "function": "Helps establish the medullary concentration gradient.",
+          "related": []
+        },
+        {
+          "id": "anatomy-nephron-collecting-duct",
+          "label": "Collecting duct",
+          "region": [
+            477,
+            403,
+            12,
+            65
+          ],
+          "function": "Adjusts final water reabsorption under hormonal control. It receives fluid from multiple nephrons.",
+          "related": []
+        }
+      ]
+    },
+    "brain_coronal": {
+      "file": "brain_coronal.svg",
+      "original_file": "originals/brain_coronal.svg",
+      "sha256": "dc1b26d1989678d3bbf9d32c90b92c2a9eda7f2a563a33d3665de96c0257cb92",
+      "original_sha256": "56d23b744250175396f59ce5830b4fd53bddeb386ec5437b63cc261146a272dd",
+      "title": "Human brain: coronal reference section",
+      "author": "Patrick J. Lynch, medical illustrator; C. Carl Jaffe, MD",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brain_human_coronal_section.svg",
+      "license": "CC-BY-2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5/",
+      "changes": "Original checksum-matched SVG retained and uniformly scaled in a labelled wrapper. Approximate local structure locations and tiered labels added; no anatomical paths invented.",
+      "checked_on": "2026-11-29",
+      "structures": [
+        {
+          "id": "anatomy-brain-coronal-cerebrum",
+          "label": "Cerebrum",
+          "region": [
+            280,
+            135,
+            67,
+            53
+          ],
+          "function": "Supports perception, voluntary movement and higher cognitive functions.",
+          "location": "Cerebral hemisphere above the brainstem.",
+          "detail": "basic",
+          "related": [
+            "Corpus callosum"
+          ]
+        },
+        {
+          "id": "anatomy-brain-coronal-corpus-callosum",
+          "label": "Corpus callosum",
+          "region": [
+            410,
+            150,
+            45,
+            8
+          ],
+          "function": "Connects the cerebral hemispheres through white-matter fibres.",
+          "location": "Curved band superior to the deep central structures.",
+          "detail": "intermediate",
+          "related": [
+            "Cerebrum"
+          ]
+        },
+        {
+          "id": "anatomy-brain-coronal-thalamus",
+          "label": "Thalamus",
+          "region": [
+            376,
+            234,
+            22,
+            32
+          ],
+          "function": "Relays and processes much information passing to the cerebral cortex.",
+          "location": "Paired diencephalic region beside the midline. The target marks one visible side.",
+          "detail": "intermediate",
+          "related": [
+            "Brainstem"
+          ]
+        },
+        {
+          "id": "anatomy-brain-coronal-brainstem",
+          "label": "Brainstem",
+          "region": [
+            410,
+            432,
+            25,
+            64
+          ],
+          "function": "Relays signals and supports essential automatic functions.",
+          "location": "Central connection between higher brain regions and spinal cord.",
+          "detail": "basic",
+          "related": [
+            "Cerebellum",
+            "Spinal cord"
+          ]
+        },
+        {
+          "id": "anatomy-brain-coronal-pons",
+          "label": "Pons",
+          "region": [
+            410,
+            396,
+            24,
+            18
+          ],
+          "function": "Relays signals and contributes to respiratory control.",
+          "location": "Brainstem region anterior to the cerebellum.",
+          "detail": "intermediate",
+          "related": [
+            "Medulla oblongata",
+            "Cerebellum"
+          ]
+        },
+        {
+          "id": "anatomy-brain-coronal-medulla-oblongata",
+          "label": "Medulla oblongata",
+          "region": [
+            410,
+            474,
+            11,
+            27
+          ],
+          "function": "Contains pathways and circuits important for breathing and cardiovascular control.",
+          "location": "Inferior brainstem, continuous with the spinal cord.",
+          "detail": "intermediate",
+          "related": [
+            "Pons",
+            "Spinal cord"
+          ]
+        },
+        {
+          "id": "anatomy-brain-coronal-spinal-cord",
+          "label": "Spinal cord",
+          "region": [
+            410,
+            569,
+            9,
+            34
+          ],
+          "function": "Carries signals between brain and body and supports spinal reflexes.",
+          "location": "Continuation below the medulla.",
+          "detail": "intermediate",
+          "related": [
+            "Medulla oblongata"
+          ]
+        },
+        {
+          "id": "anatomy-brain-coronal-cerebellum",
+          "label": "Cerebellum",
+          "region": [
+            318,
+            456,
+            43,
+            30
+          ],
+          "function": "Helps coordinate movement and balance.",
+          "location": "Posterior/inferior region shown to the sides of the brainstem.",
+          "detail": "basic",
+          "related": [
+            "Pons"
+          ]
+        },
+        {
+          "label": "Basal ganglia (lentiform region)",
+          "region": [
+            510,
+            237,
+            15,
+            28
+          ],
+          "function": "The basal nuclei participate in circuits involved in action selection and motor control.",
+          "location": "A visible lentiform-region location lateral to the internal capsule; this does not represent every basal nucleus.",
+          "detail": "advanced",
+          "aliases": [
+            "basal ganglia",
+            "basal nuclei",
+            "lentiform region"
+          ],
+          "related": [
+            "Internal capsule"
+          ],
+          "source_marker": "",
+          "id": "anatomy-brain-coronal-basal-ganglia-lentiform-region"
+        },
+        {
+          "label": "Internal capsule",
+          "region": [
+            475,
+            244,
+            4,
+            22
+          ],
+          "function": "Carries ascending and descending projection fibres.",
+          "location": "White-matter region between the thalamic/caudate side and lentiform region. This halo marks a local portion.",
+          "detail": "advanced",
+          "aliases": [],
+          "related": [
+            "Thalamus",
+            "Basal ganglia (lentiform region)"
+          ],
+          "source_marker": "",
+          "id": "anatomy-brain-coronal-internal-capsule"
+        },
+        {
+          "label": "Lateral ventricle (image left)",
+          "region": [
+            371,
+            181,
+            10,
+            9
+          ],
+          "function": "Contains cerebrospinal fluid and communicates with the third ventricle.",
+          "location": "One visible lateral ventricular compartment beneath the corpus callosum. Image side is not a clinical left/right designation.",
+          "detail": "advanced",
+          "aliases": [
+            "ventricle on the left",
+            "image left lateral ventricle"
+          ],
+          "related": [
+            "Corpus callosum",
+            "Third ventricle"
+          ],
+          "source_marker": "",
+          "id": "anatomy-brain-coronal-lateral-ventricle-image-left"
+        },
+        {
+          "label": "Lateral ventricle (image right)",
+          "region": [
+            449,
+            181,
+            10,
+            9
+          ],
+          "function": "Contains cerebrospinal fluid and communicates with the third ventricle.",
+          "location": "The other visible lateral ventricular compartment beneath the corpus callosum. Image side is not a clinical left/right designation.",
+          "detail": "advanced",
+          "aliases": [
+            "ventricle on the right",
+            "image right lateral ventricle"
+          ],
+          "related": [
+            "Corpus callosum",
+            "Third ventricle"
+          ],
+          "source_marker": "",
+          "id": "anatomy-brain-coronal-lateral-ventricle-image-right"
+        },
+        {
+          "label": "Third ventricle",
+          "region": [
+            410,
+            258,
+            4,
+            24
+          ],
+          "function": "A midline cerebrospinal-fluid cavity communicating with the lateral ventricles and cerebral aqueduct.",
+          "location": "Narrow midline ventricular region between the diencephalic structures.",
+          "detail": "advanced",
+          "aliases": [],
+          "related": [
+            "Thalamus"
+          ],
+          "source_marker": "",
+          "id": "anatomy-brain-coronal-third-ventricle"
+        }
+      ],
+      "labels_baked": false,
+      "quality": "licensed_detailed_illustration",
+      "scope": "Source-visible educational anatomy only. Location halos are approximate, not exact segmentation. Independent qualified anatomical approval is pending. "
+    },
+    "brain_lateral_atlas": {
+      "file": "brain_lateral_atlas.svg",
+      "original_file": "originals/brain_lateral_atlas.svg",
+      "sha256": "7bc99b154dbf71edd11db12035231792b2f6e6c8ba117ede03fba4bcebb62203",
+      "original_sha256": "921269b5a88103ee549766fb73d9e1742fde7731629a983043d419ffafa22f0e",
+      "title": "Brain lateral surface: lobes, sulci and gyri",
+      "author": "NEUROtiker",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gehirn,_lateral_-_Hauptgyri_%2B_Hauptsulci.svg",
+      "license": "CC-BY-SA-3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Original anatomical paths and lobe fills retained. Original numeral paths removed and replaced with tiered local names, approximate location halos and attribution. Derivative SVG remains CC BY-SA 3.0.",
+      "checked_on": "2026-11-29",
+      "structures": [
+        {
+          "label": "Cerebrum",
+          "region": [
+            450,
+            210,
+            180,
+            125
+          ],
+          "function": "Supports perception, cognition and voluntary movement.",
+          "location": "The large cerebral hemisphere in this lateral view.",
+          "detail": "basic",
+          "aliases": [],
+          "related": [
+            "Cerebral cortex"
+          ],
+          "source_marker": "",
+          "id": "anatomy-brain-lateral-atlas-cerebrum"
+        },
+        {
+          "label": "Cerebellum",
+          "region": [
+            615,
+            410,
+            65,
+            40
+          ],
+          "function": "Helps coordinate movement and balance.",
+          "location": "Posterior and inferior to the cerebrum.",
+          "detail": "basic",
+          "aliases": [],
+          "related": [],
+          "source_marker": "",
+          "id": "anatomy-brain-lateral-atlas-cerebellum"
+        },
+        {
+          "label": "Brainstem",
+          "region": [
+            527,
+            452,
+            20,
+            32
+          ],
+          "function": "Links higher brain regions with the spinal cord and supports essential automatic functions.",
+          "location": "Inferior to the cerebrum and anterior to the cerebellum.",
+          "detail": "basic",
+          "aliases": [],
+          "related": [],
+          "source_marker": "",
+          "id": "anatomy-brain-lateral-atlas-brainstem"
+        },
+        {
+          "label": "Frontal lobe",
+          "region": [
+            320,
+            165,
+            55,
+            52
+          ],
+          "function": "Contributes to planning and voluntary motor control.",
+          "location": "Anterior to the central sulcus.",
+          "detail": "intermediate",
+          "aliases": [],
+          "related": [],
+          "source_marker": "",
+          "id": "anatomy-brain-lateral-atlas-frontal-lobe"
+        },
+        {
+          "label": "Parietal lobe",
+          "region": [
+            585,
+            130,
+            45,
+            28
+          ],
+          "function": "Integrates somatic sensation and spatial information.",
+          "location": "Posterior to the central sulcus.",
+          "detail": "intermediate",
+          "aliases": [],
+          "related": [],
+          "source_marker": "",
+          "id": "anatomy-brain-lateral-atlas-parietal-lobe"
+        },
+        {
+          "label": "Temporal lobe",
+          "region": [
+            495,
+            322,
+            67,
+            40
+          ],
+          "function": "Contributes to hearing, language processing and memory.",
+          "location": "Inferior to the lateral sulcus.",
+          "detail": "intermediate",
+          "aliases": [],
+          "related": [],
+          "source_marker": "",
+          "id": "anatomy-brain-lateral-atlas-temporal-lobe"
+        },
+        {
+          "label": "Occipital lobe",
+          "region": [
+            717,
+            281,
+            34,
+            38
+          ],
+          "function": "Contains cortex important for vision.",
+          "location": "Posterior pole of the hemisphere.",
+          "detail": "intermediate",
+          "aliases": [],
+          "related": [],
+          "source_marker": "13",
+          "id": "anatomy-brain-lateral-atlas-occipital-lobe"
+        },
+        {
+          "label": "Cerebral cortex",
+          "region": [
+            306,
+            208,
+            30,
+            23
+          ],
+          "function": "The cortical gray-matter sheet supports interconnected sensory, motor and cognitive functions.",
+          "location": "The folded outer cerebral surface.",
+          "detail": "advanced",
+          "aliases": [
+            "cortex"
+          ],
+          "related": [],
+          "source_marker": "",
+          "id": "anatomy-brain-lateral-atlas-cerebral-cortex"
+        },
+        {
+          "label": "Precentral gyrus",
+          "region": [
+            454,
+            104,
+            14,
+            24
+          ],
+          "function": "Contains the primary motor cortex.",
+          "location": "Immediately anterior to the central sulcus.",
+          "detail": "advanced",
+          "aliases": [],
+          "related": [
+            "Central sulcus",
+            "Postcentral gyrus"
+          ],
+          "source_marker": "1",
+          "id": "anatomy-brain-lateral-atlas-precentral-gyrus"
+        },
+        {
+          "label": "Postcentral gyrus",
+          "region": [
+            496,
+            111,
+            14,
+            23
+          ],
+          "function": "Contains the primary somatosensory cortex.",
+          "location": "Immediately posterior to the central sulcus.",
+          "detail": "advanced",
+          "aliases": [],
+          "related": [
+            "Central sulcus",
+            "Precentral gyrus"
+          ],
+          "source_marker": "2",
+          "id": "anatomy-brain-lateral-atlas-postcentral-gyrus"
+        },
+        {
+          "label": "Central sulcus",
+          "region": [
+            460,
+            142,
+            5,
+            18
+          ],
+          "function": "Separates frontal and parietal lobes and the precentral and postcentral gyri.",
+          "location": "Between the precentral and postcentral gyri.",
+          "detail": "advanced",
+          "aliases": [
+            "sulcus centralis"
+          ],
+          "related": [
+            "Precentral gyrus",
+            "Postcentral gyrus"
+          ],
+          "source_marker": "B",
+          "id": "anatomy-brain-lateral-atlas-central-sulcus"
+        },
+        {
+          "label": "Lateral sulcus",
+          "region": [
+            420,
+            256,
+            25,
+            6
+          ],
+          "function": "Separates the temporal lobe from much of the frontal and parietal lobes.",
+          "location": "Superior border of the temporal lobe.",
+          "detail": "advanced",
+          "aliases": [
+            "sylvian fissure",
+            "lateral fissure"
+          ],
+          "related": [],
+          "source_marker": "F",
+          "id": "anatomy-brain-lateral-atlas-lateral-sulcus"
+        },
+        {
+          "label": "Superior frontal gyrus",
+          "region": [
+            262,
+            129,
+            22,
+            19
+          ],
+          "function": "Participates in higher-order cognitive and motor networks.",
+          "location": "Superior portion of the frontal lobe.",
+          "detail": "advanced",
+          "aliases": [],
+          "related": [],
+          "source_marker": "3",
+          "id": "anatomy-brain-lateral-atlas-superior-frontal-gyrus"
+        },
+        {
+          "label": "Middle frontal gyrus",
+          "region": [
+            299,
+            178,
+            25,
+            17
+          ],
+          "function": "Participates in attention and executive networks.",
+          "location": "Between the superior and inferior frontal sulci.",
+          "detail": "advanced",
+          "aliases": [],
+          "related": [],
+          "source_marker": "4",
+          "id": "anatomy-brain-lateral-atlas-middle-frontal-gyrus"
+        },
+        {
+          "label": "Inferior frontal gyrus",
+          "region": [
+            330,
+            225,
+            25,
+            17
+          ],
+          "function": "Participates in frontal cognitive and language-related networks; functions vary by subregion and hemisphere.",
+          "location": "Inferior frontal cortex, above the lateral sulcus.",
+          "detail": "advanced",
+          "aliases": [],
+          "related": [],
+          "source_marker": "5",
+          "id": "anatomy-brain-lateral-atlas-inferior-frontal-gyrus"
+        },
+        {
+          "label": "Superior parietal lobule",
+          "region": [
+            620,
+            98,
+            25,
+            17
+          ],
+          "function": "Integrates sensory and spatial information.",
+          "location": "Superior parietal cortex.",
+          "detail": "advanced",
+          "aliases": [],
+          "related": [],
+          "source_marker": "6",
+          "id": "anatomy-brain-lateral-atlas-superior-parietal-lobule"
+        },
+        {
+          "label": "Supramarginal gyrus",
+          "region": [
+            537,
+            179,
+            22,
+            16
+          ],
+          "function": "Participates in multimodal and language-related processing.",
+          "location": "Inferior parietal region near the posterior lateral sulcus.",
+          "detail": "advanced",
+          "aliases": [],
+          "related": [],
+          "source_marker": "8",
+          "id": "anatomy-brain-lateral-atlas-supramarginal-gyrus"
+        },
+        {
+          "label": "Angular gyrus",
+          "region": [
+            608,
+            203,
+            21,
+            17
+          ],
+          "function": "Participates in multimodal and language-related processing.",
+          "location": "Posterior inferior parietal cortex.",
+          "detail": "advanced",
+          "aliases": [],
+          "related": [],
+          "source_marker": "9",
+          "id": "anatomy-brain-lateral-atlas-angular-gyrus"
+        },
+        {
+          "label": "Superior temporal gyrus",
+          "region": [
+            430,
+            277,
+            27,
+            13
+          ],
+          "function": "Includes cortex important for auditory processing.",
+          "location": "Upper temporal surface below the lateral sulcus.",
+          "detail": "advanced",
+          "aliases": [],
+          "related": [],
+          "source_marker": "10",
+          "id": "anatomy-brain-lateral-atlas-superior-temporal-gyrus"
+        },
+        {
+          "label": "Middle temporal gyrus",
+          "region": [
+            487,
+            301,
+            29,
+            13
+          ],
+          "function": "Participates in temporal association networks.",
+          "location": "Between superior and inferior temporal sulci.",
+          "detail": "advanced",
+          "aliases": [],
+          "related": [],
+          "source_marker": "11",
+          "id": "anatomy-brain-lateral-atlas-middle-temporal-gyrus"
+        },
+        {
+          "label": "Inferior temporal gyrus",
+          "region": [
+            503,
+            349,
+            28,
+            14
+          ],
+          "function": "Contributes to high-level visual processing.",
+          "location": "Inferior portion of lateral temporal cortex.",
+          "detail": "advanced",
+          "aliases": [],
+          "related": [],
+          "source_marker": "12",
+          "id": "anatomy-brain-lateral-atlas-inferior-temporal-gyrus"
+        }
+      ],
+      "labels_baked": false,
+      "quality": "simplified_reference_illustration",
+      "scope": "Source-visible educational anatomy only. Location halos are approximate, not exact segmentation. Independent qualified anatomical approval is pending. "
+    },
+    "brain_inferior": {
+      "file": "brain_inferior.svg",
+      "original_file": "originals/brain_inferior.svg",
+      "sha256": "b9fa27450c665aef483c73973178f6767fba363b4e23891a46f8efa7068a53c1",
+      "original_sha256": "e2641d64910c7859d27e673c694aa7bc99f0aaf17f3c86b5235d8b0d3f77b419",
+      "title": "Human brain: inferior view",
+      "author": "Patrick J. Lynch, medical illustrator; C. Carl Jaffe, MD; derivative contributors Beao and Was a bee",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brain_human_normal_inferior_view_without_label.svg",
+      "license": "CC-BY-2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5/",
+      "changes": "Original anatomical paths retained. Blank source callout boxes and their leader paths removed. Tiered names, approximate location halos and full attribution added. No nerves or pathways were drawn by RoboVaani.",
+      "checked_on": "2026-11-29",
+      "structures": [
+        {
+          "label": "Frontal lobes",
+          "region": [
+            371,
+            130,
+            100,
+            68
+          ],
+          "function": "Support executive and motor-related functions.",
+          "location": "Anterior cerebral underside; anterior is at the top of this source view.",
+          "detail": "basic",
+          "aliases": [],
+          "related": [],
+          "source_marker": "",
+          "id": "anatomy-brain-inferior-frontal-lobes"
+        },
+        {
+          "label": "Temporal lobes",
+          "region": [
+            258,
+            284,
+            30,
+            57
+          ],
+          "function": "Participate in auditory, memory and association networks.",
+          "location": "A representative lateral basal temporal region.",
+          "detail": "intermediate",
+          "aliases": [],
+          "related": [],
+          "source_marker": "",
+          "id": "anatomy-brain-inferior-temporal-lobes"
+        },
+        {
+          "label": "Pons",
+          "region": [
+            371,
+            296,
+            34,
+            28
+          ],
+          "function": "Relays signals and contributes to respiratory control.",
+          "location": "Ventral brainstem bulge, anterior to the medulla.",
+          "detail": "basic",
+          "aliases": [],
+          "related": [],
+          "source_marker": "",
+          "id": "anatomy-brain-inferior-pons"
+        },
+        {
+          "label": "Medulla oblongata",
+          "region": [
+            371,
+            372,
+            18,
+            34
+          ],
+          "function": "Contains pathways and circuits important for autonomic control.",
+          "location": "Between pons and spinal cord.",
+          "detail": "basic",
+          "aliases": [],
+          "related": [],
+          "source_marker": "",
+          "id": "anatomy-brain-inferior-medulla-oblongata"
+        },
+        {
+          "label": "Spinal cord",
+          "region": [
+            371,
+            430,
+            16,
+            16
+          ],
+          "function": "Carries signals between brain and body.",
+          "location": "Cut continuation below the medulla.",
+          "detail": "intermediate",
+          "aliases": [],
+          "related": [],
+          "source_marker": "",
+          "id": "anatomy-brain-inferior-spinal-cord"
+        },
+        {
+          "label": "Cerebellum",
+          "region": [
+            371,
+            468,
+            89,
+            40
+          ],
+          "function": "Coordinates movement and balance.",
+          "location": "Posterior/inferior tissue below and beside the brainstem.",
+          "detail": "basic",
+          "aliases": [],
+          "related": [],
+          "source_marker": "",
+          "id": "anatomy-brain-inferior-cerebellum"
+        },
+        {
+          "label": "Olfactory bulbs",
+          "region": [
+            350,
+            116,
+            7,
+            17
+          ],
+          "function": "Receive input from olfactory receptor neurons.",
+          "location": "Anterior ventral cerebral surface. The target identifies the source-visible bulb on image left.",
+          "detail": "advanced",
+          "aliases": [
+            "olfactory bulb"
+          ],
+          "related": [
+            "Frontal lobes"
+          ],
+          "source_marker": "CN I callout endpoint",
+          "id": "anatomy-brain-inferior-olfactory-bulbs"
+        },
+        {
+          "label": "Optic chiasm",
+          "region": [
+            371,
+            227,
+            18,
+            8
+          ],
+          "function": "Contains partial crossing of optic-nerve fibres from the nasal retinas.",
+          "location": "Ventral brain base at the junction of the optic nerves and tracts.",
+          "detail": "advanced",
+          "aliases": [],
+          "related": [
+            "Optic nerves"
+          ],
+          "source_marker": "",
+          "id": "anatomy-brain-inferior-optic-chiasm"
+        },
+        {
+          "label": "Optic nerves",
+          "region": [
+            406,
+            194,
+            8,
+            15
+          ],
+          "function": "Carry retinal signals toward the optic chiasm.",
+          "location": "Source-visible optic nerve on image right, anterior to the chiasm.",
+          "detail": "advanced",
+          "aliases": [
+            "optic nerve"
+          ],
+          "related": [
+            "Optic chiasm"
+          ],
+          "source_marker": "CN II callout endpoint",
+          "id": "anatomy-brain-inferior-optic-nerves"
+        },
+        {
+          "label": "Cerebellar vermis",
+          "region": [
+            371,
+            488,
+            10,
+            17
+          ],
+          "function": "Contributes to axial posture and gait coordination.",
+          "location": "Midline connection between cerebellar hemispheric regions.",
+          "detail": "advanced",
+          "aliases": [],
+          "related": [
+            "Cerebellum"
+          ],
+          "source_marker": "",
+          "id": "anatomy-brain-inferior-cerebellar-vermis"
+        }
+      ],
+      "labels_baked": false,
+      "quality": "licensed_detailed_illustration",
+      "scope": "Source-visible educational anatomy only. Location halos are approximate, not exact segmentation. Independent qualified anatomical approval is pending. "
+    },
+    "brain_superior": {
+      "file": "brain_superior.svg",
+      "original_file": "originals/brain_superior.jpg",
+      "sha256": "32c614bcdf00701013d2a10485e7e653d37838f5b4885c08873d13d292c89698",
+      "original_sha256": "fc88075598dd9f9a6f11bed282656e28c9b20a71f4397ccca1d88855b4727ad0",
+      "title": "Human brain: superior view",
+      "author": "DanielDonnellyButte; derivative work Chiara Mazzasette",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Superior_View_of_the_Brain.jpg",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Original labelled JPEG embedded losslessly as PNG. Tiered local location halos/labels added. The original labels are permanent pixels and cannot be hidden; SVG export retains a raster base.",
+      "checked_on": "2026-11-29",
+      "structures": [
+        {
+          "label": "Cerebral hemispheres",
+          "region": [
+            446,
+            254,
+            146,
+            174
+          ],
+          "function": "Contain the cerebral cortex and associated white matter and deep structures.",
+          "location": "Both hemispheres are seen from above; anterior is at the top.",
+          "detail": "basic",
+          "aliases": [],
+          "related": [],
+          "source_marker": "",
+          "id": "anatomy-brain-superior-cerebral-hemispheres"
+        },
+        {
+          "label": "Longitudinal fissure",
+          "region": [
+            447,
+            243,
+            4,
+            119
+          ],
+          "function": "Separates the cerebral hemispheres.",
+          "location": "Midline cleft between the two hemispheres.",
+          "detail": "basic",
+          "aliases": [],
+          "related": [],
+          "source_marker": "",
+          "id": "anatomy-brain-superior-longitudinal-fissure"
+        },
+        {
+          "label": "Frontal lobe",
+          "region": [
+            398,
+            162,
+            37,
+            38
+          ],
+          "function": "Contributes to voluntary movement and executive control.",
+          "location": "A representative frontal location anterior to the central sulcus.",
+          "detail": "intermediate",
+          "aliases": [],
+          "related": [],
+          "source_marker": "",
+          "id": "anatomy-brain-superior-frontal-lobe"
+        },
+        {
+          "label": "Parietal lobe",
+          "region": [
+            403,
+            321,
+            31,
+            23
+          ],
+          "function": "Integrates somatic sensory and spatial information.",
+          "location": "A representative region posterior to the central sulcus.",
+          "detail": "intermediate",
+          "aliases": [],
+          "related": [],
+          "source_marker": "",
+          "id": "anatomy-brain-superior-parietal-lobe"
+        },
+        {
+          "label": "Occipital lobe",
+          "region": [
+            426,
+            397,
+            26,
+            16
+          ],
+          "function": "Contains cortex important for vision.",
+          "location": "Representative posterior cerebral region.",
+          "detail": "intermediate",
+          "aliases": [],
+          "related": [],
+          "source_marker": "",
+          "id": "anatomy-brain-superior-occipital-lobe"
+        },
+        {
+          "label": "Precentral gyrus",
+          "region": [
+            570,
+            222,
+            12,
+            10
+          ],
+          "function": "Contains primary motor cortex.",
+          "location": "Immediately anterior to the labelled central sulcus.",
+          "detail": "advanced",
+          "aliases": [],
+          "related": [
+            "Central sulcus"
+          ],
+          "source_marker": "Source precentral label",
+          "id": "anatomy-brain-superior-precentral-gyrus"
+        },
+        {
+          "label": "Central sulcus",
+          "region": [
+            583,
+            244,
+            9,
+            4
+          ],
+          "function": "Separates the precentral and postcentral gyri and frontal/parietal territories.",
+          "location": "The labelled transverse groove between motor and somatosensory cortical regions.",
+          "detail": "advanced",
+          "aliases": [],
+          "related": [
+            "Precentral gyrus",
+            "Postcentral gyrus"
+          ],
+          "source_marker": "Source central sulcus label",
+          "id": "anatomy-brain-superior-central-sulcus"
+        },
+        {
+          "label": "Postcentral gyrus",
+          "region": [
+            583,
+            268,
+            9,
+            7
+          ],
+          "function": "Contains primary somatosensory cortex.",
+          "location": "Immediately posterior to the central sulcus.",
+          "detail": "advanced",
+          "aliases": [],
+          "related": [
+            "Central sulcus"
+          ],
+          "source_marker": "Source postcentral label",
+          "id": "anatomy-brain-superior-postcentral-gyrus"
+        }
+      ],
+      "labels_baked": true,
+      "quality": "licensed_reference_raster",
+      "scope": "Source-visible educational anatomy only. Location halos are approximate, not exact segmentation. Independent qualified anatomical approval is pending. The superior source has permanent labels and a 521-pixel raster base; additional labels may be hidden, source labels cannot."
+    }
+  }
+}

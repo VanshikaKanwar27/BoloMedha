@@ -1,0 +1,2422 @@
+{
+  "qualification": "Provisional author labels; zero educator-approved references; software/narrow numeric checks are not overall answer accuracy.",
+  "raw_records_sha256": "754dce502757c94facfb6e75a43e595570db4dc3d2d8229ec99e19aa5a38394c",
+  "overall": {
+    "n": 150,
+    "subject_matches": 103,
+    "subject_agreement": 0.6866666666666666,
+    "raw_subject_matches": 94,
+    "macro_precision": 0.8601965601965602,
+    "macro_recall": 0.6866666666666666,
+    "macro_f1": 0.714515050167224,
+    "subject_confusion": [
+      [
+        29,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        10,
+        20,
+        0,
+        0,
+        0
+      ],
+      [
+        10,
+        0,
+        20,
+        0,
+        0
+      ],
+      [
+        11,
+        1,
+        0,
+        18,
+        0
+      ],
+      [
+        14,
+        0,
+        0,
+        0,
+        16
+      ]
+    ],
+    "subject_class_metrics": {
+      "Mathematics": {
+        "precision": 0.3918918918918919,
+        "recall": 0.9666666666666667,
+        "f1": 0.5576923076923077,
+        "support": 30,
+        "matches": 29
+      },
+      "Physics": {
+        "precision": 0.9090909090909091,
+        "recall": 0.6666666666666666,
+        "f1": 0.7692307692307692,
+        "support": 30,
+        "matches": 20
+      },
+      "Chemistry": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8,
+        "support": 30,
+        "matches": 20
+      },
+      "Biology": {
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1": 0.7499999999999999,
+        "support": 30,
+        "matches": 18
+      },
+      "Computer Science": {
+        "precision": 1.0,
+        "recall": 0.5333333333333333,
+        "f1": 0.6956521739130436,
+        "support": 30,
+        "matches": 16
+      }
+    },
+    "chapter_mapped": 144,
+    "chapter_matches": 66,
+    "chapter_conditional_n": 97,
+    "chapter_conditional_matches": 66,
+    "complete": 117,
+    "failed": 33,
+    "truncated": 33,
+    "error_types": {
+      "OllamaTruncatedError": 33
+    },
+    "numeric_checked": 39,
+    "numeric_matches": 31,
+    "language_hint_matches": 71,
+    "difficulty_matches_case_insensitive": 75,
+    "mean_seconds": 259.5686999826661,
+    "median_seconds": 39.76270039999508
+  },
+  "per_language": {
+    "en": {
+      "n": 50,
+      "subject_matches": 47,
+      "subject_agreement": 0.94,
+      "raw_subject_matches": 45,
+      "macro_precision": 0.9466666666666667,
+      "macro_recall": 0.9400000000000001,
+      "macro_f1": 0.9407655502392345,
+      "subject_confusion": [
+        [
+          9,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          9,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          9
+        ]
+      ],
+      "subject_class_metrics": {
+        "Mathematics": {
+          "precision": 0.9,
+          "recall": 0.9,
+          "f1": 0.9,
+          "support": 10,
+          "matches": 9
+        },
+        "Physics": {
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1": 0.9090909090909091,
+          "support": 10,
+          "matches": 10
+        },
+        "Chemistry": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10,
+          "matches": 10
+        },
+        "Biology": {
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1": 0.9473684210526316,
+          "support": 10,
+          "matches": 9
+        },
+        "Computer Science": {
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1": 0.9473684210526316,
+          "support": 10,
+          "matches": 9
+        }
+      },
+      "chapter_mapped": 48,
+      "chapter_matches": 31,
+      "chapter_conditional_n": 45,
+      "chapter_conditional_matches": 31,
+      "complete": 33,
+      "failed": 17,
+      "truncated": 17,
+      "error_types": {
+        "OllamaTruncatedError": 17
+      },
+      "numeric_checked": 9,
+      "numeric_matches": 8,
+      "language_hint_matches": 33,
+      "difficulty_matches_case_insensitive": 29,
+      "mean_seconds": 53.17898421399761,
+      "median_seconds": 39.52661660002195
+    },
+    "hi": {
+      "n": 50,
+      "subject_matches": 12,
+      "subject_agreement": 0.24,
+      "raw_subject_matches": 10,
+      "macro_precision": 0.24166666666666667,
+      "macro_recall": 0.24,
+      "macro_f1": 0.135632183908046,
+      "subject_confusion": [
+        [
+          10,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          10,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          10,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          10,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          8,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "subject_class_metrics": {
+        "Mathematics": {
+          "precision": 0.20833333333333334,
+          "recall": 1.0,
+          "f1": 0.3448275862068966,
+          "support": 10,
+          "matches": 10
+        },
+        "Physics": {
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0,
+          "support": 10,
+          "matches": 0
+        },
+        "Chemistry": {
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0,
+          "support": 10,
+          "matches": 0
+        },
+        "Biology": {
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0,
+          "support": 10,
+          "matches": 0
+        },
+        "Computer Science": {
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.33333333333333337,
+          "support": 10,
+          "matches": 2
+        }
+      },
+      "chapter_mapped": 48,
+      "chapter_matches": 7,
+      "chapter_conditional_n": 10,
+      "chapter_conditional_matches": 7,
+      "complete": 35,
+      "failed": 15,
+      "truncated": 15,
+      "error_types": {
+        "OllamaTruncatedError": 15
+      },
+      "numeric_checked": 14,
+      "numeric_matches": 11,
+      "language_hint_matches": 33,
+      "difficulty_matches_case_insensitive": 19,
+      "mean_seconds": 61.15700106600183,
+      "median_seconds": 49.371330899972236
+    },
+    "hi-Latn": {
+      "n": 50,
+      "subject_matches": 44,
+      "subject_agreement": 0.88,
+      "raw_subject_matches": 39,
+      "macro_precision": 0.925,
+      "macro_recall": 0.88,
+      "macro_f1": 0.8766531713900135,
+      "subject_confusion": [
+        [
+          10,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          9,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0,
+          5
+        ]
+      ],
+      "subject_class_metrics": {
+        "Mathematics": {
+          "precision": 0.625,
+          "recall": 1.0,
+          "f1": 0.7692307692307693,
+          "support": 10,
+          "matches": 10
+        },
+        "Physics": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10,
+          "matches": 10
+        },
+        "Chemistry": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10,
+          "matches": 10
+        },
+        "Biology": {
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1": 0.9473684210526316,
+          "support": 10,
+          "matches": 9
+        },
+        "Computer Science": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "support": 10,
+          "matches": 5
+        }
+      },
+      "chapter_mapped": 48,
+      "chapter_matches": 28,
+      "chapter_conditional_n": 42,
+      "chapter_conditional_matches": 28,
+      "complete": 49,
+      "failed": 1,
+      "truncated": 1,
+      "error_types": {
+        "OllamaTruncatedError": 1
+      },
+      "numeric_checked": 16,
+      "numeric_matches": 12,
+      "language_hint_matches": 5,
+      "difficulty_matches_case_insensitive": 27,
+      "mean_seconds": 664.3701146679989,
+      "median_seconds": 30.43191284997738
+    }
+  },
+  "per_subject": {
+    "Mathematics": {
+      "n": 30,
+      "subject_matches": 29,
+      "subject_agreement": 0.9666666666666667,
+      "raw_subject_matches": 29,
+      "macro_precision": 0.2,
+      "macro_recall": 0.19333333333333333,
+      "macro_f1": 0.1966101694915254,
+      "subject_confusion": [
+        [
+          29,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "subject_class_metrics": {
+        "Mathematics": {
+          "precision": 1.0,
+          "recall": 0.9666666666666667,
+          "f1": 0.983050847457627,
+          "support": 30,
+          "matches": 29
+        },
+        "Physics": {
+          "precision": 0.0,
+          "recall": 0,
+          "f1": 0,
+          "support": 0,
+          "matches": 0
+        },
+        "Chemistry": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "support": 0,
+          "matches": 0
+        },
+        "Biology": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "support": 0,
+          "matches": 0
+        },
+        "Computer Science": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "support": 0,
+          "matches": 0
+        }
+      },
+      "chapter_mapped": 24,
+      "chapter_matches": 20,
+      "chapter_conditional_n": 23,
+      "chapter_conditional_matches": 20,
+      "complete": 26,
+      "failed": 4,
+      "truncated": 4,
+      "error_types": {
+        "OllamaTruncatedError": 4
+      },
+      "numeric_checked": 7,
+      "numeric_matches": 4,
+      "language_hint_matches": 16,
+      "difficulty_matches_case_insensitive": 22,
+      "mean_seconds": 42.48825584667114,
+      "median_seconds": 32.912489800015464
+    },
+    "Physics": {
+      "n": 30,
+      "subject_matches": 20,
+      "subject_agreement": 0.6666666666666666,
+      "raw_subject_matches": 18,
+      "macro_precision": 0.2,
+      "macro_recall": 0.13333333333333333,
+      "macro_f1": 0.16,
+      "subject_confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          10,
+          20,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "subject_class_metrics": {
+        "Mathematics": {
+          "precision": 0.0,
+          "recall": 0,
+          "f1": 0,
+          "support": 0,
+          "matches": 0
+        },
+        "Physics": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "support": 30,
+          "matches": 20
+        },
+        "Chemistry": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "support": 0,
+          "matches": 0
+        },
+        "Biology": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "support": 0,
+          "matches": 0
+        },
+        "Computer Science": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "support": 0,
+          "matches": 0
+        }
+      },
+      "chapter_mapped": 30,
+      "chapter_matches": 13,
+      "chapter_conditional_n": 20,
+      "chapter_conditional_matches": 13,
+      "complete": 24,
+      "failed": 6,
+      "truncated": 6,
+      "error_types": {
+        "OllamaTruncatedError": 6
+      },
+      "numeric_checked": 16,
+      "numeric_matches": 12,
+      "language_hint_matches": 14,
+      "difficulty_matches_case_insensitive": 14,
+      "mean_seconds": 41.6985662866636,
+      "median_seconds": 32.87812110001687
+    },
+    "Chemistry": {
+      "n": 30,
+      "subject_matches": 20,
+      "subject_agreement": 0.6666666666666666,
+      "raw_subject_matches": 19,
+      "macro_precision": 0.2,
+      "macro_recall": 0.13333333333333333,
+      "macro_f1": 0.16,
+      "subject_confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          10,
+          0,
+          20,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "subject_class_metrics": {
+        "Mathematics": {
+          "precision": 0.0,
+          "recall": 0,
+          "f1": 0,
+          "support": 0,
+          "matches": 0
+        },
+        "Physics": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "support": 0,
+          "matches": 0
+        },
+        "Chemistry": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "support": 30,
+          "matches": 20
+        },
+        "Biology": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "support": 0,
+          "matches": 0
+        },
+        "Computer Science": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "support": 0,
+          "matches": 0
+        }
+      },
+      "chapter_mapped": 30,
+      "chapter_matches": 11,
+      "chapter_conditional_n": 20,
+      "chapter_conditional_matches": 11,
+      "complete": 19,
+      "failed": 11,
+      "truncated": 11,
+      "error_types": {
+        "OllamaTruncatedError": 11
+      },
+      "numeric_checked": 10,
+      "numeric_matches": 9,
+      "language_hint_matches": 11,
+      "difficulty_matches_case_insensitive": 11,
+      "mean_seconds": 1099.4126632866682,
+      "median_seconds": 42.16389515003539
+    },
+    "Biology": {
+      "n": 30,
+      "subject_matches": 18,
+      "subject_agreement": 0.6,
+      "raw_subject_matches": 17,
+      "macro_precision": 0.2,
+      "macro_recall": 0.12,
+      "macro_f1": 0.14999999999999997,
+      "subject_confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          11,
+          1,
+          0,
+          18,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "subject_class_metrics": {
+        "Mathematics": {
+          "precision": 0.0,
+          "recall": 0,
+          "f1": 0,
+          "support": 0,
+          "matches": 0
+        },
+        "Physics": {
+          "precision": 0.0,
+          "recall": 0,
+          "f1": 0,
+          "support": 0,
+          "matches": 0
+        },
+        "Chemistry": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "support": 0,
+          "matches": 0
+        },
+        "Biology": {
+          "precision": 1.0,
+          "recall": 0.6,
+          "f1": 0.7499999999999999,
+          "support": 30,
+          "matches": 18
+        },
+        "Computer Science": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "support": 0,
+          "matches": 0
+        }
+      },
+      "chapter_mapped": 30,
+      "chapter_matches": 13,
+      "chapter_conditional_n": 18,
+      "chapter_conditional_matches": 13,
+      "complete": 24,
+      "failed": 6,
+      "truncated": 6,
+      "error_types": {
+        "OllamaTruncatedError": 6
+      },
+      "numeric_checked": 3,
+      "numeric_matches": 3,
+      "language_hint_matches": 16,
+      "difficulty_matches_case_insensitive": 12,
+      "mean_seconds": 58.56897052333419,
+      "median_seconds": 45.04767900001025
+    },
+    "Computer Science": {
+      "n": 30,
+      "subject_matches": 16,
+      "subject_agreement": 0.5333333333333333,
+      "raw_subject_matches": 11,
+      "macro_precision": 0.2,
+      "macro_recall": 0.10666666666666666,
+      "macro_f1": 0.13913043478260873,
+      "subject_confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          14,
+          0,
+          0,
+          0,
+          16
+        ]
+      ],
+      "subject_class_metrics": {
+        "Mathematics": {
+          "precision": 0.0,
+          "recall": 0,
+          "f1": 0,
+          "support": 0,
+          "matches": 0
+        },
+        "Physics": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "support": 0,
+          "matches": 0
+        },
+        "Chemistry": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "support": 0,
+          "matches": 0
+        },
+        "Biology": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "support": 0,
+          "matches": 0
+        },
+        "Computer Science": {
+          "precision": 1.0,
+          "recall": 0.5333333333333333,
+          "f1": 0.6956521739130436,
+          "support": 30,
+          "matches": 16
+        }
+      },
+      "chapter_mapped": 30,
+      "chapter_matches": 9,
+      "chapter_conditional_n": 16,
+      "chapter_conditional_matches": 9,
+      "complete": 24,
+      "failed": 6,
+      "truncated": 6,
+      "error_types": {
+        "OllamaTruncatedError": 6
+      },
+      "numeric_checked": 3,
+      "numeric_matches": 3,
+      "language_hint_matches": 14,
+      "difficulty_matches_case_insensitive": 16,
+      "mean_seconds": 55.675043969993325,
+      "median_seconds": 46.46696749998955
+    }
+  },
+  "per_subject_language": {
+    "Mathematics": {
+      "en": {
+        "n": 10,
+        "subject_matches": 9,
+        "subject_agreement": 0.9,
+        "raw_subject_matches": 9,
+        "macro_precision": 0.2,
+        "macro_recall": 0.18,
+        "macro_f1": 0.18947368421052632,
+        "subject_confusion": [
+          [
+            9,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "subject_class_metrics": {
+          "Mathematics": {
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526316,
+            "support": 10,
+            "matches": 9
+          },
+          "Physics": {
+            "precision": 0.0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Chemistry": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Biology": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Computer Science": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          }
+        },
+        "chapter_mapped": 8,
+        "chapter_matches": 6,
+        "chapter_conditional_n": 7,
+        "chapter_conditional_matches": 6,
+        "complete": 7,
+        "failed": 3,
+        "truncated": 3,
+        "error_types": {
+          "OllamaTruncatedError": 3
+        },
+        "numeric_checked": 1,
+        "numeric_matches": 0,
+        "language_hint_matches": 7,
+        "difficulty_matches_case_insensitive": 9,
+        "mean_seconds": 50.091060430003566,
+        "median_seconds": 34.29755770001793
+      },
+      "hi": {
+        "n": 10,
+        "subject_matches": 10,
+        "subject_agreement": 1.0,
+        "raw_subject_matches": 10,
+        "macro_precision": 0.2,
+        "macro_recall": 0.2,
+        "macro_f1": 0.2,
+        "subject_confusion": [
+          [
+            10,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "subject_class_metrics": {
+          "Mathematics": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10,
+            "matches": 10
+          },
+          "Physics": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Chemistry": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Biology": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Computer Science": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          }
+        },
+        "chapter_mapped": 8,
+        "chapter_matches": 7,
+        "chapter_conditional_n": 8,
+        "chapter_conditional_matches": 7,
+        "complete": 9,
+        "failed": 1,
+        "truncated": 1,
+        "error_types": {
+          "OllamaTruncatedError": 1
+        },
+        "numeric_checked": 4,
+        "numeric_matches": 2,
+        "language_hint_matches": 9,
+        "difficulty_matches_case_insensitive": 7,
+        "mean_seconds": 46.739524979994165,
+        "median_seconds": 41.47293990000617
+      },
+      "hi-Latn": {
+        "n": 10,
+        "subject_matches": 10,
+        "subject_agreement": 1.0,
+        "raw_subject_matches": 10,
+        "macro_precision": 0.2,
+        "macro_recall": 0.2,
+        "macro_f1": 0.2,
+        "subject_confusion": [
+          [
+            10,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "subject_class_metrics": {
+          "Mathematics": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10,
+            "matches": 10
+          },
+          "Physics": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Chemistry": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Biology": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Computer Science": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          }
+        },
+        "chapter_mapped": 8,
+        "chapter_matches": 7,
+        "chapter_conditional_n": 8,
+        "chapter_conditional_matches": 7,
+        "complete": 10,
+        "failed": 0,
+        "truncated": 0,
+        "error_types": {},
+        "numeric_checked": 2,
+        "numeric_matches": 2,
+        "language_hint_matches": 0,
+        "difficulty_matches_case_insensitive": 6,
+        "mean_seconds": 30.634182130015688,
+        "median_seconds": 27.18664065003395
+      }
+    },
+    "Physics": {
+      "en": {
+        "n": 10,
+        "subject_matches": 10,
+        "subject_agreement": 1.0,
+        "raw_subject_matches": 10,
+        "macro_precision": 0.2,
+        "macro_recall": 0.2,
+        "macro_f1": 0.2,
+        "subject_confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "subject_class_metrics": {
+          "Mathematics": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Physics": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10,
+            "matches": 10
+          },
+          "Chemistry": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Biology": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Computer Science": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          }
+        },
+        "chapter_mapped": 10,
+        "chapter_matches": 7,
+        "chapter_conditional_n": 10,
+        "chapter_conditional_matches": 7,
+        "complete": 7,
+        "failed": 3,
+        "truncated": 3,
+        "error_types": {
+          "OllamaTruncatedError": 3
+        },
+        "numeric_checked": 4,
+        "numeric_matches": 4,
+        "language_hint_matches": 7,
+        "difficulty_matches_case_insensitive": 4,
+        "mean_seconds": 42.66771457999712,
+        "median_seconds": 29.553547849995084
+      },
+      "hi": {
+        "n": 10,
+        "subject_matches": 0,
+        "subject_agreement": 0.0,
+        "raw_subject_matches": 0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "macro_f1": 0,
+        "subject_confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "subject_class_metrics": {
+          "Mathematics": {
+            "precision": 0.0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Physics": {
+            "precision": 0,
+            "recall": 0.0,
+            "f1": 0,
+            "support": 10,
+            "matches": 0
+          },
+          "Chemistry": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Biology": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Computer Science": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          }
+        },
+        "chapter_mapped": 10,
+        "chapter_matches": 0,
+        "chapter_conditional_n": 0,
+        "chapter_conditional_matches": 0,
+        "complete": 7,
+        "failed": 3,
+        "truncated": 3,
+        "error_types": {
+          "OllamaTruncatedError": 3
+        },
+        "numeric_checked": 5,
+        "numeric_matches": 5,
+        "language_hint_matches": 7,
+        "difficulty_matches_case_insensitive": 5,
+        "mean_seconds": 52.00698569000233,
+        "median_seconds": 40.535851099994034
+      },
+      "hi-Latn": {
+        "n": 10,
+        "subject_matches": 10,
+        "subject_agreement": 1.0,
+        "raw_subject_matches": 8,
+        "macro_precision": 0.2,
+        "macro_recall": 0.2,
+        "macro_f1": 0.2,
+        "subject_confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "subject_class_metrics": {
+          "Mathematics": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Physics": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10,
+            "matches": 10
+          },
+          "Chemistry": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Biology": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Computer Science": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          }
+        },
+        "chapter_mapped": 10,
+        "chapter_matches": 6,
+        "chapter_conditional_n": 10,
+        "chapter_conditional_matches": 6,
+        "complete": 10,
+        "failed": 0,
+        "truncated": 0,
+        "error_types": {},
+        "numeric_checked": 7,
+        "numeric_matches": 3,
+        "language_hint_matches": 0,
+        "difficulty_matches_case_insensitive": 5,
+        "mean_seconds": 30.42099858999136,
+        "median_seconds": 30.39915614997153
+      }
+    },
+    "Chemistry": {
+      "en": {
+        "n": 10,
+        "subject_matches": 10,
+        "subject_agreement": 1.0,
+        "raw_subject_matches": 9,
+        "macro_precision": 0.2,
+        "macro_recall": 0.2,
+        "macro_f1": 0.2,
+        "subject_confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "subject_class_metrics": {
+          "Mathematics": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Physics": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Chemistry": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10,
+            "matches": 10
+          },
+          "Biology": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Computer Science": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          }
+        },
+        "chapter_mapped": 10,
+        "chapter_matches": 5,
+        "chapter_conditional_n": 10,
+        "chapter_conditional_matches": 5,
+        "complete": 4,
+        "failed": 6,
+        "truncated": 6,
+        "error_types": {
+          "OllamaTruncatedError": 6
+        },
+        "numeric_checked": 2,
+        "numeric_matches": 2,
+        "language_hint_matches": 4,
+        "difficulty_matches_case_insensitive": 4,
+        "mean_seconds": 57.97350926999934,
+        "median_seconds": 66.72451060000458
+      },
+      "hi": {
+        "n": 10,
+        "subject_matches": 0,
+        "subject_agreement": 0.0,
+        "raw_subject_matches": 0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "macro_f1": 0,
+        "subject_confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "subject_class_metrics": {
+          "Mathematics": {
+            "precision": 0.0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Physics": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Chemistry": {
+            "precision": 0,
+            "recall": 0.0,
+            "f1": 0,
+            "support": 10,
+            "matches": 0
+          },
+          "Biology": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Computer Science": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          }
+        },
+        "chapter_mapped": 10,
+        "chapter_matches": 0,
+        "chapter_conditional_n": 0,
+        "chapter_conditional_matches": 0,
+        "complete": 5,
+        "failed": 5,
+        "truncated": 5,
+        "error_types": {
+          "OllamaTruncatedError": 5
+        },
+        "numeric_checked": 3,
+        "numeric_matches": 2,
+        "language_hint_matches": 5,
+        "difficulty_matches_case_insensitive": 2,
+        "mean_seconds": 57.66516189000686,
+        "median_seconds": 56.10103925000294
+      },
+      "hi-Latn": {
+        "n": 10,
+        "subject_matches": 10,
+        "subject_agreement": 1.0,
+        "raw_subject_matches": 10,
+        "macro_precision": 0.2,
+        "macro_recall": 0.2,
+        "macro_f1": 0.2,
+        "subject_confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "subject_class_metrics": {
+          "Mathematics": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Physics": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Chemistry": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10,
+            "matches": 10
+          },
+          "Biology": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Computer Science": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          }
+        },
+        "chapter_mapped": 10,
+        "chapter_matches": 6,
+        "chapter_conditional_n": 10,
+        "chapter_conditional_matches": 6,
+        "complete": 10,
+        "failed": 0,
+        "truncated": 0,
+        "error_types": {},
+        "numeric_checked": 5,
+        "numeric_matches": 5,
+        "language_hint_matches": 2,
+        "difficulty_matches_case_insensitive": 5,
+        "mean_seconds": 3182.5993186999985,
+        "median_seconds": 29.90065135000623
+      }
+    },
+    "Biology": {
+      "en": {
+        "n": 10,
+        "subject_matches": 9,
+        "subject_agreement": 0.9,
+        "raw_subject_matches": 9,
+        "macro_precision": 0.2,
+        "macro_recall": 0.18,
+        "macro_f1": 0.18947368421052632,
+        "subject_confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            9,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "subject_class_metrics": {
+          "Mathematics": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Physics": {
+            "precision": 0.0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Chemistry": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Biology": {
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526316,
+            "support": 10,
+            "matches": 9
+          },
+          "Computer Science": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          }
+        },
+        "chapter_mapped": 10,
+        "chapter_matches": 7,
+        "chapter_conditional_n": 9,
+        "chapter_conditional_matches": 7,
+        "complete": 8,
+        "failed": 2,
+        "truncated": 2,
+        "error_types": {
+          "OllamaTruncatedError": 2
+        },
+        "numeric_checked": 1,
+        "numeric_matches": 1,
+        "language_hint_matches": 8,
+        "difficulty_matches_case_insensitive": 5,
+        "mean_seconds": 55.82235441000084,
+        "median_seconds": 42.2711558000301
+      },
+      "hi": {
+        "n": 10,
+        "subject_matches": 0,
+        "subject_agreement": 0.0,
+        "raw_subject_matches": 0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "macro_f1": 0,
+        "subject_confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "subject_class_metrics": {
+          "Mathematics": {
+            "precision": 0.0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Physics": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Chemistry": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Biology": {
+            "precision": 0,
+            "recall": 0.0,
+            "f1": 0,
+            "support": 10,
+            "matches": 0
+          },
+          "Computer Science": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          }
+        },
+        "chapter_mapped": 10,
+        "chapter_matches": 0,
+        "chapter_conditional_n": 0,
+        "chapter_conditional_matches": 0,
+        "complete": 6,
+        "failed": 4,
+        "truncated": 4,
+        "error_types": {
+          "OllamaTruncatedError": 4
+        },
+        "numeric_checked": 1,
+        "numeric_matches": 1,
+        "language_hint_matches": 6,
+        "difficulty_matches_case_insensitive": 1,
+        "mean_seconds": 82.91342205000691,
+        "median_seconds": 79.21832685000845
+      },
+      "hi-Latn": {
+        "n": 10,
+        "subject_matches": 9,
+        "subject_agreement": 0.9,
+        "raw_subject_matches": 8,
+        "macro_precision": 0.2,
+        "macro_recall": 0.18,
+        "macro_f1": 0.18947368421052632,
+        "subject_confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            9,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "subject_class_metrics": {
+          "Mathematics": {
+            "precision": 0.0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Physics": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Chemistry": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Biology": {
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526316,
+            "support": 10,
+            "matches": 9
+          },
+          "Computer Science": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          }
+        },
+        "chapter_mapped": 10,
+        "chapter_matches": 6,
+        "chapter_conditional_n": 9,
+        "chapter_conditional_matches": 6,
+        "complete": 10,
+        "failed": 0,
+        "truncated": 0,
+        "error_types": {},
+        "numeric_checked": 1,
+        "numeric_matches": 1,
+        "language_hint_matches": 2,
+        "difficulty_matches_case_insensitive": 6,
+        "mean_seconds": 36.97113510999479,
+        "median_seconds": 36.21583165001357
+      }
+    },
+    "Computer Science": {
+      "en": {
+        "n": 10,
+        "subject_matches": 9,
+        "subject_agreement": 0.9,
+        "raw_subject_matches": 8,
+        "macro_precision": 0.2,
+        "macro_recall": 0.18,
+        "macro_f1": 0.18947368421052632,
+        "subject_confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            9
+          ]
+        ],
+        "subject_class_metrics": {
+          "Mathematics": {
+            "precision": 0.0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Physics": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Chemistry": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Biology": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Computer Science": {
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526316,
+            "support": 10,
+            "matches": 9
+          }
+        },
+        "chapter_mapped": 10,
+        "chapter_matches": 6,
+        "chapter_conditional_n": 9,
+        "chapter_conditional_matches": 6,
+        "complete": 7,
+        "failed": 3,
+        "truncated": 3,
+        "error_types": {
+          "OllamaTruncatedError": 3
+        },
+        "numeric_checked": 1,
+        "numeric_matches": 1,
+        "language_hint_matches": 7,
+        "difficulty_matches_case_insensitive": 7,
+        "mean_seconds": 59.34028237998719,
+        "median_seconds": 46.73245149999275
+      },
+      "hi": {
+        "n": 10,
+        "subject_matches": 2,
+        "subject_agreement": 0.2,
+        "raw_subject_matches": 0,
+        "macro_precision": 0.2,
+        "macro_recall": 0.04,
+        "macro_f1": 0.06666666666666668,
+        "subject_confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            0,
+            0,
+            0,
+            2
+          ]
+        ],
+        "subject_class_metrics": {
+          "Mathematics": {
+            "precision": 0.0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Physics": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Chemistry": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Biology": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Computer Science": {
+            "precision": 1.0,
+            "recall": 0.2,
+            "f1": 0.33333333333333337,
+            "support": 10,
+            "matches": 2
+          }
+        },
+        "chapter_mapped": 10,
+        "chapter_matches": 0,
+        "chapter_conditional_n": 2,
+        "chapter_conditional_matches": 0,
+        "complete": 8,
+        "failed": 2,
+        "truncated": 2,
+        "error_types": {
+          "OllamaTruncatedError": 2
+        },
+        "numeric_checked": 1,
+        "numeric_matches": 1,
+        "language_hint_matches": 6,
+        "difficulty_matches_case_insensitive": 4,
+        "mean_seconds": 66.45991071999887,
+        "median_seconds": 52.501651800004765
+      },
+      "hi-Latn": {
+        "n": 10,
+        "subject_matches": 5,
+        "subject_agreement": 0.5,
+        "raw_subject_matches": 3,
+        "macro_precision": 0.2,
+        "macro_recall": 0.1,
+        "macro_f1": 0.13333333333333333,
+        "subject_confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            0,
+            0,
+            5
+          ]
+        ],
+        "subject_class_metrics": {
+          "Mathematics": {
+            "precision": 0.0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Physics": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Chemistry": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Biology": {
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0,
+            "matches": 0
+          },
+          "Computer Science": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "support": 10,
+            "matches": 5
+          }
+        },
+        "chapter_mapped": 10,
+        "chapter_matches": 3,
+        "chapter_conditional_n": 5,
+        "chapter_conditional_matches": 3,
+        "complete": 9,
+        "failed": 1,
+        "truncated": 1,
+        "error_types": {
+          "OllamaTruncatedError": 1
+        },
+        "numeric_checked": 1,
+        "numeric_matches": 1,
+        "language_hint_matches": 1,
+        "difficulty_matches_case_insensitive": 5,
+        "mean_seconds": 41.22493880999391,
+        "median_seconds": 35.28415639998275
+      }
+    }
+  },
+  "latency_outlier": {
+    "id": "C10_hi-Latn",
+    "seconds": 31516.396630200034,
+    "hours": 8.75455461950001,
+    "answer_seconds": 13.141817800002173,
+    "routing_seconds": 31503.20056690002,
+    "routing_timings_ms": {
+      "subject_ms": 50.18969997763634,
+      "chapter_ms": 2181758.5745000397,
+      "difficulty_ms": 29321391.75000001
+    }
+  },
+  "difficulty_reference_fields": [
+    "difficulty"
+  ],
+  "source_fields": [
+    "chapter",
+    "difficulty",
+    "family",
+    "id",
+    "language",
+    "question",
+    "reference",
+    "reference_provenance",
+    "role",
+    "subject"
+  ],
+  "frozen_files_unchanged": {
+    "full_responses.jsonl": true,
+    "benchmark_150.json": true,
+    "benchmark_manifest.json": true,
+    "pilot_responses.jsonl": true,
+    "full_metrics.json": true
+  }
+}

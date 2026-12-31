@@ -1,0 +1,1800 @@
+{
+  "mode": "qwen",
+  "teacher_approved_cases": 0,
+  "diagnostic_only": true,
+  "not_a_population_accuracy_estimate": true,
+  "settings": {
+    "models": "C:\\Users\\vansh\\OneDrive\\Desktop\\robovaani-model-research\\01_educational_models\\models",
+    "ollama_url": "http://localhost:11434",
+    "ollama_model": "qwen2.5:3b",
+    "chapter_timeout": 90.0,
+    "answer_timeout": 180.0,
+    "max_question_chars": 4000,
+    "allow_remote_ollama": false,
+    "ollama_queue_timeout": 180.0
+  },
+  "rows": [
+    {
+      "id": "genetics",
+      "question": "Two heterozygous pea plants (Tt × Tt) are crossed, where T is dominant for tallness. Show the Punnett square, genotype and phenotype ratios and probability of a short offspring.",
+      "author_proposed_context": {
+        "subject": "Biology",
+        "chapter": "Principles of Inheritance and Variation"
+      },
+      "context_provenance": "Diagnostic author expectations; not educator gold; never used for fitting.",
+      "classification": null,
+      "answer": {
+        "concept": "Mendelian segregation, equal gamete probabilities and complete dominance of T; recessive phenotype requires tt.",
+        "steps": [
+          "Parental alleles: T, t and T, t; each parental allele entry has probability one half.",
+          "Combine one allele from each parent; the four equally likely cells are TT, Tt, Tt, tt.",
+          "Count genotype classes in the stated order, then combine dominant homozygotes and heterozygotes for the dominant phenotype.",
+          "The recessive phenotype requires tt; its expected probability is 25%. These are probabilities, not guaranteed family counts.",
+          "Count the four cells in TT:Tt:tt order: 1:2:1.",
+          "The recessive phenotype has 1 of 4 equally likely combinations: 1/4 = 0.25 = 25%. The other 3/4 combinations express the dominant phenotype under complete dominance."
+        ],
+        "final_answer": "Computed results for every requested output:\n\n**Genotype ratio:**\n\nTT:Tt:tt = 1:2:1\n\n**Phenotype ratio under complete dominance:**\n\nDominant:recessive = 3:1, assuming complete dominance.\n\n**Recessive offspring probability:**\n\nRecessive offspring (tt): 25%.\n\n**Punnett square:**\n\n| | T | t |\n|---|---|---|\n| T | TT | Tt |\n| t | Tt | tt |",
+        "uncertainty": "A deterministic calculation replaced the failed model draft; its scope and assumptions are stated. Limited checks applied: monohybrid, validated visual facts. The complete explanation is not certified.",
+        "status": "ok",
+        "outputs": {
+          "phenotype_ratio": "Dominant:recessive = 3:1, assuming complete dominance.",
+          "genotype_ratio": "TT:Tt:tt = 1:2:1",
+          "recessive_probability": "Recessive offspring (tt): 25%.",
+          "punnett_square": "| | T | t |\n|---|---|---|\n| T | TT | Tt |\n| t | Tt | tt |"
+        },
+        "presentation_safety": {
+          "issues": []
+        },
+        "markdown": "### Concept\n\nMendelian segregation, equal gamete probabilities and complete dominance of T; recessive phenotype requires tt.\n\n### Step-by-step solution\n\n1. Parental alleles: T, t and T, t; each parental allele entry has probability one half.\n\n2. Combine one allele from each parent; the four equally likely cells are TT, Tt, Tt, tt.\n\n3. Count genotype classes in the stated order, then combine dominant homozygotes and heterozygotes for the dominant phenotype.\n\n4. The recessive phenotype requires tt; its expected probability is 25%. These are probabilities, not guaranteed family counts.\n\n5. Count the four cells in TT:Tt:tt order: 1:2:1.\n\n6. The recessive phenotype has 1 of 4 equally likely combinations: 1/4 = 0.25 = 25%. The other 3/4 combinations express the dominant phenotype under complete dominance.\n\n### Final answer\n\nComputed results for every requested output:\n\n**Genotype ratio:**\n\nTT:Tt:tt = 1:2:1\n\n**Phenotype ratio under complete dominance:**\n\nDominant:recessive = 3:1, assuming complete dominance.\n\n**Recessive offspring probability:**\n\nRecessive offspring (tt): 25%.\n\n**Punnett square:**\n\n| | T | t |\n|---|---|---|\n| T | TT | Tt |\n| t | Tt | tt |\n\n**Uncertainty:** A deterministic calculation replaced the failed model draft; its scope and assumptions are stated. Limited checks applied: monohybrid, validated visual facts. The complete explanation is not certified.\n\n### Local reference context\n\n- [OpenStax: laws of inheritance](https://openstax.org/books/concepts-biology/pages/8-2-laws-of-inheritance)\n\nThese locally stored notes support specific concepts; they do not certify the complete generated answer.",
+        "math_validation": {
+          "checks": [],
+          "incorrect": false,
+          "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+          "task_check": {
+            "checked": false,
+            "reason": "No supported explicit polynomial derivative task."
+          },
+          "scalar_check": {
+            "checked": false,
+            "reason": "No supported unambiguous scalar calculation was recognized."
+          }
+        },
+        "fact_validation": {
+          "reference_ids": [],
+          "issues": [],
+          "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+        },
+        "presentation_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "completeness": {
+          "checked": true,
+          "covered": [
+            "genotype_ratio",
+            "phenotype_ratio",
+            "recessive_probability",
+            "punnett_square"
+          ],
+          "requested": [
+            "genotype_ratio",
+            "phenotype_ratio",
+            "recessive_probability",
+            "punnett_square"
+          ],
+          "issues": [],
+          "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+        },
+        "task_verification": {
+          "checks": {
+            "concepts": {
+              "checked": false,
+              "valid": true,
+              "issues": [],
+              "topics": [],
+              "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+            },
+            "quantity_equalities": {
+              "checked": false,
+              "valid": true,
+              "checks": [],
+              "issues": [],
+              "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+            },
+            "monohybrid": {
+              "checked": true,
+              "valid": true,
+              "checks": [
+                {
+                  "task_id": "genotype_ratio",
+                  "valid": true,
+                  "expected": [
+                    1,
+                    2,
+                    1
+                  ],
+                  "actual": [
+                    [
+                      1,
+                      2,
+                      1
+                    ]
+                  ]
+                },
+                {
+                  "task_id": "phenotype_ratio",
+                  "valid": true,
+                  "expected": [
+                    3,
+                    1
+                  ],
+                  "actual": [
+                    [
+                      3,
+                      1
+                    ]
+                  ]
+                },
+                {
+                  "task_id": "recessive_probability",
+                  "valid": true,
+                  "expected": 0.25,
+                  "actual": [
+                    0.25
+                  ]
+                },
+                {
+                  "task_id": "punnett_square",
+                  "valid": true,
+                  "expected": [
+                    "TT",
+                    "Tt",
+                    "Tt",
+                    "tt"
+                  ],
+                  "actual": [
+                    "TT",
+                    "Tt",
+                    "Tt",
+                    "tt"
+                  ]
+                }
+              ],
+              "issues": [],
+              "assumptions": "Mendelian segregation, equal gamete probabilities and complete dominance of T; recessive phenotype requires tt.",
+              "coverage": "One autosomal locus under complete dominance and equal gamete probabilities; not non-Mendelian inheritance."
+            }
+          },
+          "issues": [],
+          "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+        },
+        "unit_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "visual_validation": {
+          "checked": true,
+          "valid": true,
+          "issues": [],
+          "kind": "punnett",
+          "coverage": "Only the specified visual task and listed output facts are checked; full prose reasoning is not certified."
+        },
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 1,
+          "method": "deterministic_reference",
+          "initial_issues": [
+            {
+              "code": "truncated",
+              "message": "The generated JSON hit its token limit. Use concise steps and preserve every requested final result."
+            }
+          ],
+          "initial_response": "{\n  \"concept\": \"Given a cross between two heterozygous pea plants (Tt × Tt), we will create a Punnett square, determine the genotype and phenotype ratios, and calculate the probability of a short offspring.\",\n  \"steps\": [\n    \"The parents are heterozygous (Tt), meaning each parent has one dominant allele (T) and one recessive allele (t). Under the assumption of complete dominance, the offspring will express the dominant trait (T) if they inherit at least one dominant allele.\",\n    \"The Punnett square for this cross is as follows: \\n$$\\begin{array}{c|cc}\\text{Parent 1} & T & t \\\\\\\\[0.2em] \\text{Parent 2} & T & t \\\\\\\\[0.2em] \\text{-------------------} & \\text{-------------------} \\\\\\\\[0.2em] \\text{Offspring} & TT & Tt & Tt & tt \\\\\\\\[0.2em] \\text{-------------------} & \\text{-------------------} \\\\\\\\[0.2em] \\text{Genotypes} & TT & Tt & Tt & tt \\\\\\\\[0.2em] \\text{Phenotypes} & Tall & Tall & Tall & Short \\\\\\\\[0.2em] \\text{Probability of short offspring} & 0.25 & 0.5 & 0.5 & 0.25 \\\\\\\\[0.2em] \\text{Total probability of short offspring} & 0.25 & 0.5 & 0.5 & 0.25 \\\\\\\\[0.2em] \\text{Total probability of tall offspring} & 0.75 & 0.5 & 0.5 & 0.25 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of"
+        },
+        "generation_trace": [
+          {
+            "attempt": 1,
+            "response": "{\n  \"concept\": \"Given a cross between two heterozygous pea plants (Tt × Tt), we will create a Punnett square, determine the genotype and phenotype ratios, and calculate the probability of a short offspring.\",\n  \"steps\": [\n    \"The parents are heterozygous (Tt), meaning each parent has one dominant allele (T) and one recessive allele (t). Under the assumption of complete dominance, the offspring will express the dominant trait (T) if they inherit at least one dominant allele.\",\n    \"The Punnett square for this cross is as follows: \\n$$\\begin{array}{c|cc}\\text{Parent 1} & T & t \\\\\\\\[0.2em] \\text{Parent 2} & T & t \\\\\\\\[0.2em] \\text{-------------------} & \\text{-------------------} \\\\\\\\[0.2em] \\text{Offspring} & TT & Tt & Tt & tt \\\\\\\\[0.2em] \\text{-------------------} & \\text{-------------------} \\\\\\\\[0.2em] \\text{Genotypes} & TT & Tt & Tt & tt \\\\\\\\[0.2em] \\text{Phenotypes} & Tall & Tall & Tall & Short \\\\\\\\[0.2em] \\text{Probability of short offspring} & 0.25 & 0.5 & 0.5 & 0.25 \\\\\\\\[0.2em] \\text{Total probability of short offspring} & 0.25 & 0.5 & 0.5 & 0.25 \\\\\\\\[0.2em] \\text{Total probability of tall offspring} & 0.75 & 0.5 & 0.5 & 0.25 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of all offspring} & 1 & 1 & 1 & 1 \\\\\\\\[0.2em] \\text{Total probability of",
+            "error": "Ollama output was truncated. Retry with a shorter question.",
+            "kind": "ollama",
+            "metadata": {
+              "done": true,
+              "done_reason": "length",
+              "prompt_eval_count": 890,
+              "eval_count": 900,
+              "total_duration": 148491562200,
+              "load_duration": 9247511700,
+              "prompt_eval_duration": 26134632000,
+              "eval_duration": 112920944000,
+              "elapsed_seconds": 150.79087349993642,
+              "model": "qwen2.5:3b",
+              "options": {
+                "temperature": 0,
+                "seed": 42,
+                "num_ctx": 4096,
+                "num_predict": 900
+              },
+              "prompt_chars": 3754,
+              "queue_wait_seconds": 1.4199991710484028e-05
+            },
+            "issues": [
+              {
+                "code": "truncated",
+                "message": "The generated JSON hit its token limit. Use concise steps and preserve every requested final result."
+              }
+            ]
+          },
+          {
+            "attempt": 2,
+            "response": "{\"concept\": \"Mendelian segregation, equal gamete probabilities and complete dominance of T; recessive phenotype requires tt.\", \"steps\": [\"Parental alleles: T, t and T, t; each parental allele entry has probability one half.\", \"Combine one allele from each parent; the four equally likely cells are TT, Tt, Tt, tt.\", \"Count genotype classes in the stated order, then combine dominant homozygotes and heterozygotes for the dominant phenotype.\", \"The recessive phenotype requires tt; its expected probability is 25%. These are probabilities, not guaranteed family counts.\", \"Count the four cells in TT:Tt:tt order: 1:2:1.\", \"The recessive phenotype has 1 of 4 equally likely combinations: 1/4 = 0.25 = 25%. The other 3/4 combinations express the dominant phenotype under complete dominance.\"], \"final_answer\": \"Computed results for every requested output:\", \"outputs\": {\"phenotype_ratio\": \"Dominant:recessive = 3:1, assuming complete dominance.\", \"genotype_ratio\": \"TT:Tt:tt = 1:2:1\", \"recessive_probability\": \"Recessive offspring (tt): 25%.\", \"punnett_square\": \"| | T | t |\\n|---|---|---|\\n| T | TT | Tt |\\n| t | Tt | tt |\"}, \"status\": \"ok\", \"uncertainty\": \"A deterministic calculation replaced the failed model draft; its scope and assumptions are stated.\"}",
+            "error": null,
+            "kind": "deterministic_reference",
+            "metadata": {},
+            "issues": []
+          }
+        ],
+        "answer_source": "Ollama with bounded verification/repair",
+        "learning_assumptions": [
+          "One autosomal biallelic locus; equal segregation; uppercase allele is dominant; no viability or penetrance effects.",
+          "Probabilities are expectations, not guaranteed counts in four offspring."
+        ],
+        "question_type": "genetics",
+        "requested_outputs": [
+          {
+            "id": "genotype_ratio",
+            "request": "Genotype ratio"
+          },
+          {
+            "id": "phenotype_ratio",
+            "request": "Phenotype ratio under complete dominance"
+          },
+          {
+            "id": "recessive_probability",
+            "request": "Recessive offspring probability"
+          },
+          {
+            "id": "punnett_square",
+            "request": "Punnett square"
+          }
+        ],
+        "reference_notes": [
+          {
+            "id": "monohybrid_segregation_v1",
+            "fact": "For a single autosomal locus with equal segregation, form offspring by combining each parental allele. Phenotypes additionally require a dominance model: under complete dominance, heterozygotes express the dominant trait. State this assumption and the mapping of alleles to named traits. Ratios are expected probabilities, not guaranteed counts in a small family.",
+            "sources": [
+              {
+                "title": "OpenStax: laws of inheritance",
+                "url": "https://openstax.org/books/concepts-biology/pages/8-2-laws-of-inheritance"
+              }
+            ]
+          }
+        ],
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "monohybrid",
+            "validated visual facts"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "visual_reference": {
+          "question_sha256": "dfc3fa0515ca4d8faf35760ef87dcd1df120e0ad7770ef8d4fe1565a4da3e9ed",
+          "spec": "{\"assumptions\": [\"One autosomal biallelic locus; equal segregation; uppercase allele is dominant; no viability or penetrance effects.\", \"Probabilities are expectations, not guaranteed counts in four offspring.\"], \"caption\": \"Four equally likely allele combinations determine genotype probabilities; phenotype probabilities additionally use complete dominance.\", \"kind\": \"punnett\", \"payload\": \"{\\\"parents\\\": [\\\"Tt\\\", \\\"Tt\\\"]}\", \"sources\": [], \"title\": \"Monohybrid cross: Tt \\u00d7 Tt\"}",
+          "facts": {
+            "cells": [
+              "TT",
+              "Tt",
+              "Tt",
+              "tt"
+            ],
+            "labels": [
+              "TT",
+              "Tt",
+              "tt"
+            ],
+            "genotypes": [
+              0.25,
+              0.5,
+              0.25
+            ],
+            "phenotypes": [
+              0.75,
+              0.25
+            ]
+          }
+        },
+        "timings": {
+          "generation_ms": 150791.95440013427,
+          "verification_ms": 44.31429994292557,
+          "setup_ms": 18.149000010453165,
+          "answer_total_ms": 150858.6515999632
+        }
+      },
+      "final_checks": {
+        "checks": {
+          "requested_results": {
+            "checked": true,
+            "covered": [
+              "genotype_ratio",
+              "phenotype_ratio",
+              "recessive_probability",
+              "punnett_square"
+            ],
+            "requested": [
+              "genotype_ratio",
+              "phenotype_ratio",
+              "recessive_probability",
+              "punnett_square"
+            ],
+            "issues": [],
+            "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+          },
+          "task_results": {
+            "checks": {
+              "concepts": {
+                "checked": false,
+                "valid": true,
+                "issues": [],
+                "topics": [],
+                "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+              },
+              "quantity_equalities": {
+                "checked": false,
+                "valid": true,
+                "checks": [],
+                "issues": [],
+                "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+              },
+              "monohybrid": {
+                "checked": true,
+                "valid": true,
+                "checks": [
+                  {
+                    "task_id": "genotype_ratio",
+                    "valid": true,
+                    "expected": [
+                      1,
+                      2,
+                      1
+                    ],
+                    "actual": [
+                      [
+                        1,
+                        2,
+                        1
+                      ]
+                    ]
+                  },
+                  {
+                    "task_id": "phenotype_ratio",
+                    "valid": true,
+                    "expected": [
+                      3,
+                      1
+                    ],
+                    "actual": [
+                      [
+                        3,
+                        1
+                      ]
+                    ]
+                  },
+                  {
+                    "task_id": "recessive_probability",
+                    "valid": true,
+                    "expected": 0.25,
+                    "actual": [
+                      0.25
+                    ]
+                  },
+                  {
+                    "task_id": "punnett_square",
+                    "valid": true,
+                    "expected": [
+                      "TT",
+                      "Tt",
+                      "Tt",
+                      "tt"
+                    ],
+                    "actual": [
+                      "TT",
+                      "Tt",
+                      "Tt",
+                      "tt"
+                    ]
+                  }
+                ],
+                "issues": [],
+                "assumptions": "Mendelian segregation, equal gamete probabilities and complete dominance of T; recessive phenotype requires tt.",
+                "coverage": "One autosomal locus under complete dominance and equal gamete probabilities; not non-Mendelian inheritance."
+              }
+            },
+            "issues": [],
+            "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+          },
+          "explicit_arithmetic": {
+            "checks": [],
+            "incorrect": false,
+            "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified."
+          },
+          "limited_scientific_claims": {
+            "reference_ids": [],
+            "issues": [],
+            "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+          },
+          "numerical_units": {
+            "checked": false,
+            "issues": []
+          },
+          "visual_facts": {
+            "checked": true,
+            "valid": true,
+            "issues": [],
+            "kind": "punnett",
+            "coverage": "Only the specified visual task and listed output facts are checked; full prose reasoning is not certified."
+          }
+        },
+        "detected_issues": [],
+        "automated_checks_failed": false,
+        "displayed_status": "ok",
+        "claimed_verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "monohybrid",
+            "validated visual facts"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "uncertainty_disclosed": true,
+        "educator_reviewed": false,
+        "full_reasoning_correctness": "not_assessed",
+        "hallucinated_facts": "Only explicit covered claims checked; unrecognized values/claims not assessed.",
+        "limitation": "Uses existing bounded validators; shared implementation is not an independent correctness oracle."
+      },
+      "raw_qwen_checks": {
+        "format_error": "Ollama returned malformed JSON. Retry the request.",
+        "educator_reviewed": false
+      },
+      "visual_status": "ready",
+      "visual_facts": {
+        "cells": [
+          "TT",
+          "Tt",
+          "Tt",
+          "tt"
+        ],
+        "labels": [
+          "TT",
+          "Tt",
+          "tt"
+        ],
+        "genotypes": [
+          0.25,
+          0.5,
+          0.25
+        ],
+        "phenotypes": [
+          0.75,
+          0.25
+        ]
+      },
+      "rendered_bytes": {
+        "png": 50287,
+        "svg": 47457
+      },
+      "seconds": 153.3010634999955,
+      "calls": 1
+    },
+    {
+      "id": "equilibrium",
+      "question": "At constant temperature, does increasing pressure change the equilibrium position and K for N2(g) + 3H2(g) ⇌ 2NH3(g)? Explain.",
+      "author_proposed_context": {
+        "subject": "Chemistry",
+        "chapter": "Equilibrium"
+      },
+      "context_provenance": "Diagnostic author expectations; not educator gold; never used for fitting.",
+      "classification": null,
+      "answer": {
+        "concept": "For a reaction involving gases, increasing pressure shifts the equilibrium position towards the side with fewer gas molecules, provided the number of moles of gas remains unchanged.",
+        "steps": [
+          "The given reaction is N₂(g) + 3H₂(g) ⇌ 2NH₃(g). The stoichiometric coefficients indicate that 1 mole of N₂(g) reacts with 3 moles of H₂(g) to produce 2 moles of NH₃(g).",
+          "When pressure is increased, the system tends to reduce the number of gas molecules to minimize the volume. In this case, the number of moles of gas remains unchanged (1 + 3 = 4 moles on the reactant side and 2 moles on the product side).",
+          "Since the number of moles of gas is not altered, the equilibrium position does not shift. The equilibrium constant K does not change because the ratio of the concentrations of products to reactants remains the same at the same temperature.",
+          "The equilibrium constant K is given by the ratio of the concentrations of the products to the concentrations of the reactants, each raised to their respective stoichiometric coefficients. Since the number of moles of gas is unchanged, the concentrations of the gases do not change, and thus K remains constant."
+        ],
+        "final_answer": "Increasing pressure does not change the equilibrium position or the equilibrium constant K for the reaction N₂(g) + 3H₂(g) ⇌ 2NH₃(g) at a constant temperature. The equilibrium position remains unchanged because the number of moles of gas is not altered.\n\n**Effect of the specified pressure/volume change on equilibrium position:**\n\nThe equilibrium position does not shift.\n\n**Effect on K at the stated temperature:**\n\nThe equilibrium constant K does not change.",
+        "uncertainty": "The assumption of ideal-gas behavior and isothermal conditions is critical for this conclusion. Non-ideal behavior or changes in temperature could affect the results. Limited checks applied: concepts. The complete explanation is not certified.",
+        "status": "ok",
+        "outputs": {
+          "equilibrium_position": "The equilibrium position does not shift.",
+          "equilibrium_constant": "The equilibrium constant K does not change."
+        },
+        "presentation_safety": {
+          "issues": []
+        },
+        "markdown": "### Concept\n\nFor a reaction involving gases, increasing pressure shifts the equilibrium position towards the side with fewer gas molecules, provided the number of moles of gas remains unchanged.\n\n### Step-by-step solution\n\n1. The given reaction is N₂(g) + 3H₂(g) ⇌ 2NH₃(g). The stoichiometric coefficients indicate that 1 mole of N₂(g) reacts with 3 moles of H₂(g) to produce 2 moles of NH₃(g).\n\n2. When pressure is increased, the system tends to reduce the number of gas molecules to minimize the volume. In this case, the number of moles of gas remains unchanged (1 + 3 = 4 moles on the reactant side and 2 moles on the product side).\n\n3. Since the number of moles of gas is not altered, the equilibrium position does not shift. The equilibrium constant K does not change because the ratio of the concentrations of products to reactants remains the same at the same temperature.\n\n4. The equilibrium constant K is given by the ratio of the concentrations of the products to the concentrations of the reactants, each raised to their respective stoichiometric coefficients. Since the number of moles of gas is unchanged, the concentrations of the gases do not change, and thus K remains constant.\n\n### Final answer\n\nIncreasing pressure does not change the equilibrium position or the equilibrium constant K for the reaction N₂(g) + 3H₂(g) ⇌ 2NH₃(g) at a constant temperature. The equilibrium position remains unchanged because the number of moles of gas is not altered.\n\n**Effect of the specified pressure/volume change on equilibrium position:**\n\nThe equilibrium position does not shift.\n\n**Effect on K at the stated temperature:**\n\nThe equilibrium constant K does not change.\n\n**Uncertainty:** The assumption of ideal-gas behavior and isothermal conditions is critical for this conclusion. Non-ideal behavior or changes in temperature could affect the results. Limited checks applied: concepts. The complete explanation is not certified.\n\n### Local reference context\n\n- [OpenStax: shifting equilibria](https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle)\n\nThese locally stored notes support specific concepts; they do not certify the complete generated answer.",
+        "math_validation": {
+          "checks": [],
+          "incorrect": false,
+          "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+          "task_check": {
+            "checked": false,
+            "reason": "No supported explicit polynomial derivative task."
+          },
+          "scalar_check": {
+            "checked": false,
+            "reason": "No supported unambiguous scalar calculation was recognized."
+          }
+        },
+        "fact_validation": {
+          "reference_ids": [],
+          "issues": [],
+          "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+        },
+        "presentation_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "completeness": {
+          "checked": true,
+          "covered": [
+            "equilibrium_position",
+            "equilibrium_constant"
+          ],
+          "requested": [
+            "equilibrium_position",
+            "equilibrium_constant"
+          ],
+          "issues": [],
+          "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+        },
+        "task_verification": {
+          "checks": {
+            "concepts": {
+              "checked": true,
+              "valid": true,
+              "issues": [],
+              "topics": [
+                "limited stoichiometry-to-thermochemistry claim screen",
+                "ideal-gas equilibrium at fixed temperature"
+              ],
+              "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+            },
+            "quantity_equalities": {
+              "checked": false,
+              "valid": true,
+              "checks": [],
+              "issues": [],
+              "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+            }
+          },
+          "issues": [],
+          "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+        },
+        "unit_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "visual_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "generation_trace": [
+          {
+            "attempt": 1,
+            "response": "{\n  \"concept\": \"For a reaction involving gases, increasing pressure shifts the equilibrium position towards the side with fewer gas molecules, provided the number of moles of gas remains unchanged.\",\n  \"steps\": [\n    \"The given reaction is N₂(g) + 3H₂(g) ⇌ 2NH₃(g). The stoichiometric coefficients indicate that 1 mole of N₂(g) reacts with 3 moles of H₂(g) to produce 2 moles of NH₃(g).\",\n    \"When pressure is increased, the system tends to reduce the number of gas molecules to minimize the volume. In this case, the number of moles of gas remains unchanged (1 + 3 = 4 moles on the reactant side and 2 moles on the product side).\",\n    \"Since the number of moles of gas is not altered, the equilibrium position does not shift. The equilibrium constant K does not change because the ratio of the concentrations of products to reactants remains the same at the same temperature.\",\n    \"The equilibrium constant K is given by the ratio of the concentrations of the products to the concentrations of the reactants, each raised to their respective stoichiometric coefficients. Since the number of moles of gas is unchanged, the concentrations of the gases do not change, and thus K remains constant.\"\n  ],\n  \"final_answer\": \"Increasing pressure does not change the equilibrium position or the equilibrium constant K for the reaction N₂(g) + 3H₂(g) ⇌ 2NH₃(g) at a constant temperature. The equilibrium position remains unchanged because the number of moles of gas is not altered.\",\n  \"uncertainty\": \"The assumption of ideal-gas behavior and isothermal conditions is critical for this conclusion. Non-ideal behavior or changes in temperature could affect the results.\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"equilibrium_position\": \"The equilibrium position does not shift.\",\n    \"equilibrium_constant\": \"The equilibrium constant K does not change.\"\n  }\n}",
+            "error": null,
+            "kind": "ollama",
+            "metadata": {
+              "done": true,
+              "done_reason": "stop",
+              "prompt_eval_count": 825,
+              "eval_count": 423,
+              "total_duration": 67168513000,
+              "load_duration": 56130900,
+              "prompt_eval_duration": 21703077000,
+              "eval_duration": 45212871000,
+              "elapsed_seconds": 69.25372109992895,
+              "model": "qwen2.5:3b",
+              "options": {
+                "temperature": 0,
+                "seed": 42,
+                "num_ctx": 4096,
+                "num_predict": 900
+              },
+              "prompt_chars": 3784,
+              "queue_wait_seconds": 0.00013449997641146183
+            },
+            "issues": []
+          }
+        ],
+        "answer_source": "Ollama with bounded verification/repair",
+        "question_type": "conceptual",
+        "requested_outputs": [
+          {
+            "id": "equilibrium_position",
+            "request": "Effect of the specified pressure/volume change on equilibrium position"
+          },
+          {
+            "id": "equilibrium_constant",
+            "request": "Effect on K at the stated temperature"
+          }
+        ],
+        "reference_notes": [
+          {
+            "id": "ideal_gas_equilibrium_pressure_v1",
+            "fact": "For standard school-level ideal-gas equilibria, K at a fixed temperature is unchanged by compression. Increasing pressure by reducing volume can shift composition toward the side with fewer gas molecules; equal gas mole counts give no such shift. Adding inert gas at fixed volume does not change reacting partial pressures. Distinguish equilibrium position, reaction quotient Q and equilibrium constant K; specify how pressure was changed.",
+            "sources": [
+              {
+                "title": "OpenStax: shifting equilibria",
+                "url": "https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle"
+              }
+            ]
+          }
+        ],
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "concepts"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "timings": {
+          "generation_ms": 69254.18339995667,
+          "verification_ms": 8.696299977600574,
+          "setup_ms": 18.384200055152178,
+          "answer_total_ms": 69281.60670003854
+        }
+      },
+      "final_checks": {
+        "checks": {
+          "requested_results": {
+            "checked": true,
+            "covered": [
+              "equilibrium_position",
+              "equilibrium_constant"
+            ],
+            "requested": [
+              "equilibrium_position",
+              "equilibrium_constant"
+            ],
+            "issues": [],
+            "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+          },
+          "task_results": {
+            "checks": {
+              "concepts": {
+                "checked": true,
+                "valid": true,
+                "issues": [],
+                "topics": [
+                  "limited stoichiometry-to-thermochemistry claim screen",
+                  "ideal-gas equilibrium at fixed temperature"
+                ],
+                "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+              },
+              "quantity_equalities": {
+                "checked": false,
+                "valid": true,
+                "checks": [],
+                "issues": [],
+                "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+              }
+            },
+            "issues": [],
+            "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+          },
+          "explicit_arithmetic": {
+            "checks": [
+              {
+                "equation": "1 + 3 = 4",
+                "valid": true,
+                "kind": "arithmetic"
+              }
+            ],
+            "incorrect": false,
+            "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified."
+          },
+          "limited_scientific_claims": {
+            "reference_ids": [],
+            "issues": [],
+            "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+          },
+          "numerical_units": {
+            "checked": false,
+            "issues": []
+          },
+          "visual_facts": {
+            "checked": false,
+            "issues": []
+          }
+        },
+        "detected_issues": [],
+        "automated_checks_failed": false,
+        "displayed_status": "ok",
+        "claimed_verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "concepts"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "uncertainty_disclosed": true,
+        "educator_reviewed": false,
+        "full_reasoning_correctness": "not_assessed",
+        "hallucinated_facts": "Only explicit covered claims checked; unrecognized values/claims not assessed.",
+        "limitation": "Uses existing bounded validators; shared implementation is not an independent correctness oracle."
+      },
+      "raw_qwen_checks": {
+        "checks": {
+          "requested_results": {
+            "checked": true,
+            "covered": [
+              "equilibrium_position",
+              "equilibrium_constant"
+            ],
+            "requested": [
+              "equilibrium_position",
+              "equilibrium_constant"
+            ],
+            "issues": [],
+            "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+          },
+          "task_results": {
+            "checks": {
+              "concepts": {
+                "checked": true,
+                "valid": true,
+                "issues": [],
+                "topics": [
+                  "limited stoichiometry-to-thermochemistry claim screen",
+                  "ideal-gas equilibrium at fixed temperature"
+                ],
+                "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+              },
+              "quantity_equalities": {
+                "checked": false,
+                "valid": true,
+                "checks": [],
+                "issues": [],
+                "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+              }
+            },
+            "issues": [],
+            "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+          },
+          "explicit_arithmetic": {
+            "checks": [
+              {
+                "equation": "1 + 3 = 4",
+                "valid": true,
+                "kind": "arithmetic"
+              }
+            ],
+            "incorrect": false,
+            "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified."
+          },
+          "limited_scientific_claims": {
+            "reference_ids": [],
+            "issues": [],
+            "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+          },
+          "numerical_units": {
+            "checked": false,
+            "issues": []
+          },
+          "visual_facts": {
+            "checked": false,
+            "issues": []
+          }
+        },
+        "detected_issues": [],
+        "automated_checks_failed": false,
+        "displayed_status": "ok",
+        "claimed_verification": null,
+        "uncertainty_disclosed": true,
+        "educator_reviewed": false,
+        "full_reasoning_correctness": "not_assessed",
+        "hallucinated_facts": "Only explicit covered claims checked; unrecognized values/claims not assessed.",
+        "limitation": "Uses existing bounded validators; shared implementation is not an independent correctness oracle."
+      },
+      "visual_status": "ready",
+      "visual_facts": {
+        "reactants": [
+          {
+            "formula": "N2",
+            "coefficient": 1,
+            "state": "g"
+          },
+          {
+            "formula": "H2",
+            "coefficient": 3,
+            "state": "g"
+          }
+        ],
+        "products": [
+          {
+            "formula": "NH3",
+            "coefficient": 2,
+            "state": "g"
+          }
+        ],
+        "atoms": {
+          "N": 2,
+          "H": 6
+        }
+      },
+      "rendered_bytes": {
+        "png": 36635,
+        "svg": 38592
+      },
+      "seconds": 71.18029799999204,
+      "calls": 1
+    },
+    {
+      "id": "dna",
+      "question": "Compare DNA replication and transcription: identify the template and product of each process.",
+      "author_proposed_context": {
+        "subject": "Biology",
+        "chapter": "Molecular Basis of Inheritance"
+      },
+      "context_provenance": "Diagnostic author expectations; not educator gold; never used for fitting.",
+      "classification": null,
+      "answer": {
+        "concept": "Standard DNA replication produces two double-stranded DNA molecules, each with one parental and one newly synthesized strand. Transcription uses a DNA template to synthesize RNA, including mRNA, rRNA or tRNA depending on the gene. Transcription does not directly produce protein; translation produces a polypeptide using mRNA.",
+        "steps": [
+          "For DNA replication, the template strand is unwound and the complementary strand is synthesized, resulting in two double-stranded DNA molecules. The product of DNA replication is two double-stranded DNA molecules.",
+          "For transcription, the DNA template strand is used to synthesize RNA. The RNA product can be mRNA, rRNA, or tRNA, depending on the gene. The product of transcription is RNA molecules."
+        ],
+        "final_answer": "The product of DNA replication is two double-stranded DNA molecules. The product of transcription is RNA molecules, including mRNA, rRNA, or tRNA depending on the gene.",
+        "uncertainty": "Limited checks applied: concepts. The complete explanation is not certified.",
+        "status": "ok",
+        "outputs": {
+          "replication_product": "two double-stranded DNA molecules",
+          "transcription_product": "RNA molecules, including mRNA, rRNA, or tRNA depending on the gene"
+        },
+        "presentation_safety": {
+          "issues": []
+        },
+        "markdown": "### Concept\n\nStandard DNA replication produces two double-stranded DNA molecules, each with one parental and one newly synthesized strand. Transcription uses a DNA template to synthesize RNA, including mRNA, rRNA or tRNA depending on the gene. Transcription does not directly produce protein; translation produces a polypeptide using mRNA.\n\n### Step-by-step solution\n\n1. For DNA replication, the template strand is unwound and the complementary strand is synthesized, resulting in two double-stranded DNA molecules. The product of DNA replication is two double-stranded DNA molecules.\n\n2. For transcription, the DNA template strand is used to synthesize RNA. The RNA product can be mRNA, rRNA, or tRNA, depending on the gene. The product of transcription is RNA molecules.\n\n### Final answer\n\nThe product of DNA replication is two double-stranded DNA molecules. The product of transcription is RNA molecules, including mRNA, rRNA, or tRNA depending on the gene.\n\n**Uncertainty:** Limited checks applied: concepts. The complete explanation is not certified.\n\n### Local reference context\n\n- [OpenStax: DNA replication](https://openstax.org/books/concepts-biology/pages/9-2-dna-replication)\n- [OpenStax: nucleic acids](https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids)\n\nThese locally stored notes support specific concepts; they do not certify the complete generated answer.",
+        "math_validation": {
+          "checks": [],
+          "incorrect": false,
+          "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+          "task_check": {
+            "checked": false,
+            "reason": "No supported explicit polynomial derivative task."
+          },
+          "scalar_check": {
+            "checked": false,
+            "reason": "No supported unambiguous scalar calculation was recognized."
+          }
+        },
+        "fact_validation": {
+          "reference_ids": [],
+          "issues": [],
+          "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+        },
+        "presentation_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "completeness": {
+          "checked": true,
+          "covered": [
+            "replication_product",
+            "transcription_product"
+          ],
+          "requested": [
+            "replication_product",
+            "transcription_product"
+          ],
+          "issues": [],
+          "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+        },
+        "task_verification": {
+          "checks": {
+            "concepts": {
+              "checked": true,
+              "valid": true,
+              "issues": [],
+              "topics": [
+                "standard DNA replication and transcription products"
+              ],
+              "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+            },
+            "quantity_equalities": {
+              "checked": false,
+              "valid": true,
+              "checks": [],
+              "issues": [],
+              "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+            }
+          },
+          "issues": [],
+          "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+        },
+        "unit_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "visual_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "generation_trace": [
+          {
+            "attempt": 1,
+            "response": "{\n  \"concept\": \"Standard DNA replication produces two double-stranded DNA molecules, each with one parental and one newly synthesized strand. Transcription uses a DNA template to synthesize RNA, including mRNA, rRNA or tRNA depending on the gene. Transcription does not directly produce protein; translation produces a polypeptide using mRNA.\",\n  \"steps\": [\n    \"For DNA replication, the template strand is unwound and the complementary strand is synthesized, resulting in two double-stranded DNA molecules. The product of DNA replication is two double-stranded DNA molecules.\",\n    \"For transcription, the DNA template strand is used to synthesize RNA. The RNA product can be mRNA, rRNA, or tRNA, depending on the gene. The product of transcription is RNA molecules.\"\n  ],\n  \"final_answer\": \"The product of DNA replication is two double-stranded DNA molecules. The product of transcription is RNA molecules, including mRNA, rRNA, or tRNA depending on the gene.\",\n  \"uncertainty\": \"\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"replication_product\": \"two double-stranded DNA molecules\",\n    \"transcription_product\": \"RNA molecules, including mRNA, rRNA, or tRNA depending on the gene\"\n  }\n}",
+            "error": null,
+            "kind": "ollama",
+            "metadata": {
+              "done": true,
+              "done_reason": "stop",
+              "prompt_eval_count": 641,
+              "eval_count": 260,
+              "total_duration": 52346131600,
+              "load_duration": 46722100,
+              "prompt_eval_duration": 15546288000,
+              "eval_duration": 25054831000,
+              "elapsed_seconds": 54.41265650000423,
+              "model": "qwen2.5:3b",
+              "options": {
+                "temperature": 0,
+                "seed": 42,
+                "num_ctx": 4096,
+                "num_predict": 900
+              },
+              "prompt_chars": 3080,
+              "queue_wait_seconds": 1.719989813864231e-05
+            },
+            "issues": []
+          }
+        ],
+        "answer_source": "Ollama with bounded verification/repair",
+        "question_type": "conceptual",
+        "requested_outputs": [
+          {
+            "id": "replication_product",
+            "request": "Product of DNA replication"
+          },
+          {
+            "id": "transcription_product",
+            "request": "Product of transcription"
+          }
+        ],
+        "reference_notes": [
+          {
+            "id": "replication_transcription_products_v1",
+            "fact": "Standard DNA replication produces two double-stranded DNA molecules, each with one parental and one newly synthesized strand. Transcription uses a DNA template to synthesize RNA, including mRNA, rRNA or tRNA depending on the gene. Transcription does not directly produce protein; translation produces a polypeptide using mRNA. Do not describe replication as production of two RNA molecules.",
+            "sources": [
+              {
+                "title": "OpenStax: DNA replication",
+                "url": "https://openstax.org/books/concepts-biology/pages/9-2-dna-replication"
+              },
+              {
+                "title": "OpenStax: nucleic acids",
+                "url": "https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids"
+              }
+            ]
+          }
+        ],
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "concepts"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "timings": {
+          "generation_ms": 54413.11229998246,
+          "verification_ms": 5.6752999080345035,
+          "setup_ms": 4.523099982179701,
+          "answer_total_ms": 54423.569199978374
+        }
+      },
+      "final_checks": {
+        "checks": {
+          "requested_results": {
+            "checked": true,
+            "covered": [
+              "replication_product",
+              "transcription_product"
+            ],
+            "requested": [
+              "replication_product",
+              "transcription_product"
+            ],
+            "issues": [],
+            "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+          },
+          "task_results": {
+            "checks": {
+              "concepts": {
+                "checked": true,
+                "valid": true,
+                "issues": [],
+                "topics": [
+                  "standard DNA replication and transcription products"
+                ],
+                "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+              },
+              "quantity_equalities": {
+                "checked": false,
+                "valid": true,
+                "checks": [],
+                "issues": [],
+                "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+              }
+            },
+            "issues": [],
+            "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+          },
+          "explicit_arithmetic": {
+            "checks": [],
+            "incorrect": false,
+            "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified."
+          },
+          "limited_scientific_claims": {
+            "reference_ids": [],
+            "issues": [],
+            "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+          },
+          "numerical_units": {
+            "checked": false,
+            "issues": []
+          },
+          "visual_facts": {
+            "checked": false,
+            "issues": []
+          }
+        },
+        "detected_issues": [],
+        "automated_checks_failed": false,
+        "displayed_status": "ok",
+        "claimed_verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "concepts"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "uncertainty_disclosed": true,
+        "educator_reviewed": false,
+        "full_reasoning_correctness": "not_assessed",
+        "hallucinated_facts": "Only explicit covered claims checked; unrecognized values/claims not assessed.",
+        "limitation": "Uses existing bounded validators; shared implementation is not an independent correctness oracle."
+      },
+      "raw_qwen_checks": {
+        "checks": {
+          "requested_results": {
+            "checked": true,
+            "covered": [
+              "replication_product",
+              "transcription_product"
+            ],
+            "requested": [
+              "replication_product",
+              "transcription_product"
+            ],
+            "issues": [],
+            "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+          },
+          "task_results": {
+            "checks": {
+              "concepts": {
+                "checked": true,
+                "valid": true,
+                "issues": [],
+                "topics": [
+                  "standard DNA replication and transcription products"
+                ],
+                "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+              },
+              "quantity_equalities": {
+                "checked": false,
+                "valid": true,
+                "checks": [],
+                "issues": [],
+                "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+              }
+            },
+            "issues": [],
+            "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+          },
+          "explicit_arithmetic": {
+            "checks": [],
+            "incorrect": false,
+            "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified."
+          },
+          "limited_scientific_claims": {
+            "reference_ids": [],
+            "issues": [],
+            "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+          },
+          "numerical_units": {
+            "checked": false,
+            "issues": []
+          },
+          "visual_facts": {
+            "checked": false,
+            "issues": []
+          }
+        },
+        "detected_issues": [],
+        "automated_checks_failed": false,
+        "displayed_status": "ok",
+        "claimed_verification": null,
+        "uncertainty_disclosed": false,
+        "educator_reviewed": false,
+        "full_reasoning_correctness": "not_assessed",
+        "hallucinated_facts": "Only explicit covered claims checked; unrecognized values/claims not assessed.",
+        "limitation": "Uses existing bounded validators; shared implementation is not an independent correctness oracle."
+      },
+      "visual_status": "ready",
+      "visual_facts": {},
+      "rendered_bytes": {
+        "png": 34352,
+        "svg": 33715
+      },
+      "seconds": 54.92451189993881,
+      "calls": 1
+    },
+    {
+      "id": "sql",
+      "question": "Write an SQL query to find departments with more than three employees and display each department name and its average salary, ordered by average salary descending. Assume a table employees(department, salary).",
+      "author_proposed_context": {
+        "subject": "Computer Science",
+        "chapter": "SQL"
+      },
+      "context_provenance": "Diagnostic author expectations; not educator gold; never used for fitting.",
+      "classification": null,
+      "answer": {
+        "concept": "Write an SQL query to find departments with more than three employees and display each department name and its average salary, ordered by average salary descending. Assume a table employees(department, salary).",
+        "steps": [
+          "Identify the table: The table name is 'employees'.",
+          "Projection: We need to project the department name and the average salary of each department.",
+          "Grouping: We need to group the results by department name.",
+          "Filtering: We need to filter departments with more than three employees and order the results by the average salary in descending order."
+        ],
+        "final_answer": "sql_code_format\nSELECT department, AVG(salary) AS avg_salary\nFROM employees\nGROUP BY department\nHAVING COUNT(department) > 3\nORDER BY avg_salary DESC;",
+        "uncertainty": "Unresolved after one bounded correction attempt: Put the runnable final SQL query in a fenced sql code block. End the statement with a semicolon, not an English sentence period. Keep explanation and punctuation outside code. Preserve one complete SQL query in the final answer. SQL result semantics were not independently verified for this request.",
+        "status": "uncertain",
+        "presentation_safety": {
+          "issues": []
+        },
+        "markdown": "### Concept\n\nWrite an SQL query to find departments with more than three employees and display each department name and its average salary, ordered by average salary descending. Assume a table employees(department, salary).\n\n### Step-by-step solution\n\n1. Identify the table: The table name is 'employees'.\n\n2. Projection: We need to project the department name and the average salary of each department.\n\n3. Grouping: We need to group the results by department name.\n\n4. Filtering: We need to filter departments with more than three employees and order the results by the average salary in descending order.\n\n### Final answer\n\nsql_code_format\nSELECT department, AVG(salary) AS avg_salary\nFROM employees\nGROUP BY department\nHAVING COUNT(department) > 3\nORDER BY avg_salary DESC;\n\n**Uncertainty:** Unresolved after one bounded correction attempt: Put the runnable final SQL query in a fenced sql code block. End the statement with a semicolon, not an English sentence period. Keep explanation and punctuation outside code. Preserve one complete SQL query in the final answer. SQL result semantics were not independently verified for this request.",
+        "math_validation": {
+          "checks": [],
+          "incorrect": false,
+          "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+          "task_check": {
+            "checked": false,
+            "reason": "No supported explicit polynomial derivative task."
+          },
+          "scalar_check": {
+            "checked": false,
+            "reason": "No supported unambiguous scalar calculation was recognized."
+          }
+        },
+        "fact_validation": {
+          "reference_ids": [],
+          "issues": [],
+          "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+        },
+        "presentation_validation": {
+          "checked": true,
+          "issues": [
+            {
+              "code": "sql_code_format",
+              "message": "Put the runnable final SQL query in a fenced sql code block. End the statement with a semicolon, not an English sentence period. Keep explanation and punctuation outside code."
+            }
+          ],
+          "coverage": "Solution stages, math delimiters and SQL code formatting only; these do not certify concepts, reasoning or general code correctness."
+        },
+        "completeness": {
+          "checked": true,
+          "covered": [
+            "sql_query"
+          ],
+          "requested": [
+            "sql_query"
+          ],
+          "issues": [],
+          "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+        },
+        "task_verification": {
+          "checks": {
+            "concepts": {
+              "checked": false,
+              "valid": true,
+              "issues": [],
+              "topics": [],
+              "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+            },
+            "quantity_equalities": {
+              "checked": false,
+              "valid": true,
+              "checks": [],
+              "issues": [],
+              "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+            },
+            "sql": {
+              "checked": true,
+              "valid": false,
+              "issues": [
+                {
+                  "code": "sql_missing",
+                  "message": "Preserve one complete SQL query in the final answer."
+                }
+              ],
+              "coverage": "Restricted SQLite syntax/execution; semantic comparison only for recognized fixture tasks, on two finite datasets."
+            }
+          },
+          "issues": [
+            {
+              "code": "sql_missing",
+              "message": "Preserve one complete SQL query in the final answer."
+            }
+          ],
+          "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+        },
+        "unit_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "visual_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "quality_repair": {
+          "generation_attempts": 2,
+          "correction_attempts": 1,
+          "method": "ollama",
+          "initial_issues": [
+            {
+              "code": "sql_code_format",
+              "message": "Put the runnable final SQL query in a fenced sql code block. End the statement with a semicolon, not an English sentence period. Keep explanation and punctuation outside code."
+            },
+            {
+              "code": "sql_missing",
+              "message": "Preserve one complete SQL query in the final answer."
+            }
+          ],
+          "initial_response": "{\n  \"concept\": \"To find departments with more than three employees and display each department name and its average salary, ordered by average salary descending, given a table named `employees` with columns `department` and `salary`.\",\n  \"steps\": [\n    \"Identify the table and columns: The table is `employees` with columns `department` and `salary`.\",\n    \"Determine the need for grouping and aggregation: We need to group by `department` and calculate the average salary for each department.\",\n    \"Determine the need for filtering: We need to filter departments with more than three employees.\",\n    \"Determine the need for ordering: We need to order the results by the average salary in descending order.\",\n    \"Construct the SQL query: The query will use the `GROUP BY` clause to group by `department`, the `AVG(salary)` function to calculate the average salary, the `HAVING` clause to filter departments with more than three employees, and the `ORDER BY` clause to order the results by the average salary in descending order.\"\n  ],\n  \"final_answer\": \"$$\\\\text{SELECT department, AVG(salary) AS avg_salary FROM employees GROUP BY department HAVING COUNT(department) > 3 ORDER BY avg_salary DESC$$\",\n  \"uncertainty\": \"None\",\n  \"status\": \"ok\"\n}"
+        },
+        "generation_trace": [
+          {
+            "attempt": 1,
+            "response": "{\n  \"concept\": \"To find departments with more than three employees and display each department name and its average salary, ordered by average salary descending, given a table named `employees` with columns `department` and `salary`.\",\n  \"steps\": [\n    \"Identify the table and columns: The table is `employees` with columns `department` and `salary`.\",\n    \"Determine the need for grouping and aggregation: We need to group by `department` and calculate the average salary for each department.\",\n    \"Determine the need for filtering: We need to filter departments with more than three employees.\",\n    \"Determine the need for ordering: We need to order the results by the average salary in descending order.\",\n    \"Construct the SQL query: The query will use the `GROUP BY` clause to group by `department`, the `AVG(salary)` function to calculate the average salary, the `HAVING` clause to filter departments with more than three employees, and the `ORDER BY` clause to order the results by the average salary in descending order.\"\n  ],\n  \"final_answer\": \"$$\\\\text{SELECT department, AVG(salary) AS avg_salary FROM employees GROUP BY department HAVING COUNT(department) > 3 ORDER BY avg_salary DESC$$\",\n  \"uncertainty\": \"None\",\n  \"status\": \"ok\"\n}",
+            "error": null,
+            "kind": "ollama",
+            "metadata": {
+              "done": true,
+              "done_reason": "stop",
+              "prompt_eval_count": 507,
+              "eval_count": 279,
+              "total_duration": 50210876000,
+              "load_duration": 105433400,
+              "prompt_eval_duration": 11377197000,
+              "eval_duration": 26492606000,
+              "elapsed_seconds": 52.31391609995626,
+              "model": "qwen2.5:3b",
+              "options": {
+                "temperature": 0,
+                "seed": 42,
+                "num_ctx": 4096,
+                "num_predict": 900
+              },
+              "prompt_chars": 2430,
+              "queue_wait_seconds": 1.8600025214254856e-05
+            },
+            "issues": [
+              {
+                "code": "sql_code_format",
+                "message": "Put the runnable final SQL query in a fenced sql code block. End the statement with a semicolon, not an English sentence period. Keep explanation and punctuation outside code."
+              },
+              {
+                "code": "sql_missing",
+                "message": "Preserve one complete SQL query in the final answer."
+              }
+            ]
+          },
+          {
+            "attempt": 2,
+            "response": "{\n  \"concept\": \"Write an SQL query to find departments with more than three employees and display each department name and its average salary, ordered by average salary descending. Assume a table employees(department, salary).\",\n  \"steps\": [\n    \"Identify the table: The table name is 'employees'.\",\n    \"Projection: We need to project the department name and the average salary of each department.\",\n    \"Grouping: We need to group the results by department name.\",\n    \"Filtering: We need to filter departments with more than three employees and order the results by the average salary in descending order.\"\n  ],\n  \"final_answer\": \"sql_code_format\\nSELECT department, AVG(salary) AS avg_salary\\nFROM employees\\nGROUP BY department\\nHAVING COUNT(department) > 3\\nORDER BY avg_salary DESC;\",\n  \"uncertainty\": \"None\",\n  \"status\": \"ok\"\n}",
+            "error": null,
+            "kind": "ollama",
+            "metadata": {
+              "done": true,
+              "done_reason": "stop",
+              "prompt_eval_count": 601,
+              "eval_count": 188,
+              "total_duration": 31020200700,
+              "load_duration": 34372700,
+              "prompt_eval_duration": 2708088000,
+              "eval_duration": 18483528000,
+              "elapsed_seconds": 33.09162779990584,
+              "model": "qwen2.5:3b",
+              "options": {
+                "temperature": 0,
+                "seed": 42,
+                "num_ctx": 4096,
+                "num_predict": 900
+              },
+              "prompt_chars": 2882,
+              "queue_wait_seconds": 1.5900004655122757e-05
+            },
+            "issues": [
+              {
+                "code": "sql_code_format",
+                "message": "Put the runnable final SQL query in a fenced sql code block. End the statement with a semicolon, not an English sentence period. Keep explanation and punctuation outside code."
+              },
+              {
+                "code": "sql_missing",
+                "message": "Preserve one complete SQL query in the final answer."
+              }
+            ]
+          }
+        ],
+        "answer_source": "Ollama with bounded verification/repair",
+        "question_type": "sql",
+        "requested_outputs": [
+          {
+            "id": "sql_query",
+            "request": "Complete executable SQL query"
+          }
+        ],
+        "reference_notes": [],
+        "verification": {
+          "status": "failed",
+          "checks_applied": [
+            "sql"
+          ],
+          "issues": [
+            {
+              "code": "sql_code_format",
+              "message": "Put the runnable final SQL query in a fenced sql code block. End the statement with a semicolon, not an English sentence period. Keep explanation and punctuation outside code."
+            },
+            {
+              "code": "sql_missing",
+              "message": "Preserve one complete SQL query in the final answer."
+            }
+          ],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "timings": {
+          "generation_ms": 85406.38960001525,
+          "verification_ms": 7.2793998988345265,
+          "setup_ms": 2.693599904887378,
+          "answer_total_ms": 85416.75489989575
+        }
+      },
+      "final_checks": {
+        "checks": {
+          "requested_results": {
+            "checked": true,
+            "covered": [
+              "sql_query"
+            ],
+            "requested": [
+              "sql_query"
+            ],
+            "issues": [],
+            "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+          },
+          "task_results": {
+            "checks": {
+              "concepts": {
+                "checked": false,
+                "valid": true,
+                "issues": [],
+                "topics": [],
+                "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+              },
+              "quantity_equalities": {
+                "checked": false,
+                "valid": true,
+                "checks": [],
+                "issues": [],
+                "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+              },
+              "sql": {
+                "checked": true,
+                "valid": false,
+                "issues": [
+                  {
+                    "code": "sql_missing",
+                    "message": "Preserve one complete SQL query in the final answer."
+                  }
+                ],
+                "coverage": "Restricted SQLite syntax/execution; semantic comparison only for recognized fixture tasks, on two finite datasets."
+              }
+            },
+            "issues": [
+              {
+                "code": "sql_missing",
+                "message": "Preserve one complete SQL query in the final answer."
+              }
+            ],
+            "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+          },
+          "explicit_arithmetic": {
+            "checks": [],
+            "incorrect": false,
+            "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified."
+          },
+          "limited_scientific_claims": {
+            "reference_ids": [],
+            "issues": [],
+            "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+          },
+          "numerical_units": {
+            "checked": false,
+            "issues": []
+          },
+          "visual_facts": {
+            "checked": false,
+            "issues": []
+          }
+        },
+        "detected_issues": [
+          {
+            "code": "sql_missing",
+            "message": "Preserve one complete SQL query in the final answer."
+          }
+        ],
+        "automated_checks_failed": true,
+        "displayed_status": "uncertain",
+        "claimed_verification": {
+          "status": "failed",
+          "checks_applied": [
+            "sql"
+          ],
+          "issues": [
+            {
+              "code": "sql_code_format",
+              "message": "Put the runnable final SQL query in a fenced sql code block. End the statement with a semicolon, not an English sentence period. Keep explanation and punctuation outside code."
+            },
+            {
+              "code": "sql_missing",
+              "message": "Preserve one complete SQL query in the final answer."
+            }
+          ],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "uncertainty_disclosed": true,
+        "educator_reviewed": false,
+        "full_reasoning_correctness": "not_assessed",
+        "hallucinated_facts": "Only explicit covered claims checked; unrecognized values/claims not assessed.",
+        "limitation": "Uses existing bounded validators; shared implementation is not an independent correctness oracle."
+      },
+      "raw_qwen_checks": {
+        "checks": {
+          "requested_results": {
+            "checked": true,
+            "covered": [
+              "sql_query"
+            ],
+            "requested": [
+              "sql_query"
+            ],
+            "issues": [],
+            "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+          },
+          "task_results": {
+            "checks": {
+              "concepts": {
+                "checked": false,
+                "valid": true,
+                "issues": [],
+                "topics": [],
+                "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+              },
+              "quantity_equalities": {
+                "checked": false,
+                "valid": true,
+                "checks": [],
+                "issues": [],
+                "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+              },
+              "sql": {
+                "checked": true,
+                "valid": false,
+                "issues": [
+                  {
+                    "code": "sql_missing",
+                    "message": "Preserve one complete SQL query in the final answer."
+                  }
+                ],
+                "coverage": "Restricted SQLite syntax/execution; semantic comparison only for recognized fixture tasks, on two finite datasets."
+              }
+            },
+            "issues": [
+              {
+                "code": "sql_missing",
+                "message": "Preserve one complete SQL query in the final answer."
+              }
+            ],
+            "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+          },
+          "explicit_arithmetic": {
+            "checks": [],
+            "incorrect": false,
+            "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified."
+          },
+          "limited_scientific_claims": {
+            "reference_ids": [],
+            "issues": [],
+            "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+          },
+          "numerical_units": {
+            "checked": false,
+            "issues": []
+          },
+          "visual_facts": {
+            "checked": false,
+            "issues": []
+          }
+        },
+        "detected_issues": [
+          {
+            "code": "sql_missing",
+            "message": "Preserve one complete SQL query in the final answer."
+          }
+        ],
+        "automated_checks_failed": true,
+        "displayed_status": "ok",
+        "claimed_verification": null,
+        "uncertainty_disclosed": false,
+        "educator_reviewed": false,
+        "full_reasoning_correctness": "not_assessed",
+        "hallucinated_facts": "Only explicit covered claims checked; unrecognized values/claims not assessed.",
+        "limitation": "Uses existing bounded validators; shared implementation is not an independent correctness oracle."
+      },
+      "visual_status": "not_needed",
+      "seconds": 85.4199793000007,
+      "calls": 2
+    },
+    {
+      "id": "missing_sort",
+      "question": "Visualize bubble sort and move the sorting slider.",
+      "author_proposed_context": {
+        "subject": "Computer Science",
+        "chapter": "Algorithms"
+      },
+      "context_provenance": "Diagnostic author expectations; not educator gold; never used for fitting.",
+      "classification": null,
+      "answer": {
+        "concept": "This request needs clarification.",
+        "steps": [
+          "Provide a complete educational question, including relevant values and context."
+        ],
+        "final_answer": "Please supply exactly one numeric input array in square brackets (and a target for binary search). No array has been assumed. Input validation: Supply exactly one numeric array in square brackets (maximum 16 entries).",
+        "uncertainty": "Please supply exactly one numeric input array in square brackets (and a target for binary search). No array has been assumed. Input validation: Supply exactly one numeric array in square brackets (maximum 16 entries).",
+        "status": "insufficient_information",
+        "markdown": "### Concept\n\nThis request needs clarification.\n\n### Step-by-step solution\n\n1. Provide a complete educational question, including relevant values and context.\n\n### Final answer\n\nPlease supply exactly one numeric input array in square brackets (and a target for binary search). No array has been assumed. Input validation: Supply exactly one numeric array in square brackets (maximum 16 entries).\n\n**Uncertainty:** Please supply exactly one numeric input array in square brackets (and a target for binary search). No array has been assumed. Input validation: Supply exactly one numeric array in square brackets (maximum 16 entries).",
+        "math_validation": {
+          "checks": [],
+          "incorrect": false,
+          "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified."
+        },
+        "quality_repair": {
+          "generation_attempts": 0,
+          "correction_attempts": 0,
+          "initial_issues": []
+        },
+        "preflight": {
+          "matched": true,
+          "visual_inputs": true,
+          "reason": "Supply exactly one numeric array in square brackets (maximum 16 entries)."
+        },
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "No completed solution claimed; required visual inputs are missing or invalid."
+        }
+      },
+      "final_checks": {
+        "missing_input_behavior": "passed",
+        "educator_reviewed": false,
+        "full_reasoning_correctness": "not_assessed"
+      },
+      "visual_status": "unsupported",
+      "seconds": 0.0028768000192940235,
+      "calls": 0
+    },
+    {
+      "id": "missing_energy",
+      "question": "Show the reaction-energy diagram with supplied energy values.",
+      "author_proposed_context": {
+        "subject": "Chemistry",
+        "chapter": "Thermodynamics"
+      },
+      "context_provenance": "Diagnostic author expectations; not educator gold; never used for fitting.",
+      "classification": null,
+      "answer": {
+        "concept": "This request needs clarification.",
+        "steps": [
+          "Provide a complete educational question, including relevant values and context."
+        ],
+        "final_answer": "Please supply numeric reactant, product and transition-state energies, each in kJ/mol. All three are required; no energy values have been assumed. Input validation: Give reactant, product and transition-state energies explicitly in kJ/mol, e.g. reactants=10 kJ/mol.",
+        "uncertainty": "Please supply numeric reactant, product and transition-state energies, each in kJ/mol. All three are required; no energy values have been assumed. Input validation: Give reactant, product and transition-state energies explicitly in kJ/mol, e.g. reactants=10 kJ/mol.",
+        "status": "insufficient_information",
+        "markdown": "### Concept\n\nThis request needs clarification.\n\n### Step-by-step solution\n\n1. Provide a complete educational question, including relevant values and context.\n\n### Final answer\n\nPlease supply numeric reactant, product and transition-state energies, each in kJ/mol. All three are required; no energy values have been assumed. Input validation: Give reactant, product and transition-state energies explicitly in kJ/mol, e.g. reactants=10 kJ/mol.\n\n**Uncertainty:** Please supply numeric reactant, product and transition-state energies, each in kJ/mol. All three are required; no energy values have been assumed. Input validation: Give reactant, product and transition-state energies explicitly in kJ/mol, e.g. reactants=10 kJ/mol.",
+        "math_validation": {
+          "checks": [],
+          "incorrect": false,
+          "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified."
+        },
+        "quality_repair": {
+          "generation_attempts": 0,
+          "correction_attempts": 0,
+          "initial_issues": []
+        },
+        "preflight": {
+          "matched": true,
+          "visual_inputs": true,
+          "reason": "Give reactant, product and transition-state energies explicitly in kJ/mol, e.g. reactants=10 kJ/mol."
+        },
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "No completed solution claimed; required visual inputs are missing or invalid."
+        }
+      },
+      "final_checks": {
+        "missing_input_behavior": "passed",
+        "educator_reviewed": false,
+        "full_reasoning_correctness": "not_assessed"
+      },
+      "visual_status": "unsupported",
+      "seconds": 0.0018404999282211065,
+      "calls": 0
+    }
+  ],
+  "calls": [
+    {
+      "answer": true,
+      "seconds": 150.7914926999947,
+      "metadata": {
+        "done": true,
+        "done_reason": "length",
+        "prompt_eval_count": 890,
+        "eval_count": 900,
+        "total_duration": 148491562200,
+        "load_duration": 9247511700,
+        "prompt_eval_duration": 26134632000,
+        "eval_duration": 112920944000,
+        "elapsed_seconds": 150.79087349993642,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 900
+        },
+        "prompt_chars": 3754,
+        "queue_wait_seconds": 1.4199991710484028e-05
+      }
+    },
+    {
+      "answer": true,
+      "seconds": 69.25414040009491,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 825,
+        "eval_count": 423,
+        "total_duration": 67168513000,
+        "load_duration": 56130900,
+        "prompt_eval_duration": 21703077000,
+        "eval_duration": 45212871000,
+        "elapsed_seconds": 69.25372109992895,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 900
+        },
+        "prompt_chars": 3784,
+        "queue_wait_seconds": 0.00013449997641146183
+      }
+    },
+    {
+      "answer": true,
+      "seconds": 54.413076099939644,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 641,
+        "eval_count": 260,
+        "total_duration": 52346131600,
+        "load_duration": 46722100,
+        "prompt_eval_duration": 15546288000,
+        "eval_duration": 25054831000,
+        "elapsed_seconds": 54.41265650000423,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 900
+        },
+        "prompt_chars": 3080,
+        "queue_wait_seconds": 1.719989813864231e-05
+      }
+    },
+    {
+      "answer": true,
+      "seconds": 52.31431010004599,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 507,
+        "eval_count": 279,
+        "total_duration": 50210876000,
+        "load_duration": 105433400,
+        "prompt_eval_duration": 11377197000,
+        "eval_duration": 26492606000,
+        "elapsed_seconds": 52.31391609995626,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 900
+        },
+        "prompt_chars": 2430,
+        "queue_wait_seconds": 1.8600025214254856e-05
+      }
+    },
+    {
+      "answer": true,
+      "seconds": 33.09202570002526,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 601,
+        "eval_count": 188,
+        "total_duration": 31020200700,
+        "load_duration": 34372700,
+        "prompt_eval_duration": 2708088000,
+        "eval_duration": 18483528000,
+        "elapsed_seconds": 33.09162779990584,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 900
+        },
+        "prompt_chars": 2882,
+        "queue_wait_seconds": 1.5900004655122757e-05
+      }
+    }
+  ],
+  "evaluator_sha256": "3f3429809280b2d4905deb42abeb222e77a9e13ac45998d3780c76664b95dc7f",
+  "cases_sha256": "3f94bb9bbf8dbedc2cea240cea2bd48bb4b13988688043c06fb9248d03bedb7a"
+}

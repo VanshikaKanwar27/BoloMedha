@@ -1,0 +1,513 @@
+[
+  {
+    "key": "brain",
+    "seconds": 1.940086299990071,
+    "selected": [
+      "Frontal lobe",
+      "Cerebellum"
+    ],
+    "unresolved_references": [],
+    "png_bytes": 294577,
+    "svg_bytes": 435407
+  },
+  {
+    "key": "brain_sagittal",
+    "seconds": 1.1232140000211075,
+    "selected": [
+      "Thalamus",
+      "Hypothalamus",
+      "Pons"
+    ],
+    "unresolved_references": [],
+    "png_bytes": 185470,
+    "svg_bytes": 159444
+  },
+  {
+    "key": "digestive",
+    "seconds": 2.4053321999963373,
+    "selected": [
+      "Stomach"
+    ],
+    "unresolved_references": [],
+    "png_bytes": 439552,
+    "svg_bytes": 307617
+  },
+  {
+    "key": "respiratory",
+    "seconds": 2.4819390999909956,
+    "selected": [
+      "Trachea"
+    ],
+    "unresolved_references": [],
+    "png_bytes": 616819,
+    "svg_bytes": 269585
+  },
+  {
+    "key": "skeletal",
+    "seconds": 1.847516599984374,
+    "selected": [
+      "Femur"
+    ],
+    "unresolved_references": [],
+    "png_bytes": 703134,
+    "svg_bytes": 867441
+  },
+  {
+    "key": "eye",
+    "seconds": 1.6013741999922786,
+    "selected": [
+      "Lens"
+    ],
+    "unresolved_references": [
+      "radialGradient2041"
+    ],
+    "png_bytes": 632329,
+    "svg_bytes": 251244
+  },
+  {
+    "key": "nephron",
+    "seconds": 1.6781810999964364,
+    "selected": [
+      "Glomerulus"
+    ],
+    "unresolved_references": [],
+    "png_bytes": 379169,
+    "svg_bytes": 100834
+  },
+  {
+    "key": "animal_cell",
+    "seconds": 0.6463985999871511,
+    "selected": [
+      "Nucleus"
+    ],
+    "unresolved_references": [],
+    "png_bytes": 281648,
+    "svg_bytes": 157048
+  },
+  {
+    "key": "plant_cell",
+    "seconds": 0.5455838999769185,
+    "selected": [
+      "Chloroplast"
+    ],
+    "unresolved_references": [],
+    "png_bytes": 275495,
+    "svg_bytes": 181144
+  },
+  {
+    "key": "convex_lens_beyond_2F",
+    "seconds": 1.679455399978906,
+    "facts": {
+      "focal_length": 10.0,
+      "object_distance": 30.0,
+      "image_distance": 14.999999999999996,
+      "magnification": -0.4999999999999999,
+      "object_height": 1.5,
+      "image_height": -0.7499999999999998,
+      "image_x": 14.999999999999996,
+      "object_x": -30.0,
+      "image_at_infinity": false,
+      "object_at_infinity": false,
+      "nature": "real",
+      "orientation": "inverted",
+      "size": "diminished",
+      "position": "between F and 2F",
+      "side": "opposite side of the lens",
+      "category": "beyond_2f",
+      "family": "convex_lens",
+      "convention": "Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances."
+    },
+    "png_bytes": 124881,
+    "svg_bytes": 151723
+  },
+  {
+    "key": "convex_lens_at_F",
+    "seconds": 0.7961558999959379,
+    "facts": {
+      "focal_length": 10.0,
+      "object_distance": 10.0,
+      "image_distance": null,
+      "magnification": null,
+      "object_height": 0.8,
+      "image_height": null,
+      "image_x": null,
+      "object_x": -10.0,
+      "image_at_infinity": true,
+      "object_at_infinity": false,
+      "nature": "at infinity",
+      "orientation": "inverted in the real-image limit from outside F",
+      "size": "unbounded enlargement in that limit",
+      "position": "at infinity",
+      "side": "outgoing rays are parallel; no finite intersection",
+      "category": "at_f",
+      "family": "convex_lens",
+      "convention": "Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances."
+    },
+    "png_bytes": 114475,
+    "svg_bytes": 225934
+  },
+  {
+    "key": "convex_lens_between_F_and_the_lens",
+    "seconds": 0.8405312999966554,
+    "facts": {
+      "focal_length": 10.0,
+      "object_distance": 5.0,
+      "image_distance": -10.0,
+      "magnification": 2.0,
+      "object_height": 0.4,
+      "image_height": 0.8,
+      "image_x": -10.0,
+      "object_x": -5.0,
+      "image_at_infinity": false,
+      "object_at_infinity": false,
+      "nature": "virtual",
+      "orientation": "upright",
+      "size": "enlarged",
+      "position": "at F",
+      "side": "object side of the lens",
+      "category": "inside_f",
+      "family": "convex_lens",
+      "convention": "Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances."
+    },
+    "png_bytes": 113529,
+    "svg_bytes": 152340
+  },
+  {
+    "key": "convex_lens_at_infinity",
+    "seconds": 0.763145800010534,
+    "facts": {
+      "focal_length": 10.0,
+      "object_distance": null,
+      "image_distance": 10.0,
+      "magnification": 0.0,
+      "object_height": 1.5,
+      "image_height": 0.0,
+      "image_x": 10.0,
+      "object_x": null,
+      "image_at_infinity": false,
+      "object_at_infinity": true,
+      "nature": "real",
+      "orientation": "point-image limit",
+      "size": "highly diminished point-image limit",
+      "position": "at F",
+      "side": "opposite side of the lens",
+      "category": "infinity",
+      "family": "convex_lens",
+      "convention": "Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances."
+    },
+    "png_bytes": 99858,
+    "svg_bytes": 197387
+  },
+  {
+    "key": "concave_lens_beyond_2F",
+    "seconds": 0.8075515999807976,
+    "facts": {
+      "focal_length": -10.0,
+      "object_distance": 30.0,
+      "image_distance": -7.5,
+      "magnification": 0.25,
+      "object_height": 1.5,
+      "image_height": 0.375,
+      "image_x": -7.5,
+      "object_x": -30.0,
+      "image_at_infinity": false,
+      "object_at_infinity": false,
+      "nature": "virtual",
+      "orientation": "upright",
+      "size": "diminished",
+      "position": "between F and the optical element",
+      "side": "object side of the lens",
+      "category": "beyond_2f",
+      "family": "concave_lens",
+      "convention": "Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances."
+    },
+    "png_bytes": 123796,
+    "svg_bytes": 159540
+  },
+  {
+    "key": "concave_lens_at_F",
+    "seconds": 0.8101967999828048,
+    "facts": {
+      "focal_length": -10.0,
+      "object_distance": 10.0,
+      "image_distance": -5.0,
+      "magnification": 0.5,
+      "object_height": 0.8,
+      "image_height": 0.4,
+      "image_x": -5.0,
+      "object_x": -10.0,
+      "image_at_infinity": false,
+      "object_at_infinity": false,
+      "nature": "virtual",
+      "orientation": "upright",
+      "size": "diminished",
+      "position": "between F and the optical element",
+      "side": "object side of the lens",
+      "category": "at_f",
+      "family": "concave_lens",
+      "convention": "Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances."
+    },
+    "png_bytes": 118775,
+    "svg_bytes": 158752
+  },
+  {
+    "key": "concave_lens_between_F_and_the_lens",
+    "seconds": 0.9119610000052489,
+    "facts": {
+      "focal_length": -10.0,
+      "object_distance": 5.0,
+      "image_distance": -3.333333333333333,
+      "magnification": 0.6666666666666666,
+      "object_height": 0.4,
+      "image_height": 0.26666666666666666,
+      "image_x": -3.333333333333333,
+      "object_x": -5.0,
+      "image_at_infinity": false,
+      "object_at_infinity": false,
+      "nature": "virtual",
+      "orientation": "upright",
+      "size": "diminished",
+      "position": "between F and the optical element",
+      "side": "object side of the lens",
+      "category": "inside_f",
+      "family": "concave_lens",
+      "convention": "Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances."
+    },
+    "png_bytes": 112118,
+    "svg_bytes": 160413
+  },
+  {
+    "key": "concave_lens_at_infinity",
+    "seconds": 0.8749741000065114,
+    "facts": {
+      "focal_length": -10.0,
+      "object_distance": null,
+      "image_distance": -10.0,
+      "magnification": 0.0,
+      "object_height": 1.5,
+      "image_height": 0.0,
+      "image_x": -10.0,
+      "object_x": null,
+      "image_at_infinity": false,
+      "object_at_infinity": true,
+      "nature": "virtual",
+      "orientation": "point-image limit",
+      "size": "highly diminished point-image limit",
+      "position": "at F",
+      "side": "object side of the lens",
+      "category": "infinity",
+      "family": "concave_lens",
+      "convention": "Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances."
+    },
+    "png_bytes": 104447,
+    "svg_bytes": 202477
+  },
+  {
+    "key": "concave_mirror_beyond_2F",
+    "seconds": 0.7465577999828383,
+    "facts": {
+      "focal_length": 10.0,
+      "object_distance": 30.0,
+      "image_distance": 14.999999999999996,
+      "magnification": -0.4999999999999999,
+      "object_height": 1.5,
+      "image_height": -0.7499999999999998,
+      "image_x": -14.999999999999996,
+      "object_x": -30.0,
+      "image_at_infinity": false,
+      "object_at_infinity": false,
+      "nature": "real",
+      "orientation": "inverted",
+      "size": "diminished",
+      "position": "between F and 2F",
+      "side": "in front of the mirror",
+      "category": "beyond_2f",
+      "family": "concave_mirror",
+      "convention": "Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances."
+    },
+    "png_bytes": 109424,
+    "svg_bytes": 126218
+  },
+  {
+    "key": "concave_mirror_at_F",
+    "seconds": 0.7863288999942597,
+    "facts": {
+      "focal_length": 10.0,
+      "object_distance": 10.0,
+      "image_distance": null,
+      "magnification": null,
+      "object_height": 0.8,
+      "image_height": null,
+      "image_x": null,
+      "object_x": -10.0,
+      "image_at_infinity": true,
+      "object_at_infinity": false,
+      "nature": "at infinity",
+      "orientation": "inverted in the real-image limit from outside F",
+      "size": "unbounded enlargement in that limit",
+      "position": "at infinity",
+      "side": "outgoing rays are parallel; no finite intersection",
+      "category": "at_f",
+      "family": "concave_mirror",
+      "convention": "Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances."
+    },
+    "png_bytes": 99435,
+    "svg_bytes": 200659
+  },
+  {
+    "key": "concave_mirror_between_F_and_the_mirror",
+    "seconds": 0.6721216999867465,
+    "facts": {
+      "focal_length": 10.0,
+      "object_distance": 5.0,
+      "image_distance": -10.0,
+      "magnification": 2.0,
+      "object_height": 0.4,
+      "image_height": 0.8,
+      "image_x": 10.0,
+      "object_x": -5.0,
+      "image_at_infinity": false,
+      "object_at_infinity": false,
+      "nature": "virtual",
+      "orientation": "upright",
+      "size": "enlarged",
+      "position": "behind the mirror",
+      "side": "behind the mirror",
+      "category": "inside_f",
+      "family": "concave_mirror",
+      "convention": "Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances."
+    },
+    "png_bytes": 100280,
+    "svg_bytes": 128014
+  },
+  {
+    "key": "concave_mirror_at_infinity",
+    "seconds": 0.6468180000083521,
+    "facts": {
+      "focal_length": 10.0,
+      "object_distance": null,
+      "image_distance": 10.0,
+      "magnification": 0.0,
+      "object_height": 1.5,
+      "image_height": 0.0,
+      "image_x": -10.0,
+      "object_x": null,
+      "image_at_infinity": false,
+      "object_at_infinity": true,
+      "nature": "real",
+      "orientation": "point-image limit",
+      "size": "highly diminished point-image limit",
+      "position": "at F",
+      "side": "in front of the mirror",
+      "category": "infinity",
+      "family": "concave_mirror",
+      "convention": "Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances."
+    },
+    "png_bytes": 92612,
+    "svg_bytes": 172121
+  },
+  {
+    "key": "convex_mirror_beyond_2F",
+    "seconds": 0.7359452999953646,
+    "facts": {
+      "focal_length": -10.0,
+      "object_distance": 30.0,
+      "image_distance": -7.5,
+      "magnification": 0.25,
+      "object_height": 1.5,
+      "image_height": 0.375,
+      "image_x": 7.5,
+      "object_x": -30.0,
+      "image_at_infinity": false,
+      "object_at_infinity": false,
+      "nature": "virtual",
+      "orientation": "upright",
+      "size": "diminished",
+      "position": "between F and the optical element",
+      "side": "behind the mirror",
+      "category": "beyond_2f",
+      "family": "convex_mirror",
+      "convention": "Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances."
+    },
+    "png_bytes": 115692,
+    "svg_bytes": 127368
+  },
+  {
+    "key": "convex_mirror_at_F",
+    "seconds": 0.647100899979705,
+    "facts": {
+      "focal_length": -10.0,
+      "object_distance": 10.0,
+      "image_distance": -5.0,
+      "magnification": 0.5,
+      "object_height": 0.8,
+      "image_height": 0.4,
+      "image_x": 5.0,
+      "object_x": -10.0,
+      "image_at_infinity": false,
+      "object_at_infinity": false,
+      "nature": "virtual",
+      "orientation": "upright",
+      "size": "diminished",
+      "position": "between F and the optical element",
+      "side": "behind the mirror",
+      "category": "at_f",
+      "family": "convex_mirror",
+      "convention": "Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances."
+    },
+    "png_bytes": 107919,
+    "svg_bytes": 127070
+  },
+  {
+    "key": "convex_mirror_between_F_and_the_mirror",
+    "seconds": 0.6792157999880146,
+    "facts": {
+      "focal_length": -10.0,
+      "object_distance": 5.0,
+      "image_distance": -3.333333333333333,
+      "magnification": 0.6666666666666666,
+      "object_height": 0.4,
+      "image_height": 0.26666666666666666,
+      "image_x": 3.333333333333333,
+      "object_x": -5.0,
+      "image_at_infinity": false,
+      "object_at_infinity": false,
+      "nature": "virtual",
+      "orientation": "upright",
+      "size": "diminished",
+      "position": "between F and the optical element",
+      "side": "behind the mirror",
+      "category": "inside_f",
+      "family": "convex_mirror",
+      "convention": "Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances."
+    },
+    "png_bytes": 99316,
+    "svg_bytes": 128600
+  },
+  {
+    "key": "convex_mirror_at_infinity",
+    "seconds": 0.6800588000041898,
+    "facts": {
+      "focal_length": -10.0,
+      "object_distance": null,
+      "image_distance": -10.0,
+      "magnification": 0.0,
+      "object_height": 1.5,
+      "image_height": 0.0,
+      "image_x": 10.0,
+      "object_x": null,
+      "image_at_infinity": false,
+      "object_at_infinity": true,
+      "nature": "virtual",
+      "orientation": "point-image limit",
+      "size": "highly diminished point-image limit",
+      "position": "at F",
+      "side": "behind the mirror",
+      "category": "infinity",
+      "family": "convex_mirror",
+      "convention": "Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances."
+    },
+    "png_bytes": 96122,
+    "svg_bytes": 170024
+  }
+]

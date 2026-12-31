@@ -1,0 +1,46 @@
+.............FF..F..                                                     [100%]
+================================== FAILURES ===================================
+______________________ test_live_complete_workflow[E11] _______________________
+
+identifier = 'E11'
+live_workflow_rows = {'E01': {'id': 'E01', 'expected_subject': 'Mathematics', 'question': 'Differentiate 2*x^5 + 3*x^2 - 4 with respect to ....', 'reference_for_review': 'Insulation; saltatory conduction between nodes of Ranvier; faster conduction.', ...}, ...}
+
+    @pytest.mark.parametrize('identifier', [f'E{i:02d}' for i in range(1, 17)])
+    def test_live_complete_workflow(identifier, live_workflow_rows):
+        row = live_workflow_rows[identifier]
+        assert not row['error'], row['error']
+>       assert row['schema_success'] and row['duplicate_prevented'] and row['stale_cleared']
+E       assert (True and False)
+
+tests\test_integration.py:38: AssertionError
+______________________ test_live_complete_workflow[E12] _______________________
+
+identifier = 'E12'
+live_workflow_rows = {'E01': {'id': 'E01', 'expected_subject': 'Mathematics', 'question': 'Differentiate 2*x^5 + 3*x^2 - 4 with respect to ....', 'reference_for_review': 'Insulation; saltatory conduction between nodes of Ranvier; faster conduction.', ...}, ...}
+
+    @pytest.mark.parametrize('identifier', [f'E{i:02d}' for i in range(1, 17)])
+    def test_live_complete_workflow(identifier, live_workflow_rows):
+        row = live_workflow_rows[identifier]
+        assert not row['error'], row['error']
+>       assert row['schema_success'] and row['duplicate_prevented'] and row['stale_cleared']
+E       assert (True and False)
+
+tests\test_integration.py:38: AssertionError
+______________________ test_live_complete_workflow[E15] _______________________
+
+identifier = 'E15'
+live_workflow_rows = {'E01': {'id': 'E01', 'expected_subject': 'Mathematics', 'question': 'Differentiate 2*x^5 + 3*x^2 - 4 with respect to ....', 'reference_for_review': 'Insulation; saltatory conduction between nodes of Ranvier; faster conduction.', ...}, ...}
+
+    @pytest.mark.parametrize('identifier', [f'E{i:02d}' for i in range(1, 17)])
+    def test_live_complete_workflow(identifier, live_workflow_rows):
+        row = live_workflow_rows[identifier]
+        assert not row['error'], row['error']
+>       assert row['schema_success'] and row['duplicate_prevented'] and row['stale_cleared']
+E       assert (True and False)
+
+tests\test_integration.py:38: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_integration.py::test_live_complete_workflow[E11] - assert (...
+FAILED tests/test_integration.py::test_live_complete_workflow[E12] - assert (...
+FAILED tests/test_integration.py::test_live_complete_workflow[E15] - assert (...
+3 failed, 17 passed, 1257 deselected in 883.26s (0:14:43)

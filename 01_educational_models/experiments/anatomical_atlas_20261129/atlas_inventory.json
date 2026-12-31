@@ -1,0 +1,631 @@
+[
+  {
+    "view": "lateral",
+    "key": "brain_lateral_atlas",
+    "title": "Lateral view",
+    "structures": [
+      {
+        "label": "Cerebrum",
+        "detail": "basic",
+        "location": "The large cerebral hemisphere in this lateral view.",
+        "source_marker": ""
+      },
+      {
+        "label": "Cerebellum",
+        "detail": "basic",
+        "location": "Posterior and inferior to the cerebrum.",
+        "source_marker": ""
+      },
+      {
+        "label": "Brainstem",
+        "detail": "basic",
+        "location": "Inferior to the cerebrum and anterior to the cerebellum.",
+        "source_marker": ""
+      },
+      {
+        "label": "Frontal lobe",
+        "detail": "intermediate",
+        "location": "Anterior to the central sulcus.",
+        "source_marker": ""
+      },
+      {
+        "label": "Parietal lobe",
+        "detail": "intermediate",
+        "location": "Posterior to the central sulcus.",
+        "source_marker": ""
+      },
+      {
+        "label": "Temporal lobe",
+        "detail": "intermediate",
+        "location": "Inferior to the lateral sulcus.",
+        "source_marker": ""
+      },
+      {
+        "label": "Occipital lobe",
+        "detail": "intermediate",
+        "location": "Posterior pole of the hemisphere.",
+        "source_marker": "13"
+      },
+      {
+        "label": "Cerebral cortex",
+        "detail": "advanced",
+        "location": "The folded outer cerebral surface.",
+        "source_marker": ""
+      },
+      {
+        "label": "Precentral gyrus",
+        "detail": "advanced",
+        "location": "Immediately anterior to the central sulcus.",
+        "source_marker": "1"
+      },
+      {
+        "label": "Postcentral gyrus",
+        "detail": "advanced",
+        "location": "Immediately posterior to the central sulcus.",
+        "source_marker": "2"
+      },
+      {
+        "label": "Central sulcus",
+        "detail": "advanced",
+        "location": "Between the precentral and postcentral gyri.",
+        "source_marker": "B"
+      },
+      {
+        "label": "Lateral sulcus",
+        "detail": "advanced",
+        "location": "Superior border of the temporal lobe.",
+        "source_marker": "F"
+      },
+      {
+        "label": "Superior frontal gyrus",
+        "detail": "advanced",
+        "location": "Superior portion of the frontal lobe.",
+        "source_marker": "3"
+      },
+      {
+        "label": "Middle frontal gyrus",
+        "detail": "advanced",
+        "location": "Between the superior and inferior frontal sulci.",
+        "source_marker": "4"
+      },
+      {
+        "label": "Inferior frontal gyrus",
+        "detail": "advanced",
+        "location": "Inferior frontal cortex, above the lateral sulcus.",
+        "source_marker": "5"
+      },
+      {
+        "label": "Superior parietal lobule",
+        "detail": "advanced",
+        "location": "Superior parietal cortex.",
+        "source_marker": "6"
+      },
+      {
+        "label": "Supramarginal gyrus",
+        "detail": "advanced",
+        "location": "Inferior parietal region near the posterior lateral sulcus.",
+        "source_marker": "8"
+      },
+      {
+        "label": "Angular gyrus",
+        "detail": "advanced",
+        "location": "Posterior inferior parietal cortex.",
+        "source_marker": "9"
+      },
+      {
+        "label": "Superior temporal gyrus",
+        "detail": "advanced",
+        "location": "Upper temporal surface below the lateral sulcus.",
+        "source_marker": "10"
+      },
+      {
+        "label": "Middle temporal gyrus",
+        "detail": "advanced",
+        "location": "Between superior and inferior temporal sulci.",
+        "source_marker": "11"
+      },
+      {
+        "label": "Inferior temporal gyrus",
+        "detail": "advanced",
+        "location": "Inferior portion of lateral temporal cortex.",
+        "source_marker": "12"
+      }
+    ],
+    "license": "CC-BY-SA-3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gehirn,_lateral_-_Hauptgyri_%2B_Hauptsulci.svg",
+    "author": "NEUROtiker",
+    "original_sha256": "921269b5a88103ee549766fb73d9e1742fde7731629a983043d419ffafa22f0e",
+    "sha256": "7bc99b154dbf71edd11db12035231792b2f6e6c8ba117ede03fba4bcebb62203",
+    "labels_baked": false,
+    "selected": [
+      "Central sulcus",
+      "Precentral gyrus"
+    ],
+    "render_seconds": 2.9315357000159565,
+    "speech_vocabulary": {
+      "available": true,
+      "missing_words": [
+        "(image",
+        "(lentiform",
+        "centralis",
+        "cerebrum",
+        "chiasm",
+        "cross-section",
+        "left)",
+        "lentiform",
+        "lobule",
+        "midbrain",
+        "midsagittal",
+        "oblongata",
+        "postcentral",
+        "precentral",
+        "region)",
+        "right)",
+        "sulcus",
+        "supramarginal",
+        "sylvian",
+        "unhighlight",
+        "unselect",
+        "vermis"
+      ],
+      "usable_phrases": 524,
+      "unknown_token_supported": true
+    },
+    "png_bytes": 154054,
+    "svg_bytes": 40393
+  },
+  {
+    "view": "sagittal",
+    "key": "brain_sagittal",
+    "title": "Midsagittal view",
+    "structures": [
+      {
+        "label": "Cerebrum",
+        "detail": "basic",
+        "location": "Midsagittal educational section exposing deep structures and brainstem.",
+        "source_marker": ""
+      },
+      {
+        "label": "Corpus callosum",
+        "detail": "intermediate",
+        "location": "Midsagittal educational section exposing deep structures and brainstem.",
+        "source_marker": ""
+      },
+      {
+        "label": "Thalamus",
+        "detail": "intermediate",
+        "location": "Deep in the diencephalon, superior to the brainstem.",
+        "source_marker": ""
+      },
+      {
+        "label": "Hypothalamus",
+        "detail": "intermediate",
+        "location": "Inferior to the thalamus, near the base of the brain.",
+        "source_marker": ""
+      },
+      {
+        "label": "Midbrain",
+        "detail": "intermediate",
+        "location": "Midsagittal educational section exposing deep structures and brainstem.",
+        "source_marker": ""
+      },
+      {
+        "label": "Pons",
+        "detail": "intermediate",
+        "location": "Between the midbrain and medulla, anterior to the cerebellum.",
+        "source_marker": ""
+      },
+      {
+        "label": "Medulla oblongata",
+        "detail": "intermediate",
+        "location": "Midsagittal educational section exposing deep structures and brainstem.",
+        "source_marker": ""
+      },
+      {
+        "label": "Spinal cord",
+        "detail": "intermediate",
+        "location": "Midsagittal educational section exposing deep structures and brainstem.",
+        "source_marker": ""
+      },
+      {
+        "label": "Cerebellum",
+        "detail": "basic",
+        "location": "Midsagittal educational section exposing deep structures and brainstem.",
+        "source_marker": ""
+      },
+      {
+        "label": "Brainstem",
+        "detail": "basic",
+        "location": "Midsagittal educational section exposing deep structures and brainstem.",
+        "source_marker": ""
+      },
+      {
+        "label": "Pituitary gland",
+        "detail": "advanced",
+        "location": "Inferior to the hypothalamus at the brain base.",
+        "source_marker": ""
+      },
+      {
+        "label": "Cerebellar vermis",
+        "detail": "advanced",
+        "location": "Midline cerebellum posterior to the brainstem.",
+        "source_marker": ""
+      }
+    ],
+    "license": "CC-BY-2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Brain_human_sagittal_section.svg",
+    "author": "Patrick J. Lynch, medical illustrator; C. Carl Jaffe, MD",
+    "original_sha256": "afb9e3e9bfd2b76fa320e3d1880dd089ceec878a70eca3ba3e9ba52871d97605",
+    "sha256": "9a9f46a78557391150aa24728e5c8b426ea4dc12481f4f01d0e8267b5c57c548",
+    "labels_baked": false,
+    "selected": [
+      "Pituitary gland",
+      "Pons"
+    ],
+    "render_seconds": 2.6761091999942437,
+    "speech_vocabulary": {
+      "available": true,
+      "missing_words": [
+        "(image",
+        "(lentiform",
+        "centralis",
+        "cerebrum",
+        "chiasm",
+        "cross-section",
+        "left)",
+        "lentiform",
+        "lobule",
+        "midbrain",
+        "midsagittal",
+        "oblongata",
+        "postcentral",
+        "precentral",
+        "region)",
+        "right)",
+        "sulcus",
+        "supramarginal",
+        "sylvian",
+        "unhighlight",
+        "unselect",
+        "vermis"
+      ],
+      "usable_phrases": 356,
+      "unknown_token_supported": true
+    },
+    "png_bytes": 136305,
+    "svg_bytes": 160167
+  },
+  {
+    "view": "coronal",
+    "key": "brain_coronal",
+    "title": "Coronal cross-section",
+    "structures": [
+      {
+        "label": "Cerebrum",
+        "detail": "basic",
+        "location": "Cerebral hemisphere above the brainstem.",
+        "source_marker": ""
+      },
+      {
+        "label": "Corpus callosum",
+        "detail": "intermediate",
+        "location": "Curved band superior to the deep central structures.",
+        "source_marker": ""
+      },
+      {
+        "label": "Thalamus",
+        "detail": "intermediate",
+        "location": "Paired diencephalic region beside the midline. The target marks one visible side.",
+        "source_marker": ""
+      },
+      {
+        "label": "Brainstem",
+        "detail": "basic",
+        "location": "Central connection between higher brain regions and spinal cord.",
+        "source_marker": ""
+      },
+      {
+        "label": "Pons",
+        "detail": "intermediate",
+        "location": "Brainstem region anterior to the cerebellum.",
+        "source_marker": ""
+      },
+      {
+        "label": "Medulla oblongata",
+        "detail": "intermediate",
+        "location": "Inferior brainstem, continuous with the spinal cord.",
+        "source_marker": ""
+      },
+      {
+        "label": "Spinal cord",
+        "detail": "intermediate",
+        "location": "Continuation below the medulla.",
+        "source_marker": ""
+      },
+      {
+        "label": "Cerebellum",
+        "detail": "basic",
+        "location": "Posterior/inferior region shown to the sides of the brainstem.",
+        "source_marker": ""
+      },
+      {
+        "label": "Basal ganglia (lentiform region)",
+        "detail": "advanced",
+        "location": "A visible lentiform-region location lateral to the internal capsule; this does not represent every basal nucleus.",
+        "source_marker": ""
+      },
+      {
+        "label": "Internal capsule",
+        "detail": "advanced",
+        "location": "White-matter region between the thalamic/caudate side and lentiform region. This halo marks a local portion.",
+        "source_marker": ""
+      },
+      {
+        "label": "Lateral ventricle (image left)",
+        "detail": "advanced",
+        "location": "One visible lateral ventricular compartment beneath the corpus callosum. Image side is not a clinical left/right designation.",
+        "source_marker": ""
+      },
+      {
+        "label": "Lateral ventricle (image right)",
+        "detail": "advanced",
+        "location": "The other visible lateral ventricular compartment beneath the corpus callosum. Image side is not a clinical left/right designation.",
+        "source_marker": ""
+      },
+      {
+        "label": "Third ventricle",
+        "detail": "advanced",
+        "location": "Narrow midline ventricular region between the diencephalic structures.",
+        "source_marker": ""
+      }
+    ],
+    "license": "CC-BY-2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Brain_human_coronal_section.svg",
+    "author": "Patrick J. Lynch, medical illustrator; C. Carl Jaffe, MD",
+    "original_sha256": "56d23b744250175396f59ce5830b4fd53bddeb386ec5437b63cc261146a272dd",
+    "sha256": "dc1b26d1989678d3bbf9d32c90b92c2a9eda7f2a563a33d3665de96c0257cb92",
+    "labels_baked": false,
+    "selected": [
+      "Internal capsule",
+      "Third ventricle"
+    ],
+    "render_seconds": 2.4635220000054687,
+    "speech_vocabulary": {
+      "available": true,
+      "missing_words": [
+        "(image",
+        "(lentiform",
+        "centralis",
+        "cerebrum",
+        "chiasm",
+        "cross-section",
+        "left)",
+        "lentiform",
+        "lobule",
+        "midbrain",
+        "midsagittal",
+        "oblongata",
+        "postcentral",
+        "precentral",
+        "region)",
+        "right)",
+        "sulcus",
+        "supramarginal",
+        "sylvian",
+        "unhighlight",
+        "unselect",
+        "vermis"
+      ],
+      "usable_phrases": 482,
+      "unknown_token_supported": true
+    },
+    "png_bytes": 205656,
+    "svg_bytes": 119174
+  },
+  {
+    "view": "superior",
+    "key": "brain_superior",
+    "title": "Superior view",
+    "structures": [
+      {
+        "label": "Cerebral hemispheres",
+        "detail": "basic",
+        "location": "Both hemispheres are seen from above; anterior is at the top.",
+        "source_marker": ""
+      },
+      {
+        "label": "Longitudinal fissure",
+        "detail": "basic",
+        "location": "Midline cleft between the two hemispheres.",
+        "source_marker": ""
+      },
+      {
+        "label": "Frontal lobe",
+        "detail": "intermediate",
+        "location": "A representative frontal location anterior to the central sulcus.",
+        "source_marker": ""
+      },
+      {
+        "label": "Parietal lobe",
+        "detail": "intermediate",
+        "location": "A representative region posterior to the central sulcus.",
+        "source_marker": ""
+      },
+      {
+        "label": "Occipital lobe",
+        "detail": "intermediate",
+        "location": "Representative posterior cerebral region.",
+        "source_marker": ""
+      },
+      {
+        "label": "Precentral gyrus",
+        "detail": "advanced",
+        "location": "Immediately anterior to the labelled central sulcus.",
+        "source_marker": "Source precentral label"
+      },
+      {
+        "label": "Central sulcus",
+        "detail": "advanced",
+        "location": "The labelled transverse groove between motor and somatosensory cortical regions.",
+        "source_marker": "Source central sulcus label"
+      },
+      {
+        "label": "Postcentral gyrus",
+        "detail": "advanced",
+        "location": "Immediately posterior to the central sulcus.",
+        "source_marker": "Source postcentral label"
+      }
+    ],
+    "license": "CC-BY-4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Superior_View_of_the_Brain.jpg",
+    "author": "DanielDonnellyButte; derivative work Chiara Mazzasette",
+    "original_sha256": "fc88075598dd9f9a6f11bed282656e28c9b20a71f4397ccca1d88855b4727ad0",
+    "sha256": "32c614bcdf00701013d2a10485e7e653d37838f5b4885c08873d13d292c89698",
+    "labels_baked": true,
+    "selected": [
+      "Central sulcus",
+      "Precentral gyrus"
+    ],
+    "render_seconds": 2.8366265000076964,
+    "speech_vocabulary": {
+      "available": true,
+      "missing_words": [
+        "(image",
+        "(lentiform",
+        "centralis",
+        "cerebrum",
+        "chiasm",
+        "cross-section",
+        "left)",
+        "lentiform",
+        "lobule",
+        "midbrain",
+        "midsagittal",
+        "oblongata",
+        "postcentral",
+        "precentral",
+        "region)",
+        "right)",
+        "sulcus",
+        "supramarginal",
+        "sylvian",
+        "unhighlight",
+        "unselect",
+        "vermis"
+      ],
+      "usable_phrases": 270,
+      "unknown_token_supported": true
+    },
+    "png_bytes": 403862,
+    "svg_bytes": 240233
+  },
+  {
+    "view": "inferior",
+    "key": "brain_inferior",
+    "title": "Inferior view",
+    "structures": [
+      {
+        "label": "Frontal lobes",
+        "detail": "basic",
+        "location": "Anterior cerebral underside; anterior is at the top of this source view.",
+        "source_marker": ""
+      },
+      {
+        "label": "Temporal lobes",
+        "detail": "intermediate",
+        "location": "A representative lateral basal temporal region.",
+        "source_marker": ""
+      },
+      {
+        "label": "Pons",
+        "detail": "basic",
+        "location": "Ventral brainstem bulge, anterior to the medulla.",
+        "source_marker": ""
+      },
+      {
+        "label": "Medulla oblongata",
+        "detail": "basic",
+        "location": "Between pons and spinal cord.",
+        "source_marker": ""
+      },
+      {
+        "label": "Spinal cord",
+        "detail": "intermediate",
+        "location": "Cut continuation below the medulla.",
+        "source_marker": ""
+      },
+      {
+        "label": "Cerebellum",
+        "detail": "basic",
+        "location": "Posterior/inferior tissue below and beside the brainstem.",
+        "source_marker": ""
+      },
+      {
+        "label": "Olfactory bulbs",
+        "detail": "advanced",
+        "location": "Anterior ventral cerebral surface. The target identifies the source-visible bulb on image left.",
+        "source_marker": "CN I callout endpoint"
+      },
+      {
+        "label": "Optic chiasm",
+        "detail": "advanced",
+        "location": "Ventral brain base at the junction of the optic nerves and tracts.",
+        "source_marker": ""
+      },
+      {
+        "label": "Optic nerves",
+        "detail": "advanced",
+        "location": "Source-visible optic nerve on image right, anterior to the chiasm.",
+        "source_marker": "CN II callout endpoint"
+      },
+      {
+        "label": "Cerebellar vermis",
+        "detail": "advanced",
+        "location": "Midline connection between cerebellar hemispheric regions.",
+        "source_marker": ""
+      }
+    ],
+    "license": "CC-BY-2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Brain_human_normal_inferior_view_without_label.svg",
+    "author": "Patrick J. Lynch, medical illustrator; C. Carl Jaffe, MD; derivative contributors Beao and Was a bee",
+    "original_sha256": "e2641d64910c7859d27e673c694aa7bc99f0aaf17f3c86b5235d8b0d3f77b419",
+    "sha256": "b9fa27450c665aef483c73973178f6767fba363b4e23891a46f8efa7068a53c1",
+    "labels_baked": false,
+    "selected": [
+      "Optic chiasm",
+      "Olfactory bulbs"
+    ],
+    "render_seconds": 1.1882723000016995,
+    "speech_vocabulary": {
+      "available": true,
+      "missing_words": [
+        "(image",
+        "(lentiform",
+        "centralis",
+        "cerebrum",
+        "chiasm",
+        "cross-section",
+        "left)",
+        "lentiform",
+        "lobule",
+        "midbrain",
+        "midsagittal",
+        "oblongata",
+        "postcentral",
+        "precentral",
+        "region)",
+        "right)",
+        "sulcus",
+        "supramarginal",
+        "sylvian",
+        "unhighlight",
+        "unselect",
+        "vermis"
+      ],
+      "usable_phrases": 354,
+      "unknown_token_supported": true
+    },
+    "png_bytes": 292303,
+    "svg_bytes": 171584
+  }
+]

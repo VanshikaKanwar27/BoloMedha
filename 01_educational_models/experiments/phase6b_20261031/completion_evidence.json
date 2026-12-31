@@ -1,0 +1,171 @@
+{
+  "automated_tests": {
+    "passed": 771,
+    "deselected": 20,
+    "seconds": 146.97,
+    "command": "python -m pytest -m 'not integration' -q"
+  },
+  "preservation": {
+    "passed": true,
+    "protected_files": 92,
+    "changed": [],
+    "method": "Original 92 hashes match the final live snapshot; final live post-run preservation check passed."
+  },
+  "live": [
+    {
+      "run": "equilibrium",
+      "id": "compression",
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "difficulty": "Moderate",
+      "status": "uncertain",
+      "verification": {
+        "status": "failed",
+        "checks_applied": [
+          "concepts"
+        ],
+        "issues": [
+          {
+            "code": "equilibrium_quotient",
+            "message": "Before re-equilibration, uniform reactive partial-pressure scaling s gives Q_new/Q_old=s^(2-4). For compression, Q is initially decreased, while K is unchanged. Separate that immediate perturbation from Q returning to K as the reaction proceeds."
+          },
+          {
+            "code": "equilibrium_quotient",
+            "message": "Before re-equilibration, uniform reactive partial-pressure scaling s gives Q_new/Q_old=s^(2-4). For compression, Q is initially decreased, while K is unchanged. Separate that immediate perturbation from Q returning to K as the reaction proceeds."
+          }
+        ],
+        "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+      },
+      "final": "The generated equilibrium explanation did not pass the physical checks after one correction. No complete verified replacement was obtained; the invalid draft is kept separately for review.",
+      "seconds": 244.06070400006138,
+      "calls": 5,
+      "corrections": 1,
+      "rejected_draft": true,
+      "exceptions": [],
+      "semantics_checked": null
+    },
+    {
+      "run": "equilibrium",
+      "id": "ambiguous_pressure",
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "difficulty": "Moderate",
+      "status": "uncertain",
+      "verification": {
+        "status": "failed",
+        "checks_applied": [
+          "concepts"
+        ],
+        "issues": [
+          {
+            "code": "equilibrium_conditions",
+            "message": "A total-pressure change alone does not identify reactant partial-pressure changes. Specify compression/expansion or inert gas and its constraint. State a conditional assumption or request clarification; do not certify an unconditional shift/no-shift."
+          }
+        ],
+        "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+      },
+      "final": "Specify whether pressure changes by compression/expansion, or by adding/removing inert gas at fixed volume or fixed pressure. No complete verified replacement was obtained; the invalid draft is kept separately for review.",
+      "seconds": 235.2187455999665,
+      "calls": 4,
+      "corrections": 1,
+      "rejected_draft": true,
+      "exceptions": [],
+      "semantics_checked": null
+    },
+    {
+      "run": "sql",
+      "id": "sql",
+      "subject": "Computer Science",
+      "chapter": "SQL",
+      "difficulty": "Moderate",
+      "status": "ok",
+      "verification": {
+        "status": "passed_limited",
+        "checks_applied": [
+          "sql"
+        ],
+        "issues": [],
+        "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+      },
+      "final": "```sql\nSELECT department, AVG(salary) AS average_salary FROM employees GROUP BY department HAVING COUNT(department) > 3 ORDER BY average_salary DESC;\n```",
+      "seconds": 104.4453076000791,
+      "calls": 3,
+      "corrections": 0,
+      "rejected_draft": false,
+      "exceptions": [],
+      "semantics_checked": false
+    }
+  ],
+  "educator": {
+    "errors": [],
+    "exceptions": [],
+    "isolated_database": "C:\\Users\\vansh\\OneDrive\\Desktop\\robovaani-model-research\\01_educational_models\\experiments\\phase6b_20261031\\live_sql_verified\\educator_ui_probe.sqlite3",
+    "actual_database_unchanged": true
+  },
+  "readiness": {
+    "status": "blocked_insufficient_eligible_records",
+    "requested_total": 100,
+    "target_per_subject": 20,
+    "seed": 42,
+    "reviewable_under_existing_pilot_policy": {
+      "Biology": 443,
+      "Chemistry": 2,
+      "Computer Science": 1,
+      "Mathematics": 2,
+      "Physics": 3
+    },
+    "eligible_complete_items": {
+      "Biology": 442,
+      "Chemistry": 0,
+      "Computer Science": 0,
+      "Mathematics": 0,
+      "Physics": 0
+    },
+    "eligible_unique_families": {
+      "Biology": 345,
+      "Chemistry": 0,
+      "Computer Science": 0,
+      "Mathematics": 0,
+      "Physics": 0
+    },
+    "feasible_places_by_subject": {
+      "Biology": 20,
+      "Chemistry": 0,
+      "Computer Science": 0,
+      "Mathematics": 0,
+      "Physics": 0
+    },
+    "shortages": {
+      "Biology": 0,
+      "Chemistry": 20,
+      "Computer Science": 20,
+      "Mathematics": 20,
+      "Physics": 20
+    },
+    "exclusions": {
+      "not_training_candidate": 4046,
+      "missing_or_ambiguous_context": 22,
+      "original_options_missing_without_completeness_approval": 9
+    },
+    "selected": 0,
+    "gold_labels_created": 0,
+    "approvals_created": 0,
+    "release_fingerprint": "cc75894f8310efcd6f222c89c779597b80251129ce49d8faa8d6c7b8278ed83d",
+    "provenance_caveat": "Declared source/license metadata permits review, not a certification of underlying rights, educator labels or training eligibility.",
+    "completeness_policy": "Missing original options require explicit completeness approval; no approval is invented. Protected and validation/test records are excluded."
+  },
+  "source_hashes": {
+    "01_educational_models/src/answer_generator.py": "fbf17957b30d4bc2b18db620e89d459257e04bc2077e05be21501a47987b7a9f",
+    "01_educational_models/src/answer_reliability.py": "831748e115be87e530d66eb3be87d716c4425fe5aa761e68b55399ae4f11b9fd",
+    "01_educational_models/src/answer_verification.py": "36597fc9540984682a4374a513d7b1bbc25029db284c2c23f39d7211f6f8dbc0",
+    "01_educational_models/src/annotation_readiness.py": "eea8ee9d71aaa1c0facaf0e74a62aff6081ae0b5b5698a89461ba18d27346199",
+    "01_educational_models/src/gas_equilibrium.py": "ea3437c07ed37617ef197602082f4b386dc090abadb33095862cf710db67b868",
+    "01_educational_models/src/sql_verification.py": "1e5434e2ded79007f74bca8d4135d1081799c02096f803016cdceed5f9130138",
+    "01_educational_models/src/solution_presentation.py": "f868908ed546a5eddc47b117b0591dbd91d9e666c004122d5ea9ef1a8bc6263b",
+    "01_educational_models/src/ui_components.py": "d0f2fdf63bbecf59e54a91a17e98b97b526fecf3903f1c02d8626de14ad2717d",
+    "01_educational_models/src/workflow.py": "26f5602f8085148808463a5a8700b6b0ce14f262036481c6fa8e6065dbc8e70b",
+    "tests/test_phase6b_reliability.py": "be4588efd1a10bf80d11c50bf86fe2bf2d31fce699b6f6c5e164fd9374d4b6af",
+    "tests/test_final_development.py": "3137e4df18fd8f938802b0d8008b49ed2a8c7cae61c2e0f6eb5f085ed960c5f8",
+    "tests/live_phase6_probe.py": "403a4f53a47e09b4fb8c3d155dffcfeeb92da86d23478ddaf85f5d3359b1faf7"
+  }
+}

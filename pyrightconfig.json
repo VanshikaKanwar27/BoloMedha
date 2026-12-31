@@ -1,0 +1,7 @@
+{
+  "extraPaths": [
+    "01_educational_models/src"
+  ],
+  "venvPath": ".",
+  "venv": "venv"
+}

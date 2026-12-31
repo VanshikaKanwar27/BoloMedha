@@ -1,0 +1,495 @@
+{
+  "version": "anatomy-assets-20261119-v1",
+  "assets": {
+    "heart": {
+      "file": "heart.svg",
+      "original_file": "originals/heart.svg",
+      "sha256": "0205df35886c44fb2ecde3f1d3416f943b8c3212256fd96a87a8b43d06c89793",
+      "original_sha256": "f0d4641f56f6c63e143bed38916a8d7df9f7d304148e03aae1f4050a38db1ab6",
+      "title": "Heart diagram-en",
+      "author": "ZooFari",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Heart_diagram-en.svg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Heart_diagram-en.svg",
+      "license": "CC-BY-SA-3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "checked_on": "2026-11-19",
+      "changes": "Editor metadata removed; safe SVG namespaces retained. RoboVaani adds highlight-region overlays, labels, a blood-flow guide and attribution at render time. Derived diagram exports use CC BY-SA 3.0.",
+      "scope": "Anterior cutaway. Highlight halos identify approximate regions, not tissue segmentation. No patient-specific anatomy or organ innervation is inferred.",
+      "reference_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "structures": [
+        {
+          "id": "anatomy-heart-right-atrium",
+          "label": "Right atrium",
+          "function": "Receives venous blood from systemic circulation.",
+          "related": [
+            "Superior vena cava",
+            "Inferior vena cava",
+            "Tricuspid valve"
+          ],
+          "region": [
+            199,
+            193,
+            25,
+            24
+          ]
+        },
+        {
+          "id": "anatomy-heart-right-ventricle",
+          "label": "Right ventricle",
+          "function": "Pumps blood through the pulmonary valve toward the lungs.",
+          "related": [
+            "Tricuspid valve",
+            "Pulmonary valve",
+            "Pulmonary artery"
+          ],
+          "region": [
+            230,
+            263,
+            30,
+            32
+          ]
+        },
+        {
+          "id": "anatomy-heart-left-atrium",
+          "label": "Left atrium",
+          "function": "Receives oxygenated blood from pulmonary veins.",
+          "related": [
+            "Pulmonary veins",
+            "Mitral valve"
+          ],
+          "region": [
+            310,
+            169,
+            14,
+            15
+          ]
+        },
+        {
+          "id": "anatomy-heart-left-ventricle",
+          "label": "Left ventricle",
+          "function": "Pumps blood through the aortic valve into systemic circulation.",
+          "related": [
+            "Mitral valve",
+            "Aortic valve",
+            "Aorta"
+          ],
+          "region": [
+            319,
+            266,
+            16,
+            35
+          ]
+        },
+        {
+          "id": "anatomy-heart-mitral-valve",
+          "label": "Mitral valve",
+          "function": "Limits backflow from the left ventricle into the left atrium during ventricular contraction.",
+          "related": [
+            "Left atrium",
+            "Left ventricle",
+            "Chordae tendineae"
+          ],
+          "region": [
+            311,
+            213,
+            18,
+            17
+          ]
+        },
+        {
+          "id": "anatomy-heart-tricuspid-valve",
+          "label": "Tricuspid valve",
+          "function": "Limits backflow from the right ventricle into the right atrium during ventricular contraction.",
+          "related": [
+            "Right atrium",
+            "Right ventricle",
+            "Chordae tendineae"
+          ],
+          "region": [
+            205,
+            231,
+            19,
+            14
+          ]
+        },
+        {
+          "id": "anatomy-heart-pulmonary-valve",
+          "label": "Pulmonary valve",
+          "function": "Limits backflow from the pulmonary trunk into the right ventricle.",
+          "related": [
+            "Right ventricle",
+            "Pulmonary artery"
+          ],
+          "region": [
+            253,
+            185,
+            22,
+            16
+          ]
+        },
+        {
+          "id": "anatomy-heart-aortic-valve",
+          "label": "Aortic valve",
+          "function": "Limits backflow from the aorta into the left ventricle.",
+          "related": [
+            "Left ventricle",
+            "Aorta"
+          ],
+          "region": [
+            291,
+            195,
+            10,
+            9
+          ]
+        },
+        {
+          "id": "anatomy-heart-aorta",
+          "label": "Aorta",
+          "function": "Carries blood from the left ventricle into systemic circulation.",
+          "related": [
+            "Left ventricle",
+            "Aortic valve"
+          ],
+          "region": [
+            250,
+            95,
+            23,
+            29
+          ]
+        },
+        {
+          "id": "anatomy-heart-pulmonary-artery",
+          "label": "Pulmonary artery",
+          "function": "Carries blood from the right ventricle toward the lungs.",
+          "related": [
+            "Right ventricle",
+            "Pulmonary valve"
+          ],
+          "region": [
+            274,
+            127,
+            33,
+            16
+          ]
+        },
+        {
+          "id": "anatomy-heart-pulmonary-veins",
+          "label": "Pulmonary veins",
+          "function": "Return blood from the lungs to the left atrium.",
+          "related": [
+            "Left atrium"
+          ],
+          "region": [
+            317,
+            154,
+            15,
+            13
+          ]
+        },
+        {
+          "id": "anatomy-heart-superior-vena-cava",
+          "label": "Superior vena cava",
+          "function": "Returns venous blood from the upper body to the right atrium.",
+          "related": [
+            "Right atrium"
+          ],
+          "region": [
+            196,
+            125,
+            14,
+            35
+          ]
+        },
+        {
+          "id": "anatomy-heart-inferior-vena-cava",
+          "label": "Inferior vena cava",
+          "function": "Returns venous blood from the lower body to the right atrium.",
+          "related": [
+            "Right atrium"
+          ],
+          "region": [
+            198,
+            312,
+            13,
+            15
+          ]
+        },
+        {
+          "id": "anatomy-heart-ventricular-septum",
+          "label": "Interventricular septum",
+          "function": "Separates the right and left ventricles.",
+          "related": [
+            "Right ventricle",
+            "Left ventricle"
+          ],
+          "region": [
+            282,
+            269,
+            12,
+            25
+          ]
+        },
+        {
+          "id": "anatomy-heart-chordae-tendineae",
+          "label": "Chordae tendineae",
+          "function": "Help restrain atrioventricular valve leaflets during ventricular contraction.",
+          "related": [
+            "Mitral valve",
+            "Tricuspid valve"
+          ],
+          "region": [
+            223,
+            264,
+            13,
+            19
+          ]
+        }
+      ],
+      "flows": [
+        [
+          "Superior vena cava",
+          "Right atrium",
+          "Tricuspid valve",
+          "Right ventricle",
+          "Pulmonary valve",
+          "Pulmonary artery",
+          "Lungs"
+        ],
+        [
+          "Inferior vena cava",
+          "Right atrium"
+        ],
+        [
+          "Lungs",
+          "Pulmonary veins",
+          "Left atrium",
+          "Mitral valve",
+          "Left ventricle",
+          "Aortic valve",
+          "Aorta",
+          "Body tissues"
+        ]
+      ]
+    },
+    "nervous": {
+      "title": "Nervous system diagram-en",
+      "author": "Medium69; Jmarchn",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nervous_system_diagram-en.svg",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reference_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+      "structures": [
+        {
+          "id": "anatomy-nervous-brain",
+          "label": "Brain",
+          "function": "Integrates sensory information and coordinates many body functions.",
+          "region": [
+            390,
+            158,
+            27,
+            24
+          ],
+          "related": [
+            "Spinal cord"
+          ]
+        },
+        {
+          "id": "anatomy-nervous-cerebrum",
+          "label": "Cerebrum",
+          "function": "Supports perception, voluntary actions and higher cognitive functions.",
+          "region": [
+            389,
+            155,
+            22,
+            16
+          ],
+          "related": [
+            "Brainstem"
+          ]
+        },
+        {
+          "id": "anatomy-nervous-cerebellum",
+          "label": "Cerebellum",
+          "function": "Contributes to coordination and balance.",
+          "region": [
+            377,
+            174,
+            10,
+            6
+          ],
+          "related": [
+            "Brainstem"
+          ]
+        },
+        {
+          "id": "anatomy-nervous-brainstem",
+          "label": "Brainstem",
+          "function": "Connects brain regions to the spinal cord.",
+          "region": [
+            387,
+            181,
+            6,
+            8
+          ],
+          "related": [
+            "Brain",
+            "Spinal cord"
+          ]
+        },
+        {
+          "id": "anatomy-nervous-spinal-cord",
+          "label": "Spinal cord",
+          "function": "Carries signals between brain and peripheral pathways and mediates spinal reflexes. It ends around the upper lumbar vertebral levels in adults; lower spinal roots are not the cord.",
+          "region": [
+            385,
+            256,
+            5,
+            79
+          ],
+          "related": [
+            "Brainstem",
+            "Brachial plexus"
+          ]
+        },
+        {
+          "id": "anatomy-nervous-brachial-plexus",
+          "label": "Brachial plexus",
+          "function": "A network of spinal nerve fibres supplying much of the upper limb.",
+          "region": [
+            374,
+            224,
+            13,
+            12
+          ],
+          "related": [
+            "Spinal cord"
+          ]
+        },
+        {
+          "id": "anatomy-nervous-sciatic-nerve",
+          "label": "Sciatic nerve",
+          "function": "A major nerve supplying the posterior thigh and, through branches, much of the leg and foot.",
+          "region": [
+            414,
+            546,
+            5,
+            9
+          ],
+          "related": [
+            "Spinal cord"
+          ]
+        }
+      ],
+      "scope": "Full-body educational nervous system illustration. Source nerve branches are retained; no additional pathways or organ innervation are inferred. Halos are approximate regions.",
+      "file": "nervous.svg",
+      "original_file": "originals/nervous.svg",
+      "checked_on": "2026-11-19",
+      "sha256": "270de5b360f83c97a37ed5395a3abaf80b914718a2d693fd32b8e7eeb3e3c0ba",
+      "original_sha256": "b00d41038bcc56551028b8e6526a70828bf1382b452bc0ba7836f8c238a6e496",
+      "changes": "Editor metadata removed; English labels retained; RoboVaani adds approximate region halos and a credit footer. Modified exports retain the stated source license.",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Nervous_system_diagram-en.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "ear": {
+      "title": "Anatomy of the Human Ear",
+      "author": "Lars Chittka; Axel Brockmann",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anatomy_of_the_Human_Ear.svg",
+      "license": "CC-BY-2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5/",
+      "reference_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "structures": [
+        {
+          "id": "anatomy-ear-pinna",
+          "label": "Pinna",
+          "function": "Collects sound toward the ear canal.",
+          "region": [
+            82,
+            260,
+            55,
+            210
+          ],
+          "related": []
+        },
+        {
+          "id": "anatomy-ear-ear-canal",
+          "label": "Ear canal",
+          "function": "Conducts sound toward the tympanic membrane.",
+          "region": [
+            240,
+            301,
+            95,
+            36
+          ],
+          "related": []
+        },
+        {
+          "id": "anatomy-ear-tympanic-membrane",
+          "label": "Tympanic membrane",
+          "function": "Vibrates in response to sound.",
+          "region": [
+            376,
+            304,
+            30,
+            39
+          ],
+          "related": []
+        },
+        {
+          "id": "anatomy-ear-ossicles",
+          "label": "Ossicles",
+          "function": "Transmit vibration to the oval window.",
+          "region": [
+            385,
+            247,
+            50,
+            33
+          ],
+          "related": []
+        },
+        {
+          "id": "anatomy-ear-cochlea",
+          "label": "Cochlea",
+          "function": "Contains the sensory apparatus for hearing.",
+          "region": [
+            501,
+            292,
+            46,
+            41
+          ],
+          "related": []
+        },
+        {
+          "id": "anatomy-ear-semicircular-canals",
+          "label": "Semicircular canals",
+          "function": "Sense rotational movements of the head.",
+          "region": [
+            447,
+            211,
+            49,
+            65
+          ],
+          "related": []
+        },
+        {
+          "id": "anatomy-ear-auditory-tube",
+          "label": "Auditory tube",
+          "function": "Connects the middle ear to the nasopharynx.",
+          "region": [
+            494,
+            366,
+            55,
+            54
+          ],
+          "related": []
+        }
+      ],
+      "scope": "Section from outer ear to middle and inner ear; educational proportions and colours. Source vestibular/cochlear nerves retained; no additional innervation inferred.",
+      "file": "ear.svg",
+      "original_file": "originals/ear.svg",
+      "checked_on": "2026-11-19",
+      "sha256": "22754980075f7db3576361618a23471726db66bb6dfc69c5aacea35f289a22cc",
+      "original_sha256": "c973ff64808a84e4a961b2df05206ceef8e2ebfafc4e4a0a33186a47dea09900",
+      "changes": "Editor metadata removed; English labels retained; RoboVaani adds approximate region halos and a credit footer. Modified exports retain the stated source license.",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Anatomy_of_the_Human_Ear.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  }
+}

@@ -1,0 +1,633 @@
+{
+  "mode": "qwen",
+  "teacher_approved_cases": 0,
+  "diagnostic_only": true,
+  "not_a_population_accuracy_estimate": true,
+  "settings": {
+    "models": "C:\\Users\\vansh\\OneDrive\\Desktop\\robovaani-model-research\\01_educational_models\\models",
+    "ollama_url": "http://localhost:11434",
+    "ollama_model": "qwen2.5:3b",
+    "chapter_timeout": 90.0,
+    "answer_timeout": 180.0,
+    "max_question_chars": 4000,
+    "allow_remote_ollama": false,
+    "ollama_queue_timeout": 180.0
+  },
+  "rows": [
+    {
+      "id": "genetics",
+      "question": "Two heterozygous pea plants (Tt × Tt) are crossed, where T is dominant for tallness. Show the Punnett square, genotype and phenotype ratios and probability of a short offspring.",
+      "author_proposed_context": {
+        "subject": "Biology",
+        "chapter": "Principles of Inheritance and Variation"
+      },
+      "context_provenance": "Diagnostic author expectations; not educator gold; never used for fitting.",
+      "classification": null,
+      "answer": {
+        "concept": "Mendelian segregation, equal gamete probabilities and complete dominance of T; recessive phenotype requires tt.",
+        "steps": [
+          "Parental alleles: T, t and T, t; each parental allele entry has probability one half.",
+          "Combine one allele from each parent; the four equally likely cells are TT, Tt, Tt, tt.",
+          "Count genotype classes in the stated order, then combine dominant homozygotes and heterozygotes for the dominant phenotype.",
+          "The recessive phenotype requires tt; its expected probability is 25%. These are probabilities, not guaranteed family counts.",
+          "Count the four cells in TT:Tt:tt order: 1:2:1.",
+          "The recessive phenotype has 1 of 4 equally likely combinations: 1/4 = 0.25 = 25%. The other 3/4 combinations express the dominant phenotype under complete dominance."
+        ],
+        "final_answer": "Computed results for every requested output:\n\n**Genotype ratio:**\n\nTT:Tt:tt = 1:2:1\n\n**Phenotype ratio under complete dominance:**\n\nDominant:recessive = 3:1, assuming complete dominance.\n\n**Recessive offspring probability:**\n\nRecessive offspring (tt): 25%.\n\n**Punnett square:**\n\n| | T | t |\n|---|---|---|\n| T | TT | Tt |\n| t | Tt | tt |",
+        "uncertainty": "A deterministic calculation replaced the failed model draft; its scope and assumptions are stated. Limited checks applied: monohybrid, validated visual facts. The complete explanation is not certified.",
+        "status": "ok",
+        "outputs": {
+          "genotype_ratio": "TT:Tt:tt = 1:2:1",
+          "punnett_square": "| | T | t |\n|---|---|---|\n| T | TT | Tt |\n| t | Tt | tt |",
+          "recessive_probability": "Recessive offspring (tt): 25%.",
+          "phenotype_ratio": "Dominant:recessive = 3:1, assuming complete dominance."
+        },
+        "presentation_safety": {
+          "issues": []
+        },
+        "markdown": "### Concept\n\nMendelian segregation, equal gamete probabilities and complete dominance of T; recessive phenotype requires tt.\n\n### Step-by-step solution\n\n1. Parental alleles: T, t and T, t; each parental allele entry has probability one half.\n\n2. Combine one allele from each parent; the four equally likely cells are TT, Tt, Tt, tt.\n\n3. Count genotype classes in the stated order, then combine dominant homozygotes and heterozygotes for the dominant phenotype.\n\n4. The recessive phenotype requires tt; its expected probability is 25%. These are probabilities, not guaranteed family counts.\n\n5. Count the four cells in TT:Tt:tt order: 1:2:1.\n\n6. The recessive phenotype has 1 of 4 equally likely combinations: 1/4 = 0.25 = 25%. The other 3/4 combinations express the dominant phenotype under complete dominance.\n\n### Final answer\n\nComputed results for every requested output:\n\n**Genotype ratio:**\n\nTT:Tt:tt = 1:2:1\n\n**Phenotype ratio under complete dominance:**\n\nDominant:recessive = 3:1, assuming complete dominance.\n\n**Recessive offspring probability:**\n\nRecessive offspring (tt): 25%.\n\n**Punnett square:**\n\n| | T | t |\n|---|---|---|\n| T | TT | Tt |\n| t | Tt | tt |\n\n**Uncertainty:** A deterministic calculation replaced the failed model draft; its scope and assumptions are stated. Limited checks applied: monohybrid, validated visual facts. The complete explanation is not certified.\n\n### Local reference context\n\n- [OpenStax: laws of inheritance](https://openstax.org/books/concepts-biology/pages/8-2-laws-of-inheritance)\n\nThese locally stored notes support specific concepts; they do not certify the complete generated answer.",
+        "math_validation": {
+          "checks": [],
+          "incorrect": false,
+          "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+          "task_check": {
+            "checked": false,
+            "reason": "No supported explicit polynomial derivative task."
+          },
+          "scalar_check": {
+            "checked": false,
+            "reason": "No supported unambiguous scalar calculation was recognized."
+          }
+        },
+        "fact_validation": {
+          "reference_ids": [],
+          "issues": [],
+          "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+        },
+        "presentation_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "completeness": {
+          "checked": true,
+          "covered": [
+            "genotype_ratio",
+            "phenotype_ratio",
+            "recessive_probability",
+            "punnett_square"
+          ],
+          "requested": [
+            "genotype_ratio",
+            "phenotype_ratio",
+            "recessive_probability",
+            "punnett_square"
+          ],
+          "issues": [],
+          "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+        },
+        "task_verification": {
+          "checks": {
+            "concepts": {
+              "checked": false,
+              "valid": true,
+              "issues": [],
+              "topics": [],
+              "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+            },
+            "quantity_equalities": {
+              "checked": false,
+              "valid": true,
+              "checks": [],
+              "issues": [],
+              "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+            },
+            "monohybrid": {
+              "checked": true,
+              "valid": true,
+              "checks": [
+                {
+                  "task_id": "genotype_ratio",
+                  "valid": true,
+                  "expected": [
+                    1,
+                    2,
+                    1
+                  ],
+                  "actual": [
+                    [
+                      1,
+                      2,
+                      1
+                    ]
+                  ]
+                },
+                {
+                  "task_id": "phenotype_ratio",
+                  "valid": true,
+                  "expected": [
+                    3,
+                    1
+                  ],
+                  "actual": [
+                    [
+                      3,
+                      1
+                    ]
+                  ]
+                },
+                {
+                  "task_id": "recessive_probability",
+                  "valid": true,
+                  "expected": 0.25,
+                  "actual": [
+                    0.25
+                  ]
+                },
+                {
+                  "task_id": "punnett_square",
+                  "valid": true,
+                  "expected": [
+                    "TT",
+                    "Tt",
+                    "Tt",
+                    "tt"
+                  ],
+                  "actual": [
+                    "TT",
+                    "Tt",
+                    "Tt",
+                    "tt"
+                  ]
+                }
+              ],
+              "issues": [],
+              "assumptions": "Mendelian segregation, equal gamete probabilities and complete dominance of T; recessive phenotype requires tt.",
+              "coverage": "One autosomal locus under complete dominance and equal gamete probabilities; not non-Mendelian inheritance."
+            }
+          },
+          "issues": [],
+          "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+        },
+        "unit_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "visual_validation": {
+          "checked": true,
+          "valid": true,
+          "issues": [],
+          "kind": "punnett",
+          "coverage": "Only the specified visual task and listed output facts are checked; full prose reasoning is not certified."
+        },
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 1,
+          "method": "deterministic_reference",
+          "initial_issues": [
+            {
+              "code": "repair_unavailable",
+              "message": "Cannot connect to local Ollama. Start it with ollama serve."
+            }
+          ],
+          "initial_response": ""
+        },
+        "generation_trace": [
+          {
+            "attempt": 1,
+            "response": "",
+            "error": "Cannot connect to local Ollama. Start it with ollama serve.",
+            "kind": "ollama",
+            "metadata": {},
+            "issues": [
+              {
+                "code": "repair_unavailable",
+                "message": "Cannot connect to local Ollama. Start it with ollama serve."
+              }
+            ]
+          },
+          {
+            "attempt": 2,
+            "response": "{\"concept\": \"Mendelian segregation, equal gamete probabilities and complete dominance of T; recessive phenotype requires tt.\", \"steps\": [\"Parental alleles: T, t and T, t; each parental allele entry has probability one half.\", \"Combine one allele from each parent; the four equally likely cells are TT, Tt, Tt, tt.\", \"Count genotype classes in the stated order, then combine dominant homozygotes and heterozygotes for the dominant phenotype.\", \"The recessive phenotype requires tt; its expected probability is 25%. These are probabilities, not guaranteed family counts.\", \"Count the four cells in TT:Tt:tt order: 1:2:1.\", \"The recessive phenotype has 1 of 4 equally likely combinations: 1/4 = 0.25 = 25%. The other 3/4 combinations express the dominant phenotype under complete dominance.\"], \"final_answer\": \"Computed results for every requested output:\", \"outputs\": {\"genotype_ratio\": \"TT:Tt:tt = 1:2:1\", \"punnett_square\": \"| | T | t |\\n|---|---|---|\\n| T | TT | Tt |\\n| t | Tt | tt |\", \"recessive_probability\": \"Recessive offspring (tt): 25%.\", \"phenotype_ratio\": \"Dominant:recessive = 3:1, assuming complete dominance.\"}, \"status\": \"ok\", \"uncertainty\": \"A deterministic calculation replaced the failed model draft; its scope and assumptions are stated.\"}",
+            "error": null,
+            "kind": "deterministic_reference",
+            "metadata": {},
+            "issues": []
+          }
+        ],
+        "answer_source": "Ollama with bounded verification/repair",
+        "learning_assumptions": [
+          "One autosomal biallelic locus; equal segregation; uppercase allele is dominant; no viability or penetrance effects.",
+          "Probabilities are expectations, not guaranteed counts in four offspring."
+        ],
+        "question_type": "genetics",
+        "requested_outputs": [
+          {
+            "id": "genotype_ratio",
+            "request": "Genotype ratio"
+          },
+          {
+            "id": "phenotype_ratio",
+            "request": "Phenotype ratio under complete dominance"
+          },
+          {
+            "id": "recessive_probability",
+            "request": "Recessive offspring probability"
+          },
+          {
+            "id": "punnett_square",
+            "request": "Punnett square"
+          }
+        ],
+        "reference_notes": [
+          {
+            "id": "monohybrid_segregation_v1",
+            "fact": "For a single autosomal locus with equal segregation, form offspring by combining each parental allele. Phenotypes additionally require a dominance model: under complete dominance, heterozygotes express the dominant trait. State this assumption and the mapping of alleles to named traits. Ratios are expected probabilities, not guaranteed counts in a small family.",
+            "sources": [
+              {
+                "title": "OpenStax: laws of inheritance",
+                "url": "https://openstax.org/books/concepts-biology/pages/8-2-laws-of-inheritance"
+              }
+            ]
+          }
+        ],
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "monohybrid",
+            "validated visual facts"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "visual_reference": {
+          "question_sha256": "dfc3fa0515ca4d8faf35760ef87dcd1df120e0ad7770ef8d4fe1565a4da3e9ed",
+          "spec": "{\"assumptions\": [\"One autosomal biallelic locus; equal segregation; uppercase allele is dominant; no viability or penetrance effects.\", \"Probabilities are expectations, not guaranteed counts in four offspring.\"], \"caption\": \"Four equally likely allele combinations determine genotype probabilities; phenotype probabilities additionally use complete dominance.\", \"kind\": \"punnett\", \"payload\": \"{\\\"parents\\\": [\\\"Tt\\\", \\\"Tt\\\"]}\", \"sources\": [], \"title\": \"Monohybrid cross: Tt \\u00d7 Tt\"}",
+          "facts": {
+            "cells": [
+              "TT",
+              "Tt",
+              "Tt",
+              "tt"
+            ],
+            "labels": [
+              "TT",
+              "Tt",
+              "tt"
+            ],
+            "genotypes": [
+              0.25,
+              0.5,
+              0.25
+            ],
+            "phenotypes": [
+              0.75,
+              0.25
+            ]
+          }
+        },
+        "timings": {
+          "generation_ms": 43.679800000973046,
+          "verification_ms": 24.275699979625642,
+          "setup_ms": 47.908199951052666,
+          "answer_total_ms": 116.28739989828318
+        }
+      },
+      "final_checks": {
+        "checks": {
+          "requested_results": {
+            "checked": true,
+            "covered": [
+              "genotype_ratio",
+              "phenotype_ratio",
+              "recessive_probability",
+              "punnett_square"
+            ],
+            "requested": [
+              "genotype_ratio",
+              "phenotype_ratio",
+              "recessive_probability",
+              "punnett_square"
+            ],
+            "issues": [],
+            "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+          },
+          "task_results": {
+            "checks": {
+              "concepts": {
+                "checked": false,
+                "valid": true,
+                "issues": [],
+                "topics": [],
+                "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+              },
+              "quantity_equalities": {
+                "checked": false,
+                "valid": true,
+                "checks": [],
+                "issues": [],
+                "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+              },
+              "monohybrid": {
+                "checked": true,
+                "valid": true,
+                "checks": [
+                  {
+                    "task_id": "genotype_ratio",
+                    "valid": true,
+                    "expected": [
+                      1,
+                      2,
+                      1
+                    ],
+                    "actual": [
+                      [
+                        1,
+                        2,
+                        1
+                      ]
+                    ]
+                  },
+                  {
+                    "task_id": "phenotype_ratio",
+                    "valid": true,
+                    "expected": [
+                      3,
+                      1
+                    ],
+                    "actual": [
+                      [
+                        3,
+                        1
+                      ]
+                    ]
+                  },
+                  {
+                    "task_id": "recessive_probability",
+                    "valid": true,
+                    "expected": 0.25,
+                    "actual": [
+                      0.25
+                    ]
+                  },
+                  {
+                    "task_id": "punnett_square",
+                    "valid": true,
+                    "expected": [
+                      "TT",
+                      "Tt",
+                      "Tt",
+                      "tt"
+                    ],
+                    "actual": [
+                      "TT",
+                      "Tt",
+                      "Tt",
+                      "tt"
+                    ]
+                  }
+                ],
+                "issues": [],
+                "assumptions": "Mendelian segregation, equal gamete probabilities and complete dominance of T; recessive phenotype requires tt.",
+                "coverage": "One autosomal locus under complete dominance and equal gamete probabilities; not non-Mendelian inheritance."
+              }
+            },
+            "issues": [],
+            "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+          },
+          "explicit_arithmetic": {
+            "checks": [],
+            "incorrect": false,
+            "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified."
+          },
+          "limited_scientific_claims": {
+            "reference_ids": [],
+            "issues": [],
+            "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+          },
+          "numerical_units": {
+            "checked": false,
+            "issues": []
+          },
+          "visual_facts": {
+            "checked": true,
+            "valid": true,
+            "issues": [],
+            "kind": "punnett",
+            "coverage": "Only the specified visual task and listed output facts are checked; full prose reasoning is not certified."
+          }
+        },
+        "detected_issues": [],
+        "automated_checks_failed": false,
+        "displayed_status": "ok",
+        "claimed_verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "monohybrid",
+            "validated visual facts"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "uncertainty_disclosed": true,
+        "educator_reviewed": false,
+        "full_reasoning_correctness": "not_assessed",
+        "hallucinated_facts": "Only explicit covered claims checked; unrecognized values/claims not assessed.",
+        "limitation": "Uses existing bounded validators; shared implementation is not an independent correctness oracle."
+      },
+      "raw_qwen_checks": {
+        "format_error": "Ollama returned malformed JSON. Retry the request.",
+        "educator_reviewed": false
+      },
+      "visual_status": "ready",
+      "visual_facts": {
+        "cells": [
+          "TT",
+          "Tt",
+          "Tt",
+          "tt"
+        ],
+        "labels": [
+          "TT",
+          "Tt",
+          "tt"
+        ],
+        "genotypes": [
+          0.25,
+          0.5,
+          0.25
+        ],
+        "phenotypes": [
+          0.75,
+          0.25
+        ]
+      },
+      "rendered_bytes": {
+        "png": 50287,
+        "svg": 47457
+      },
+      "seconds": 4.04315309994854,
+      "calls": 1
+    },
+    {
+      "id": "equilibrium",
+      "question": "At constant temperature, does increasing pressure change the equilibrium position and K for N2(g) + 3H2(g) ⇌ 2NH3(g)? Explain.",
+      "author_proposed_context": {
+        "subject": "Chemistry",
+        "chapter": "Equilibrium"
+      },
+      "context_provenance": "Diagnostic author expectations; not educator gold; never used for fitting.",
+      "classification": null,
+      "error": "Cannot connect to local Ollama. Start it with ollama serve.",
+      "seconds": 0.047892300062812865,
+      "calls": 1
+    },
+    {
+      "id": "dna",
+      "question": "Compare DNA replication and transcription: identify the template and product of each process.",
+      "author_proposed_context": {
+        "subject": "Biology",
+        "chapter": "Molecular Basis of Inheritance"
+      },
+      "context_provenance": "Diagnostic author expectations; not educator gold; never used for fitting.",
+      "classification": null,
+      "error": "Cannot connect to local Ollama. Start it with ollama serve.",
+      "seconds": 0.024428000091575086,
+      "calls": 1
+    },
+    {
+      "id": "sql",
+      "question": "Write an SQL query to find departments with more than three employees and display each department name and its average salary, ordered by average salary descending. Assume a table employees(department, salary).",
+      "author_proposed_context": {
+        "subject": "Computer Science",
+        "chapter": "SQL"
+      },
+      "context_provenance": "Diagnostic author expectations; not educator gold; never used for fitting.",
+      "classification": null,
+      "error": "Cannot connect to local Ollama. Start it with ollama serve.",
+      "seconds": 0.028591500013135374,
+      "calls": 1
+    },
+    {
+      "id": "missing_sort",
+      "question": "Visualize bubble sort and move the sorting slider.",
+      "author_proposed_context": {
+        "subject": "Computer Science",
+        "chapter": "Algorithms"
+      },
+      "context_provenance": "Diagnostic author expectations; not educator gold; never used for fitting.",
+      "classification": null,
+      "answer": {
+        "concept": "This request needs clarification.",
+        "steps": [
+          "Provide a complete educational question, including relevant values and context."
+        ],
+        "final_answer": "Please supply exactly one numeric input array in square brackets (and a target for binary search). No array has been assumed. Input validation: Supply exactly one numeric array in square brackets (maximum 16 entries).",
+        "uncertainty": "Please supply exactly one numeric input array in square brackets (and a target for binary search). No array has been assumed. Input validation: Supply exactly one numeric array in square brackets (maximum 16 entries).",
+        "status": "insufficient_information",
+        "markdown": "### Concept\n\nThis request needs clarification.\n\n### Step-by-step solution\n\n1. Provide a complete educational question, including relevant values and context.\n\n### Final answer\n\nPlease supply exactly one numeric input array in square brackets (and a target for binary search). No array has been assumed. Input validation: Supply exactly one numeric array in square brackets (maximum 16 entries).\n\n**Uncertainty:** Please supply exactly one numeric input array in square brackets (and a target for binary search). No array has been assumed. Input validation: Supply exactly one numeric array in square brackets (maximum 16 entries).",
+        "math_validation": {
+          "checks": [],
+          "incorrect": false,
+          "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified."
+        },
+        "quality_repair": {
+          "generation_attempts": 0,
+          "correction_attempts": 0,
+          "initial_issues": []
+        },
+        "preflight": {
+          "matched": true,
+          "visual_inputs": true,
+          "reason": "Supply exactly one numeric array in square brackets (maximum 16 entries)."
+        },
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "No completed solution claimed; required visual inputs are missing or invalid."
+        }
+      },
+      "final_checks": {
+        "missing_input_behavior": "passed",
+        "educator_reviewed": false,
+        "full_reasoning_correctness": "not_assessed"
+      },
+      "visual_status": "unsupported",
+      "seconds": 0.0024926000041887164,
+      "calls": 0
+    },
+    {
+      "id": "missing_energy",
+      "question": "Show the reaction-energy diagram with supplied energy values.",
+      "author_proposed_context": {
+        "subject": "Chemistry",
+        "chapter": "Thermodynamics"
+      },
+      "context_provenance": "Diagnostic author expectations; not educator gold; never used for fitting.",
+      "classification": null,
+      "answer": {
+        "concept": "This request needs clarification.",
+        "steps": [
+          "Provide a complete educational question, including relevant values and context."
+        ],
+        "final_answer": "Please supply numeric reactant, product and transition-state energies, each in kJ/mol. All three are required; no energy values have been assumed. Input validation: Give reactant, product and transition-state energies explicitly in kJ/mol, e.g. reactants=10 kJ/mol.",
+        "uncertainty": "Please supply numeric reactant, product and transition-state energies, each in kJ/mol. All three are required; no energy values have been assumed. Input validation: Give reactant, product and transition-state energies explicitly in kJ/mol, e.g. reactants=10 kJ/mol.",
+        "status": "insufficient_information",
+        "markdown": "### Concept\n\nThis request needs clarification.\n\n### Step-by-step solution\n\n1. Provide a complete educational question, including relevant values and context.\n\n### Final answer\n\nPlease supply numeric reactant, product and transition-state energies, each in kJ/mol. All three are required; no energy values have been assumed. Input validation: Give reactant, product and transition-state energies explicitly in kJ/mol, e.g. reactants=10 kJ/mol.\n\n**Uncertainty:** Please supply numeric reactant, product and transition-state energies, each in kJ/mol. All three are required; no energy values have been assumed. Input validation: Give reactant, product and transition-state energies explicitly in kJ/mol, e.g. reactants=10 kJ/mol.",
+        "math_validation": {
+          "checks": [],
+          "incorrect": false,
+          "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified."
+        },
+        "quality_repair": {
+          "generation_attempts": 0,
+          "correction_attempts": 0,
+          "initial_issues": []
+        },
+        "preflight": {
+          "matched": true,
+          "visual_inputs": true,
+          "reason": "Give reactant, product and transition-state energies explicitly in kJ/mol, e.g. reactants=10 kJ/mol."
+        },
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "No completed solution claimed; required visual inputs are missing or invalid."
+        }
+      },
+      "final_checks": {
+        "missing_input_behavior": "passed",
+        "educator_reviewed": false,
+        "full_reasoning_correctness": "not_assessed"
+      },
+      "visual_status": "unsupported",
+      "seconds": 0.0021781999384984374,
+      "calls": 0
+    }
+  ],
+  "calls": [
+    {
+      "answer": true,
+      "seconds": 0.0436053000157699,
+      "metadata": {}
+    },
+    {
+      "answer": true,
+      "seconds": 0.02896720007993281,
+      "metadata": {}
+    },
+    {
+      "answer": true,
+      "seconds": 0.020618499955162406,
+      "metadata": {}
+    },
+    {
+      "answer": true,
+      "seconds": 0.026834100019186735,
+      "metadata": {}
+    }
+  ],
+  "evaluator_sha256": "3f3429809280b2d4905deb42abeb222e77a9e13ac45998d3780c76664b95dc7f",
+  "cases_sha256": "3f94bb9bbf8dbedc2cea240cea2bd48bb4b13988688043c06fb9248d03bedb7a"
+}

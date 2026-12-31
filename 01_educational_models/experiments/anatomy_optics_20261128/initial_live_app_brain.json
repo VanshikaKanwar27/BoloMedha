@@ -1,0 +1,309 @@
+{
+  "mode": "app",
+  "key": "brain",
+  "question": "Show the human brain and highlight the thalamus.",
+  "requested_subject_hint": "Biology",
+  "qualification": "Development smoke; no educator accuracy metric and no microphone recording.",
+  "result": {
+    "question": "Show the human brain and highlight the thalamus.",
+    "classification": {
+      "question": "Show the human brain and highlight the thalamus.",
+      "subject": "Biology",
+      "confidence": 0.983465313911438,
+      "chapter": "Neural Control and Coordination",
+      "classification_revision": "phase2-20261022+validated-context-20261027",
+      "subject_review_policy": "top_two_margin",
+      "subject_candidates": [
+        [
+          "Biology",
+          0.983465313911438
+        ],
+        [
+          "Mathematics",
+          0.00608598068356514
+        ],
+        [
+          "Computer Science",
+          0.004457029979676008
+        ],
+        [
+          "Chemistry",
+          0.003422443987801671
+        ],
+        [
+          "Physics",
+          0.0025692733470350504
+        ]
+      ],
+      "subject_reviewed": false,
+      "subject_margin": 0.9773793332278728,
+      "raw_subject": "Biology",
+      "subject_method": "DistilBERT",
+      "subject_review_reason": "",
+      "visual_consistency": {},
+      "routing_uncertainty": {
+        "subject": false,
+        "chapter": false,
+        "reason": ""
+      },
+      "chapter_method": "Curriculum-corrected shortlist (4) + Qwen review",
+      "difficulty": "Moderate",
+      "raw_difficulty": "Moderate",
+      "difficulty_method": "Qwen learning-demand rubric (Class 11-12)",
+      "difficulty_reason": "The question asks for a description of the human brain and specifically to highlight the thalamus, which is a standard educational task for students in Class 11-12. It does not require any complex reasoning or derivation, but rather a straightforward description and identification.",
+      "scope_review": "educational",
+      "warnings": [
+        "Difficulty is experimental and relative to Class 11-12. Subject confidence is uncalibrated and does not detect unsupported topics.",
+        "Difficulty training data contains no Biology or Computer Science examples."
+      ],
+      "timings": {
+        "subject_ms": 346.68769998825155,
+        "chapter_ms": 9942.603200004669,
+        "difficulty_ms": 22742.650300002424
+      }
+    },
+    "answer": {
+      "concept": "Show the human brain and highlight the thalamus.",
+      "steps": [
+        "Explain the key relation or mechanism: The thalamus is a key relay station for sensory and motor information, located deep in the diencephalon, above the brainstem.",
+        "Show the necessary substitutions or intermediate steps: Use the provided validated_facts to highlight the thalamus in the brain_sagittal diagram.",
+        "State the result: The thalamus will be highlighted in the brain_sagittal diagram."
+      ],
+      "final_answer": "The thalamus will be highlighted in the brain_sagittal diagram.",
+      "uncertainty": "Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+      "status": "ok",
+      "presentation_safety": {
+        "issues": []
+      },
+      "unverified_source_links": [],
+      "markdown": "### Concept\n\nShow the human brain and highlight the thalamus.\n\n### Step-by-step solution\n\n1. Explain the key relation or mechanism: The thalamus is a key relay station for sensory and motor information, located deep in the diencephalon, above the brainstem.\n\n2. Show the necessary substitutions or intermediate steps: Use the provided validated_facts to highlight the thalamus in the brain_sagittal diagram.\n\n3. State the result: The thalamus will be highlighted in the brain_sagittal diagram.\n\n### Final answer\n\nThe thalamus will be highlighted in the brain_sagittal diagram.\n\n**Uncertainty:** Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+      "math_validation": {
+        "checks": [],
+        "incorrect": false,
+        "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+        "task_check": {
+          "checked": false,
+          "reason": "No supported explicit polynomial derivative task."
+        },
+        "scalar_check": {
+          "checked": false,
+          "reason": "No supported unambiguous scalar calculation was recognized."
+        }
+      },
+      "content_validation": {
+        "issues": []
+      },
+      "fact_validation": {
+        "reference_ids": [],
+        "issues": [],
+        "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+      },
+      "presentation_validation": {
+        "checked": false,
+        "issues": []
+      },
+      "completeness": {
+        "checked": true,
+        "covered": [
+          "answer"
+        ],
+        "requested": [
+          "answer"
+        ],
+        "issues": [],
+        "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+      },
+      "task_verification": {
+        "checks": {
+          "concepts": {
+            "checked": false,
+            "valid": true,
+            "issues": [],
+            "topics": [],
+            "gas_equilibrium_context": null,
+            "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+          },
+          "quantity_equalities": {
+            "checked": false,
+            "valid": true,
+            "checks": [],
+            "issues": [],
+            "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+          },
+          "chemical_equation": {
+            "checked": false,
+            "valid": null,
+            "issues": [],
+            "coverage": "Element conservation in one explicit simple neutral final equation only; no product, mechanism, condition, charge or feasibility certification.",
+            "reason": "No explicit balancing request or final balanced-equation claim."
+          },
+          "physics_results": {
+            "checked": false,
+            "issues": [],
+            "coverage": "Only final labelled values and SI units for the explicitly gated mechanics model; no full derivation or general dimensional proof."
+          }
+        },
+        "issues": [],
+        "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+      },
+      "unit_validation": {
+        "checked": false,
+        "issues": []
+      },
+      "visual_validation": {
+        "checked": false,
+        "issues": []
+      },
+      "quality_repair": {
+        "generation_attempts": 1,
+        "correction_attempts": 0,
+        "method": "ollama",
+        "initial_issues": []
+      },
+      "generation_trace": [
+        {
+          "attempt": 1,
+          "response": "{\n  \"concept\": \"Show the human brain and highlight the thalamus.\",\n  \"steps\": [\n    \"Explain the key relation or mechanism: The thalamus is a key relay station for sensory and motor information, located deep in the diencephalon, above the brainstem.\",\n    \"Show the necessary substitutions or intermediate steps: Use the provided validated_facts to highlight the thalamus in the brain_sagittal diagram.\",\n    \"State the result: The thalamus will be highlighted in the brain_sagittal diagram.\"\n  ],\n  \"final_answer\": \"The thalamus will be highlighted in the brain_sagittal diagram.\",\n  \"uncertainty\": \"\",\n  \"status\": \"ok\"\n}",
+          "error": null,
+          "kind": "ollama",
+          "metadata": {
+            "done": true,
+            "done_reason": "stop",
+            "prompt_eval_count": 1037,
+            "eval_count": 150,
+            "total_duration": 61568531300,
+            "load_duration": 18646400,
+            "prompt_eval_duration": 34548769000,
+            "eval_duration": 26956602000,
+            "elapsed_seconds": 63.674010700007784,
+            "model": "qwen2.5:3b",
+            "options": {
+              "temperature": 0,
+              "seed": 42,
+              "num_ctx": 4096,
+              "num_predict": 900
+            },
+            "prompt_chars": 4701,
+            "queue_wait_seconds": 1.7400001524947584e-05
+          },
+          "issues": []
+        }
+      ],
+      "answer_source": "Ollama with bounded verification/repair",
+      "question_type": "conceptual",
+      "requested_outputs": [
+        {
+          "id": "answer",
+          "request": "Show the human brain and highlight the thalamus."
+        }
+      ],
+      "reference_notes": [],
+      "verification": {
+        "status": "not_checked",
+        "checks_applied": [],
+        "issues": [],
+        "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+      },
+      "timings": {
+        "generation_ms": 63674.820200001705,
+        "verification_ms": 35.300700008519925,
+        "setup_ms": 237.57489999115933,
+        "answer_total_ms": 63948.12339999771,
+        "retrieval_ms": 0.0
+      }
+    },
+    "error": null,
+    "classification_revision": "phase2-20261022+validated-context-20261027",
+    "answer_context_revision": "a77f29fbf7ba97888dff0d6edba458586d36e1f5d6e6cce5d04b9506f27b6f036deaabfb1d04032439c5800063f59c8276b5322ad3650659282535439f35de2b",
+    "answer_revision": "phase8a-plus-anatomy-optics-20261128",
+    "generation_ms": 63948.37670000561
+  },
+  "exceptions": [],
+  "errors": [],
+  "highlight_extra_ollama_calls": 0,
+  "highlight_answer_unchanged": true,
+  "image_count": 1,
+  "download_count": 2,
+  "highlight_exceptions": [],
+  "clear_extra_ollama_calls": 0,
+  "clear_answer_unchanged": true,
+  "mode_details": "Real student Streamlit AppTest with active classifier checkpoints and local Qwen review; headless, not a browser/microphone test.",
+  "seconds": 136.06093710000277,
+  "calls": [
+    {
+      "answer": false,
+      "response": "{\n  \"chapter\": \"Neural Control and Coordination\"\n}",
+      "seconds": 9.710838099999819,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 202,
+        "eval_count": 15,
+        "total_duration": 7653750300,
+        "load_duration": 34210500,
+        "prompt_eval_duration": 5792943000,
+        "eval_duration": 1784831000,
+        "elapsed_seconds": 9.710289099995862,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 120
+        },
+        "prompt_chars": 893,
+        "queue_wait_seconds": 1.3999990187585354e-05
+      }
+    },
+    {
+      "answer": false,
+      "response": "{\n  \"reason\": \"The question asks for a description of the human brain and specifically to highlight the thalamus, which is a standard educational task for students in Class 11-12. It does not require any complex reasoning or derivation, but rather a straightforward description and identification.\",\n  \"difficulty\": \"Moderate\",\n  \"scope\": \"educational\"\n}",
+      "seconds": 22.736908399994718,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 329,
+        "eval_count": 78,
+        "total_duration": 20699569900,
+        "load_duration": 23277500,
+        "prompt_eval_duration": 10179942000,
+        "eval_duration": 10477816000,
+        "elapsed_seconds": 22.736329999999725,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 180
+        },
+        "prompt_chars": 1560,
+        "queue_wait_seconds": 1.580000389367342e-05
+      }
+    },
+    {
+      "answer": true,
+      "response": "{\n  \"concept\": \"Show the human brain and highlight the thalamus.\",\n  \"steps\": [\n    \"Explain the key relation or mechanism: The thalamus is a key relay station for sensory and motor information, located deep in the diencephalon, above the brainstem.\",\n    \"Show the necessary substitutions or intermediate steps: Use the provided validated_facts to highlight the thalamus in the brain_sagittal diagram.\",\n    \"State the result: The thalamus will be highlighted in the brain_sagittal diagram.\"\n  ],\n  \"final_answer\": \"The thalamus will be highlighted in the brain_sagittal diagram.\",\n  \"uncertainty\": \"\",\n  \"status\": \"ok\"\n}",
+      "seconds": 63.67478630000551,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 1037,
+        "eval_count": 150,
+        "total_duration": 61568531300,
+        "load_duration": 18646400,
+        "prompt_eval_duration": 34548769000,
+        "eval_duration": 26956602000,
+        "elapsed_seconds": 63.674010700007784,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 900
+        },
+        "prompt_chars": 4701,
+        "queue_wait_seconds": 1.7400001524947584e-05
+      }
+    }
+  ]
+}

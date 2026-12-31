@@ -1,0 +1,186 @@
+{
+  "mode": "qwen",
+  "key": "brain",
+  "question": "Show the human brain and highlight the thalamus.",
+  "requested_subject_hint": "Biology",
+  "qualification": "Development smoke; no educator accuracy metric and no microphone recording.",
+  "answer": {
+    "concept": "Show the human brain and highlight the thalamus.",
+    "steps": [
+      "Explain the key relation or mechanism: The thalamus is a key structure in the brain, located deep in the diencephalon, above the brainstem. It is responsible for relaying and processing sensory and motor information to the cerebral cortex.",
+      "Provide the necessary substitutions or intermediate steps: Use the provided validated_facts to highlight the thalamus in the brain_sagittal diagram.",
+      "State the result: The thalamus will be highlighted in the brain_sagittal diagram."
+    ],
+    "final_answer": "The thalamus will be highlighted in the brain_sagittal diagram.",
+    "uncertainty": "Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+    "status": "ok",
+    "presentation_safety": {
+      "issues": []
+    },
+    "unverified_source_links": [],
+    "markdown": "### Concept\n\nShow the human brain and highlight the thalamus.\n\n### Step-by-step solution\n\n1. Explain the key relation or mechanism: The thalamus is a key structure in the brain, located deep in the diencephalon, above the brainstem. It is responsible for relaying and processing sensory and motor information to the cerebral cortex.\n\n2. Provide the necessary substitutions or intermediate steps: Use the provided validated_facts to highlight the thalamus in the brain_sagittal diagram.\n\n3. State the result: The thalamus will be highlighted in the brain_sagittal diagram.\n\n### Final answer\n\nThe thalamus will be highlighted in the brain_sagittal diagram.\n\n**Uncertainty:** Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+    "math_validation": {
+      "checks": [],
+      "incorrect": false,
+      "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+      "task_check": {
+        "checked": false,
+        "reason": "No supported explicit polynomial derivative task."
+      },
+      "scalar_check": {
+        "checked": false,
+        "reason": "No supported unambiguous scalar calculation was recognized."
+      }
+    },
+    "content_validation": {
+      "issues": []
+    },
+    "fact_validation": {
+      "reference_ids": [],
+      "issues": [],
+      "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+    },
+    "presentation_validation": {
+      "checked": false,
+      "issues": []
+    },
+    "completeness": {
+      "checked": true,
+      "covered": [
+        "answer"
+      ],
+      "requested": [
+        "answer"
+      ],
+      "issues": [],
+      "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+    },
+    "task_verification": {
+      "checks": {
+        "concepts": {
+          "checked": false,
+          "valid": true,
+          "issues": [],
+          "topics": [],
+          "gas_equilibrium_context": null,
+          "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+        },
+        "quantity_equalities": {
+          "checked": false,
+          "valid": true,
+          "checks": [],
+          "issues": [],
+          "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+        },
+        "chemical_equation": {
+          "checked": false,
+          "valid": null,
+          "issues": [],
+          "coverage": "Element conservation in one explicit simple neutral final equation only; no product, mechanism, condition, charge or feasibility certification.",
+          "reason": "No explicit balancing request or final balanced-equation claim."
+        },
+        "physics_results": {
+          "checked": false,
+          "issues": [],
+          "coverage": "Only final labelled values and SI units for the explicitly gated mechanics model; no full derivation or general dimensional proof."
+        }
+      },
+      "issues": [],
+      "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+    },
+    "unit_validation": {
+      "checked": false,
+      "issues": []
+    },
+    "visual_validation": {
+      "checked": false,
+      "issues": []
+    },
+    "quality_repair": {
+      "generation_attempts": 1,
+      "correction_attempts": 0,
+      "method": "ollama",
+      "initial_issues": []
+    },
+    "generation_trace": [
+      {
+        "attempt": 1,
+        "response": "{\n  \"concept\": \"Show the human brain and highlight the thalamus.\",\n  \"steps\": [\n    \"Explain the key relation or mechanism: The thalamus is a key structure in the brain, located deep in the diencephalon, above the brainstem. It is responsible for relaying and processing sensory and motor information to the cerebral cortex.\",\n    \"Provide the necessary substitutions or intermediate steps: Use the provided validated_facts to highlight the thalamus in the brain_sagittal diagram.\",\n    \"State the result: The thalamus will be highlighted in the brain_sagittal diagram.\"\n  ],\n  \"final_answer\": \"The thalamus will be highlighted in the brain_sagittal diagram.\",\n  \"uncertainty\": \"\",\n  \"status\": \"ok\"\n}",
+        "error": null,
+        "kind": "ollama",
+        "metadata": {
+          "done": true,
+          "done_reason": "stop",
+          "prompt_eval_count": 1032,
+          "eval_count": 164,
+          "total_duration": 60659558700,
+          "load_duration": 23816100,
+          "prompt_eval_duration": 35013248000,
+          "eval_duration": 25521890000,
+          "elapsed_seconds": 62.750893599994015,
+          "model": "qwen2.5:3b",
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 4096,
+            "num_predict": 900
+          },
+          "prompt_chars": 4677,
+          "queue_wait_seconds": 1.679999695625156e-05
+        },
+        "issues": []
+      }
+    ],
+    "answer_source": "Ollama with bounded verification/repair",
+    "question_type": "conceptual",
+    "requested_outputs": [
+      {
+        "id": "answer",
+        "request": "Show the human brain and highlight the thalamus."
+      }
+    ],
+    "reference_notes": [],
+    "verification": {
+      "status": "not_checked",
+      "checks_applied": [],
+      "issues": [],
+      "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+    },
+    "timings": {
+      "generation_ms": 62751.65260001086,
+      "verification_ms": 22.998300002655014,
+      "setup_ms": 326.87170000281185,
+      "answer_total_ms": 63101.78430000087,
+      "retrieval_ms": 0.0
+    }
+  },
+  "mode_details": "Direct real Qwen answer with normal bounded deterministic repair; subject is supplied, not measured classification.",
+  "seconds": 63.10258160000376,
+  "calls": [
+    {
+      "answer": true,
+      "response": "{\n  \"concept\": \"Show the human brain and highlight the thalamus.\",\n  \"steps\": [\n    \"Explain the key relation or mechanism: The thalamus is a key structure in the brain, located deep in the diencephalon, above the brainstem. It is responsible for relaying and processing sensory and motor information to the cerebral cortex.\",\n    \"Provide the necessary substitutions or intermediate steps: Use the provided validated_facts to highlight the thalamus in the brain_sagittal diagram.\",\n    \"State the result: The thalamus will be highlighted in the brain_sagittal diagram.\"\n  ],\n  \"final_answer\": \"The thalamus will be highlighted in the brain_sagittal diagram.\",\n  \"uncertainty\": \"\",\n  \"status\": \"ok\"\n}",
+      "seconds": 62.75161370000569,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 1032,
+        "eval_count": 164,
+        "total_duration": 60659558700,
+        "load_duration": 23816100,
+        "prompt_eval_duration": 35013248000,
+        "eval_duration": 25521890000,
+        "elapsed_seconds": 62.750893599994015,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 900
+        },
+        "prompt_chars": 4677,
+        "queue_wait_seconds": 1.679999695625156e-05
+      }
+    }
+  ]
+}

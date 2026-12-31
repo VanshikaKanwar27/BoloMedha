@@ -1,0 +1,49 @@
+{
+  "checked_on": "2026-11-01",
+  "selected_for_future_approved_experiment": "Qwen/Qwen2.5-1.5B-Instruct",
+  "production_ollama_unchanged": "qwen2.5:3b",
+  "models": {
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "license": "Apache-2.0",
+      "license_url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/blob/main/LICENSE",
+      "commercial_use": "Permitted under Apache-2.0 conditions, including licence/notice retention; no trademark grant.",
+      "architecture": "Qwen2ForCausalLM, 28 layers, hidden size 1536, GQA 12 attention heads / 2 KV heads",
+      "parameters_from_official_metadata": 1543714304,
+      "bf16_parameter_bytes_estimate": 3087428608,
+      "context_positions": 32768,
+      "tokenizer": "Qwen chat template, vocab 151936; actual pinned tokenizer downloaded without weights and tested.",
+      "training": "PEFT LoRA q_proj/v_proj; CUDA NF4 QLoRA optional; real pretrained weights absent.",
+      "resources": "CPU inference can use FP32 (~6.17 GB parameter bytes alone) or supported reduced precision, plus activations/KV/runtime. Training configuration targets a 24 GB CUDA GPU; actual VRAM requirement not measured.",
+      "educational_quality": "Not evaluated locally; smaller size is a resource/licensing choice, not a measured educational advantage."
+    },
+    "Qwen/Qwen2.5-3B-Instruct": {
+      "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+      "license": "Qwen Research License, release 2024-09-19",
+      "license_url": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/main/LICENSE",
+      "commercial_use": "Separate licence must be requested; research/evaluation-only noncommercial grant.",
+      "architecture": "Qwen2ForCausalLM, 36 layers, hidden size 2048, GQA 16 attention heads / 2 KV heads",
+      "parameters_from_official_metadata": 3085938688,
+      "bf16_parameter_bytes_estimate": 6171877376,
+      "context_positions": 32768,
+      "tokenizer": "Qwen-family tokenizer; exact checkpoint/tokenizer binding required, not interchangeable by name alone.",
+      "training": "Transformers LoRA technically supported; not selected due licence and larger resource requirements.",
+      "resources": "Approximately 12.34 GB FP32 parameter bytes alone; runtime/KV/training overhead additional.",
+      "existing_baseline": "Installed Ollama quantized runtime. It is not a Transformers training checkpoint or proof of a compatible base for a 1.5B adapter."
+    }
+  },
+  "serving": {
+    "preferred_candidate_path": "Explicit local Transformers + PEFT evaluation only, disabled by default.",
+    "merged_export": "Not performed. Requires exact base weights, sufficient memory, licence notices and a separately validated export.",
+    "ollama": "No adapter import assumed. Official import documentation describes Safetensors/GGUF model import; exact architecture/base/format compatibility must be tested before integration.",
+    "official_import_reference": "https://docs.ollama.com/import"
+  },
+  "cloud_budget": {
+    "status": "Estimate only; no resource started or data uploaded.",
+    "pricing_url": "https://www.runpod.io/pricing",
+    "observed_rtx4090_24gb_hourly_usd": 0.89,
+    "planning_hours": [1, 3],
+    "compute_only_estimate_usd": [0.89, 2.67],
+    "assumptions": "One 24 GB CUDA GPU, 32 GB+ host RAM, 20-step 512-token rank-8 small pilot plus setup/evaluation. Hour allowance is a planning budget, not measured training throughput. Storage, taxes, egress, idle time, availability and failed runs are additional. Approval required for weights, uploads and paid resources."
+  }
+}

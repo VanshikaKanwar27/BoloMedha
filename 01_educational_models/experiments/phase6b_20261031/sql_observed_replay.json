@@ -1,0 +1,50 @@
+[
+  {
+    "case": "old_initial",
+    "status": "ok",
+    "verification": {
+      "status": "passed_limited",
+      "checks_applied": [
+        "sql"
+      ],
+      "issues": [],
+      "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+    },
+    "query": "SELECT department, AVG(salary) AS avg_salary FROM employees GROUP BY department HAVING COUNT(department) > 3 ORDER BY avg_salary DESC",
+    "mock_calls": 1,
+    "real_ollama_calls": 0,
+    "semantics_checked": false
+  },
+  {
+    "case": "old_correction",
+    "status": "ok",
+    "verification": {
+      "status": "passed_limited",
+      "checks_applied": [
+        "sql"
+      ],
+      "issues": [],
+      "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+    },
+    "query": "SELECT department, AVG(salary) AS avg_salary\nFROM employees\nGROUP BY department\nHAVING COUNT(department) > 3\nORDER BY avg_salary DESC;",
+    "mock_calls": 1,
+    "real_ollama_calls": 0,
+    "semantics_checked": false
+  },
+  {
+    "case": "new_malformed_tex",
+    "status": "ok",
+    "verification": {
+      "status": "passed_limited",
+      "checks_applied": [
+        "sql"
+      ],
+      "issues": [],
+      "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+    },
+    "query": "SELECT department, AVG(salary) AS avg_salary FROM employees GROUP BY department HAVING COUNT(department) > 3 ORDER BY avg_salary DESC",
+    "mock_calls": 1,
+    "real_ollama_calls": 0,
+    "semantics_checked": false
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "exit_code": 0,
+  "seconds": 199.06613110000035,
+  "command": [
+    "C:\\Users\\vansh\\.codex\\visualizations\\2026\\10\\21\\01a15ef0-828a-7b22-a623-81c0e1ab513b\\phase7_multimodal_20261118\\runtime\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "--junitxml=C:\\Users\\vansh\\.codex\\visualizations\\2026\\10\\21\\01a15ef0-828a-7b22-a623-81c0e1ab513b\\anatomical_atlas_20261129\\final_focused.xml",
+    "--basetemp=C:\\Users\\vansh\\.codex\\visualizations\\2026\\10\\21\\01a15ef0-828a-7b22-a623-81c0e1ab513b\\anatomical_atlas_20261129\\final_focused_temp",
+    "--durations=5",
+    "tests/test_anatomical_atlas.py",
+    "tests/test_anatomy_ray_optics.py::test_deep_regions_absent_from_lateral_view_and_two_views_isolate",
+    "tests/test_multimodal.py::test_anatomy_templates_and_actual_exports[circulatory]",
+    "tests/test_multimodal.py::test_anatomy_templates_and_actual_exports[kidney]",
+    "tests/test_multimodal.py::test_anatomy_templates_and_actual_exports[neuron]"
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "mode": "qwen",
+  "key": "mirror",
+  "question": "Draw a ray diagram for a convex mirror with object beyond 2F.",
+  "requested_subject_hint": "Physics",
+  "qualification": "Development smoke; no educator accuracy metric and no microphone recording.",
+  "answer": {
+    "concept": "Convex mirror image formation under the ideal paraxial model.",
+    "steps": [
+      "Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances.",
+      "Illustrative (not student-supplied): focal length, object distance, object height. f=-10 cm; d_o=30 cm; h_o=1.5 cm.",
+      "Use 1/f = 1/d_o + 1/d_i and m = -d_i/d_o = h_i/h_o.",
+      "Ray 1: parallel to the principal axis; a converging element sends it through its image-side real focus, while a diverging element makes it appear to come from its virtual focus.",
+      "Ray 2: associated with the other appropriate focal point; after refraction/reflection it is parallel to the principal axis.",
+      "Ray 3: strikes the mirror pole and reflects with equal incidence/reflection angles about the principal-axis normal. It does not pass undeviated through a mirror.",
+      "d_i=1/(1/(-10)-1/(30))=-7.5 cm; m=-(-7.5)/(30)=0.25; h_i=0.375 cm."
+    ],
+    "final_answer": "Validated image formation and ray construction:\n\n**Image properties:**\n\nThe image forms between F and the optical element, behind the mirror. It is virtual, upright and diminished. For the explicitly illustrative distance example: signed image distance d_i=-7.5 cm; magnification m=0.25. Marked illustrative inputs: focal length, object distance, object height. They are not student-supplied values.\n\n**Principal rays:**\n\nRay 1: parallel to the principal axis; a converging element sends it through its image-side real focus, while a diverging element makes it appear to come from its virtual focus.\nRay 2: associated with the other appropriate focal point; after refraction/reflection it is parallel to the principal axis.\nRay 3: strikes the mirror pole and reflects with equal incidence/reflection angles about the principal-axis normal. It does not pass undeviated through a mirror.",
+    "uncertainty": "Validated ideal-model geometry and image properties; this is not a thick-lens, aberration or experimental ray-tracing calculation. Limited checks applied: validated visual facts. The complete explanation is not certified.",
+    "status": "ok",
+    "outputs": {
+      "image_properties": "The image forms between F and the optical element, behind the mirror. It is virtual, upright and diminished. For the explicitly illustrative distance example: signed image distance d_i=-7.5 cm; magnification m=0.25. Marked illustrative inputs: focal length, object distance, object height. They are not student-supplied values.",
+      "principal_rays": "Ray 1: parallel to the principal axis; a converging element sends it through its image-side real focus, while a diverging element makes it appear to come from its virtual focus.\nRay 2: associated with the other appropriate focal point; after refraction/reflection it is parallel to the principal axis.\nRay 3: strikes the mirror pole and reflects with equal incidence/reflection angles about the principal-axis normal. It does not pass undeviated through a mirror."
+    },
+    "presentation_safety": {
+      "issues": []
+    },
+    "unverified_source_links": [],
+    "markdown": "### Concept\n\nConvex mirror image formation under the ideal paraxial model.\n\n### Step-by-step solution\n\n1. Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances.\n\n2. Illustrative (not student-supplied): focal length, object distance, object height. f=-10 cm; d_o=30 cm; h_o=1.5 cm.\n\n3. Use 1/f = 1/d_o + 1/d_i and m = -d_i/d_o = h_i/h_o.\n\n4. Ray 1: parallel to the principal axis; a converging element sends it through its image-side real focus, while a diverging element makes it appear to come from its virtual focus.\n\n5. Ray 2: associated with the other appropriate focal point; after refraction/reflection it is parallel to the principal axis.\n\n6. Ray 3: strikes the mirror pole and reflects with equal incidence/reflection angles about the principal-axis normal. It does not pass undeviated through a mirror.\n\n7. d_i=1/(1/(-10)-1/(30))=-7.5 cm; m=-(-7.5)/(30)=0.25; h_i=0.375 cm.\n\n### Final answer\n\nValidated image formation and ray construction:\n\n**Image properties:**\n\nThe image forms between F and the optical element, behind the mirror. It is virtual, upright and diminished. For the explicitly illustrative distance example: signed image distance d_i=-7.5 cm; magnification m=0.25. Marked illustrative inputs: focal length, object distance, object height. They are not student-supplied values.\n\n**Principal rays:**\n\nRay 1: parallel to the principal axis; a converging element sends it through its image-side real focus, while a diverging element makes it appear to come from its virtual focus.\nRay 2: associated with the other appropriate focal point; after refraction/reflection it is parallel to the principal axis.\nRay 3: strikes the mirror pole and reflects with equal incidence/reflection angles about the principal-axis normal. It does not pass undeviated through a mirror.\n\n**Uncertainty:** Validated ideal-model geometry and image properties; this is not a thick-lens, aberration or experimental ray-tracing calculation. Limited checks applied: validated visual facts. The complete explanation is not certified.",
+    "math_validation": {
+      "checks": [],
+      "incorrect": false,
+      "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+      "task_check": {
+        "checked": false,
+        "reason": "No supported explicit polynomial derivative task."
+      },
+      "scalar_check": {
+        "checked": false,
+        "reason": "No supported unambiguous scalar calculation was recognized."
+      }
+    },
+    "content_validation": {
+      "issues": []
+    },
+    "fact_validation": {
+      "reference_ids": [],
+      "issues": [],
+      "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+    },
+    "presentation_validation": {
+      "checked": false,
+      "issues": []
+    },
+    "completeness": {
+      "checked": true,
+      "covered": [
+        "image_properties",
+        "principal_rays"
+      ],
+      "requested": [
+        "image_properties",
+        "principal_rays"
+      ],
+      "issues": [],
+      "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+    },
+    "task_verification": {
+      "checks": {
+        "concepts": {
+          "checked": false,
+          "valid": true,
+          "issues": [],
+          "topics": [],
+          "gas_equilibrium_context": null,
+          "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+        },
+        "quantity_equalities": {
+          "checked": false,
+          "valid": true,
+          "checks": [],
+          "issues": [],
+          "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+        },
+        "chemical_equation": {
+          "checked": false,
+          "valid": null,
+          "issues": [],
+          "coverage": "Element conservation in one explicit simple neutral final equation only; no product, mechanism, condition, charge or feasibility certification.",
+          "reason": "No explicit balancing request or final balanced-equation claim."
+        },
+        "physics_results": {
+          "checked": false,
+          "issues": [],
+          "coverage": "Only final labelled values and SI units for the explicitly gated mechanics model; no full derivation or general dimensional proof."
+        }
+      },
+      "issues": [],
+      "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+    },
+    "unit_validation": {
+      "checked": false,
+      "issues": []
+    },
+    "visual_validation": {
+      "checked": true,
+      "valid": true,
+      "issues": [],
+      "kind": "ray_optics",
+      "coverage": "Only the specified visual task and listed output facts are checked; full prose reasoning is not certified."
+    },
+    "quality_repair": {
+      "generation_attempts": 1,
+      "correction_attempts": 1,
+      "method": "deterministic_reference",
+      "initial_issues": [
+        {
+          "code": "visual_optics_identity",
+          "message": "Preserve the canonical validated visual facts for image_properties: The image forms between F and the optical element, behind the mirror. It is virtual, upright and diminished. For the explicitly illustrative distance example: signed image distance d_i=-7.5 cm; magnification m=0.25. Marked illustrative inputs: focal length, object distance, object height. They are not student-supplied values."
+        },
+        {
+          "code": "visual_optics_identity",
+          "message": "Preserve the canonical validated visual facts for principal_rays: Ray 1: parallel to the principal axis; a converging element sends it through its image-side real focus, while a diverging element makes it appear to come from its virtual focus.\nRay 2: associated with the other appropriate focal point; after refraction/reflection it is parallel to the principal axis.\nRay 3: strikes the mirror pole and reflects with equal incidence/reflection angles about the principal-axis normal. It does not pass undeviated through a mirror."
+        },
+        {
+          "code": "visual_optics_explanation",
+          "message": "Use the bounded ideal-optics teaching steps as well as their image properties. Broader optical explanations are not certified by this contract."
+        }
+      ],
+      "initial_response": "{\n  \"concept\": \"To draw a ray diagram for a convex mirror with an object beyond 2F, we need to construct the principal rays and analyze their behavior.\",\n  \"steps\": [\n    \"Construct the principal rays for a convex mirror. The principal rays are those that are drawn from the object and are reflected such that they appear to come from the focal point on the other side of the mirror.\",\n    \"Draw a ray parallel to the principal axis. This ray will appear to diverge from the focal point on the other side of the mirror.\",\n    \"Draw a ray through the focal point. This ray will appear to continue in a straight line.\",\n    \"Draw a ray through the center of curvature. This ray will appear to continue in a straight line.\",\n    \"The intersection of these rays will give the position of the image. For a convex mirror, the image will be virtual, upright, and diminished.\"\n  ],\n  \"final_answer\": \"The ray diagram for a convex mirror with an object beyond 2F shows a virtual, upright, and diminished image located between the focal point and the mirror.\",\n  \"uncertainty\": \"None\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"image_properties\": \"The image is virtual, upright, and diminished. The image is located between the focal point and the mirror.\",\n    \"principal_rays\": \"The principal rays are drawn from the object and are reflected such that they appear to come from the focal point on the other side of the mirror. The ray parallel to the principal axis appears to diverge from the focal point on the other side of the mirror. The ray through the focal point appears to continue in a straight line. The ray through the center of curvature appears to continue in a straight line. The intersection of these rays gives the position of the image.\"\n  }\n}"
+    },
+    "generation_trace": [
+      {
+        "attempt": 1,
+        "response": "{\n  \"concept\": \"To draw a ray diagram for a convex mirror with an object beyond 2F, we need to construct the principal rays and analyze their behavior.\",\n  \"steps\": [\n    \"Construct the principal rays for a convex mirror. The principal rays are those that are drawn from the object and are reflected such that they appear to come from the focal point on the other side of the mirror.\",\n    \"Draw a ray parallel to the principal axis. This ray will appear to diverge from the focal point on the other side of the mirror.\",\n    \"Draw a ray through the focal point. This ray will appear to continue in a straight line.\",\n    \"Draw a ray through the center of curvature. This ray will appear to continue in a straight line.\",\n    \"The intersection of these rays will give the position of the image. For a convex mirror, the image will be virtual, upright, and diminished.\"\n  ],\n  \"final_answer\": \"The ray diagram for a convex mirror with an object beyond 2F shows a virtual, upright, and diminished image located between the focal point and the mirror.\",\n  \"uncertainty\": \"None\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"image_properties\": \"The image is virtual, upright, and diminished. The image is located between the focal point and the mirror.\",\n    \"principal_rays\": \"The principal rays are drawn from the object and are reflected such that they appear to come from the focal point on the other side of the mirror. The ray parallel to the principal axis appears to diverge from the focal point on the other side of the mirror. The ray through the focal point appears to continue in a straight line. The ray through the center of curvature appears to continue in a straight line. The intersection of these rays gives the position of the image.\"\n  }\n}",
+        "error": null,
+        "kind": "ollama",
+        "metadata": {
+          "done": true,
+          "done_reason": "stop",
+          "prompt_eval_count": 870,
+          "eval_count": 379,
+          "total_duration": 88530557100,
+          "load_duration": 21611700,
+          "prompt_eval_duration": 27806129000,
+          "eval_duration": 60658057000,
+          "elapsed_seconds": 90.65062139999645,
+          "model": "qwen2.5:3b",
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 4096,
+            "num_predict": 900
+          },
+          "prompt_chars": 3655,
+          "queue_wait_seconds": 1.4699995517730713e-05
+        },
+        "issues": [
+          {
+            "code": "visual_optics_identity",
+            "message": "Preserve the canonical validated visual facts for image_properties: The image forms between F and the optical element, behind the mirror. It is virtual, upright and diminished. For the explicitly illustrative distance example: signed image distance d_i=-7.5 cm; magnification m=0.25. Marked illustrative inputs: focal length, object distance, object height. They are not student-supplied values."
+          },
+          {
+            "code": "visual_optics_identity",
+            "message": "Preserve the canonical validated visual facts for principal_rays: Ray 1: parallel to the principal axis; a converging element sends it through its image-side real focus, while a diverging element makes it appear to come from its virtual focus.\nRay 2: associated with the other appropriate focal point; after refraction/reflection it is parallel to the principal axis.\nRay 3: strikes the mirror pole and reflects with equal incidence/reflection angles about the principal-axis normal. It does not pass undeviated through a mirror."
+          },
+          {
+            "code": "visual_optics_explanation",
+            "message": "Use the bounded ideal-optics teaching steps as well as their image properties. Broader optical explanations are not certified by this contract."
+          }
+        ]
+      },
+      {
+        "attempt": 2,
+        "response": "{\"concept\": \"Convex mirror image formation under the ideal paraxial model.\", \"steps\": [\"Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances.\", \"Illustrative (not student-supplied): focal length, object distance, object height. f=-10 cm; d_o=30 cm; h_o=1.5 cm.\", \"Use 1/f = 1/d_o + 1/d_i and m = -d_i/d_o = h_i/h_o.\", \"Ray 1: parallel to the principal axis; a converging element sends it through its image-side real focus, while a diverging element makes it appear to come from its virtual focus.\", \"Ray 2: associated with the other appropriate focal point; after refraction/reflection it is parallel to the principal axis.\", \"Ray 3: strikes the mirror pole and reflects with equal incidence/reflection angles about the principal-axis normal. It does not pass undeviated through a mirror.\", \"d_i=1/(1/(-10)-1/(30))=-7.5 cm; m=-(-7.5)/(30)=0.25; h_i=0.375 cm.\"], \"final_answer\": \"Validated image formation and ray construction:\", \"uncertainty\": \"Validated ideal-model geometry and image properties; this is not a thick-lens, aberration or experimental ray-tracing calculation.\", \"status\": \"ok\", \"outputs\": {\"image_properties\": \"The image forms between F and the optical element, behind the mirror. It is virtual, upright and diminished. For the explicitly illustrative distance example: signed image distance d_i=-7.5 cm; magnification m=0.25. Marked illustrative inputs: focal length, object distance, object height. They are not student-supplied values.\", \"principal_rays\": \"Ray 1: parallel to the principal axis; a converging element sends it through its image-side real focus, while a diverging element makes it appear to come from its virtual focus.\\nRay 2: associated with the other appropriate focal point; after refraction/reflection it is parallel to the principal axis.\\nRay 3: strikes the mirror pole and reflects with equal incidence/reflection angles about the principal-axis normal. It does not pass undeviated through a mirror.\"}}",
+        "error": null,
+        "kind": "deterministic_reference",
+        "metadata": {},
+        "issues": []
+      }
+    ],
+    "answer_source": "Ollama with bounded verification/repair",
+    "learning_assumptions": [
+      "Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances.",
+      "Single ideal thin lens or paraxial spherical mirror; no aberrations or finite-aperture prediction.",
+      "At infinity uses an on-axis parallel-ray/point-object limit, not a finite extended object."
+    ],
+    "question_type": "conceptual",
+    "requested_outputs": [
+      {
+        "id": "image_properties",
+        "request": "Validated image position, orientation, size and nature"
+      },
+      {
+        "id": "principal_rays",
+        "request": "Principal-ray construction under the stated ideal model"
+      }
+    ],
+    "reference_notes": [],
+    "verification": {
+      "status": "passed_limited",
+      "checks_applied": [
+        "validated visual facts"
+      ],
+      "issues": [],
+      "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+    },
+    "visual_reference": {
+      "question_sha256": "e318bee7aaeac87999f17bce190a3ef733307f218d3ae60851ad0b75322fbc40",
+      "spec": "{\"assumptions\": [\"Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances.\", \"Single ideal thin lens or paraxial spherical mirror; no aberrations or finite-aperture prediction.\", \"At infinity uses an on-axis parallel-ray/point-object limit, not a finite extended object.\"], \"caption\": \"Illustrative example: between F and the optical element; virtual; upright; diminished. Illustrative scale values are individually labelled and were not supplied by the student.\", \"kind\": \"ray_optics\", \"payload\": \"{\\\"category\\\": \\\"beyond_2f\\\", \\\"family\\\": \\\"convex_mirror\\\", \\\"focal_length\\\": -10.0, \\\"illustrative\\\": [\\\"focal_length\\\", \\\"object_distance\\\", \\\"object_height\\\"], \\\"object_distance\\\": 30.0, \\\"object_height\\\": 1.5, \\\"unit\\\": \\\"cm\\\"}\", \"sources\": [\"https://openstax.org/books/college-physics-2e/pages/25-7-image-formation-by-mirrors\"], \"title\": \"Convex mirror: image formation\"}",
+      "facts": {
+        "focal_length": -10.0,
+        "object_distance": 30.0,
+        "image_distance": -7.5,
+        "magnification": 0.25,
+        "object_height": 1.5,
+        "image_height": 0.375,
+        "image_x": 7.5,
+        "object_x": -30.0,
+        "image_at_infinity": false,
+        "object_at_infinity": false,
+        "nature": "virtual",
+        "orientation": "upright",
+        "size": "diminished",
+        "position": "between F and the optical element",
+        "side": "behind the mirror",
+        "category": "beyond_2f",
+        "family": "convex_mirror",
+        "convention": "Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances."
+      }
+    },
+    "timings": {
+      "generation_ms": 90651.24529998866,
+      "verification_ms": 39.17340001498815,
+      "setup_ms": 90.98450001329184,
+      "answer_total_ms": 90782.18960000959,
+      "retrieval_ms": 0.0
+    }
+  },
+  "mode_details": "Direct real Qwen answer with normal bounded deterministic repair; subject is supplied, not measured classification.",
+  "seconds": 90.78295619999699,
+  "calls": [
+    {
+      "answer": true,
+      "response": "{\n  \"concept\": \"To draw a ray diagram for a convex mirror with an object beyond 2F, we need to construct the principal rays and analyze their behavior.\",\n  \"steps\": [\n    \"Construct the principal rays for a convex mirror. The principal rays are those that are drawn from the object and are reflected such that they appear to come from the focal point on the other side of the mirror.\",\n    \"Draw a ray parallel to the principal axis. This ray will appear to diverge from the focal point on the other side of the mirror.\",\n    \"Draw a ray through the focal point. This ray will appear to continue in a straight line.\",\n    \"Draw a ray through the center of curvature. This ray will appear to continue in a straight line.\",\n    \"The intersection of these rays will give the position of the image. For a convex mirror, the image will be virtual, upright, and diminished.\"\n  ],\n  \"final_answer\": \"The ray diagram for a convex mirror with an object beyond 2F shows a virtual, upright, and diminished image located between the focal point and the mirror.\",\n  \"uncertainty\": \"None\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"image_properties\": \"The image is virtual, upright, and diminished. The image is located between the focal point and the mirror.\",\n    \"principal_rays\": \"The principal rays are drawn from the object and are reflected such that they appear to come from the focal point on the other side of the mirror. The ray parallel to the principal axis appears to diverge from the focal point on the other side of the mirror. The ray through the focal point appears to continue in a straight line. The ray through the center of curvature appears to continue in a straight line. The intersection of these rays gives the position of the image.\"\n  }\n}",
+      "seconds": 90.65116599999601,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 870,
+        "eval_count": 379,
+        "total_duration": 88530557100,
+        "load_duration": 21611700,
+        "prompt_eval_duration": 27806129000,
+        "eval_duration": 60658057000,
+        "elapsed_seconds": 90.65062139999645,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 900
+        },
+        "prompt_chars": 3655,
+        "queue_wait_seconds": 1.4699995517730713e-05
+      }
+    }
+  ]
+}

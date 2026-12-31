@@ -1,0 +1,55 @@
+{
+  "status": "blocked",
+  "config": {
+    "task": "subject",
+    "subject": "",
+    "label_mode": "gold",
+    "seed": 42,
+    "min_df": 1,
+    "max_features": 12000,
+    "max_iter": 1000,
+    "C": 1.0
+  },
+  "checks": {
+    "allowed": false,
+    "errors": [
+      "train_empty",
+      "train_fewer_than_two_classes",
+      "train_missing_required_classes",
+      "validation_empty",
+      "validation_fewer_than_two_classes",
+      "validation_missing_required_classes"
+    ],
+    "train_rows": 0,
+    "validation_rows": 0,
+    "train_distribution": {},
+    "validation_distribution": {},
+    "required_labels": [
+      "Biology",
+      "Chemistry",
+      "Computer Science",
+      "Mathematics",
+      "Physics"
+    ],
+    "caveat": "Minimum representation gates are not proof of sufficient statistical power. Provisional agreement is not independent accuracy."
+  },
+  "excluded": {},
+  "release_fingerprint": "synthetic_test_fingerprint",
+  "python": "3.12.10",
+  "sklearn": "1.9.1",
+  "dependency_versions": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0"
+  },
+  "input_snapshot_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "implementation_sha256": {
+    "training_baseline.py": "11f6d5b4d9cbdb9836974bac5a41e90b3e3a24f1025ee1da44bc79f1298fcb14",
+    "annotation_data.py": "52f28f3797b98ff0e8f594b7960ca258941ddcfae3f08251192e36d24c4deb28",
+    "annotation_store.py": "54dfc4ec7330968f30e0b1362d8e23f17f9bb87ad29738c1a998969d5a1cf3f0"
+  },
+  "input_ids": [],
+  "production_changed": false,
+  "baseline_comparison": "Not attempted: no matched independent evaluation and identical label-space comparison established.",
+  "configuration_sha256": "feeb452ace75e3228d21f9727e3bdccc8732c7c3ebd35bcd6c4afe18a1ac7971"
+}

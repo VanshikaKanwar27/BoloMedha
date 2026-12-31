@@ -1,0 +1,69 @@
+- button "keyboard_double_arrow_left":
+  - generic: keyboard_double_arrow_left
+- generic: BoloMedha
+- paragraph: Speak. Explore. Understand.
+- paragraph: Your learning space
+- button "Help for Your learning space":
+- radiogroup "Your learning space":
+  - radio "Explore"
+  - paragraph: Explore
+  - radio "Tutor" [checked]
+  - paragraph: Tutor
+- paragraph: Appearance
+- button "Help for Appearance":
+- radiogroup "Appearance":
+  - radio "Light"
+  - paragraph: Light
+  - radio "Dark" [checked] [active]
+  - paragraph: Dark
+- separator
+- paragraph: English tutoring · Hindi & Hinglish text experimental
+- paragraph: Offline English voice commands are available inside supported visuals. Spoken questions and read-aloud answers are not configured.
+- generic "keyboard_arrow_right Learning resources":
+  - generic: keyboard_arrow_right
+  - paragraph: Learning resources
+- generic "keyboard_arrow_right Current language support":
+  - generic: keyboard_arrow_right
+  - paragraph: Current language support
+- generic "keyboard_arrow_right Language preferences / भाषा प्राथमिकताएँ":
+  - generic: keyboard_arrow_right
+  - paragraph: Language preferences / भाषा प्राथमिकताएँ
+- generic "keyboard_arrow_right Recent prompts · this session":
+  - generic: keyboard_arrow_right
+  - paragraph: Recent prompts · this session
+- banner:
+  - button "Main menu":
+- heading "BoloMedha" [level=1]:
+  - text: BoloMedha
+  - link "Link to heading":
+    - /url: "#bolo-medha"
+- paragraph: India's Multilingual Voice AI-Powered Intelligent Tutoring Platform for K-12 Students
+- paragraph: Mathematics · Physics · Chemistry · Biology · Computer Science
+- heading "Your AI tutor workspace" [level=2]:
+  - text: Your AI tutor workspace
+  - link "Link to heading":
+    - /url: "#your-ai-tutor-workspace"
+- paragraph: One question. A worked explanation. A new way to see it.
+- heading "Ask BoloMedha" [level=3]:
+  - text: Ask BoloMedha
+  - link "Link to heading":
+    - /url: "#ask-bolo-medha"
+- paragraph: Explanation language
+- button "Help for Explanation language":
+- combobox "Explanation language": English
+- button "Open":
+- paragraph: English supported · हिन्दी / Hinglish experimental
+- paragraph: Your educational question
+- textbox "Your educational question":
+  - /placeholder: What are you curious about? Include the known values, complete question and any answer choices.
+  - text: Plot y = x² − 4 and explain its vertex and roots.
+- button "✨ Classify & Generate Answer":
+  - generic "✨ Classify & Generate Answer":
+    - paragraph: ✨ Classify & Generate Answer
+- button "↺ New question":
+  - generic "↺ New question":
+    - paragraph: ↺ New question
+- paragraph: English microphone commands are inside supported visuals. Voice question dictation and read-aloud are not configured.
+- separator
+- paragraph: BoloMedha · Speak. Explore. Understand.
+- paragraph: AI explanations can contain mistakes. Checks cover supported calculations and facts, not every statement. Ask a teacher when you are unsure.

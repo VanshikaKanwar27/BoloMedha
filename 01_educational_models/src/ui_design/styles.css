@@ -1,0 +1,98 @@
+.stApp, [data-testid="stAppViewContainer"] {background:var(--bm-bg);color:var(--bm-text);font-family:Inter,"Segoe UI","Nirmala UI",system-ui,sans-serif;}
+[data-testid="stHeader"] {background:transparent;}
+[data-testid="stMainBlockContainer"] {max-width:1150px;padding:2.3rem 2.2rem 3rem;}
+[data-testid="stSidebar"] {background:var(--bm-sidebar);border-right:1px solid var(--bm-border);}
+[data-testid="stSidebar"] [data-testid="stSidebarContent"] {padding-top:1rem;}
+h1,h2,h3,h4,p,label,li {color:var(--bm-text);}
+h1 {font-weight:760!important;letter-spacing:-1.6px!important;font-size:2.55rem!important;line-height:1.18!important;}
+h1::before {content:"";display:inline-block;width:1.13em;height:1.13em;background:var(--bm-logo) center/contain no-repeat;vertical-align:-.15em;margin-right:.32em;}
+h2 {font-size:1.85rem!important;letter-spacing:-.6px!important;line-height:1.3!important;}
+h3 {font-size:1.17rem!important;letter-spacing:-.15px!important;}
+[data-testid="stCaptionContainer"] p {color:var(--bm-muted);font-size:.85rem;line-height:1.55;}
+[data-testid="stMarkdownContainer"] p,[data-testid="stMarkdownContainer"] li {line-height:1.75;overflow-wrap:anywhere;}
+a {color:var(--bm-accent);text-underline-offset:3px;}
+button, input, textarea, [role="combobox"], [role="slider"] {font:inherit;}
+button {min-height:44px!important;border-radius:12px!important;transition:background .16s ease,box-shadow .16s ease,transform .16s ease;}
+button[kind="secondary"] {background:var(--bm-surface);color:var(--bm-text);border-color:var(--bm-border);}
+button[kind="primary"],.st-key-submit_question button {background:var(--bm-accent)!important;color:var(--bm-on_accent)!important;border-color:var(--bm-accent)!important;}
+button[kind="primary"] p,.st-key-submit_question button p {color:var(--bm-on_accent)!important;}
+button:disabled {opacity:.58;}
+button:hover:not(:disabled) {box-shadow:0 4px 14px #21183d14;}
+button:focus-visible, input:focus-visible, textarea:focus-visible, a:focus-visible, [role="combobox"]:focus-visible, [role="slider"]:focus-visible {outline:3px solid var(--bm-teal)!important;outline-offset:3px!important;}
+[data-baseweb="textarea"], [data-baseweb="input"], [data-baseweb="select"]>div {background:var(--bm-surface);color:var(--bm-text);border-color:var(--bm-border);border-radius:12px;}
+textarea,input,[role="combobox"] {color:var(--bm-text)!important;background:var(--bm-surface)!important;}
+textarea {line-height:1.7!important;min-height:130px!important;}
+textarea::placeholder,input::placeholder {color:var(--bm-muted)!important;opacity:1;}
+[data-testid="stExpander"] {border-color:var(--bm-border);border-radius:14px;background:var(--bm-surface);}
+[data-testid="stExpander"] summary {min-height:44px;}
+[data-testid="stMetric"] {background:var(--bm-lavender);border:1px solid var(--bm-border);padding:16px;border-radius:14px;}
+[data-testid="stMetricValue"] {font-size:1.4rem;color:var(--bm-text);white-space:normal;overflow-wrap:normal;}
+[data-testid="stMetricLabel"] p {color:var(--bm-muted);}
+[data-testid="stCode"] {border-radius:12px;overflow:auto;}
+[data-testid="stLatex"] {max-width:100%;overflow-x:auto;overflow-y:hidden;padding-block:.35rem;}
+[data-testid="stAlert"] {border-radius:12px;background:var(--bm-code);border:1px solid var(--bm-border);color:var(--bm-text);}
+[role="listbox"],[role="option"],[data-baseweb="popover"] {background:var(--bm-surface);color:var(--bm-text);}
+.st-key-bm_question_panel,.st-key-bm_solution_panel,.st-key-bm_visual_panel {background:var(--bm-surface);border:1px solid var(--bm-border)!important;border-radius:22px!important;padding:1.5rem!important;box-shadow:0 6px 24px #21183d06;}
+.st-key-bm_visual_panel {border-top:4px solid var(--bm-teal)!important;}
+.st-key-bm_visual_panel:not(:has(h3)) {display:none;}
+.st-key-bm_interpretation_panel {border-left:4px solid var(--bm-teal);padding-left:1rem;}
+.st-key-bm_intro {background:linear-gradient(125deg,var(--bm-surface),var(--bm-lavender));padding:1.8rem!important;border-radius:22px;}
+.st-key-bm_subject_cards [data-testid="stHorizontalBlock"] {flex-wrap:wrap;gap:12px;}
+.st-key-bm_subject_cards [data-testid="stColumn"] {flex:1 1 150px;min-width:150px;}
+.st-key-bm_subject_cards [data-testid="stVerticalBlockBorderWrapper"] {background:var(--bm-surface);border-color:var(--bm-border);border-radius:16px;height:100%;}
+.st-key-bm_subject_cards button {width:100%;padding:.55rem .5rem;font-size:.9rem;}
+.bm-eyebrow {font-size:.72rem;font-weight:750;letter-spacing:.12em;color:var(--bm-teal);margin:0 0 .6rem;}
+.bm-mini-brand {font-size:1.4rem;font-weight:750;letter-spacing:-.5px;margin:.2rem 0 0;color:var(--bm-text);}
+.bm-mini-brand img {width:32px;vertical-align:middle;margin-right:8px;}
+.bm-subject-icon {font-size:1.7rem;font-weight:700;color:var(--bm-accent);line-height:1.4;margin-bottom:6px;}
+.bm-feature-row {display:flex;flex-wrap:wrap;gap:8px;margin:.5rem 0;}
+.bm-feature {border:1px solid var(--bm-border);background:var(--bm-surface);border-radius:50px;padding:5px 11px;color:var(--bm-muted);font-size:.78rem;}
+.bm-rule {height:1px;background:var(--bm-border);margin:1.3rem 0;}
+.st-key-bm_reading_mode {background:var(--bm-lavender);padding:.65rem 1rem;border-radius:12px;}
+.st-key-bm_subject_cards button:hover {transform:translateY(-2px);}
+@media (max-width:800px) {[data-testid="stMainBlockContainer"] {padding:1.5rem 1.1rem 2rem;}h1 {font-size:2.15rem!important;}h2 {font-size:1.6rem!important;}}
+@media (max-width:640px) {
+ [data-testid="stMainBlockContainer"] {padding:1.25rem .85rem 2rem;}
+ [data-testid="stHorizontalBlock"] {flex-wrap:wrap;}
+ [data-testid="stHorizontalBlock"]>[data-testid="stColumn"] {flex:1 1 100%;width:100%;min-width:0;}
+ .st-key-bm_subject_cards [data-testid="stHorizontalBlock"]>[data-testid="stColumn"] {flex:1 1 calc(50% - 12px);width:calc(50% - 12px);min-width:0;}
+ .st-key-bm_question_panel,.st-key-bm_solution_panel,.st-key-bm_visual_panel {padding:1rem!important;border-radius:16px!important;}
+ .st-key-bm_intro {padding:1.2rem!important;}
+ h1 {font-size:1.95rem!important;} h2 {font-size:1.45rem!important;}
+ [data-testid="stMetric"] {padding:12px;}
+}
+@media (prefers-reduced-motion:reduce) {*,*::before,*::after {animation:none!important;transition:none!important;scroll-behavior:auto!important;} .st-key-bm_subject_cards button:hover {transform:none;}}
+
+/* Native Streamlit header icons otherwise retain their light-theme colour. */
+button[kind="headerNoPadding"] [data-testid="stIconMaterial"],
+[data-testid="stTooltipIcon"] {color:var(--bm-muted)!important;}
+[data-testid="stTooltipIcon"] svg {fill:none;color:var(--bm-muted);}
+[data-testid="stCheckbox"] label,[data-testid="stRadio"] label {min-height:44px;align-items:center;}
+[data-baseweb="select"]>div {min-height:44px;}
+
+/* Keep native copy discoverable on touch and keyboard; do not require hover. */
+.st-key-bm_solution_panel [data-testid="stCode"] button[kind="elementToolbar"] {
+ visibility:visible!important;opacity:1!important;pointer-events:auto;
+ color:var(--bm-text)!important;background:var(--bm-surface)!important;
+}
+.st-key-bm_solution_panel [data-testid="stCode"] pre {padding-top:3.2rem!important;}
+
+.st-key-bm_solution_panel [data-testid="stCode"] > div:has([data-testid="stElementToolbarButton"]) {visibility:visible!important;opacity:1!important;pointer-events:auto;}
+
+
+button[aria-label^="Help for"] {color:var(--bm-muted)!important;}
+button[aria-label^="Help for"] svg {fill:none;stroke:currentColor;}
+button[aria-label="Open"] {background:var(--bm-surface)!important;color:var(--bm-text)!important;}
+
+
+/* Expanded/hovered native surfaces must use the active palette as well. */
+[data-testid="stExpander"] summary {background:var(--bm-surface)!important;color:var(--bm-text)!important;}
+[data-testid="stExpander"] summary [data-testid="stIconMaterial"] {color:var(--bm-muted)!important;}
+[data-testid="stFileUploaderDropzone"] {background:var(--bm-code);color:var(--bm-text);border-color:var(--bm-border);}
+@media (min-width:641px) and (max-width:1000px) {
+ .st-key-bm_subject_cards [data-testid="stHorizontalBlock"]>[data-testid="stColumn"] {flex:1 1 calc(33.333% - 12px);min-width:0;}
+}
+
+button[aria-label^="Help for"] svg {color:var(--bm-muted)!important;stroke:var(--bm-muted)!important;fill:none!important;}
+
+[data-testid="stSidebar"] hr {margin-block:1rem;}

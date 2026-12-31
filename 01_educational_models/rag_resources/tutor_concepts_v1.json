@@ -1,0 +1,90 @@
+[
+  {
+    "id": "bread-staling",
+    "title": "Bread staling and starch retrogradation",
+    "text": "Bread becomes firmer during storage as gelatinized starch chains, especially amylopectin, reorganize into more ordered structures. Water redistributes within the bread. Sealing reduces moisture loss to the surroundings but does not stop these changes. Oxidation is not the main explanation for crumb firming.",
+    "source": "Bread Staling Kinetics: Mechanisms, Analytical Approaches, and Mathematical Modelling — A Review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13801466/",
+    "review": "source-checked summary; educator review pending"
+  },
+  {
+    "id": "signed-products",
+    "title": "Signed integer multiplication and distributivity",
+    "text": "Multiplication distributes over addition. For positive a and b, 0=(-a)(b+(-b))=(-a)b+(-a)(-b). Since (-a)b=-ab, the missing product must be ab. Thus multiplying two negative numbers gives a positive product. This argument uses additive inverses.",
+    "source": "OpenStax Elementary Algebra 1.4 Multiply and Divide Integers",
+    "url": "https://openstax.org/books/elementary-algebra/pages/1-4-multiply-and-divide-integers",
+    "review": "source-checked summary; educator review pending"
+  },
+  {
+    "id": "sound",
+    "title": "Sound waves and material media",
+    "text": "Sound in air is a mechanical pressure disturbance. Its propagation requires matter whose particles can transmit the disturbance. A vacuum has no material medium to carry sound; electromagnetic waves can travel through a vacuum.",
+    "source": "OpenStax Physics chapter 14 introduction",
+    "url": "https://openstax.org/books/physics/pages/14-introduction",
+    "review": "source-checked summary; educator review pending"
+  },
+  {
+    "id": "salt-water",
+    "title": "Dissolving sodium chloride in water",
+    "text": "Water is polar. Its oxygen end attracts sodium ions and its hydrogen ends attract chloride ions. Water molecules surround separated ions in hydration shells. Dissolution depends on interactions and thermodynamics; not all ionic solids dissolve readily.",
+    "source": "OpenStax Chemistry 11.2 Electrolytes",
+    "url": "https://openstax.org/books/chemistry/pages/11-2-electrolytes",
+    "review": "source-checked summary; educator review pending"
+  },
+  {
+    "id": "stomata",
+    "title": "Plant stomata and transpiration",
+    "text": "Water vapour can leave leaves through stomata. Guard cells regulate the pore opening in response to environmental conditions and plant water status. Closing stomata can reduce transpiration, while also limiting gas exchange.",
+    "source": "OpenStax Biology 30.5 Transport of Water and Solutes in Plants",
+    "url": "https://openstax.org/books/biology/pages/30-5-transport-of-water-and-solutes-in-plants",
+    "review": "source-checked summary; educator review pending"
+  },
+  {
+    "id": "binary",
+    "title": "Binary search and sorted sequences",
+    "text": "Binary search compares a target with a middle element of a sorted sequence. Ordering allows the search to discard a half that cannot contain the target. Repeating this reduces the remaining interval; efficient indexing is needed for logarithmic running time.",
+    "source": "OpenStax Introduction to Computer Science 3.5 Sample Algorithms by Problem",
+    "url": "https://openstax.org/books/introduction-computer-science/pages/3-5-sample-algorithms-by-problem",
+    "review": "source-checked summary; educator review pending"
+  },
+  {
+    "id": "ice",
+    "title": "Density of ordinary ice and liquid water",
+    "text": "Ordinary ice has an open hydrogen-bonded crystal structure. Its volume for a given mass is greater than that of liquid water, so its density is lower. Floating depends on buoyancy and density.",
+    "source": "OpenStax Concepts of Biology 2.2 Water",
+    "url": "https://openstax.org/books/concepts-biology/pages/2-2-water",
+    "review": "source-checked summary; educator review pending"
+  },
+  {
+    "id": "harmonics",
+    "title": "Harmonic frequencies and standing waves",
+    "text": "A harmonic frequency is an integer multiple of a fundamental frequency. Vibrating systems can support standing-wave modes whose frequencies form such a series in ideal cases. Real instruments may also produce inharmonic components.",
+    "source": "OpenStax Introduction to Behavioral Neuroscience 7.3 acoustic information",
+    "url": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/7-3-how-does-the-brain-process-acoustic-information",
+    "review": "source-checked summary; educator review pending"
+  },
+  {
+    "id": "bhutan",
+    "title": "Thimphu and Bhutan",
+    "text": "Thimphu is Bhutan's capital. It is a centre of government in the central western region, on the Wang Chhu river.",
+    "source": "Election Commission of Bhutan, About us",
+    "url": "https://ecb.bt/about/",
+    "review": "source-checked summary; educator review pending"
+  },
+  {
+    "id": "newton",
+    "title": "Newton second law and acceleration",
+    "text": "For a constant-mass object in an inertial frame, net external force equals mass times acceleration. Acceleration is the net force divided by mass and points in the direction of that force. Use consistent units such as newtons, kilograms and metres per second squared.",
+    "source": "OpenStax University Physics Volume 1, 5.3 Newton's Second Law",
+    "url": "https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law",
+    "review": "source-checked summary; educator review pending"
+  },
+  {
+    "id": "silica",
+    "title": "Silica sand and water solubility",
+    "text": "Many sands contain quartz, a form of silicon dioxide. Silica has an extended network of strong silicon–oxygen bonds and dissolves only very slowly in ordinary water. Sand composition varies.",
+    "source": "Chemistry LibreTexts 10.3 Silicates and Silica",
+    "url": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Book%3A_Structure_and_Reactivity_in_Organic_Biological_and_Inorganic_Chemistry_%28Schaller%29/I%3A__Chemical_Structure_and_Properties/10%3A_Network_Solids/10.03%3A_Silicates_and_Silica",
+    "review": "Source-checked summary; educator review pending"
+  }
+]

@@ -1,0 +1,946 @@
+{
+  "rows": [
+    {
+      "id": "RP1",
+      "mode": "baseline",
+      "question": "In a parallel connection must each branch have the same voltage? Explain.",
+      "answer": {
+        "concept": "In a parallel connection, each branch must have the same voltage across it.",
+        "steps": [
+          "In a parallel circuit, the voltage across each branch is the same as the voltage across the power source. This is because the branches are connected directly to the power source's terminals, and the power source maintains a constant voltage across its terminals.",
+          "Mathematically, this can be represented as: $V_{\\text{branch}} = V_{\\text{source}}$",
+          "This is in contrast to a series circuit, where the voltage is divided among the components."
+        ],
+        "final_answer": "In a parallel connection, each branch must have the same voltage across it.\n\n**In a parallel connection must each branch have the same voltage?:**\n\nIn a parallel connection must each branch have the same voltage? Yes, each branch must have the same voltage.\n\n**Explain.:**\n\nIn a parallel circuit, the voltage across each branch is the same as the voltage across the power source. This is because the branches are connected directly to the power source's terminals, and the power source maintains a constant voltage across its terminals.",
+        "uncertainty": "Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "status": "ok",
+        "outputs": {
+          "part_1": "In a parallel connection must each branch have the same voltage? Yes, each branch must have the same voltage.",
+          "part_2": "In a parallel circuit, the voltage across each branch is the same as the voltage across the power source. This is because the branches are connected directly to the power source's terminals, and the power source maintains a constant voltage across its terminals."
+        },
+        "presentation_safety": {
+          "issues": []
+        },
+        "markdown": "### Concept\n\nIn a parallel connection, each branch must have the same voltage across it.\n\n### Step-by-step solution\n\n1. In a parallel circuit, the voltage across each branch is the same as the voltage across the power source. This is because the branches are connected directly to the power source's terminals, and the power source maintains a constant voltage across its terminals.\n\n2. Mathematically, this can be represented as: $V_{\\text{branch}} = V_{\\text{source}}$\n\n3. This is in contrast to a series circuit, where the voltage is divided among the components.\n\n### Final answer\n\nIn a parallel connection, each branch must have the same voltage across it.\n\n**In a parallel connection must each branch have the same voltage?:**\n\nIn a parallel connection must each branch have the same voltage? Yes, each branch must have the same voltage.\n\n**Explain.:**\n\nIn a parallel circuit, the voltage across each branch is the same as the voltage across the power source. This is because the branches are connected directly to the power source's terminals, and the power source maintains a constant voltage across its terminals.\n\n**Uncertainty:** Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "math_validation": {
+          "checks": [],
+          "incorrect": false,
+          "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+          "task_check": {
+            "checked": false,
+            "reason": "No supported explicit polynomial derivative task."
+          },
+          "scalar_check": {
+            "checked": false,
+            "reason": "No supported unambiguous scalar calculation was recognized."
+          }
+        },
+        "content_validation": {
+          "issues": []
+        },
+        "fact_validation": {
+          "reference_ids": [],
+          "issues": [],
+          "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+        },
+        "presentation_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "completeness": {
+          "checked": true,
+          "covered": [
+            "part_1",
+            "part_2"
+          ],
+          "requested": [
+            "part_1",
+            "part_2"
+          ],
+          "issues": [],
+          "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+        },
+        "task_verification": {
+          "checks": {
+            "concepts": {
+              "checked": false,
+              "valid": true,
+              "issues": [],
+              "topics": [],
+              "gas_equilibrium_context": null,
+              "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+            },
+            "quantity_equalities": {
+              "checked": false,
+              "valid": true,
+              "checks": [],
+              "issues": [],
+              "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+            }
+          },
+          "issues": [],
+          "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+        },
+        "unit_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "visual_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "quality_repair": {
+          "generation_attempts": 2,
+          "correction_attempts": 1,
+          "method": "ollama",
+          "initial_issues": [
+            {
+              "code": "missing_output",
+              "message": "Supply an actual final result for: In a parallel connection must each branch have the same voltage?",
+              "task_id": "part_1"
+            }
+          ],
+          "initial_response": "{\n  \"concept\": \"In a parallel connection, each branch must have the same voltage across it.\",\n  \"steps\": [\n    \"In a parallel circuit, the voltage across each branch is the same as the voltage across the entire circuit. This is a fundamental property of parallel circuits.\",\n    \"Consider a simple parallel circuit with two branches connected to a battery. The battery provides a constant voltage across the entire circuit.\",\n    \"If we analyze the circuit using Kirchhoff's Voltage Law (KVL), the sum of the voltages around any closed loop in the circuit must be zero. In a parallel circuit, the voltage across each branch is the same as the battery voltage.\",\n    \"Mathematically, if the battery voltage is $V_{battery}$ and there are $n$ branches in parallel, the voltage across each branch $V_{branch}$ is given by $V_{branch} = V_{battery}$.\"\n  ],\n  \"final_answer\": \"In a parallel connection, each branch must have the same voltage across it.\",\n  \"uncertainty\": \"None\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"part_1\": \"In a parallel connection must each branch have the same voltage?\",\n    \"part_2\": \"In a parallel connection, each branch must have the same voltage across it.\"\n  }\n}"
+        },
+        "generation_trace": [
+          {
+            "attempt": 1,
+            "response": "{\n  \"concept\": \"In a parallel connection, each branch must have the same voltage across it.\",\n  \"steps\": [\n    \"In a parallel circuit, the voltage across each branch is the same as the voltage across the entire circuit. This is a fundamental property of parallel circuits.\",\n    \"Consider a simple parallel circuit with two branches connected to a battery. The battery provides a constant voltage across the entire circuit.\",\n    \"If we analyze the circuit using Kirchhoff's Voltage Law (KVL), the sum of the voltages around any closed loop in the circuit must be zero. In a parallel circuit, the voltage across each branch is the same as the battery voltage.\",\n    \"Mathematically, if the battery voltage is $V_{battery}$ and there are $n$ branches in parallel, the voltage across each branch $V_{branch}$ is given by $V_{branch} = V_{battery}$.\"\n  ],\n  \"final_answer\": \"In a parallel connection, each branch must have the same voltage across it.\",\n  \"uncertainty\": \"None\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"part_1\": \"In a parallel connection must each branch have the same voltage?\",\n    \"part_2\": \"In a parallel connection, each branch must have the same voltage across it.\"\n  }\n}",
+            "error": null,
+            "kind": "ollama",
+            "metadata": {
+              "done": true,
+              "done_reason": "stop",
+              "prompt_eval_count": 497,
+              "eval_count": 275,
+              "total_duration": 36612534600,
+              "load_duration": 10919200200,
+              "prompt_eval_duration": 6154273000,
+              "eval_duration": 19381790000,
+              "elapsed_seconds": 38.74895659997128,
+              "model": "qwen2.5:3b",
+              "options": {
+                "temperature": 0,
+                "seed": 42,
+                "num_ctx": 4096,
+                "num_predict": 900
+              },
+              "prompt_chars": 2331,
+              "queue_wait_seconds": 9.300070814788342e-06
+            },
+            "issues": [
+              {
+                "code": "missing_output",
+                "message": "Supply an actual final result for: In a parallel connection must each branch have the same voltage?",
+                "task_id": "part_1"
+              }
+            ]
+          },
+          {
+            "attempt": 2,
+            "response": "{\n  \"concept\": \"In a parallel connection, each branch must have the same voltage across it.\",\n  \"steps\": [\n    \"In a parallel circuit, the voltage across each branch is the same as the voltage across the power source. This is because the branches are connected directly to the power source's terminals, and the power source maintains a constant voltage across its terminals.\",\n    \"Mathematically, this can be represented as: $V_{\\text{branch}} = V_{\\text{source}}$\",\n    \"This is in contrast to a series circuit, where the voltage is divided among the components.\"\n  ],\n  \"final_answer\": \"In a parallel connection, each branch must have the same voltage across it.\",\n  \"uncertainty\": \"\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"part_1\": \"In a parallel connection must each branch have the same voltage? Yes, each branch must have the same voltage.\",\n    \"part_2\": \"In a parallel circuit, the voltage across each branch is the same as the voltage across the power source. This is because the branches are connected directly to the power source's terminals, and the power source maintains a constant voltage across its terminals.\"\n  }\n}",
+            "error": null,
+            "kind": "ollama",
+            "metadata": {
+              "done": true,
+              "done_reason": "stop",
+              "prompt_eval_count": 561,
+              "eval_count": 255,
+              "total_duration": 30453266600,
+              "load_duration": 36722800,
+              "prompt_eval_duration": 2345606000,
+              "eval_duration": 28045237000,
+              "elapsed_seconds": 32.54987250000704,
+              "model": "qwen2.5:3b",
+              "options": {
+                "temperature": 0,
+                "seed": 42,
+                "num_ctx": 4096,
+                "num_predict": 900
+              },
+              "prompt_chars": 2635,
+              "queue_wait_seconds": 3.6199926398694515e-05
+            },
+            "issues": []
+          }
+        ],
+        "answer_source": "Ollama with bounded verification/repair",
+        "question_type": "conceptual",
+        "requested_outputs": [
+          {
+            "id": "part_1",
+            "request": "In a parallel connection must each branch have the same voltage?"
+          },
+          {
+            "id": "part_2",
+            "request": "Explain."
+          }
+        ],
+        "reference_notes": [],
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "timings": {
+          "generation_ms": 71299.949200009,
+          "verification_ms": 15.558599960058928,
+          "setup_ms": 15.262899920344353,
+          "answer_total_ms": 71331.0436999891,
+          "retrieval_ms": 0.0
+        }
+      },
+      "seconds": 71.33109079999849,
+      "calls": 2
+    },
+    {
+      "id": "RP1",
+      "mode": "rag",
+      "question": "In a parallel connection must each branch have the same voltage? Explain.",
+      "answer": {
+        "concept": "In a parallel connection, each branch must have the same voltage if the supply voltage is the same.",
+        "steps": [
+          "In a parallel circuit, the voltage across each branch is the same as the supply voltage. This is a fundamental property of parallel circuits.",
+          "Assume a parallel circuit with a single voltage source (ideal fixed-voltage supply). Each branch is connected directly to this source.",
+          "By definition, in a parallel circuit, the voltage across each branch is equal to the voltage of the source. This is because the branches are connected in such a way that the voltage remains constant across all branches.",
+          "Mathematically, if the supply voltage is $V_{supply}$, then the voltage across each branch $V_{branch}$ is $V_{supply}$."
+        ],
+        "final_answer": "In a parallel connection, each branch must have the same voltage if the supply voltage is the same.\n\n**In a parallel connection must each branch have the same voltage?:**\n\nIn a parallel connection must each branch have the same voltage? Yes, if the supply voltage is the same.\n\n**Explain.:**\n\nIn a parallel circuit, the voltage across each branch is the same as the supply voltage. This is a fundamental property of parallel circuits. Assume a parallel circuit with a single voltage source (ideal fixed-voltage supply). Each branch is connected directly to this source. By definition, in a parallel circuit, the voltage across each branch is equal to the voltage of the source. Mathematically, if the supply voltage is $V_{supply}$, then the voltage across each branch $V_{branch}$ is $V_{supply}$.",
+        "uncertainty": "Limited checks applied: retrieved citation IDs (membership only). The complete explanation is not certified.",
+        "status": "ok",
+        "citations": [
+          "R1"
+        ],
+        "outputs": {
+          "part_1": "In a parallel connection must each branch have the same voltage? Yes, if the supply voltage is the same.",
+          "part_2": "In a parallel circuit, the voltage across each branch is the same as the supply voltage. This is a fundamental property of parallel circuits. Assume a parallel circuit with a single voltage source (ideal fixed-voltage supply). Each branch is connected directly to this source. By definition, in a parallel circuit, the voltage across each branch is equal to the voltage of the source. Mathematically, if the supply voltage is $V_{supply}$, then the voltage across each branch $V_{branch}$ is $V_{supply}$."
+        },
+        "presentation_safety": {
+          "issues": []
+        },
+        "markdown": "### Concept\n\nIn a parallel connection, each branch must have the same voltage if the supply voltage is the same.\n\n### Step-by-step solution\n\n1. In a parallel circuit, the voltage across each branch is the same as the supply voltage. This is a fundamental property of parallel circuits.\n\n2. Assume a parallel circuit with a single voltage source (ideal fixed-voltage supply). Each branch is connected directly to this source.\n\n3. By definition, in a parallel circuit, the voltage across each branch is equal to the voltage of the source. This is because the branches are connected in such a way that the voltage remains constant across all branches.\n\n4. Mathematically, if the supply voltage is $V_{supply}$, then the voltage across each branch $V_{branch}$ is $V_{supply}$.\n\n### Final answer\n\nIn a parallel connection, each branch must have the same voltage if the supply voltage is the same.\n\n**In a parallel connection must each branch have the same voltage?:**\n\nIn a parallel connection must each branch have the same voltage? Yes, if the supply voltage is the same.\n\n**Explain.:**\n\nIn a parallel circuit, the voltage across each branch is the same as the supply voltage. This is a fundamental property of parallel circuits. Assume a parallel circuit with a single voltage source (ideal fixed-voltage supply). Each branch is connected directly to this source. By definition, in a parallel circuit, the voltage across each branch is equal to the voltage of the source. Mathematically, if the supply voltage is $V_{supply}$, then the voltage across each branch $V_{branch}$ is $V_{supply}$.\n\n**Uncertainty:** Limited checks applied: retrieved citation IDs (membership only). The complete explanation is not certified.",
+        "math_validation": {
+          "checks": [],
+          "incorrect": false,
+          "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+          "task_check": {
+            "checked": false,
+            "reason": "No supported explicit polynomial derivative task."
+          },
+          "scalar_check": {
+            "checked": false,
+            "reason": "No supported unambiguous scalar calculation was recognized."
+          }
+        },
+        "content_validation": {
+          "issues": []
+        },
+        "fact_validation": {
+          "reference_ids": [],
+          "issues": [],
+          "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+        },
+        "presentation_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "completeness": {
+          "checked": true,
+          "covered": [
+            "part_1",
+            "part_2"
+          ],
+          "requested": [
+            "part_1",
+            "part_2"
+          ],
+          "issues": [],
+          "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+        },
+        "task_verification": {
+          "checks": {
+            "concepts": {
+              "checked": false,
+              "valid": true,
+              "issues": [],
+              "topics": [],
+              "gas_equilibrium_context": null,
+              "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+            },
+            "quantity_equalities": {
+              "checked": false,
+              "valid": true,
+              "checks": [],
+              "issues": [],
+              "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+            }
+          },
+          "issues": [],
+          "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+        },
+        "unit_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "visual_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "citation_validation": {
+          "issues": [],
+          "coverage": "Retrieved identifier membership only, not factual entailment or educator verification."
+        },
+        "quality_repair": {
+          "generation_attempts": 2,
+          "correction_attempts": 1,
+          "method": "ollama",
+          "initial_issues": [
+            {
+              "code": "missing_output",
+              "message": "Supply an actual final result for: In a parallel connection must each branch have the same voltage?",
+              "task_id": "part_1"
+            }
+          ],
+          "initial_response": "{\n  \"concept\": \"In a parallel connection, each branch must have the same voltage if the supply voltage is the same.\",\n  \"steps\": [\n    \"In a parallel circuit, the voltage across each branch is the same as the voltage of the power supply. This is a fundamental property of parallel circuits.\",\n    \"Assume a parallel circuit with a single power supply. The power supply provides a constant voltage across all branches.\",\n    \"If the power supply voltage is V, then each branch in the parallel circuit will have a voltage of V across it.\",\n    \"Mathematically, if V is the voltage of the power supply, then for any branch in the parallel circuit, the voltage across that branch is V.\"\n  ],\n  \"final_answer\": \"In a parallel connection, each branch must have the same voltage if the supply voltage is the same.\",\n  \"uncertainty\": \"Uncertain if the assumption of an ideal power supply and resistors holds in all practical scenarios.\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"part_1\": \"In a parallel connection must each branch have the same voltage?\",\n    \"part_2\": \"In a parallel connection, each branch must have the same voltage if the supply voltage is the same.\"\n  },\n  \"citations\": [\n    \"R1\"\n  ]\n}"
+        },
+        "generation_trace": [
+          {
+            "attempt": 1,
+            "response": "{\n  \"concept\": \"In a parallel connection, each branch must have the same voltage if the supply voltage is the same.\",\n  \"steps\": [\n    \"In a parallel circuit, the voltage across each branch is the same as the voltage of the power supply. This is a fundamental property of parallel circuits.\",\n    \"Assume a parallel circuit with a single power supply. The power supply provides a constant voltage across all branches.\",\n    \"If the power supply voltage is V, then each branch in the parallel circuit will have a voltage of V across it.\",\n    \"Mathematically, if V is the voltage of the power supply, then for any branch in the parallel circuit, the voltage across that branch is V.\"\n  ],\n  \"final_answer\": \"In a parallel connection, each branch must have the same voltage if the supply voltage is the same.\",\n  \"uncertainty\": \"Uncertain if the assumption of an ideal power supply and resistors holds in all practical scenarios.\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"part_1\": \"In a parallel connection must each branch have the same voltage?\",\n    \"part_2\": \"In a parallel connection, each branch must have the same voltage if the supply voltage is the same.\"\n  },\n  \"citations\": [\n    \"R1\"\n  ]\n}",
+            "error": null,
+            "kind": "ollama",
+            "metadata": {
+              "done": true,
+              "done_reason": "stop",
+              "prompt_eval_count": 715,
+              "eval_count": 274,
+              "total_duration": 37836202900,
+              "load_duration": 51420300,
+              "prompt_eval_duration": 11062067000,
+              "eval_duration": 26637037000,
+              "elapsed_seconds": 39.95400069991592,
+              "model": "qwen2.5:3b",
+              "options": {
+                "temperature": 0,
+                "seed": 42,
+                "num_ctx": 4096,
+                "num_predict": 900
+              },
+              "prompt_chars": 3452,
+              "queue_wait_seconds": 1.4199991710484028e-05
+            },
+            "issues": [
+              {
+                "code": "missing_output",
+                "message": "Supply an actual final result for: In a parallel connection must each branch have the same voltage?",
+                "task_id": "part_1"
+              }
+            ]
+          },
+          {
+            "attempt": 2,
+            "response": "{\n  \"concept\": \"In a parallel connection, each branch must have the same voltage if the supply voltage is the same.\",\n  \"steps\": [\n    \"In a parallel circuit, the voltage across each branch is the same as the supply voltage. This is a fundamental property of parallel circuits.\",\n    \"Assume a parallel circuit with a single voltage source (ideal fixed-voltage supply). Each branch is connected directly to this source.\",\n    \"By definition, in a parallel circuit, the voltage across each branch is equal to the voltage of the source. This is because the branches are connected in such a way that the voltage remains constant across all branches.\",\n    \"Mathematically, if the supply voltage is $V_{supply}$, then the voltage across each branch $V_{branch}$ is $V_{supply}$.\"\n  ],\n  \"final_answer\": \"In a parallel connection, each branch must have the same voltage if the supply voltage is the same.\",\n  \"uncertainty\": \"None\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"part_1\": \"In a parallel connection must each branch have the same voltage? Yes, if the supply voltage is the same.\",\n    \"part_2\": \"In a parallel circuit, the voltage across each branch is the same as the supply voltage. This is a fundamental property of parallel circuits. Assume a parallel circuit with a single voltage source (ideal fixed-voltage supply). Each branch is connected directly to this source. By definition, in a parallel circuit, the voltage across each branch is equal to the voltage of the source. Mathematically, if the supply voltage is $V_{supply}$, then the voltage across each branch $V_{branch}$ is $V_{supply}$.\"\n  },\n  \"citations\": [\"R1\"]\n}",
+            "error": null,
+            "kind": "ollama",
+            "metadata": {
+              "done": true,
+              "done_reason": "stop",
+              "prompt_eval_count": 779,
+              "eval_count": 371,
+              "total_duration": 39366697400,
+              "load_duration": 28860900,
+              "prompt_eval_duration": 2144853000,
+              "eval_duration": 37153272000,
+              "elapsed_seconds": 41.42770160001237,
+              "model": "qwen2.5:3b",
+              "options": {
+                "temperature": 0,
+                "seed": 42,
+                "num_ctx": 4096,
+                "num_predict": 900
+              },
+              "prompt_chars": 3756,
+              "queue_wait_seconds": 1.209997572004795e-05
+            },
+            "issues": []
+          }
+        ],
+        "answer_source": "Ollama with bounded verification/repair",
+        "question_type": "conceptual",
+        "requested_outputs": [
+          {
+            "id": "part_1",
+            "request": "In a parallel connection must each branch have the same voltage?"
+          },
+          {
+            "id": "part_2",
+            "request": "Explain."
+          }
+        ],
+        "reference_notes": [],
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "retrieved citation IDs (membership only)"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "rag": {
+          "status": "used",
+          "evidence": [
+            {
+              "id": "physics12_parallel_0",
+              "title": "Parallel branches and a fixed-voltage supply",
+              "subject": "Physics",
+              "class": "12",
+              "chapter_id": "ncert.phys.12.03",
+              "text": "Parallel circuit branches connect across the same pair of nodes, so each branch has the same potential difference. For ideal resistors and an ideal fixed-voltage supply, a branch current equals its voltage divided by its resistance. Total current is the sum of branch currents. Conductances add: the reciprocal of equivalent resistance is the sum of the reciprocals of branch resistances. Adding another finite positive parallel resistance lowers equivalent resistance and increases the supply current under these assumptions.",
+              "section_id": "physics12_parallel",
+              "chapter": "Current Electricity",
+              "source_id": "rv_original_fixtures_v1",
+              "source_title": "RoboVaani original educational prototype fixtures",
+              "author": "Original AI-assisted passages drafted for this project; not educator-reviewed",
+              "publisher": "RoboVaani project original prototype fixtures",
+              "attribution": "RoboVaani project original AI-assisted prototype fixtures, version 1. Draft educational material; no educator approval or NCERT endorsement.",
+              "license_identifier": "LicenseRef-RoboVaani-Original-Prototype-Fixture",
+              "license_url": "file:///C:/Users/vansh/OneDrive/Desktop/robovaani-model-research/01_educational_models/rag_resources/source_registry.json#rv_original_fixtures_v1",
+              "source_url": "file:///C:/Users/vansh/OneDrive/Desktop/robovaani-model-research/01_educational_models/rag_resources/fixtures.jsonl#physics12_parallel",
+              "locator": "fixtures.jsonl#physics12_parallel:0",
+              "sha256": "74cac675c85fd62a57bb43a5e2ebaeb8fcb72f4ee71240c3ccf3a6fbf5beb565",
+              "educator_verified": false,
+              "citation_id": "R1",
+              "relevance": 0.3364160701573138,
+              "index_version": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+              "citation_url": "?rag_source=physics12_parallel_0&rag_index=f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127"
+            }
+          ],
+          "fingerprint": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+          "blocked_sources": [
+            {
+              "source_id": "openstax_chemistry2e_candidate",
+              "status": "blocked_pending_written_ai_permission"
+            },
+            {
+              "source_id": "ncert_textbooks_not_authorized",
+              "status": "blocked_no_content_authorization"
+            }
+          ],
+          "index_status": "loaded_persistent",
+          "coverage": "Small original AI-assisted fixture collection; not NCERT textbook content or educator gold.",
+          "score_meaning": "TF-IDF lexical relevance, not classifier confidence or factual correctness.",
+          "cited_ids": [
+            "R1"
+          ],
+          "assurance": "Original AI-assisted fixture evidence; no educator approval. Citation validity does not prove factual entailment."
+        },
+        "timings": {
+          "generation_ms": 81382.7177999774,
+          "verification_ms": 101.00819997023791,
+          "setup_ms": 147.5827000103891,
+          "answer_total_ms": 81743.79780003801,
+          "retrieval_ms": 146.64190006442368
+        }
+      },
+      "seconds": 81.74388639989775,
+      "calls": 2
+    },
+    {
+      "id": "RB1",
+      "mode": "baseline",
+      "question": "Why can a recessive allele be hidden in a heterozygote?",
+      "answer": {
+        "concept": "A recessive allele is hidden in a heterozygote because the dominant allele masks its expression.",
+        "steps": [
+          "Assume a heterozygote genotype is represented as Aa, where A is the dominant allele and a is the recessive allele.",
+          "In a heterozygote, the two alleles are present in the genotype, but the dominant allele (A) is expressed.",
+          "The expression of the recessive allele (a) is dependent on the presence of the dominant allele (A) in the genotype.",
+          "If both alleles are dominant (AA), the recessive allele (a) is not expressed.",
+          "If one allele is recessive (aa) and the other is dominant (A), the recessive allele (a) is masked by the dominant allele (A).",
+          "Thus, the recessive allele (a) can be hidden in a heterozygote (Aa) because the dominant allele (A) is expressed and masks the recessive allele (a)."
+        ],
+        "final_answer": "A recessive allele can be hidden in a heterozygote because the dominant allele (A) masks the expression of the recessive allele (a).",
+        "uncertainty": "Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "status": "ok",
+        "presentation_safety": {
+          "issues": []
+        },
+        "markdown": "### Concept\n\nA recessive allele is hidden in a heterozygote because the dominant allele masks its expression.\n\n### Step-by-step solution\n\n1. Assume a heterozygote genotype is represented as Aa, where A is the dominant allele and a is the recessive allele.\n\n2. In a heterozygote, the two alleles are present in the genotype, but the dominant allele (A) is expressed.\n\n3. The expression of the recessive allele (a) is dependent on the presence of the dominant allele (A) in the genotype.\n\n4. If both alleles are dominant (AA), the recessive allele (a) is not expressed.\n\n5. If one allele is recessive (aa) and the other is dominant (A), the recessive allele (a) is masked by the dominant allele (A).\n\n6. Thus, the recessive allele (a) can be hidden in a heterozygote (Aa) because the dominant allele (A) is expressed and masks the recessive allele (a).\n\n### Final answer\n\nA recessive allele can be hidden in a heterozygote because the dominant allele (A) masks the expression of the recessive allele (a).\n\n**Uncertainty:** Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "math_validation": {
+          "checks": [],
+          "incorrect": false,
+          "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+          "task_check": {
+            "checked": false,
+            "reason": "No supported explicit polynomial derivative task."
+          },
+          "scalar_check": {
+            "checked": false,
+            "reason": "No supported unambiguous scalar calculation was recognized."
+          }
+        },
+        "content_validation": {
+          "issues": []
+        },
+        "fact_validation": {
+          "reference_ids": [],
+          "issues": [],
+          "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+        },
+        "presentation_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "completeness": {
+          "checked": true,
+          "covered": [
+            "answer"
+          ],
+          "requested": [
+            "answer"
+          ],
+          "issues": [],
+          "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+        },
+        "task_verification": {
+          "checks": {
+            "concepts": {
+              "checked": false,
+              "valid": true,
+              "issues": [],
+              "topics": [],
+              "gas_equilibrium_context": null,
+              "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+            },
+            "quantity_equalities": {
+              "checked": false,
+              "valid": true,
+              "checks": [],
+              "issues": [],
+              "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+            }
+          },
+          "issues": [],
+          "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+        },
+        "unit_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "visual_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "generation_trace": [
+          {
+            "attempt": 1,
+            "response": "{\n  \"concept\": \"A recessive allele is hidden in a heterozygote because the dominant allele masks its expression.\",\n  \"steps\": [\n    \"Assume a heterozygote genotype is represented as Aa, where A is the dominant allele and a is the recessive allele.\",\n    \"In a heterozygote, the two alleles are present in the genotype, but the dominant allele (A) is expressed.\",\n    \"The expression of the recessive allele (a) is dependent on the presence of the dominant allele (A) in the genotype.\",\n    \"If both alleles are dominant (AA), the recessive allele (a) is not expressed.\",\n    \"If one allele is recessive (aa) and the other is dominant (A), the recessive allele (a) is masked by the dominant allele (A).\",\n    \"Thus, the recessive allele (a) can be hidden in a heterozygote (Aa) because the dominant allele (A) is expressed and masks the recessive allele (a).\"\n  ],\n  \"final_answer\": \"A recessive allele can be hidden in a heterozygote because the dominant allele (A) masks the expression of the recessive allele (a).\",\n  \"uncertainty\": \"None\",\n  \"status\": \"ok\"\n}",
+            "error": null,
+            "kind": "ollama",
+            "metadata": {
+              "done": true,
+              "done_reason": "stop",
+              "prompt_eval_count": 490,
+              "eval_count": 274,
+              "total_duration": 40949420600,
+              "load_duration": 21859500,
+              "prompt_eval_duration": 11489361000,
+              "eval_duration": 29369348000,
+              "elapsed_seconds": 43.00189420010429,
+              "model": "qwen2.5:3b",
+              "options": {
+                "temperature": 0,
+                "seed": 42,
+                "num_ctx": 4096,
+                "num_predict": 900
+              },
+              "prompt_chars": 2283,
+              "queue_wait_seconds": 1.780001912266016e-05
+            },
+            "issues": []
+          }
+        ],
+        "answer_source": "Ollama with bounded verification/repair",
+        "question_type": "conceptual",
+        "requested_outputs": [
+          {
+            "id": "answer",
+            "request": "Why can a recessive allele be hidden in a heterozygote?"
+          }
+        ],
+        "reference_notes": [],
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "timings": {
+          "generation_ms": 43002.34620005358,
+          "verification_ms": 2.8537000762298703,
+          "setup_ms": 2.2710999473929405,
+          "answer_total_ms": 43007.67600000836,
+          "retrieval_ms": 0.0
+        }
+      },
+      "seconds": 43.007718199980445,
+      "calls": 1
+    },
+    {
+      "id": "RB1",
+      "mode": "rag",
+      "question": "Why can a recessive allele be hidden in a heterozygote?",
+      "answer": {
+        "concept": "Segregation and complete dominance",
+        "steps": [
+          "In a heterozygote, the two different alleles are present in the organism. Under the principle of segregation, each gamete carries one allele from the heterozygote parent.",
+          "Complete dominance means that the heterozygote expresses the dominant phenotype. This implies that the recessive allele is not expressed in the heterozygote.",
+          "Therefore, a recessive allele can be hidden in a heterozygote because the heterozygote expresses the dominant phenotype, thus not showing the recessive trait."
+        ],
+        "final_answer": "A recessive allele can be hidden in a heterozygote because the heterozygote expresses the dominant phenotype, thus not showing the recessive trait.",
+        "uncertainty": "Limited checks applied: retrieved citation IDs (membership only). The complete explanation is not certified.",
+        "status": "ok",
+        "citations": [
+          "R1"
+        ],
+        "presentation_safety": {
+          "issues": []
+        },
+        "markdown": "### Concept\n\nSegregation and complete dominance\n\n### Step-by-step solution\n\n1. In a heterozygote, the two different alleles are present in the organism. Under the principle of segregation, each gamete carries one allele from the heterozygote parent.\n\n2. Complete dominance means that the heterozygote expresses the dominant phenotype. This implies that the recessive allele is not expressed in the heterozygote.\n\n3. Therefore, a recessive allele can be hidden in a heterozygote because the heterozygote expresses the dominant phenotype, thus not showing the recessive trait.\n\n### Final answer\n\nA recessive allele can be hidden in a heterozygote because the heterozygote expresses the dominant phenotype, thus not showing the recessive trait.\n\n**Uncertainty:** Limited checks applied: retrieved citation IDs (membership only). The complete explanation is not certified.",
+        "math_validation": {
+          "checks": [],
+          "incorrect": false,
+          "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+          "task_check": {
+            "checked": false,
+            "reason": "No supported explicit polynomial derivative task."
+          },
+          "scalar_check": {
+            "checked": false,
+            "reason": "No supported unambiguous scalar calculation was recognized."
+          }
+        },
+        "content_validation": {
+          "issues": []
+        },
+        "fact_validation": {
+          "reference_ids": [],
+          "issues": [],
+          "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+        },
+        "presentation_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "completeness": {
+          "checked": true,
+          "covered": [
+            "answer"
+          ],
+          "requested": [
+            "answer"
+          ],
+          "issues": [],
+          "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+        },
+        "task_verification": {
+          "checks": {
+            "concepts": {
+              "checked": false,
+              "valid": true,
+              "issues": [],
+              "topics": [],
+              "gas_equilibrium_context": null,
+              "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+            },
+            "quantity_equalities": {
+              "checked": false,
+              "valid": true,
+              "checks": [],
+              "issues": [],
+              "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+            }
+          },
+          "issues": [],
+          "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+        },
+        "unit_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "visual_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "citation_validation": {
+          "issues": [],
+          "coverage": "Retrieved identifier membership only, not factual entailment or educator verification."
+        },
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "generation_trace": [
+          {
+            "attempt": 1,
+            "response": "{\n  \"concept\": \"Segregation and complete dominance\",\n  \"steps\": [\n    \"In a heterozygote, the two different alleles are present in the organism. Under the principle of segregation, each gamete carries one allele from the heterozygote parent.\",\n    \"Complete dominance means that the heterozygote expresses the dominant phenotype. This implies that the recessive allele is not expressed in the heterozygote.\",\n    \"Therefore, a recessive allele can be hidden in a heterozygote because the heterozygote expresses the dominant phenotype, thus not showing the recessive trait.\"\n  ],\n  \"final_answer\": \"A recessive allele can be hidden in a heterozygote because the heterozygote expresses the dominant phenotype, thus not showing the recessive trait.\",\n  \"uncertainty\": \"None\",\n  \"status\": \"ok\",\n  \"citations\": [\n    \"R1\"\n  ]\n}",
+            "error": null,
+            "kind": "ollama",
+            "metadata": {
+              "done": true,
+              "done_reason": "stop",
+              "prompt_eval_count": 723,
+              "eval_count": 195,
+              "total_duration": 30744097800,
+              "load_duration": 19366500,
+              "prompt_eval_duration": 11279773000,
+              "eval_duration": 19390760000,
+              "elapsed_seconds": 32.83128210005816,
+              "model": "qwen2.5:3b",
+              "options": {
+                "temperature": 0,
+                "seed": 42,
+                "num_ctx": 4096,
+                "num_predict": 900
+              },
+              "prompt_chars": 3457,
+              "queue_wait_seconds": 1.4399993233382702e-05
+            },
+            "issues": []
+          }
+        ],
+        "answer_source": "Ollama with bounded verification/repair",
+        "question_type": "conceptual",
+        "requested_outputs": [
+          {
+            "id": "answer",
+            "request": "Why can a recessive allele be hidden in a heterozygote?"
+          }
+        ],
+        "reference_notes": [],
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "retrieved citation IDs (membership only)"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "rag": {
+          "status": "used",
+          "evidence": [
+            {
+              "id": "bio12_monohybrid_0",
+              "title": "Segregation and complete dominance",
+              "subject": "Biology",
+              "class": "12",
+              "chapter_id": "ncert.bio.12.04",
+              "text": "At a single autosomal locus in a diploid organism, a heterozygote has two different alleles. Under equal segregation each gamete carries one allele from that parent. Combining parental gamete probabilities gives expected offspring genotype probabilities. Complete dominance is an additional phenotype assumption: a heterozygote expresses the dominant phenotype, so a recessive allele can be present without the recessive phenotype appearing. Dominance does not mean an allele is more frequent in a population. Small families need not reproduce exact theoretical ratios.",
+              "section_id": "bio12_monohybrid",
+              "chapter": "Principles of Inheritance and Variation",
+              "source_id": "rv_original_fixtures_v1",
+              "source_title": "RoboVaani original educational prototype fixtures",
+              "author": "Original AI-assisted passages drafted for this project; not educator-reviewed",
+              "publisher": "RoboVaani project original prototype fixtures",
+              "attribution": "RoboVaani project original AI-assisted prototype fixtures, version 1. Draft educational material; no educator approval or NCERT endorsement.",
+              "license_identifier": "LicenseRef-RoboVaani-Original-Prototype-Fixture",
+              "license_url": "file:///C:/Users/vansh/OneDrive/Desktop/robovaani-model-research/01_educational_models/rag_resources/source_registry.json#rv_original_fixtures_v1",
+              "source_url": "file:///C:/Users/vansh/OneDrive/Desktop/robovaani-model-research/01_educational_models/rag_resources/fixtures.jsonl#bio12_monohybrid",
+              "locator": "fixtures.jsonl#bio12_monohybrid:0",
+              "sha256": "3db0d93a300e8c2d6f28ef92ffe22ee20714d884e64ad9c90935e93ed20984b6",
+              "educator_verified": false,
+              "citation_id": "R1",
+              "relevance": 0.29469611610604424,
+              "index_version": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+              "citation_url": "?rag_source=bio12_monohybrid_0&rag_index=f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127"
+            }
+          ],
+          "fingerprint": "f6aa60b07f623b40852765c4f4d91431ac89e7d31976b430e6e553545f56a127",
+          "blocked_sources": [
+            {
+              "source_id": "openstax_chemistry2e_candidate",
+              "status": "blocked_pending_written_ai_permission"
+            },
+            {
+              "source_id": "ncert_textbooks_not_authorized",
+              "status": "blocked_no_content_authorization"
+            }
+          ],
+          "index_status": "loaded_persistent",
+          "coverage": "Small original AI-assisted fixture collection; not NCERT textbook content or educator gold.",
+          "score_meaning": "TF-IDF lexical relevance, not classifier confidence or factual correctness.",
+          "cited_ids": [
+            "R1"
+          ],
+          "assurance": "Original AI-assisted fixture evidence; no educator approval. Citation validity does not prove factual entailment."
+        },
+        "timings": {
+          "generation_ms": 32831.73750003334,
+          "verification_ms": 35.380200017243624,
+          "setup_ms": 53.00249997526407,
+          "answer_total_ms": 33002.66729993746,
+          "retrieval_ms": 52.271799999289215
+        }
+      },
+      "seconds": 33.002720699994825,
+      "calls": 1
+    }
+  ],
+  "calls": [
+    {
+      "answer": true,
+      "seconds": 38.7494986000238,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 497,
+        "eval_count": 275,
+        "total_duration": 36612534600,
+        "load_duration": 10919200200,
+        "prompt_eval_duration": 6154273000,
+        "eval_duration": 19381790000,
+        "elapsed_seconds": 38.74895659997128,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 900
+        },
+        "prompt_chars": 2331,
+        "queue_wait_seconds": 9.300070814788342e-06
+      }
+    },
+    {
+      "answer": true,
+      "seconds": 32.550397200044245,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 561,
+        "eval_count": 255,
+        "total_duration": 30453266600,
+        "load_duration": 36722800,
+        "prompt_eval_duration": 2345606000,
+        "eval_duration": 28045237000,
+        "elapsed_seconds": 32.54987250000704,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 900
+        },
+        "prompt_chars": 2635,
+        "queue_wait_seconds": 3.6199926398694515e-05
+      }
+    },
+    {
+      "answer": true,
+      "seconds": 39.95453790004831,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 715,
+        "eval_count": 274,
+        "total_duration": 37836202900,
+        "load_duration": 51420300,
+        "prompt_eval_duration": 11062067000,
+        "eval_duration": 26637037000,
+        "elapsed_seconds": 39.95400069991592,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 900
+        },
+        "prompt_chars": 3452,
+        "queue_wait_seconds": 1.4199991710484028e-05
+      }
+    },
+    {
+      "answer": true,
+      "seconds": 41.42812589998357,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 779,
+        "eval_count": 371,
+        "total_duration": 39366697400,
+        "load_duration": 28860900,
+        "prompt_eval_duration": 2144853000,
+        "eval_duration": 37153272000,
+        "elapsed_seconds": 41.42770160001237,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 900
+        },
+        "prompt_chars": 3756,
+        "queue_wait_seconds": 1.209997572004795e-05
+      }
+    },
+    {
+      "answer": true,
+      "seconds": 43.002323399996385,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 490,
+        "eval_count": 274,
+        "total_duration": 40949420600,
+        "load_duration": 21859500,
+        "prompt_eval_duration": 11489361000,
+        "eval_duration": 29369348000,
+        "elapsed_seconds": 43.00189420010429,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 900
+        },
+        "prompt_chars": 2283,
+        "queue_wait_seconds": 1.780001912266016e-05
+      }
+    },
+    {
+      "answer": true,
+      "seconds": 32.83171499997843,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 723,
+        "eval_count": 195,
+        "total_duration": 30744097800,
+        "load_duration": 19366500,
+        "prompt_eval_duration": 11279773000,
+        "eval_duration": 19390760000,
+        "elapsed_seconds": 32.83128210005816,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 900
+        },
+        "prompt_chars": 3457,
+        "queue_wait_seconds": 1.4399993233382702e-05
+      }
+    }
+  ],
+  "method": "Matched question/context, same local Qwen/options; baseline then RAG. No test tuning. Two developer-authored prompts; no educator-reviewed accuracy claim.",
+  "factual_consistency": "Full reasoning requires manual review; listed deterministic checks and citation identifiers only."
+}

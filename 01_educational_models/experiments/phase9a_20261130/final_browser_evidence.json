@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-01",
+  "url": "http://127.0.0.1:8533/",
+  "original_question": "मानव मस्तिष्क का चित्र दिखाओ।",
+  "actual_english_interpretation": "Draw the image of human brain.",
+  "classification": {
+    "subject": "Biology",
+    "chapter": "Neural Control and Coordination",
+    "difficulty": "Easy",
+    "subject_confidence_percent": 93.5
+  },
+  "typed_commands": [
+    {
+      "command": "प्रमस्तिष्क को हाइलाइट करो।",
+      "status": "Highlighted: Cerebrum."
+    },
+    {
+      "command": "सभी हाइलाइट हटाओ।",
+      "status": "Highlights cleared."
+    },
+    {
+      "command": "अनुमस्तिष्क को ज़ूम करो।",
+      "status": "Zoomed to: Cerebellum."
+    }
+  ],
+  "answer_dom_section_preserved_after_highlight_downloads_and_clearing": true,
+  "answer_section_compared_characters": 2361,
+  "real_microphone_test": false,
+  "browser_downloads": {
+    "browser_highlighted_brain.png": {
+      "bytes": 481400,
+      "sha256": "0bf85f776cb870025eb1131172955187303fa4928157a7f7e85587378b76e0b3"
+    },
+    "browser_highlighted_brain.svg": {
+      "bytes": 439182,
+      "sha256": "412ae0528caf7bd9ad03ee0f5cefbff18f7dc9024fc0b737acaa6673e32e75a1"
+    }
+  },
+  "current_limitations": [
+    "Generic drawing instructions rather than a strong educational explanation",
+    "Visible None, as the structures and their functions are provided in the validated facts. note",
+    "Partial interface localization only"
+  ],
+  "server_health_after_restart": "HTTP 200 ok",
+  "restart_reason": "Prior localhost server was unavailable when this continuation began; no benchmark rerun or thresholds changed.",
+  "optional_hindi_explanation": {
+    "outcome": "unavailable_or_rejected",
+    "actual_ui_message": "Language rendering was unavailable or failed preservation checks. Use the original English answer.",
+    "precise_internal_cause": "not established from the student UI",
+    "english_answer_and_visual_remain_visible": true,
+    "retry": false
+  }
+}

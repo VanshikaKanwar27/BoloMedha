@@ -1,0 +1,32 @@
+{
+  "method": "Actual student application observed in browser, real active classifiers and local reviews, bounded local anatomy reference answer. No new microphone recording yet.",
+  "url": "http://127.0.0.1:8520/",
+  "question": "Draw the human brain and highlight the pituitary gland.",
+  "subject": "Biology",
+  "chapter": "Neural Control and Coordination",
+  "difficulty": "Easy",
+  "subject_confidence": 0.985,
+  "reported_timings_ms": {
+    "subject": 1162.7904000051785,
+    "chapter": 23753.107399999863,
+    "difficulty": 23115.39150000317,
+    "answer_total": 698.685099981958,
+    "generation_stage": 0.19079999765381217,
+    "verification": 32.04659998300485
+  },
+  "real_microphone": "pending",
+  "notes": [
+    "Real microphone results from Phase 7D are historical heart evidence, not new brain-view evidence.",
+    "Intermediate cache invalidation cleared an unsubmitted typed command while the registry changed during development. No student answer or classification was lost.",
+    "Automated student AppTest asserts exactly one classification and zero client generation calls during its bounded anatomy workflow and subsequent atlas interactions."
+  ],
+  "final_build_browser_check": {
+    "server_health": "HTTP 200, ok",
+    "command": "Show the coronal view",
+    "source": "typed",
+    "result": "Coronal cross-section selected; active panel Human brain: coronal section; no inherited pituitary highlight.",
+    "answer_text_identical": true,
+    "microphone_recording_present": false,
+    "voice_test_ready": "Coronal view / Advanced / no selections / recorder enabled"
+  }
+}

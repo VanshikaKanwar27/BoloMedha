@@ -1,0 +1,951 @@
+{
+  "student": [
+    {
+      "id": "compression",
+      "question": "For N2(g) + 3H2(g) ⇌ 2NH3(g), explain how isothermal compression affects the equilibrium position and K at constant temperature.",
+      "seconds": 244.06070400006138,
+      "workflow": {
+        "question": "For N2(g) + 3H2(g) ⇌ 2NH3(g), explain how isothermal compression affects the equilibrium position and K at constant temperature.",
+        "classification": {
+          "question": "For N2(g) + 3H2(g) ⇌ 2NH3(g), explain how isothermal compression affects the equilibrium position and K at constant temperature.",
+          "subject": "Chemistry",
+          "confidence": 0.5180832147598267,
+          "chapter": "Equilibrium",
+          "classification_revision": "phase2-20261022+validated-context-20261027",
+          "subject_review_policy": "top_two_margin",
+          "subject_candidates": [
+            [
+              "Physics",
+              0.5180832147598267
+            ],
+            [
+              "Chemistry",
+              0.4487758278846741
+            ],
+            [
+              "Mathematics",
+              0.015011513605713844
+            ],
+            [
+              "Biology",
+              0.009399480186402798
+            ],
+            [
+              "Computer Science",
+              0.008729903027415276
+            ]
+          ],
+          "subject_reviewed": true,
+          "subject_margin": 0.06930738687515259,
+          "raw_subject": "Physics",
+          "subject_method": "DistilBERT + low-confidence Qwen review",
+          "subject_review_reason": "The question discusses chemical equilibrium and reaction kinetics, which are primarily within the scope of Chemistry. The focus is on how changing the volume (isothermal compression) affects the equilibrium position and the equilibrium constant (K) at constant temperature.",
+          "visual_consistency": {
+            "status": "matched",
+            "conflict_scope": null,
+            "kind": "stoichiometry",
+            "expected_subject": "Chemistry",
+            "initial_route": "Chemistry",
+            "reviewed": false,
+            "review_subject": null,
+            "reason": "",
+            "revision": "validated-task-review-20261027-v1"
+          },
+          "routing_uncertainty": {
+            "subject": false,
+            "chapter": false,
+            "reason": ""
+          },
+          "chapter_method": "Curriculum-description shortlist + Qwen review",
+          "difficulty": "Moderate",
+          "raw_difficulty": "Moderate",
+          "difficulty_method": "Qwen learning-demand rubric (Class 11-12)",
+          "difficulty_reason": "The question asks for an explanation of how isothermal compression affects the equilibrium position and the equilibrium constant (K) for the reaction N2(g) + 3H2(g) ⇌ 2NH3(g) at constant temperature. This requires understanding the Le Chatelier's principle and how changes in pressure affect the equilibrium position of a reaction involving gases. The equilibrium constant remains unchanged under isothermal conditions, but the position of equilibrium shifts to counteract the change in pressure. The question does not require any derivation or complex calculations, just an explanation based on the principles of chemical equilibrium.",
+          "scope_review": "educational",
+          "warnings": [
+            "Difficulty is experimental and relative to Class 11-12. Subject confidence is uncalibrated and does not detect unsupported topics.",
+            "Low subject confidence: check that this is a supported educational question."
+          ],
+          "timings": {
+            "subject_ms": 37267.87019998301,
+            "chapter_ms": 9511.1422999762,
+            "difficulty_ms": 25471.988199977204
+          }
+        },
+        "answer": {
+          "concept": "A complete reliable explanation was not obtained.",
+          "steps": [
+            "The generated draft did not pass the listed checks. Request clarification or educator review."
+          ],
+          "final_answer": "The generated equilibrium explanation did not pass the physical checks after one correction. No complete verified replacement was obtained; the invalid draft is kept separately for review.",
+          "uncertainty": "The generated equilibrium explanation did not pass the physical checks after one correction. No complete verified replacement was obtained; the invalid draft is kept separately for review. Unresolved after one bounded correction attempt: Before re-equilibration, uniform reactive partial-pressure scaling s gives Q_new/Q_old=s^(2-4). For compression, Q is initially decreased, while K is unchanged. Separate that immediate perturbation from Q returning to K as the reaction proceeds. Before re-equilibration, uniform reactive partial-pressure scaling s gives Q_new/Q_old=s^(2-4). For compression, Q is initially decreased, while K is unchanged. Separate that immediate perturbation from Q returning to K as the reaction proceeds.",
+          "status": "uncertain",
+          "presentation_safety": {
+            "issues": []
+          },
+          "markdown": "### Concept\n\nA complete reliable explanation was not obtained.\n\n### Step-by-step solution\n\n1. The generated draft did not pass the listed checks. Request clarification or educator review.\n\n### Final answer\n\nThe generated equilibrium explanation did not pass the physical checks after one correction. No complete verified replacement was obtained; the invalid draft is kept separately for review.\n\n**Uncertainty:** The generated equilibrium explanation did not pass the physical checks after one correction. No complete verified replacement was obtained; the invalid draft is kept separately for review. Unresolved after one bounded correction attempt: Before re-equilibration, uniform reactive partial-pressure scaling s gives Q_new/Q_old=s^(2-4). For compression, Q is initially decreased, while K is unchanged. Separate that immediate perturbation from Q returning to K as the reaction proceeds. Before re-equilibration, uniform reactive partial-pressure scaling s gives Q_new/Q_old=s^(2-4). For compression, Q is initially decreased, while K is unchanged. Separate that immediate perturbation from Q returning to K as the reaction proceeds.\n\nThe invalid generated draft is stored separately; it is not the final solution.\n\n### Local reference context\n\n- [OpenStax: shifting equilibria](https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle)\n\nThese locally stored notes support specific concepts; they do not certify the complete generated answer.",
+          "math_validation": {
+            "checks": [],
+            "incorrect": false,
+            "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+            "task_check": {
+              "checked": false,
+              "reason": "No supported explicit polynomial derivative task."
+            },
+            "scalar_check": {
+              "checked": false,
+              "reason": "No supported unambiguous scalar calculation was recognized."
+            }
+          },
+          "content_validation": {
+            "issues": []
+          },
+          "fact_validation": {
+            "reference_ids": [],
+            "issues": [],
+            "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+          },
+          "presentation_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "completeness": {
+            "checked": true,
+            "covered": [
+              "equilibrium_position",
+              "equilibrium_constant"
+            ],
+            "requested": [
+              "equilibrium_position",
+              "equilibrium_constant"
+            ],
+            "issues": [],
+            "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+          },
+          "task_verification": {
+            "checks": {
+              "concepts": {
+                "checked": true,
+                "valid": false,
+                "issues": [
+                  {
+                    "code": "equilibrium_quotient",
+                    "message": "Before re-equilibration, uniform reactive partial-pressure scaling s gives Q_new/Q_old=s^(2-4). For compression, Q is initially decreased, while K is unchanged. Separate that immediate perturbation from Q returning to K as the reaction proceeds."
+                  },
+                  {
+                    "code": "equilibrium_quotient",
+                    "message": "Before re-equilibration, uniform reactive partial-pressure scaling s gives Q_new/Q_old=s^(2-4). For compression, Q is initially decreased, while K is unchanged. Separate that immediate perturbation from Q returning to K as the reaction proceeds."
+                  }
+                ],
+                "topics": [
+                  "limited stoichiometry-to-thermochemistry claim screen",
+                  "ideal-gas equilibrium at fixed temperature"
+                ],
+                "gas_equilibrium_context": {
+                  "status": "supported",
+                  "reason": "",
+                  "reference": {
+                    "reactant_gas_moles": 4,
+                    "product_gas_moles": 2,
+                    "all_species_gaseous": true,
+                    "assumption": "Ideal gases at fixed temperature; pure condensed-phase activities unchanged, with both phases present. K is unchanged. Initial equilibrium and eventual re-equilibration are assumed.",
+                    "expected_shift": "products",
+                    "mechanism": "compression",
+                    "partial_pressure_change": "increased",
+                    "initial_reaction_quotient_change": "decreased",
+                    "mechanics": "Before re-equilibration, uniform partial-pressure scaling s gives Q_new/Q_old = s^(product gas coefficients - reactant gas coefficients). Stoichiometric coefficients do not supply mixture mole fractions."
+                  }
+                },
+                "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+              },
+              "quantity_equalities": {
+                "checked": false,
+                "valid": true,
+                "checks": [],
+                "issues": [],
+                "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+              }
+            },
+            "issues": [
+              {
+                "code": "equilibrium_quotient",
+                "message": "Before re-equilibration, uniform reactive partial-pressure scaling s gives Q_new/Q_old=s^(2-4). For compression, Q is initially decreased, while K is unchanged. Separate that immediate perturbation from Q returning to K as the reaction proceeds."
+              },
+              {
+                "code": "equilibrium_quotient",
+                "message": "Before re-equilibration, uniform reactive partial-pressure scaling s gives Q_new/Q_old=s^(2-4). For compression, Q is initially decreased, while K is unchanged. Separate that immediate perturbation from Q returning to K as the reaction proceeds."
+              }
+            ],
+            "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+          },
+          "unit_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "visual_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "quality_repair": {
+            "generation_attempts": 2,
+            "correction_attempts": 1,
+            "method": "ollama",
+            "initial_issues": [
+              {
+                "code": "equilibrium_mechanics",
+                "message": "For the specified closed all-gas isothermal compression/expansion, total pressure is not a fixed external constraint. Distinguish this from inert gas added at constant pressure."
+              }
+            ],
+            "initial_response": "{\n  \"concept\": \"For the reaction N2(g) + 3H2(g) ⇌ 2NH3(g), isothermal compression affects the equilibrium position and the value of K at constant temperature.\",\n  \"steps\": [\n    \"The balanced chemical equation for the reaction is N2(g) + 3H2(g) ⇌ 2NH3(g). The stoichiometric coefficients indicate that 1 mole of N2 reacts with 3 moles of H2 to produce 2 moles of NH3.\",\n    \"When isothermal compression occurs, the volume of the system is reduced, leading to an increase in the partial pressures of all gases involved in the reaction. This is because the total pressure remains constant, and the gases are confined in a smaller volume.\",\n    \"According to Le Chatelier's principle, the system will shift in the direction that counteracts the applied stress. In this case, the applied stress is the increase in partial pressures due to the reduction in volume.\",\n    \"The equilibrium will shift towards the side with fewer moles of gas to counteract the increase in partial pressures. For the reaction N2(g) + 3H2(g) ⇌ 2NH3(g), the side with fewer moles of gas is the reactant side (N2 and H2).\",\n    \"Therefore, the equilibrium will shift towards the products (NH3) to reduce the partial pressures of the gases. This means that the equilibrium position will move to the right, favoring the formation of more NH3 molecules.\",\n    \"The equilibrium constant K is a measure of the ratio of the concentrations of products to reactants at equilibrium, each raised to the power of their stoichiometric coefficients. Since the equilibrium shifts towards the products, the value of K will remain unchanged at constant temperature.\"\n  ],\n  \"final_answer\": \"For the reaction N2(g) + 3H2(g) ⇌ 2NH3(g), isothermal compression will shift the equilibrium position to the right, favoring the formation of more NH3 molecules. The value of the equilibrium constant K will remain unchanged at constant temperature.\",\n  \"uncertainty\": \"The validity of this conclusion is based on the assumption that the system is ideal and that the partial pressures of the gases are the only factors affecting the equilibrium position. The actual behavior may be influenced by other factors not considered in this analysis.\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"equilibrium_position\": \"The equilibrium position will shift to the right, favoring the formation of more NH3 molecules.\",\n    \"equilibrium_constant\": \"The value of K will remain unchanged at constant temperature.\"\n  }\n}"
+          },
+          "generation_trace": [
+            {
+              "attempt": 1,
+              "response": "{\n  \"concept\": \"For the reaction N2(g) + 3H2(g) ⇌ 2NH3(g), isothermal compression affects the equilibrium position and the value of K at constant temperature.\",\n  \"steps\": [\n    \"The balanced chemical equation for the reaction is N2(g) + 3H2(g) ⇌ 2NH3(g). The stoichiometric coefficients indicate that 1 mole of N2 reacts with 3 moles of H2 to produce 2 moles of NH3.\",\n    \"When isothermal compression occurs, the volume of the system is reduced, leading to an increase in the partial pressures of all gases involved in the reaction. This is because the total pressure remains constant, and the gases are confined in a smaller volume.\",\n    \"According to Le Chatelier's principle, the system will shift in the direction that counteracts the applied stress. In this case, the applied stress is the increase in partial pressures due to the reduction in volume.\",\n    \"The equilibrium will shift towards the side with fewer moles of gas to counteract the increase in partial pressures. For the reaction N2(g) + 3H2(g) ⇌ 2NH3(g), the side with fewer moles of gas is the reactant side (N2 and H2).\",\n    \"Therefore, the equilibrium will shift towards the products (NH3) to reduce the partial pressures of the gases. This means that the equilibrium position will move to the right, favoring the formation of more NH3 molecules.\",\n    \"The equilibrium constant K is a measure of the ratio of the concentrations of products to reactants at equilibrium, each raised to the power of their stoichiometric coefficients. Since the equilibrium shifts towards the products, the value of K will remain unchanged at constant temperature.\"\n  ],\n  \"final_answer\": \"For the reaction N2(g) + 3H2(g) ⇌ 2NH3(g), isothermal compression will shift the equilibrium position to the right, favoring the formation of more NH3 molecules. The value of the equilibrium constant K will remain unchanged at constant temperature.\",\n  \"uncertainty\": \"The validity of this conclusion is based on the assumption that the system is ideal and that the partial pressures of the gases are the only factors affecting the equilibrium position. The actual behavior may be influenced by other factors not considered in this analysis.\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"equilibrium_position\": \"The equilibrium position will shift to the right, favoring the formation of more NH3 molecules.\",\n    \"equilibrium_constant\": \"The value of K will remain unchanged at constant temperature.\"\n  }\n}",
+              "error": null,
+              "kind": "ollama",
+              "metadata": {
+                "done": true,
+                "done_reason": "stop",
+                "prompt_eval_count": 1138,
+                "eval_count": 551,
+                "total_duration": 98890971200,
+                "load_duration": 36686500,
+                "prompt_eval_duration": 31134372000,
+                "eval_duration": 67679420000,
+                "elapsed_seconds": 101.20261999999639,
+                "model": "qwen2.5:3b",
+                "options": {
+                  "temperature": 0,
+                  "seed": 42,
+                  "num_ctx": 4096,
+                  "num_predict": 900
+                },
+                "prompt_chars": 5277,
+                "queue_wait_seconds": 1.2899981811642647e-05
+              },
+              "issues": [
+                {
+                  "code": "equilibrium_mechanics",
+                  "message": "For the specified closed all-gas isothermal compression/expansion, total pressure is not a fixed external constraint. Distinguish this from inert gas added at constant pressure."
+                }
+              ]
+            },
+            {
+              "attempt": 2,
+              "response": "{\n  \"concept\": \"For the specified closed all-gas isothermal compression/expansion, total pressure is not a fixed external constraint. Distinguish this from inert gas added at constant pressure.\",\n  \"steps\": [\n    \"Assume the reaction is N₂(g) + 3H₂(g) ⇌ 2NH₃(g). The balanced equation shows that 1 mole of N₂ reacts with 3 moles of H₂ to produce 2 moles of NH₃.\",\n    \"Under isothermal conditions, the total pressure is not a fixed external constraint. Instead, the pressure change affects the partial pressures of the gases involved in the reaction.\",\n    \"When the system is compressed, the partial pressures of all gases in the system increase proportionally. This is because the total volume of the system decreases, leading to higher partial pressures of all gases.\",\n    \"The partial pressure change affects the reaction quotient Q, which is defined as Q = [NH₃]² / ([N₂] [H₂]³). Since the partial pressures of all gases increase, Q will increase.\",\n    \"Given that the reaction quotient Q increases and the reaction is N₂(g) + 3H₂(g) ⇌ 2NH₃(g), the equilibrium will shift to the side with fewer moles of gas to counteract the increase in Q. In this case, the products (NH₃) will shift to the right.\",\n    \"The equilibrium constant K remains unchanged under isothermal conditions. The change in partial pressures due to compression does not affect K, as K is a function of temperature and the stoichiometric coefficients of the balanced equation.\"\n  ],\n  \"final_answer\": \"For the specified closed all-gas isothermal compression, the equilibrium position will shift to the right, favoring the formation of more NH₃(g). The equilibrium constant K remains unchanged at constant temperature.\",\n  \"uncertainty\": \"The analysis assumes ideal gas behavior and constant temperature. Any deviations from these conditions could affect the results.\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"equilibrium_position\": \"The equilibrium position will shift to the right, favoring the formation of more NH₃(g).\",\n    \"equilibrium_constant\": \"The equilibrium constant K remains unchanged at constant temperature.\"\n  }\n}",
+              "error": null,
+              "kind": "ollama",
+              "metadata": {
+                "done": true,
+                "done_reason": "stop",
+                "prompt_eval_count": 1211,
+                "eval_count": 476,
+                "total_duration": 61775070700,
+                "load_duration": 649773600,
+                "prompt_eval_duration": 1620948000,
+                "eval_duration": 59279917000,
+                "elapsed_seconds": 63.96982150000986,
+                "model": "qwen2.5:3b",
+                "options": {
+                  "temperature": 0,
+                  "seed": 42,
+                  "num_ctx": 4096,
+                  "num_predict": 900
+                },
+                "prompt_chars": 5645,
+                "queue_wait_seconds": 1.8099904991686344e-05
+              },
+              "issues": [
+                {
+                  "code": "equilibrium_quotient",
+                  "message": "Before re-equilibration, uniform reactive partial-pressure scaling s gives Q_new/Q_old=s^(2-4). For compression, Q is initially decreased, while K is unchanged. Separate that immediate perturbation from Q returning to K as the reaction proceeds."
+                },
+                {
+                  "code": "equilibrium_quotient",
+                  "message": "Before re-equilibration, uniform reactive partial-pressure scaling s gives Q_new/Q_old=s^(2-4). For compression, Q is initially decreased, while K is unchanged. Separate that immediate perturbation from Q returning to K as the reaction proceeds."
+                }
+              ]
+            }
+          ],
+          "answer_source": "Ollama with bounded verification/repair",
+          "learning_assumptions": [
+            "Ideal gases at fixed temperature; pure condensed-phase activities unchanged, with both phases present. K is unchanged. Initial equilibrium and eventual re-equilibration are assumed."
+          ],
+          "question_type": "conceptual",
+          "requested_outputs": [
+            {
+              "id": "equilibrium_position",
+              "request": "Effect of the specified pressure/volume change on equilibrium position"
+            },
+            {
+              "id": "equilibrium_constant",
+              "request": "Effect on K at the stated temperature"
+            }
+          ],
+          "reference_notes": [
+            {
+              "id": "ideal_gas_equilibrium_pressure_v1",
+              "fact": "For standard school-level ideal-gas equilibria, K at a fixed temperature is unchanged by compression. Increasing pressure by reducing volume can shift composition toward the side with fewer gas molecules; equal gas mole counts give no such shift. Adding inert gas at fixed volume does not change reacting partial pressures. Distinguish equilibrium position, reaction quotient Q and equilibrium constant K; specify how pressure was changed.",
+              "sources": [
+                {
+                  "title": "OpenStax: shifting equilibria",
+                  "url": "https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle"
+                }
+              ]
+            }
+          ],
+          "verification": {
+            "status": "failed",
+            "checks_applied": [
+              "concepts"
+            ],
+            "issues": [
+              {
+                "code": "equilibrium_quotient",
+                "message": "Before re-equilibration, uniform reactive partial-pressure scaling s gives Q_new/Q_old=s^(2-4). For compression, Q is initially decreased, while K is unchanged. Separate that immediate perturbation from Q returning to K as the reaction proceeds."
+              },
+              {
+                "code": "equilibrium_quotient",
+                "message": "Before re-equilibration, uniform reactive partial-pressure scaling s gives Q_new/Q_old=s^(2-4). For compression, Q is initially decreased, while K is unchanged. Separate that immediate perturbation from Q returning to K as the reaction proceeds."
+              }
+            ],
+            "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+          },
+          "rejected_draft": {
+            "concept": "For the specified closed all-gas isothermal compression/expansion, total pressure is not a fixed external constraint. Distinguish this from inert gas added at constant pressure.",
+            "steps": [
+              "Assume the reaction is N₂(g) + 3H₂(g) ⇌ 2NH₃(g). The balanced equation shows that 1 mole of N₂ reacts with 3 moles of H₂ to produce 2 moles of NH₃.",
+              "Under isothermal conditions, the total pressure is not a fixed external constraint. Instead, the pressure change affects the partial pressures of the gases involved in the reaction.",
+              "When the system is compressed, the partial pressures of all gases in the system increase proportionally. This is because the total volume of the system decreases, leading to higher partial pressures of all gases.",
+              "The partial pressure change affects the reaction quotient Q, which is defined as Q = [NH₃]² / ([N₂] [H₂]³). Since the partial pressures of all gases increase, Q will increase.",
+              "Given that the reaction quotient Q increases and the reaction is N₂(g) + 3H₂(g) ⇌ 2NH₃(g), the equilibrium will shift to the side with fewer moles of gas to counteract the increase in Q. In this case, the products (NH₃) will shift to the right.",
+              "The equilibrium constant K remains unchanged under isothermal conditions. The change in partial pressures due to compression does not affect K, as K is a function of temperature and the stoichiometric coefficients of the balanced equation."
+            ],
+            "final_answer": "For the specified closed all-gas isothermal compression, the equilibrium position will shift to the right, favoring the formation of more NH₃(g). The equilibrium constant K remains unchanged at constant temperature.\n\n**Effect of the specified pressure/volume change on equilibrium position:**\n\nThe equilibrium position will shift to the right, favoring the formation of more NH₃(g).",
+            "outputs": {
+              "equilibrium_position": "The equilibrium position will shift to the right, favoring the formation of more NH₃(g).",
+              "equilibrium_constant": "The equilibrium constant K remains unchanged at constant temperature."
+            }
+          },
+          "timings": {
+            "generation_ms": 165174.26439991686,
+            "verification_ms": 805.6281000608578,
+            "setup_ms": 64.39800001680851,
+            "answer_total_ms": 166047.8556000162
+          }
+        },
+        "error": null,
+        "classification_revision": "phase2-20261022+validated-context-20261027",
+        "answer_revision": "answer-reliability-20261031.2",
+        "generation_ms": 166068.6144999927
+      },
+      "errors": [],
+      "exceptions": [],
+      "images": 1,
+      "downloads": 2,
+      "calls": 5,
+      "visual_expected": true,
+      "visual_facts": {
+        "reactants": [
+          {
+            "formula": "N2",
+            "coefficient": 1,
+            "state": "g"
+          },
+          {
+            "formula": "H2",
+            "coefficient": 3,
+            "state": "g"
+          }
+        ],
+        "products": [
+          {
+            "formula": "NH3",
+            "coefficient": 2,
+            "state": "g"
+          }
+        ],
+        "atoms": {
+          "N": 2,
+          "H": 6
+        }
+      }
+    },
+    {
+      "id": "ambiguous_pressure",
+      "question": "At constant temperature, does increasing pressure change the equilibrium position and K for N2(g) + 3H2(g) ⇌ 2NH3(g)? Explain.",
+      "seconds": 235.2187455999665,
+      "workflow": {
+        "question": "At constant temperature, does increasing pressure change the equilibrium position and K for N2(g) + 3H2(g) ⇌ 2NH3(g)? Explain.",
+        "classification": {
+          "question": "At constant temperature, does increasing pressure change the equilibrium position and K for N2(g) + 3H2(g) ⇌ 2NH3(g)? Explain.",
+          "subject": "Chemistry",
+          "confidence": 0.7468789219856262,
+          "chapter": "Equilibrium",
+          "classification_revision": "phase2-20261022+validated-context-20261027",
+          "subject_review_policy": "top_two_margin",
+          "subject_candidates": [
+            [
+              "Chemistry",
+              0.7468789219856262
+            ],
+            [
+              "Physics",
+              0.2222377061843872
+            ],
+            [
+              "Mathematics",
+              0.01505669392645359
+            ],
+            [
+              "Biology",
+              0.008507088758051395
+            ],
+            [
+              "Computer Science",
+              0.007319563999772072
+            ]
+          ],
+          "subject_reviewed": false,
+          "subject_margin": 0.524641215801239,
+          "raw_subject": "Chemistry",
+          "subject_method": "DistilBERT",
+          "subject_review_reason": "",
+          "visual_consistency": {
+            "status": "matched",
+            "conflict_scope": null,
+            "kind": "stoichiometry",
+            "expected_subject": "Chemistry",
+            "initial_route": "Chemistry",
+            "reviewed": false,
+            "review_subject": null,
+            "reason": "",
+            "revision": "validated-task-review-20261027-v1"
+          },
+          "routing_uncertainty": {
+            "subject": false,
+            "chapter": false,
+            "reason": ""
+          },
+          "chapter_method": "Curriculum-description shortlist + Qwen review",
+          "difficulty": "Moderate",
+          "raw_difficulty": "Moderate",
+          "difficulty_method": "Qwen learning-demand rubric (Class 11-12)",
+          "difficulty_reason": "The question asks whether increasing pressure affects the equilibrium position and the equilibrium constant (K) for the reaction N2(g) + 3H2(g) ⇌ 2NH3(g) at constant temperature. This requires understanding Le Chatelier's principle and how pressure changes affect reactions. The equilibrium position will shift to counteract the change in pressure, and the value of K will remain constant at constant temperature.",
+          "scope_review": "educational",
+          "warnings": [
+            "Difficulty is experimental and relative to Class 11-12. Subject confidence is uncalibrated and does not detect unsupported topics."
+          ],
+          "timings": {
+            "subject_ms": 1128.0093000968918,
+            "chapter_ms": 7971.08379995916,
+            "difficulty_ms": 18989.076500060037
+          }
+        },
+        "answer": {
+          "concept": "A complete reliable explanation was not obtained.",
+          "steps": [
+            "The generated draft did not pass the listed checks. Request clarification or educator review."
+          ],
+          "final_answer": "Specify whether pressure changes by compression/expansion, or by adding/removing inert gas at fixed volume or fixed pressure. No complete verified replacement was obtained; the invalid draft is kept separately for review.",
+          "uncertainty": "Specify whether pressure changes by compression/expansion, or by adding/removing inert gas at fixed volume or fixed pressure. No complete verified replacement was obtained; the invalid draft is kept separately for review. Unresolved after one bounded correction attempt: A total-pressure change alone does not identify reactant partial-pressure changes. Specify compression/expansion or inert gas and its constraint. State a conditional assumption or request clarification; do not certify an unconditional shift/no-shift.",
+          "status": "uncertain",
+          "presentation_safety": {
+            "issues": []
+          },
+          "markdown": "### Concept\n\nA complete reliable explanation was not obtained.\n\n### Step-by-step solution\n\n1. The generated draft did not pass the listed checks. Request clarification or educator review.\n\n### Final answer\n\nSpecify whether pressure changes by compression/expansion, or by adding/removing inert gas at fixed volume or fixed pressure. No complete verified replacement was obtained; the invalid draft is kept separately for review.\n\n**Uncertainty:** Specify whether pressure changes by compression/expansion, or by adding/removing inert gas at fixed volume or fixed pressure. No complete verified replacement was obtained; the invalid draft is kept separately for review. Unresolved after one bounded correction attempt: A total-pressure change alone does not identify reactant partial-pressure changes. Specify compression/expansion or inert gas and its constraint. State a conditional assumption or request clarification; do not certify an unconditional shift/no-shift.\n\nThe invalid generated draft is stored separately; it is not the final solution.\n\n### Local reference context\n\n- [OpenStax: shifting equilibria](https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle)\n\nThese locally stored notes support specific concepts; they do not certify the complete generated answer.",
+          "math_validation": {
+            "checks": [],
+            "incorrect": false,
+            "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+            "task_check": {
+              "checked": false,
+              "reason": "No supported explicit polynomial derivative task."
+            },
+            "scalar_check": {
+              "checked": false,
+              "reason": "No supported unambiguous scalar calculation was recognized."
+            }
+          },
+          "content_validation": {
+            "issues": []
+          },
+          "fact_validation": {
+            "reference_ids": [],
+            "issues": [],
+            "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+          },
+          "presentation_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "completeness": {
+            "checked": true,
+            "covered": [
+              "equilibrium_position",
+              "equilibrium_constant"
+            ],
+            "requested": [
+              "equilibrium_position",
+              "equilibrium_constant"
+            ],
+            "issues": [],
+            "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+          },
+          "task_verification": {
+            "checks": {
+              "concepts": {
+                "checked": true,
+                "valid": false,
+                "issues": [
+                  {
+                    "code": "equilibrium_conditions",
+                    "message": "A total-pressure change alone does not identify reactant partial-pressure changes. Specify compression/expansion or inert gas and its constraint. State a conditional assumption or request clarification; do not certify an unconditional shift/no-shift."
+                  }
+                ],
+                "topics": [
+                  "limited stoichiometry-to-thermochemistry claim screen",
+                  "ideal-gas equilibrium at fixed temperature"
+                ],
+                "gas_equilibrium_context": {
+                  "status": "ambiguous",
+                  "reason": "A total-pressure change alone does not identify reactant partial-pressure changes. Specify compression/expansion or inert gas and its constraint.",
+                  "reference": null,
+                  "gas_moles": [
+                    4,
+                    2
+                  ]
+                },
+                "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+              },
+              "quantity_equalities": {
+                "checked": false,
+                "valid": true,
+                "checks": [],
+                "issues": [],
+                "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+              }
+            },
+            "issues": [
+              {
+                "code": "equilibrium_conditions",
+                "message": "A total-pressure change alone does not identify reactant partial-pressure changes. Specify compression/expansion or inert gas and its constraint. State a conditional assumption or request clarification; do not certify an unconditional shift/no-shift."
+              }
+            ],
+            "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+          },
+          "unit_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "visual_validation": {
+            "checked": false,
+            "issues": []
+          },
+          "quality_repair": {
+            "generation_attempts": 2,
+            "correction_attempts": 1,
+            "method": "ollama",
+            "initial_issues": [
+              {
+                "code": "equilibrium_conditions",
+                "message": "A total-pressure change alone does not identify reactant partial-pressure changes. Specify compression/expansion or inert gas and its constraint. State a conditional assumption or request clarification; do not certify an unconditional shift/no-shift."
+              }
+            ],
+            "initial_response": "{\n  \"concept\": \"At constant temperature, increasing pressure on a gas-phase equilibrium system does not change the equilibrium position or the equilibrium constant (K). This is because the total number of gas molecules remains unchanged, and the system will shift to counteract the change in pressure.\",\n  \"steps\": [\n    \"The reaction is N₂(g) + 3H₂(g) ⇌ 2NH₃(g). The stoichiometric coefficients indicate that 1 mole of N₂ reacts with 3 moles of H₂ to produce 2 moles of NH₃.\",\n    \"When pressure is increased, the system will shift to reduce the pressure. In this case, the system will favor the side with fewer gas molecules to counteract the increase in pressure.\",\n    \"For the given reaction, the side with fewer gas molecules is the reactant side (N₂ and H₂). The equilibrium will shift to the left (toward the reactants) to reduce the number of gas molecules.\",\n    \"The equilibrium constant (K) is a measure of the ratio of the concentrations of products to the concentrations of reactants at equilibrium. It is temperature-dependent and not affected by changes in pressure at constant temperature. Therefore, increasing pressure does not change the value of K.\",\n    \"The equilibrium constant (K) for this reaction at a constant temperature is given by the ratio of the concentrations of the products to the concentrations of the reactants, each raised to their respective stoichiometric coefficients. Since the number of gas molecules remains unchanged, the value of K does not change with pressure.\"\n  ],\n  \"final_answer\": \"At constant temperature, increasing pressure does not change the equilibrium position or the equilibrium constant (K) for the reaction N₂(g) + 3H₂(g) ⇌ 2NH₃(g). The system will shift to the left to reduce the number of gas molecules, but the value of K remains unchanged.\",\n  \"uncertainty\": \"None\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"equilibrium_position\": \"The equilibrium position will shift to the left (toward the reactants) to reduce the number of gas molecules.\",\n    \"equilibrium_constant\": \"The equilibrium constant (K) remains unchanged.\"\n  }\n}"
+          },
+          "generation_trace": [
+            {
+              "attempt": 1,
+              "response": "{\n  \"concept\": \"At constant temperature, increasing pressure on a gas-phase equilibrium system does not change the equilibrium position or the equilibrium constant (K). This is because the total number of gas molecules remains unchanged, and the system will shift to counteract the change in pressure.\",\n  \"steps\": [\n    \"The reaction is N₂(g) + 3H₂(g) ⇌ 2NH₃(g). The stoichiometric coefficients indicate that 1 mole of N₂ reacts with 3 moles of H₂ to produce 2 moles of NH₃.\",\n    \"When pressure is increased, the system will shift to reduce the pressure. In this case, the system will favor the side with fewer gas molecules to counteract the increase in pressure.\",\n    \"For the given reaction, the side with fewer gas molecules is the reactant side (N₂ and H₂). The equilibrium will shift to the left (toward the reactants) to reduce the number of gas molecules.\",\n    \"The equilibrium constant (K) is a measure of the ratio of the concentrations of products to the concentrations of reactants at equilibrium. It is temperature-dependent and not affected by changes in pressure at constant temperature. Therefore, increasing pressure does not change the value of K.\",\n    \"The equilibrium constant (K) for this reaction at a constant temperature is given by the ratio of the concentrations of the products to the concentrations of the reactants, each raised to their respective stoichiometric coefficients. Since the number of gas molecules remains unchanged, the value of K does not change with pressure.\"\n  ],\n  \"final_answer\": \"At constant temperature, increasing pressure does not change the equilibrium position or the equilibrium constant (K) for the reaction N₂(g) + 3H₂(g) ⇌ 2NH₃(g). The system will shift to the left to reduce the number of gas molecules, but the value of K remains unchanged.\",\n  \"uncertainty\": \"None\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"equilibrium_position\": \"The equilibrium position will shift to the left (toward the reactants) to reduce the number of gas molecules.\",\n    \"equilibrium_constant\": \"The equilibrium constant (K) remains unchanged.\"\n  }\n}",
+              "error": null,
+              "kind": "ollama",
+              "metadata": {
+                "done": true,
+                "done_reason": "stop",
+                "prompt_eval_count": 847,
+                "eval_count": 465,
+                "total_duration": 112718301700,
+                "load_duration": 31326500,
+                "prompt_eval_duration": 27323291000,
+                "eval_duration": 85319174000,
+                "elapsed_seconds": 114.79309880000073,
+                "model": "qwen2.5:3b",
+                "options": {
+                  "temperature": 0,
+                  "seed": 42,
+                  "num_ctx": 4096,
+                  "num_predict": 900
+                },
+                "prompt_chars": 4025,
+                "queue_wait_seconds": 1.4299992471933365e-05
+              },
+              "issues": [
+                {
+                  "code": "equilibrium_conditions",
+                  "message": "A total-pressure change alone does not identify reactant partial-pressure changes. Specify compression/expansion or inert gas and its constraint. State a conditional assumption or request clarification; do not certify an unconditional shift/no-shift."
+                }
+              ]
+            },
+            {
+              "attempt": 2,
+              "response": "{\n  \"concept\": \"At constant temperature, increasing pressure does not change the equilibrium position for the reaction N2(g) + 3H2(g) ⇌ 2NH3(g). The equilibrium constant K remains unchanged.\",\n  \"steps\": [\n    \"Given the reaction N2(g) + 3H2(g) ⇌ 2NH3(g), the balanced equation shows that 1 mole of N2 and 3 moles of H2 react to form 2 moles of NH3.\",\n    \"At constant temperature, the equilibrium constant K is determined by the ratio of the concentrations of the products to the concentrations of the reactants, each raised to their respective stoichiometric coefficients.\",\n    \"Increasing pressure does not change the equilibrium position for this reaction. The equilibrium constant K is a measure of the ratio of the concentrations of the products to the reactants at equilibrium, and it is not affected by changes in pressure alone.\",\n    \"The equilibrium constant K is temperature-dependent, but not pressure-dependent for this reaction. The reaction quotient Q can change with pressure, but the equilibrium position will not shift if the system is at equilibrium.\",\n    \"The reaction quotient Q is calculated as Q = [NH3]^2 / ([N2] * [H2]^3). At equilibrium, Q = K. Increasing pressure will not change the value of Q, and thus the equilibrium position will not shift.\",\n    \"The equilibrium constant K for this reaction at a given temperature is determined by the coefficients of the balanced equation and the temperature, not by the pressure. The reaction will remain at equilibrium regardless of the pressure changes.\"\n  ],\n  \"final_answer\": \"At constant temperature, increasing pressure does not change the equilibrium position for the reaction N2(g) + 3H2(g) ⇌ 2NH3(g). The equilibrium constant K remains unchanged.\",\n  \"uncertainty\": \"The equilibrium constant K is temperature-dependent, but not pressure-dependent for this reaction. The reaction quotient Q can change with pressure, but the equilibrium position will not shift if the system is at equilibrium.\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"equilibrium_position\": \"No shift in equilibrium position\",\n    \"equilibrium_constant\": \"No change in K\"\n  }\n}",
+              "error": null,
+              "kind": "ollama",
+              "metadata": {
+                "done": true,
+                "done_reason": "stop",
+                "prompt_eval_count": 926,
+                "eval_count": 466,
+                "total_duration": 89117559400,
+                "load_duration": 557192900,
+                "prompt_eval_duration": 3229373000,
+                "eval_duration": 85193984000,
+                "elapsed_seconds": 91.22913150000386,
+                "model": "qwen2.5:3b",
+                "options": {
+                  "temperature": 0,
+                  "seed": 42,
+                  "num_ctx": 4096,
+                  "num_predict": 900
+                },
+                "prompt_chars": 4467,
+                "queue_wait_seconds": 1.6900012269616127e-05
+              },
+              "issues": [
+                {
+                  "code": "equilibrium_conditions",
+                  "message": "A total-pressure change alone does not identify reactant partial-pressure changes. Specify compression/expansion or inert gas and its constraint. State a conditional assumption or request clarification; do not certify an unconditional shift/no-shift."
+                }
+              ]
+            }
+          ],
+          "answer_source": "Ollama with bounded verification/repair",
+          "learning_assumptions": [
+            "The pressure-change method is unspecified. Any stated compression/expansion or inert-gas conclusion is conditional on that mechanical constraint."
+          ],
+          "question_type": "conceptual",
+          "requested_outputs": [
+            {
+              "id": "equilibrium_position",
+              "request": "Effect of the specified pressure/volume change on equilibrium position"
+            },
+            {
+              "id": "equilibrium_constant",
+              "request": "Effect on K at the stated temperature"
+            }
+          ],
+          "reference_notes": [
+            {
+              "id": "ideal_gas_equilibrium_pressure_v1",
+              "fact": "For standard school-level ideal-gas equilibria, K at a fixed temperature is unchanged by compression. Increasing pressure by reducing volume can shift composition toward the side with fewer gas molecules; equal gas mole counts give no such shift. Adding inert gas at fixed volume does not change reacting partial pressures. Distinguish equilibrium position, reaction quotient Q and equilibrium constant K; specify how pressure was changed.",
+              "sources": [
+                {
+                  "title": "OpenStax: shifting equilibria",
+                  "url": "https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle"
+                }
+              ]
+            }
+          ],
+          "verification": {
+            "status": "failed",
+            "checks_applied": [
+              "concepts"
+            ],
+            "issues": [
+              {
+                "code": "equilibrium_conditions",
+                "message": "A total-pressure change alone does not identify reactant partial-pressure changes. Specify compression/expansion or inert gas and its constraint. State a conditional assumption or request clarification; do not certify an unconditional shift/no-shift."
+              }
+            ],
+            "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+          },
+          "rejected_draft": {
+            "concept": "At constant temperature, increasing pressure does not change the equilibrium position for the reaction N2(g) + 3H2(g) ⇌ 2NH3(g). The equilibrium constant K remains unchanged.",
+            "steps": [
+              "Given the reaction N2(g) + 3H2(g) ⇌ 2NH3(g), the balanced equation shows that 1 mole of N2 and 3 moles of H2 react to form 2 moles of NH3.",
+              "At constant temperature, the equilibrium constant K is determined by the ratio of the concentrations of the products to the concentrations of the reactants, each raised to their respective stoichiometric coefficients.",
+              "Increasing pressure does not change the equilibrium position for this reaction. The equilibrium constant K is a measure of the ratio of the concentrations of the products to the reactants at equilibrium, and it is not affected by changes in pressure alone.",
+              "The equilibrium constant K is temperature-dependent, but not pressure-dependent for this reaction. The reaction quotient Q can change with pressure, but the equilibrium position will not shift if the system is at equilibrium.",
+              "The reaction quotient Q is calculated as Q = [NH3]^2 / ([N2] * [H2]^3). At equilibrium, Q = K. Increasing pressure will not change the value of Q, and thus the equilibrium position will not shift.",
+              "The equilibrium constant K for this reaction at a given temperature is determined by the coefficients of the balanced equation and the temperature, not by the pressure. The reaction will remain at equilibrium regardless of the pressure changes."
+            ],
+            "final_answer": "At constant temperature, increasing pressure does not change the equilibrium position for the reaction N2(g) + 3H2(g) ⇌ 2NH3(g). The equilibrium constant K remains unchanged.\n\n**Effect of the specified pressure/volume change on equilibrium position:**\n\nNo shift in equilibrium position\n\n**Effect on K at the stated temperature:**\n\nNo change in K",
+            "outputs": {
+              "equilibrium_position": "No shift in equilibrium position",
+              "equilibrium_constant": "No change in K"
+            }
+          },
+          "timings": {
+            "generation_ms": 206023.59190001152,
+            "verification_ms": 23.678800091147423,
+            "setup_ms": 2.1980999736115336,
+            "answer_total_ms": 206050.8414999349
+          }
+        },
+        "error": null,
+        "classification_revision": "phase2-20261022+validated-context-20261027",
+        "answer_revision": "answer-reliability-20261031.2",
+        "generation_ms": 206051.10010004137
+      },
+      "errors": [],
+      "exceptions": [],
+      "images": 1,
+      "downloads": 2,
+      "calls": 4,
+      "visual_expected": true,
+      "visual_facts": {
+        "reactants": [
+          {
+            "formula": "N2",
+            "coefficient": 1,
+            "state": "g"
+          },
+          {
+            "formula": "H2",
+            "coefficient": 3,
+            "state": "g"
+          }
+        ],
+        "products": [
+          {
+            "formula": "NH3",
+            "coefficient": 2,
+            "state": "g"
+          }
+        ],
+        "atoms": {
+          "N": 2,
+          "H": 6
+        }
+      }
+    }
+  ],
+  "educator": {
+    "errors": [],
+    "exceptions": [],
+    "isolated_database": "C:\\Users\\vansh\\OneDrive\\Desktop\\robovaani-model-research\\01_educational_models\\experiments\\phase6b_20261031\\live_quotient_checked\\educator_ui_probe.sqlite3",
+    "actual_database_unchanged": true
+  },
+  "ollama_calls": [
+    {
+      "answer": false,
+      "seconds": 37.075040499912575,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 239,
+        "eval_count": 62,
+        "total_duration": 34979506900,
+        "load_duration": 19433182000,
+        "prompt_eval_duration": 7646598000,
+        "eval_duration": 7847988000,
+        "elapsed_seconds": 37.073299600044265,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 160
+        },
+        "prompt_chars": 1052,
+        "queue_wait_seconds": 6.7999353632330894e-06
+      }
+    },
+    {
+      "answer": false,
+      "seconds": 9.288773900014348,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 260,
+        "eval_count": 11,
+        "total_duration": 7218743700,
+        "load_duration": 143152500,
+        "prompt_eval_duration": 5922202000,
+        "eval_duration": 1025381000,
+        "elapsed_seconds": 9.288259699940681,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 120
+        },
+        "prompt_chars": 1107,
+        "queue_wait_seconds": 2.350006252527237e-05
+      }
+    },
+    {
+      "answer": false,
+      "seconds": 25.444849799969234,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 353,
+        "eval_count": 142,
+        "total_duration": 23390267400,
+        "load_duration": 37591200,
+        "prompt_eval_duration": 9545460000,
+        "eval_duration": 13769702000,
+        "elapsed_seconds": 25.444408899988048,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 180
+        },
+        "prompt_chars": 1642,
+        "queue_wait_seconds": 1.309998333454132e-05
+      }
+    },
+    {
+      "answer": true,
+      "seconds": 101.20384049997665,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 1138,
+        "eval_count": 551,
+        "total_duration": 98890971200,
+        "load_duration": 36686500,
+        "prompt_eval_duration": 31134372000,
+        "eval_duration": 67679420000,
+        "elapsed_seconds": 101.20261999999639,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 900
+        },
+        "prompt_chars": 5277,
+        "queue_wait_seconds": 1.2899981811642647e-05
+      }
+    },
+    {
+      "answer": true,
+      "seconds": 63.970359699917026,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 1211,
+        "eval_count": 476,
+        "total_duration": 61775070700,
+        "load_duration": 649773600,
+        "prompt_eval_duration": 1620948000,
+        "eval_duration": 59279917000,
+        "elapsed_seconds": 63.96982150000986,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 900
+        },
+        "prompt_chars": 5645,
+        "queue_wait_seconds": 1.8099904991686344e-05
+      }
+    },
+    {
+      "answer": false,
+      "seconds": 7.961869400111027,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 252,
+        "eval_count": 11,
+        "total_duration": 5880662800,
+        "load_duration": 31917200,
+        "prompt_eval_duration": 4564727000,
+        "eval_duration": 1198595000,
+        "elapsed_seconds": 7.961380699998699,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 120
+        },
+        "prompt_chars": 1052,
+        "queue_wait_seconds": 2.2699940018355846e-05
+      }
+    },
+    {
+      "answer": false,
+      "seconds": 18.981817599968053,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 353,
+        "eval_count": 107,
+        "total_duration": 16854788400,
+        "load_duration": 253039400,
+        "prompt_eval_duration": 3274101000,
+        "eval_duration": 13192133000,
+        "elapsed_seconds": 18.98137030005455,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 180
+        },
+        "prompt_chars": 1640,
+        "queue_wait_seconds": 1.8400023691356182e-05
+      }
+    },
+    {
+      "answer": true,
+      "seconds": 114.79369750001933,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 847,
+        "eval_count": 465,
+        "total_duration": 112718301700,
+        "load_duration": 31326500,
+        "prompt_eval_duration": 27323291000,
+        "eval_duration": 85319174000,
+        "elapsed_seconds": 114.79309880000073,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 900
+        },
+        "prompt_chars": 4025,
+        "queue_wait_seconds": 1.4299992471933365e-05
+      }
+    },
+    {
+      "answer": true,
+      "seconds": 91.22976459993515,
+      "metadata": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 926,
+        "eval_count": 466,
+        "total_duration": 89117559400,
+        "load_duration": 557192900,
+        "prompt_eval_duration": 3229373000,
+        "eval_duration": 85193984000,
+        "elapsed_seconds": 91.22913150000386,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 900
+        },
+        "prompt_chars": 4467,
+        "queue_wait_seconds": 1.6900012269616127e-05
+      }
+    }
+  ],
+  "model_load_seconds": 47.0033390999306,
+  "failures": []
+}

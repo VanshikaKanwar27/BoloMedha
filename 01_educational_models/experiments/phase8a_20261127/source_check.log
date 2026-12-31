@@ -1,0 +1,20 @@
+{
+  "changed_files": [
+    "tests/test_phase8a_quality.py",
+    "01_educational_models/src/answer_generator.py",
+    "01_educational_models/src/answer_quality.py",
+    "01_educational_models/src/answer_verification.py",
+    "01_educational_models/src/chemical_verification.py",
+    "01_educational_models/src/genetics_scope.py",
+    "01_educational_models/src/math_support.py",
+    "01_educational_models/src/numerical_verification.py",
+    "01_educational_models/src/physics_verification.py",
+    "01_educational_models/src/question_tasks.py",
+    "01_educational_models/src/reference_notes.py",
+    "01_educational_models/src/ui_components.py",
+    "01_educational_models/src/workflow.py",
+    "01_educational_models/src/visual_learning/contracts.py"
+  ],
+  "unexpected_source_changes": [],
+  "mismatches": []
+}

@@ -1,0 +1,54 @@
+{
+  "suites": {
+    "tests.xml": {
+      "tests": 506,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 264.95
+    },
+    "extra_tests.xml": {
+      "tests": 253,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 201.75
+    },
+    "isolated_streamlit.xml": {
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 6.35
+    },
+    "extra_fixed.xml": {
+      "tests": 253,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 124.97
+    },
+    "final_branding.xml": {
+      "tests": 19,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 24.4
+    }
+  },
+  "modified_existing_source": [
+    "01_educational_models/src/annotation_dashboard.py",
+    "01_educational_models/src/answer_generator.py",
+    "01_educational_models/src/answer_quality.py",
+    "01_educational_models/src/demo_distilbert.py",
+    "01_educational_models/src/demo_educational_classifier.py",
+    "01_educational_models/src/multimodal_ui.py",
+    "01_educational_models/src/ui_components.py",
+    "01_educational_models/src/unified_classifier_app.py",
+    "01_educational_models/src/visual_learning/anatomy_voice_ui.py",
+    "01_educational_models/src/visual_learning/brain_lateral_rendering.py",
+    "01_educational_models/src/visual_learning/detailed_anatomy.py",
+    "01_educational_models/src/visual_learning/streamlit_ui.py"
+  ],
+  "unchanged_existing_source_count": 209
+}

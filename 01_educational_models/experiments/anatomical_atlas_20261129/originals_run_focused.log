@@ -1,0 +1,158 @@
+...........................F........................................FF.F [ 41%]
+........................................................................ [ 83%]
+............................                                             [100%]
+================================== FAILURES ===================================
+______________________ test_missing_asset_view_rejected _______________________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001F47FE66510>
+
+    def test_missing_asset_view_rejected(monkeypatch):
+     import visual_learning.detailed_anatomy as da
+     original=da.available
+     monkeypatch.setattr(da,'available',lambda key:None if key=='brain_inferior' else original(key))
+     c=build_context(spec_for(build_visual('Draw the brain.').spec,'lateral','advanced'))
+     assert not parse_visual_command('Show the inferior view',c,c.views[0][0]).valid
+>    assert not build_visual('Draw the brain inferior view.').spec
+E    AssertionError: assert not VisualSpec(kind='anatomy', title='Human anatomy: labelled diagrams', caption='Licensed detailed illustrations where av...s.org/licenses/by/2.5/', 'https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system'))
+E     +  where VisualSpec(kind='anatomy', title='Human anatomy: labelled diagrams', caption='Licensed detailed illustrations where av...s.org/licenses/by/2.5/', 'https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system')) = VisualResult(status='ready', requested=True, spec=VisualSpec(kind='anatomy', title='Human anatomy: labelled diagrams',...es/by/2.5/', 'https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system')), reason='').spec
+E     +    where VisualResult(status='ready', requested=True, spec=VisualSpec(kind='anatomy', title='Human anatomy: labelled diagrams',...es/by/2.5/', 'https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system')), reason='') = build_visual('Draw the brain inferior view.')
+
+tests\test_anatomical_atlas.py:158: AssertionError
+___________ test_anatomy_templates_and_actual_exports[circulatory] ____________
+
+key = 'circulatory'
+
+    @pytest.mark.parametrize('key', CATALOG)
+    def test_anatomy_templates_and_actual_exports(key):
+        question = 'Draw the ' + CATALOG[key]['aliases'][0] + ' and label its structures.'
+        visual = build_visual(question)
+        assert visual.spec and visual.spec.kind == 'anatomy', visual.reason
+        assert visual.spec.data['diagrams'] == [key]
+        rendered = render_visual(visual.spec)
+        with Image.open(BytesIO(rendered.png)) as image:
+            assert image.format == 'PNG' and min(image.size) > 300
+            assert image.convert('L').getextrema()[0] < 100
+        root = ET.fromstring(rendered.svg)
+        assert root.tag.endswith('svg')
+        assert not any(x.tag.endswith('script') for x in root.iter())
+        for image_node in root.iter('{http://www.w3.org/2000/svg}image'):
+            assert key=='brain_superior' and image_node.get('href','').startswith('data:image/png;base64,')
+        from visual_learning.detailed_anatomy import safe_tree
+>       safe_tree(ET.tostring(root))
+
+tests\test_multimodal.py:56: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+raw = b'<ns0:svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creati...ns0:rect x="3.00024" y="54.47453" width="395.05094" height="395.05094" />\n  </ns0:clipPath>\n </ns0:defs>\n</ns0:svg>'
+
+    def safe_tree(raw):
+        if len(raw) > 1800000 or b'<!DOCTYPE' in raw.upper() or b'<!ENTITY' in raw.upper():
+            raise AssetUnavailable('Unsupported SVG size or document declaration.')
+        try:
+            tree = ET.fromstring(raw)
+        except ET.ParseError as exc:
+            raise AssetUnavailable('The anatomy SVG is malformed.') from exc
+        if tree.tag != '{'+SVG+'}svg':
+            raise AssetUnavailable('The anatomy resource must be an SVG.')
+        for element in tree.iter():
+            if not element.tag.startswith('{'+SVG+'}') or element.tag.split('}')[-1] not in SAFE_TAGS:
+>               raise AssetUnavailable('The anatomy SVG contains an unsupported element.')
+E               visual_learning.detailed_anatomy.AssetUnavailable: The anatomy SVG contains an unsupported element.
+
+01_educational_models\src\visual_learning\detailed_anatomy.py:45: AssetUnavailable
+______________ test_anatomy_templates_and_actual_exports[kidney] ______________
+
+key = 'kidney'
+
+    @pytest.mark.parametrize('key', CATALOG)
+    def test_anatomy_templates_and_actual_exports(key):
+        question = 'Draw the ' + CATALOG[key]['aliases'][0] + ' and label its structures.'
+        visual = build_visual(question)
+        assert visual.spec and visual.spec.kind == 'anatomy', visual.reason
+        assert visual.spec.data['diagrams'] == [key]
+        rendered = render_visual(visual.spec)
+        with Image.open(BytesIO(rendered.png)) as image:
+            assert image.format == 'PNG' and min(image.size) > 300
+            assert image.convert('L').getextrema()[0] < 100
+        root = ET.fromstring(rendered.svg)
+        assert root.tag.endswith('svg')
+        assert not any(x.tag.endswith('script') for x in root.iter())
+        for image_node in root.iter('{http://www.w3.org/2000/svg}image'):
+            assert key=='brain_superior' and image_node.get('href','').startswith('data:image/png;base64,')
+        from visual_learning.detailed_anatomy import safe_tree
+>       safe_tree(ET.tostring(root))
+
+tests\test_multimodal.py:56: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+raw = b'<ns0:svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creati...ns0:rect x="3.00024" y="54.47453" width="395.05094" height="395.05094" />\n  </ns0:clipPath>\n </ns0:defs>\n</ns0:svg>'
+
+    def safe_tree(raw):
+        if len(raw) > 1800000 or b'<!DOCTYPE' in raw.upper() or b'<!ENTITY' in raw.upper():
+            raise AssetUnavailable('Unsupported SVG size or document declaration.')
+        try:
+            tree = ET.fromstring(raw)
+        except ET.ParseError as exc:
+            raise AssetUnavailable('The anatomy SVG is malformed.') from exc
+        if tree.tag != '{'+SVG+'}svg':
+            raise AssetUnavailable('The anatomy resource must be an SVG.')
+        for element in tree.iter():
+            if not element.tag.startswith('{'+SVG+'}') or element.tag.split('}')[-1] not in SAFE_TAGS:
+>               raise AssetUnavailable('The anatomy SVG contains an unsupported element.')
+E               visual_learning.detailed_anatomy.AssetUnavailable: The anatomy SVG contains an unsupported element.
+
+01_educational_models\src\visual_learning\detailed_anatomy.py:45: AssetUnavailable
+______________ test_anatomy_templates_and_actual_exports[neuron] ______________
+
+key = 'neuron'
+
+    @pytest.mark.parametrize('key', CATALOG)
+    def test_anatomy_templates_and_actual_exports(key):
+        question = 'Draw the ' + CATALOG[key]['aliases'][0] + ' and label its structures.'
+        visual = build_visual(question)
+        assert visual.spec and visual.spec.kind == 'anatomy', visual.reason
+        assert visual.spec.data['diagrams'] == [key]
+        rendered = render_visual(visual.spec)
+        with Image.open(BytesIO(rendered.png)) as image:
+            assert image.format == 'PNG' and min(image.size) > 300
+            assert image.convert('L').getextrema()[0] < 100
+        root = ET.fromstring(rendered.svg)
+        assert root.tag.endswith('svg')
+        assert not any(x.tag.endswith('script') for x in root.iter())
+        for image_node in root.iter('{http://www.w3.org/2000/svg}image'):
+            assert key=='brain_superior' and image_node.get('href','').startswith('data:image/png;base64,')
+        from visual_learning.detailed_anatomy import safe_tree
+>       safe_tree(ET.tostring(root))
+
+tests\test_multimodal.py:56: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+raw = b'<ns0:svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creati...ns0:rect x="3.00024" y="54.47453" width="395.05094" height="395.05094" />\n  </ns0:clipPath>\n </ns0:defs>\n</ns0:svg>'
+
+    def safe_tree(raw):
+        if len(raw) > 1800000 or b'<!DOCTYPE' in raw.upper() or b'<!ENTITY' in raw.upper():
+            raise AssetUnavailable('Unsupported SVG size or document declaration.')
+        try:
+            tree = ET.fromstring(raw)
+        except ET.ParseError as exc:
+            raise AssetUnavailable('The anatomy SVG is malformed.') from exc
+        if tree.tag != '{'+SVG+'}svg':
+            raise AssetUnavailable('The anatomy resource must be an SVG.')
+        for element in tree.iter():
+            if not element.tag.startswith('{'+SVG+'}') or element.tag.split('}')[-1] not in SAFE_TAGS:
+>               raise AssetUnavailable('The anatomy SVG contains an unsupported element.')
+E               visual_learning.detailed_anatomy.AssetUnavailable: The anatomy SVG contains an unsupported element.
+
+01_educational_models\src\visual_learning\detailed_anatomy.py:45: AssetUnavailable
+============================= slowest 5 durations =============================
+60.93s call     tests/test_anatomical_atlas.py::test_actual_student_atlas_commands_preserve_answer_and_models
+26.77s call     tests/test_anatomical_atlas.py::test_progressive_visibility_and_exports[lateral]
+25.43s call     tests/test_anatomical_atlas.py::test_progressive_visibility_and_exports[coronal]
+23.10s call     tests/test_anatomical_atlas.py::test_progressive_visibility_and_exports[sagittal]
+21.72s call     tests/test_anatomical_atlas.py::test_progressive_visibility_and_exports[superior]
+=========================== short test summary info ===========================
+FAILED tests/test_anatomical_atlas.py::test_missing_asset_view_rejected - Ass...
+FAILED tests/test_multimodal.py::test_anatomy_templates_and_actual_exports[circulatory]
+FAILED tests/test_multimodal.py::test_anatomy_templates_and_actual_exports[kidney]
+FAILED tests/test_multimodal.py::test_anatomy_templates_and_actual_exports[neuron]
+4 failed, 168 passed in 368.33s (0:06:08)

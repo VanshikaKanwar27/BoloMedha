@@ -1,0 +1,16 @@
+id,question,expected_section,expected_chapter
+RM1,How can the discriminant tell whether a quadratic has real solutions?,math11_roots,ncert.math.11.04
+RM2,What is special about a repeated real root on the graph of a quadratic?,math11_roots,ncert.math.11.04
+RP1,In a parallel connection must each branch have the same voltage? Explain.,physics12_parallel,ncert.phys.12.03
+RP2,What happens to supply current when another parallel branch is added to an ideal fixed-voltage source?,physics12_parallel,ncert.phys.12.03
+RC1,Does compression change an ideal-gas equilibrium constant if temperature is held fixed?,chem11_equilibrium,ncert.chem.11.06
+RC2,Why must we specify how pressure is changed before predicting a gas equilibrium response?,chem11_equilibrium,ncert.chem.11.06
+RB1,Why can a recessive allele be hidden in a heterozygote?,bio12_monohybrid,ncert.bio.12.04
+RB2,Does dominance mean that an allele occurs more frequently in a population?,bio12_monohybrid,ncert.bio.12.04
+RS1,Why can bubble sort preserve the original order of equal entries?,cs12_sorting,ncert.cs.12.05
+RS2,Why does binary search need its input arranged in sorted order?,cs12_searching,ncert.cs.12.06
+RN1,How do black holes emit Hawking radiation?,,
+RN2,Explain the immune mechanisms involved in a vaccine response.,,
+RN3,Describe the mechanism of electrophilic nitration of benzene.,,
+RN4,Explain integration by parts for a product of differentiable functions.,,
+RN5,How does a network router select the next hop for a packet?,,

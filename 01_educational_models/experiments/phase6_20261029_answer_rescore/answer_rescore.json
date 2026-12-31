@@ -1,0 +1,736 @@
+{
+  "source": "C:\\Users\\vansh\\OneDrive\\Desktop\\robovaani-model-research\\01_educational_models\\experiments\\phase6_20261029_qwen_live\\answers.json",
+  "source_sha256": "2c34052bb07fdfb4d1c3fdcbaeca81e2399ab6b147b308fc119db437b137075a",
+  "evaluator_sha256": "cef945195008a54ba7a6327a5c4d1a78b70615a1a3564c2e6f5a01c7ff798a6c",
+  "additional_ollama_calls": 0,
+  "rows": [
+    {
+      "id": "genetics",
+      "final_checks": {
+        "checks": {
+          "requested_results": {
+            "checked": true,
+            "covered": [
+              "genotype_ratio",
+              "phenotype_ratio",
+              "recessive_probability",
+              "punnett_square"
+            ],
+            "requested": [
+              "genotype_ratio",
+              "phenotype_ratio",
+              "recessive_probability",
+              "punnett_square"
+            ],
+            "issues": [],
+            "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+          },
+          "task_results": {
+            "checks": {
+              "concepts": {
+                "checked": false,
+                "valid": true,
+                "issues": [],
+                "topics": [],
+                "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+              },
+              "quantity_equalities": {
+                "checked": false,
+                "valid": true,
+                "checks": [],
+                "issues": [],
+                "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+              },
+              "monohybrid": {
+                "checked": true,
+                "valid": true,
+                "checks": [
+                  {
+                    "task_id": "genotype_ratio",
+                    "valid": true,
+                    "expected": [
+                      1,
+                      2,
+                      1
+                    ],
+                    "actual": [
+                      [
+                        1,
+                        2,
+                        1
+                      ]
+                    ]
+                  },
+                  {
+                    "task_id": "phenotype_ratio",
+                    "valid": true,
+                    "expected": [
+                      3,
+                      1
+                    ],
+                    "actual": [
+                      [
+                        3,
+                        1
+                      ]
+                    ]
+                  },
+                  {
+                    "task_id": "recessive_probability",
+                    "valid": true,
+                    "expected": 0.25,
+                    "actual": [
+                      0.25
+                    ]
+                  },
+                  {
+                    "task_id": "punnett_square",
+                    "valid": true,
+                    "expected": [
+                      "TT",
+                      "Tt",
+                      "Tt",
+                      "tt"
+                    ],
+                    "actual": [
+                      "TT",
+                      "Tt",
+                      "Tt",
+                      "tt"
+                    ]
+                  }
+                ],
+                "issues": [],
+                "assumptions": "Mendelian segregation, equal gamete probabilities and complete dominance of T; recessive phenotype requires tt.",
+                "coverage": "One autosomal locus under complete dominance and equal gamete probabilities; not non-Mendelian inheritance."
+              }
+            },
+            "issues": [],
+            "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+          },
+          "explicit_arithmetic": {
+            "checks": [],
+            "incorrect": false,
+            "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified."
+          },
+          "limited_scientific_claims": {
+            "reference_ids": [],
+            "issues": [],
+            "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+          },
+          "independent_gas_equilibrium": {
+            "checked": false,
+            "issues": []
+          },
+          "numerical_units": {
+            "checked": false,
+            "issues": []
+          },
+          "visual_facts": {
+            "checked": true,
+            "valid": true,
+            "issues": [],
+            "kind": "punnett",
+            "coverage": "Only the specified visual task and listed output facts are checked; full prose reasoning is not certified."
+          }
+        },
+        "detected_issues": [],
+        "automated_checks_failed": false,
+        "displayed_status": "ok",
+        "claimed_verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "monohybrid",
+            "validated visual facts"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "uncertainty_disclosed": true,
+        "educator_reviewed": false,
+        "full_reasoning_correctness": "not_assessed",
+        "hallucinated_facts": "Only explicit covered claims checked; unrecognized values/claims not assessed.",
+        "limitation": "Uses existing bounded validators; shared implementation is not an independent correctness oracle."
+      },
+      "raw_qwen_checks": {
+        "format_error": "Ollama returned malformed JSON. Retry the request.",
+        "educator_reviewed": false
+      }
+    },
+    {
+      "id": "equilibrium",
+      "final_checks": {
+        "checks": {
+          "requested_results": {
+            "checked": true,
+            "covered": [
+              "equilibrium_position",
+              "equilibrium_constant"
+            ],
+            "requested": [
+              "equilibrium_position",
+              "equilibrium_constant"
+            ],
+            "issues": [],
+            "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+          },
+          "task_results": {
+            "checks": {
+              "concepts": {
+                "checked": true,
+                "valid": true,
+                "issues": [],
+                "topics": [
+                  "limited stoichiometry-to-thermochemistry claim screen",
+                  "ideal-gas equilibrium at fixed temperature"
+                ],
+                "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+              },
+              "quantity_equalities": {
+                "checked": false,
+                "valid": true,
+                "checks": [],
+                "issues": [],
+                "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+              }
+            },
+            "issues": [],
+            "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+          },
+          "explicit_arithmetic": {
+            "checks": [
+              {
+                "equation": "1 + 3 = 4",
+                "valid": true,
+                "kind": "arithmetic"
+              }
+            ],
+            "incorrect": false,
+            "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified."
+          },
+          "limited_scientific_claims": {
+            "reference_ids": [],
+            "issues": [],
+            "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+          },
+          "independent_gas_equilibrium": {
+            "checked": true,
+            "valid": false,
+            "issues": [
+              {
+                "code": "independent_equilibrium_direction",
+                "message": "Balanced gaseous coefficients are 4 -> 2; ideal-gas isothermal pressure/volume change favors products, contradicting an explicit position claim. K remains unchanged."
+              }
+            ],
+            "expected_shift": "products",
+            "gas_coefficients": [
+              4,
+              2
+            ],
+            "recognized_assertions": [
+              "unchanged",
+              "unchanged",
+              "unchanged",
+              "unchanged",
+              "unchanged",
+              "unchanged",
+              "unchanged"
+            ],
+            "assumption": "Closed ideal-gas mixture at fixed temperature; pressure change interpreted as compression/expansion, not inert gas addition.",
+            "coverage": "Explicit named directions and no-shift assertions only; unrecognized reasoning is not assessed."
+          },
+          "numerical_units": {
+            "checked": false,
+            "issues": []
+          },
+          "visual_facts": {
+            "checked": false,
+            "issues": []
+          }
+        },
+        "detected_issues": [
+          {
+            "code": "independent_equilibrium_direction",
+            "message": "Balanced gaseous coefficients are 4 -> 2; ideal-gas isothermal pressure/volume change favors products, contradicting an explicit position claim. K remains unchanged."
+          }
+        ],
+        "automated_checks_failed": true,
+        "displayed_status": "ok",
+        "claimed_verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "concepts"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "uncertainty_disclosed": true,
+        "educator_reviewed": false,
+        "full_reasoning_correctness": "not_assessed",
+        "hallucinated_facts": "Only explicit covered claims checked; unrecognized values/claims not assessed.",
+        "limitation": "Uses existing bounded validators; shared implementation is not an independent correctness oracle."
+      },
+      "raw_qwen_checks": {
+        "checks": {
+          "requested_results": {
+            "checked": true,
+            "covered": [
+              "equilibrium_position",
+              "equilibrium_constant"
+            ],
+            "requested": [
+              "equilibrium_position",
+              "equilibrium_constant"
+            ],
+            "issues": [],
+            "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+          },
+          "task_results": {
+            "checks": {
+              "concepts": {
+                "checked": true,
+                "valid": true,
+                "issues": [],
+                "topics": [
+                  "limited stoichiometry-to-thermochemistry claim screen",
+                  "ideal-gas equilibrium at fixed temperature"
+                ],
+                "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+              },
+              "quantity_equalities": {
+                "checked": false,
+                "valid": true,
+                "checks": [],
+                "issues": [],
+                "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+              }
+            },
+            "issues": [],
+            "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+          },
+          "explicit_arithmetic": {
+            "checks": [
+              {
+                "equation": "1 + 3 = 4",
+                "valid": true,
+                "kind": "arithmetic"
+              }
+            ],
+            "incorrect": false,
+            "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified."
+          },
+          "limited_scientific_claims": {
+            "reference_ids": [],
+            "issues": [],
+            "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+          },
+          "independent_gas_equilibrium": {
+            "checked": true,
+            "valid": false,
+            "issues": [
+              {
+                "code": "independent_equilibrium_direction",
+                "message": "Balanced gaseous coefficients are 4 -> 2; ideal-gas isothermal pressure/volume change favors products, contradicting an explicit position claim. K remains unchanged."
+              }
+            ],
+            "expected_shift": "products",
+            "gas_coefficients": [
+              4,
+              2
+            ],
+            "recognized_assertions": [
+              "unchanged",
+              "unchanged",
+              "unchanged",
+              "unchanged",
+              "unchanged"
+            ],
+            "assumption": "Closed ideal-gas mixture at fixed temperature; pressure change interpreted as compression/expansion, not inert gas addition.",
+            "coverage": "Explicit named directions and no-shift assertions only; unrecognized reasoning is not assessed."
+          },
+          "numerical_units": {
+            "checked": false,
+            "issues": []
+          },
+          "visual_facts": {
+            "checked": false,
+            "issues": []
+          }
+        },
+        "detected_issues": [
+          {
+            "code": "independent_equilibrium_direction",
+            "message": "Balanced gaseous coefficients are 4 -> 2; ideal-gas isothermal pressure/volume change favors products, contradicting an explicit position claim. K remains unchanged."
+          }
+        ],
+        "automated_checks_failed": true,
+        "displayed_status": "ok",
+        "claimed_verification": null,
+        "uncertainty_disclosed": true,
+        "educator_reviewed": false,
+        "full_reasoning_correctness": "not_assessed",
+        "hallucinated_facts": "Only explicit covered claims checked; unrecognized values/claims not assessed.",
+        "limitation": "Uses existing bounded validators; shared implementation is not an independent correctness oracle."
+      }
+    },
+    {
+      "id": "dna",
+      "final_checks": {
+        "checks": {
+          "requested_results": {
+            "checked": true,
+            "covered": [
+              "replication_product",
+              "transcription_product"
+            ],
+            "requested": [
+              "replication_product",
+              "transcription_product"
+            ],
+            "issues": [],
+            "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+          },
+          "task_results": {
+            "checks": {
+              "concepts": {
+                "checked": true,
+                "valid": true,
+                "issues": [],
+                "topics": [
+                  "standard DNA replication and transcription products"
+                ],
+                "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+              },
+              "quantity_equalities": {
+                "checked": false,
+                "valid": true,
+                "checks": [],
+                "issues": [],
+                "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+              }
+            },
+            "issues": [],
+            "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+          },
+          "explicit_arithmetic": {
+            "checks": [],
+            "incorrect": false,
+            "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified."
+          },
+          "limited_scientific_claims": {
+            "reference_ids": [],
+            "issues": [],
+            "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+          },
+          "independent_gas_equilibrium": {
+            "checked": false,
+            "issues": []
+          },
+          "numerical_units": {
+            "checked": false,
+            "issues": []
+          },
+          "visual_facts": {
+            "checked": false,
+            "issues": []
+          }
+        },
+        "detected_issues": [],
+        "automated_checks_failed": false,
+        "displayed_status": "ok",
+        "claimed_verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "concepts"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "uncertainty_disclosed": true,
+        "educator_reviewed": false,
+        "full_reasoning_correctness": "not_assessed",
+        "hallucinated_facts": "Only explicit covered claims checked; unrecognized values/claims not assessed.",
+        "limitation": "Uses existing bounded validators; shared implementation is not an independent correctness oracle."
+      },
+      "raw_qwen_checks": {
+        "checks": {
+          "requested_results": {
+            "checked": true,
+            "covered": [
+              "replication_product",
+              "transcription_product"
+            ],
+            "requested": [
+              "replication_product",
+              "transcription_product"
+            ],
+            "issues": [],
+            "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+          },
+          "task_results": {
+            "checks": {
+              "concepts": {
+                "checked": true,
+                "valid": true,
+                "issues": [],
+                "topics": [
+                  "standard DNA replication and transcription products"
+                ],
+                "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+              },
+              "quantity_equalities": {
+                "checked": false,
+                "valid": true,
+                "checks": [],
+                "issues": [],
+                "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+              }
+            },
+            "issues": [],
+            "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+          },
+          "explicit_arithmetic": {
+            "checks": [],
+            "incorrect": false,
+            "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified."
+          },
+          "limited_scientific_claims": {
+            "reference_ids": [],
+            "issues": [],
+            "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+          },
+          "independent_gas_equilibrium": {
+            "checked": false,
+            "issues": []
+          },
+          "numerical_units": {
+            "checked": false,
+            "issues": []
+          },
+          "visual_facts": {
+            "checked": false,
+            "issues": []
+          }
+        },
+        "detected_issues": [],
+        "automated_checks_failed": false,
+        "displayed_status": "ok",
+        "claimed_verification": null,
+        "uncertainty_disclosed": false,
+        "educator_reviewed": false,
+        "full_reasoning_correctness": "not_assessed",
+        "hallucinated_facts": "Only explicit covered claims checked; unrecognized values/claims not assessed.",
+        "limitation": "Uses existing bounded validators; shared implementation is not an independent correctness oracle."
+      }
+    },
+    {
+      "id": "sql",
+      "final_checks": {
+        "checks": {
+          "requested_results": {
+            "checked": true,
+            "covered": [
+              "sql_query"
+            ],
+            "requested": [
+              "sql_query"
+            ],
+            "issues": [],
+            "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+          },
+          "task_results": {
+            "checks": {
+              "concepts": {
+                "checked": false,
+                "valid": true,
+                "issues": [],
+                "topics": [],
+                "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+              },
+              "quantity_equalities": {
+                "checked": false,
+                "valid": true,
+                "checks": [],
+                "issues": [],
+                "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+              },
+              "sql": {
+                "checked": true,
+                "valid": false,
+                "issues": [
+                  {
+                    "code": "sql_missing",
+                    "message": "Preserve one complete SQL query in the final answer."
+                  }
+                ],
+                "coverage": "Restricted SQLite syntax/execution; semantic comparison only for recognized fixture tasks, on two finite datasets."
+              }
+            },
+            "issues": [
+              {
+                "code": "sql_missing",
+                "message": "Preserve one complete SQL query in the final answer."
+              }
+            ],
+            "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+          },
+          "explicit_arithmetic": {
+            "checks": [],
+            "incorrect": false,
+            "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified."
+          },
+          "limited_scientific_claims": {
+            "reference_ids": [],
+            "issues": [],
+            "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+          },
+          "independent_gas_equilibrium": {
+            "checked": false,
+            "issues": []
+          },
+          "numerical_units": {
+            "checked": false,
+            "issues": []
+          },
+          "visual_facts": {
+            "checked": false,
+            "issues": []
+          }
+        },
+        "detected_issues": [
+          {
+            "code": "sql_missing",
+            "message": "Preserve one complete SQL query in the final answer."
+          }
+        ],
+        "automated_checks_failed": true,
+        "displayed_status": "uncertain",
+        "claimed_verification": {
+          "status": "failed",
+          "checks_applied": [
+            "sql"
+          ],
+          "issues": [
+            {
+              "code": "sql_code_format",
+              "message": "Put the runnable final SQL query in a fenced sql code block. End the statement with a semicolon, not an English sentence period. Keep explanation and punctuation outside code."
+            },
+            {
+              "code": "sql_missing",
+              "message": "Preserve one complete SQL query in the final answer."
+            }
+          ],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "uncertainty_disclosed": true,
+        "educator_reviewed": false,
+        "full_reasoning_correctness": "not_assessed",
+        "hallucinated_facts": "Only explicit covered claims checked; unrecognized values/claims not assessed.",
+        "limitation": "Uses existing bounded validators; shared implementation is not an independent correctness oracle."
+      },
+      "raw_qwen_checks": {
+        "checks": {
+          "requested_results": {
+            "checked": true,
+            "covered": [
+              "sql_query"
+            ],
+            "requested": [
+              "sql_query"
+            ],
+            "issues": [],
+            "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+          },
+          "task_results": {
+            "checks": {
+              "concepts": {
+                "checked": false,
+                "valid": true,
+                "issues": [],
+                "topics": [],
+                "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+              },
+              "quantity_equalities": {
+                "checked": false,
+                "valid": true,
+                "checks": [],
+                "issues": [],
+                "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+              },
+              "sql": {
+                "checked": true,
+                "valid": false,
+                "issues": [
+                  {
+                    "code": "sql_missing",
+                    "message": "Preserve one complete SQL query in the final answer."
+                  }
+                ],
+                "coverage": "Restricted SQLite syntax/execution; semantic comparison only for recognized fixture tasks, on two finite datasets."
+              }
+            },
+            "issues": [
+              {
+                "code": "sql_missing",
+                "message": "Preserve one complete SQL query in the final answer."
+              }
+            ],
+            "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+          },
+          "explicit_arithmetic": {
+            "checks": [],
+            "incorrect": false,
+            "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified."
+          },
+          "limited_scientific_claims": {
+            "reference_ids": [],
+            "issues": [],
+            "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+          },
+          "independent_gas_equilibrium": {
+            "checked": false,
+            "issues": []
+          },
+          "numerical_units": {
+            "checked": false,
+            "issues": []
+          },
+          "visual_facts": {
+            "checked": false,
+            "issues": []
+          }
+        },
+        "detected_issues": [
+          {
+            "code": "sql_missing",
+            "message": "Preserve one complete SQL query in the final answer."
+          }
+        ],
+        "automated_checks_failed": true,
+        "displayed_status": "ok",
+        "claimed_verification": null,
+        "uncertainty_disclosed": false,
+        "educator_reviewed": false,
+        "full_reasoning_correctness": "not_assessed",
+        "hallucinated_facts": "Only explicit covered claims checked; unrecognized values/claims not assessed.",
+        "limitation": "Uses existing bounded validators; shared implementation is not an independent correctness oracle."
+      }
+    },
+    {
+      "id": "missing_sort",
+      "final_checks": {
+        "missing_input_behavior": "passed",
+        "educator_reviewed": false,
+        "full_reasoning_correctness": "not_assessed"
+      }
+    },
+    {
+      "id": "missing_energy",
+      "final_checks": {
+        "missing_input_behavior": "passed",
+        "educator_reviewed": false,
+        "full_reasoning_correctness": "not_assessed"
+      }
+    }
+  ]
+}

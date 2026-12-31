@@ -1,0 +1,3 @@
+# Optional CUDA/cloud environment. This GPU combination has not run locally.
+-r requirements-sft.txt
+bitsandbytes==0.50.2

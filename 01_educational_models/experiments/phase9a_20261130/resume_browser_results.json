@@ -1,0 +1,62 @@
+{
+  "interpretation_attempts": [
+    {
+      "language": "hi",
+      "question": "y = x² − 9 के मूल निकालो। [R1](https://docs.sympy.org/latest/modules/solvers/solvers.html)",
+      "outcome": "unavailable_or_rejected"
+    },
+    {
+      "language": "hi-Latn",
+      "question": "y = x² − 9 ke roots nikalo. [R1](https://docs.sympy.org/latest/modules/solvers/solvers.html)",
+      "outcome": "unavailable_or_rejected"
+    },
+    {
+      "language": "hi-Latn",
+      "question": "Ohm's law explain karo. I=V/R ka meaning batao.",
+      "outcome": "unavailable_or_rejected"
+    },
+    {
+      "language": "hi",
+      "question": "मानव हृदय का चित्र दिखाओ।",
+      "outcome": "draft_available",
+      "draft": "Draw the picture of a human heart.",
+      "confirmed_test_question": true,
+      "educator_approval": false
+    },
+    {
+      "language": "hi-Latn",
+      "question": "Human heart ka diagram dikhao.",
+      "outcome": "unavailable_or_rejected"
+    }
+  ],
+  "edited_guard": {
+    "invalid_text": "We draw the picture of a human heart.",
+    "confirmation_disabled": true,
+    "solve_disabled": true,
+    "restoring_valid_request_requires_confirmation": true
+  },
+  "heart_workflow": {
+    "subject": "Biology",
+    "chapter": "Body Fluids and Circulation",
+    "difficulty": "Easy",
+    "subject_confidence_percent": 75.7,
+    "visual_available": true,
+    "answer_accuracy_verified": false
+  },
+  "typed_commands": [
+    {
+      "text": "Mitral valve ko highlight karo.",
+      "status": "Highlighted: Mitral valve."
+    },
+    {
+      "text": "Saare highlights hatao.",
+      "status": "Highlights cleared."
+    }
+  ],
+  "preserved_solution_dom_characters": 2227,
+  "answer_preserved_after_highlight_and_clear": true,
+  "optional_hinglish_explanation": "unavailable_or_rejected_original_english_preserved",
+  "unavailable_interpretation_causes": "Not established from the generic student UI; model inventory endpoint was available.",
+  "real_microphone_test": false,
+  "benchmark_rerun": false
+}

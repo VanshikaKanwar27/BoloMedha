@@ -1,0 +1,420 @@
+[
+  {
+    "view": "lateral",
+    "detail": "basic",
+    "elements": [
+      "Cerebrum",
+      "Cerebellum",
+      "Brainstem"
+    ],
+    "selected": [],
+    "seconds": 5.041947499994421,
+    "notes": []
+  },
+  {
+    "view": "lateral",
+    "detail": "intermediate",
+    "elements": [
+      "Cerebrum",
+      "Cerebellum",
+      "Brainstem",
+      "Frontal lobe",
+      "Parietal lobe",
+      "Temporal lobe",
+      "Occipital lobe"
+    ],
+    "selected": [],
+    "seconds": 4.187055899994448,
+    "notes": []
+  },
+  {
+    "view": "lateral",
+    "detail": "advanced",
+    "elements": [
+      "Cerebrum",
+      "Cerebellum",
+      "Brainstem",
+      "Frontal lobe",
+      "Parietal lobe",
+      "Temporal lobe",
+      "Occipital lobe",
+      "Cerebral cortex",
+      "Precentral gyrus",
+      "Postcentral gyrus",
+      "Central sulcus",
+      "Lateral sulcus",
+      "Superior frontal gyrus",
+      "Middle frontal gyrus",
+      "Inferior frontal gyrus",
+      "Superior parietal lobule",
+      "Supramarginal gyrus",
+      "Angular gyrus",
+      "Superior temporal gyrus",
+      "Middle temporal gyrus",
+      "Inferior temporal gyrus"
+    ],
+    "selected": [
+      "brain_lateral_atlas:7"
+    ],
+    "seconds": 3.752017499995418,
+    "notes": [
+      {
+        "diagram": "brain_lateral_atlas",
+        "label": "Cerebral cortex",
+        "location": "The folded outer cerebral surface.",
+        "function": "The cortical gray-matter sheet supports interconnected sensory, motor and cognitive functions.",
+        "explanation": "",
+        "related": []
+      }
+    ]
+  },
+  {
+    "view": "sagittal",
+    "detail": "basic",
+    "elements": [
+      "Cerebrum",
+      "Cerebellum",
+      "Brainstem"
+    ],
+    "selected": [],
+    "seconds": 3.984869500010973,
+    "notes": []
+  },
+  {
+    "view": "sagittal",
+    "detail": "intermediate",
+    "elements": [
+      "Cerebrum",
+      "Corpus callosum",
+      "Thalamus",
+      "Hypothalamus",
+      "Midbrain",
+      "Pons",
+      "Medulla oblongata",
+      "Spinal cord",
+      "Cerebellum",
+      "Brainstem"
+    ],
+    "selected": [
+      "brain_sagittal:1",
+      "brain_sagittal:5"
+    ],
+    "seconds": 3.1305506999779027,
+    "notes": [
+      {
+        "diagram": "brain_sagittal",
+        "label": "Corpus callosum",
+        "location": "A curved band above the ventricular region.",
+        "function": "Connects the two cerebral hemispheres.",
+        "explanation": "Its fibres allow communication between corresponding and related cortical regions.",
+        "related": [
+          "Cerebrum"
+        ]
+      },
+      {
+        "diagram": "brain_sagittal",
+        "label": "Pons",
+        "location": "In the brainstem, above the medulla and in front of the cerebellum.",
+        "function": "Relays signals and contributes to breathing control and other functions.",
+        "explanation": "It links with the cerebellum and other brainstem regions.",
+        "related": [
+          "Midbrain",
+          "Medulla oblongata",
+          "Cerebellum"
+        ]
+      }
+    ]
+  },
+  {
+    "view": "sagittal",
+    "detail": "advanced",
+    "elements": [
+      "Cerebrum",
+      "Corpus callosum",
+      "Thalamus",
+      "Hypothalamus",
+      "Midbrain",
+      "Pons",
+      "Medulla oblongata",
+      "Spinal cord",
+      "Cerebellum",
+      "Brainstem",
+      "Pituitary gland",
+      "Cerebellar vermis"
+    ],
+    "selected": [
+      "brain_sagittal:1",
+      "brain_sagittal:5",
+      "brain_sagittal:10"
+    ],
+    "seconds": 4.204792100004852,
+    "notes": [
+      {
+        "diagram": "brain_sagittal",
+        "label": "Corpus callosum",
+        "location": "A curved band above the ventricular region.",
+        "function": "Connects the two cerebral hemispheres.",
+        "explanation": "Its fibres allow communication between corresponding and related cortical regions.",
+        "related": [
+          "Cerebrum"
+        ]
+      },
+      {
+        "diagram": "brain_sagittal",
+        "label": "Pons",
+        "location": "In the brainstem, above the medulla and in front of the cerebellum.",
+        "function": "Relays signals and contributes to breathing control and other functions.",
+        "explanation": "It links with the cerebellum and other brainstem regions.",
+        "related": [
+          "Midbrain",
+          "Medulla oblongata",
+          "Cerebellum"
+        ]
+      },
+      {
+        "diagram": "brain_sagittal",
+        "label": "Pituitary gland",
+        "location": "Inferior to the hypothalamus at the brain base.",
+        "function": "Its anterior and posterior parts regulate or release different hormones; the posterior pituitary releases hormones made in the hypothalamus.",
+        "explanation": "",
+        "related": [
+          "Hypothalamus"
+        ]
+      }
+    ]
+  },
+  {
+    "view": "coronal",
+    "detail": "basic",
+    "elements": [
+      "Cerebrum",
+      "Brainstem",
+      "Cerebellum"
+    ],
+    "selected": [],
+    "seconds": 4.377415299997665,
+    "notes": []
+  },
+  {
+    "view": "coronal",
+    "detail": "intermediate",
+    "elements": [
+      "Cerebrum",
+      "Corpus callosum",
+      "Thalamus",
+      "Brainstem",
+      "Pons",
+      "Medulla oblongata",
+      "Spinal cord",
+      "Cerebellum"
+    ],
+    "selected": [
+      "brain_coronal:1",
+      "brain_coronal:4"
+    ],
+    "seconds": 4.239273100014543,
+    "notes": [
+      {
+        "diagram": "brain_coronal",
+        "label": "Corpus callosum",
+        "location": "Curved band superior to the deep central structures.",
+        "function": "Connects the cerebral hemispheres through white-matter fibres.",
+        "explanation": "",
+        "related": [
+          "Cerebrum"
+        ]
+      },
+      {
+        "diagram": "brain_coronal",
+        "label": "Pons",
+        "location": "Brainstem region anterior to the cerebellum.",
+        "function": "Relays signals and contributes to respiratory control.",
+        "explanation": "",
+        "related": [
+          "Medulla oblongata",
+          "Cerebellum"
+        ]
+      }
+    ]
+  },
+  {
+    "view": "coronal",
+    "detail": "advanced",
+    "elements": [
+      "Cerebrum",
+      "Corpus callosum",
+      "Thalamus",
+      "Brainstem",
+      "Pons",
+      "Medulla oblongata",
+      "Spinal cord",
+      "Cerebellum",
+      "Basal ganglia (lentiform region)",
+      "Internal capsule",
+      "Lateral ventricle (image left)",
+      "Lateral ventricle (image right)",
+      "Third ventricle"
+    ],
+    "selected": [
+      "brain_coronal:1",
+      "brain_coronal:4"
+    ],
+    "seconds": 3.3263108000101056,
+    "notes": [
+      {
+        "diagram": "brain_coronal",
+        "label": "Corpus callosum",
+        "location": "Curved band superior to the deep central structures.",
+        "function": "Connects the cerebral hemispheres through white-matter fibres.",
+        "explanation": "",
+        "related": [
+          "Cerebrum"
+        ]
+      },
+      {
+        "diagram": "brain_coronal",
+        "label": "Pons",
+        "location": "Brainstem region anterior to the cerebellum.",
+        "function": "Relays signals and contributes to respiratory control.",
+        "explanation": "",
+        "related": [
+          "Medulla oblongata",
+          "Cerebellum"
+        ]
+      }
+    ]
+  },
+  {
+    "view": "superior",
+    "detail": "basic",
+    "elements": [
+      "Cerebral hemispheres",
+      "Longitudinal fissure"
+    ],
+    "selected": [],
+    "seconds": 3.4290961000078823,
+    "notes": []
+  },
+  {
+    "view": "superior",
+    "detail": "intermediate",
+    "elements": [
+      "Cerebral hemispheres",
+      "Longitudinal fissure",
+      "Frontal lobe",
+      "Parietal lobe",
+      "Occipital lobe"
+    ],
+    "selected": [],
+    "seconds": 3.7783390999829862,
+    "notes": []
+  },
+  {
+    "view": "superior",
+    "detail": "advanced",
+    "elements": [
+      "Cerebral hemispheres",
+      "Longitudinal fissure",
+      "Frontal lobe",
+      "Parietal lobe",
+      "Occipital lobe",
+      "Precentral gyrus",
+      "Central sulcus",
+      "Postcentral gyrus"
+    ],
+    "selected": [],
+    "seconds": 3.431438600004185,
+    "notes": []
+  },
+  {
+    "view": "inferior",
+    "detail": "basic",
+    "elements": [
+      "Frontal lobes",
+      "Pons",
+      "Medulla oblongata",
+      "Cerebellum"
+    ],
+    "selected": [
+      "brain_inferior:2"
+    ],
+    "seconds": 3.03522379999049,
+    "notes": [
+      {
+        "diagram": "brain_inferior",
+        "label": "Pons",
+        "location": "Ventral brainstem bulge, anterior to the medulla.",
+        "function": "Relays signals and contributes to respiratory control.",
+        "explanation": "",
+        "related": []
+      }
+    ]
+  },
+  {
+    "view": "inferior",
+    "detail": "intermediate",
+    "elements": [
+      "Frontal lobes",
+      "Temporal lobes",
+      "Pons",
+      "Medulla oblongata",
+      "Spinal cord",
+      "Cerebellum"
+    ],
+    "selected": [
+      "brain_inferior:2"
+    ],
+    "seconds": 3.5750669999979436,
+    "notes": [
+      {
+        "diagram": "brain_inferior",
+        "label": "Pons",
+        "location": "Ventral brainstem bulge, anterior to the medulla.",
+        "function": "Relays signals and contributes to respiratory control.",
+        "explanation": "",
+        "related": []
+      }
+    ]
+  },
+  {
+    "view": "inferior",
+    "detail": "advanced",
+    "elements": [
+      "Frontal lobes",
+      "Temporal lobes",
+      "Pons",
+      "Medulla oblongata",
+      "Spinal cord",
+      "Cerebellum",
+      "Olfactory bulbs",
+      "Optic chiasm",
+      "Optic nerves",
+      "Cerebellar vermis"
+    ],
+    "selected": [
+      "brain_inferior:2",
+      "brain_inferior:9"
+    ],
+    "seconds": 3.121124500001315,
+    "notes": [
+      {
+        "diagram": "brain_inferior",
+        "label": "Pons",
+        "location": "Ventral brainstem bulge, anterior to the medulla.",
+        "function": "Relays signals and contributes to respiratory control.",
+        "explanation": "",
+        "related": []
+      },
+      {
+        "diagram": "brain_inferior",
+        "label": "Cerebellar vermis",
+        "location": "Midline connection between cerebellar hemispheric regions.",
+        "function": "Contributes to axial posture and gait coordination.",
+        "explanation": "",
+        "related": [
+          "Cerebellum"
+        ]
+      }
+    ]
+  }
+]

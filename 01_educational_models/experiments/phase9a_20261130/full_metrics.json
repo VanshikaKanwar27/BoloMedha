@@ -1,0 +1,512 @@
+{
+  "qualification": "Original author-labelled development probes; AI-authored translations are not educator-approved. Fifty correlated families, not 150 independent gold questions. Agreement, script hints and numeric screens are not general educational accuracy.",
+  "n": 150,
+  "families": 50,
+  "labels": [
+    "Mathematics",
+    "Physics",
+    "Chemistry",
+    "Biology",
+    "Computer Science"
+  ],
+  "per_language": {
+    "en": {
+      "n": 50,
+      "raw_subject_agreement": 0.9,
+      "active_subject_agreement": 0.94,
+      "active_subject_macro_precision": 0.9466666666666667,
+      "active_subject_macro_recall": 0.9400000000000001,
+      "active_subject_macro_f1": 0.9407655502392345,
+      "subject_confusion_matrix": [
+        [
+          9,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          9,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          9
+        ]
+      ],
+      "per_subject": {
+        "Mathematics": {
+          "precision": 0.9,
+          "recall": 0.9,
+          "f1": 0.9,
+          "support": 10
+        },
+        "Physics": {
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1": 0.9090909090909091,
+          "support": 10
+        },
+        "Chemistry": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10
+        },
+        "Biology": {
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1": 0.9473684210526315,
+          "support": 10
+        },
+        "Computer Science": {
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1": 0.9473684210526315,
+          "support": 10
+        }
+      },
+      "chapters": {
+        "mapped": 48,
+        "exact_matches": 31,
+        "represented": 44,
+        "represented_matches": 31,
+        "correct_subject_n": 45,
+        "correct_subject_chapter_matches": 31,
+        "chapter_errors": 17,
+        "chapter_errors_with_subject_error": 3
+      },
+      "completed_answers": 33,
+      "errors": {
+        "OllamaTruncatedError": 17
+      },
+      "qwen_subject_matches_complete": 31,
+      "numeric_screen": {
+        "checked": 9,
+        "matches": 8
+      },
+      "expected_language_hint_matches": 33,
+      "total_mean_seconds": 53.17898421399761,
+      "total_median_seconds": 39.52661660002195,
+      "answer_mean_seconds": 35.82448638800182,
+      "per_subject_chapter": {
+        "Mathematics": {
+          "n": 8,
+          "exact_matches": 6
+        },
+        "Physics": {
+          "n": 10,
+          "exact_matches": 7
+        },
+        "Chemistry": {
+          "n": 10,
+          "exact_matches": 5
+        },
+        "Biology": {
+          "n": 10,
+          "exact_matches": 7
+        },
+        "Computer Science": {
+          "n": 10,
+          "exact_matches": 6
+        }
+      }
+    },
+    "hi": {
+      "n": 50,
+      "raw_subject_agreement": 0.2,
+      "active_subject_agreement": 0.24,
+      "active_subject_macro_precision": 0.24166666666666664,
+      "active_subject_macro_recall": 0.24,
+      "active_subject_macro_f1": 0.13563218390804596,
+      "subject_confusion_matrix": [
+        [
+          10,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          10,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          10,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          10,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          8,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "per_subject": {
+        "Mathematics": {
+          "precision": 0.20833333333333334,
+          "recall": 1.0,
+          "f1": 0.3448275862068966,
+          "support": 10
+        },
+        "Physics": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 10
+        },
+        "Chemistry": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 10
+        },
+        "Biology": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 10
+        },
+        "Computer Science": {
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.3333333333333333,
+          "support": 10
+        }
+      },
+      "chapters": {
+        "mapped": 48,
+        "exact_matches": 7,
+        "represented": 44,
+        "represented_matches": 7,
+        "correct_subject_n": 10,
+        "correct_subject_chapter_matches": 7,
+        "chapter_errors": 41,
+        "chapter_errors_with_subject_error": 38
+      },
+      "completed_answers": 35,
+      "errors": {
+        "OllamaTruncatedError": 15
+      },
+      "qwen_subject_matches_complete": 32,
+      "numeric_screen": {
+        "checked": 14,
+        "matches": 11
+      },
+      "expected_language_hint_matches": 33,
+      "total_mean_seconds": 61.15700106600183,
+      "total_median_seconds": 49.371330899972236,
+      "answer_mean_seconds": 42.25523286599433,
+      "per_subject_chapter": {
+        "Mathematics": {
+          "n": 8,
+          "exact_matches": 7
+        },
+        "Physics": {
+          "n": 10,
+          "exact_matches": 0
+        },
+        "Chemistry": {
+          "n": 10,
+          "exact_matches": 0
+        },
+        "Biology": {
+          "n": 10,
+          "exact_matches": 0
+        },
+        "Computer Science": {
+          "n": 10,
+          "exact_matches": 0
+        }
+      }
+    },
+    "hi-Latn": {
+      "n": 50,
+      "raw_subject_agreement": 0.78,
+      "active_subject_agreement": 0.88,
+      "active_subject_macro_precision": 0.925,
+      "active_subject_macro_recall": 0.8800000000000001,
+      "active_subject_macro_f1": 0.8766531713900134,
+      "subject_confusion_matrix": [
+        [
+          10,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          9,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0,
+          5
+        ]
+      ],
+      "per_subject": {
+        "Mathematics": {
+          "precision": 0.625,
+          "recall": 1.0,
+          "f1": 0.7692307692307693,
+          "support": 10
+        },
+        "Physics": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10
+        },
+        "Chemistry": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10
+        },
+        "Biology": {
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1": 0.9473684210526315,
+          "support": 10
+        },
+        "Computer Science": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "support": 10
+        }
+      },
+      "chapters": {
+        "mapped": 48,
+        "exact_matches": 28,
+        "represented": 44,
+        "represented_matches": 28,
+        "correct_subject_n": 42,
+        "correct_subject_chapter_matches": 28,
+        "chapter_errors": 20,
+        "chapter_errors_with_subject_error": 6
+      },
+      "completed_answers": 49,
+      "errors": {
+        "OllamaTruncatedError": 1
+      },
+      "qwen_subject_matches_complete": 45,
+      "numeric_screen": {
+        "checked": 16,
+        "matches": 12
+      },
+      "expected_language_hint_matches": 5,
+      "total_mean_seconds": 664.3701146679989,
+      "total_median_seconds": 30.43191284997738,
+      "answer_mean_seconds": 17.908177647995764,
+      "per_subject_chapter": {
+        "Mathematics": {
+          "n": 8,
+          "exact_matches": 7
+        },
+        "Physics": {
+          "n": 10,
+          "exact_matches": 6
+        },
+        "Chemistry": {
+          "n": 10,
+          "exact_matches": 6
+        },
+        "Biology": {
+          "n": 10,
+          "exact_matches": 6
+        },
+        "Computer Science": {
+          "n": 10,
+          "exact_matches": 3
+        }
+      }
+    }
+  },
+  "latency_outliers": [
+    {
+      "id": "C10_hi-Latn",
+      "seconds": 31516.396630200034,
+      "answer_seconds": 13.141817800002173,
+      "generation": {
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 182,
+        "eval_count": 141,
+        "total_duration": 11108762900,
+        "load_duration": 133880700,
+        "prompt_eval_duration": 1686933000,
+        "eval_duration": 9264437000,
+        "elapsed_seconds": 13.141604400007054,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 600
+        },
+        "prompt_chars": 783,
+        "queue_wait_seconds": 5.00003807246685e-06
+      }
+    },
+    {
+      "id": "S01_hi",
+      "seconds": 171.04468059999635,
+      "answer_seconds": 101.80563969997456,
+      "generation": {
+        "done": true,
+        "done_reason": "length",
+        "prompt_eval_count": 243,
+        "eval_count": 600,
+        "total_duration": 99715402900,
+        "load_duration": 16070800,
+        "prompt_eval_duration": 6342784000,
+        "eval_duration": 93324324000,
+        "elapsed_seconds": 101.80554999999003,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 600
+        },
+        "prompt_chars": 781,
+        "queue_wait_seconds": 1.610000617802143e-05
+      }
+    },
+    {
+      "id": "B10_hi",
+      "seconds": 137.9394090999849,
+      "answer_seconds": 106.14861149998615,
+      "generation": {
+        "done": true,
+        "done_reason": "length",
+        "prompt_eval_count": 221,
+        "eval_count": 600,
+        "total_duration": 104036543100,
+        "load_duration": 17806200,
+        "prompt_eval_duration": 6336299000,
+        "eval_duration": 97652500000,
+        "elapsed_seconds": 106.14856310002506,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 600
+        },
+        "prompt_chars": 747,
+        "queue_wait_seconds": 1.1299969628453255e-05
+      }
+    },
+    {
+      "id": "B01_hi",
+      "seconds": 130.5890355000156,
+      "answer_seconds": 100.40764759999001,
+      "generation": {
+        "done": true,
+        "done_reason": "length",
+        "prompt_eval_count": 238,
+        "eval_count": 600,
+        "total_duration": 98354107300,
+        "load_duration": 38178300,
+        "prompt_eval_duration": 3516629000,
+        "eval_duration": 94761086000,
+        "elapsed_seconds": 100.40755990002071,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 600
+        },
+        "prompt_chars": 770,
+        "queue_wait_seconds": 1.4499993994832039e-05
+      }
+    },
+    {
+      "id": "S01_en",
+      "seconds": 130.46211560000665,
+      "answer_seconds": 109.43090700003086,
+      "generation": {
+        "done": true,
+        "done_reason": "length",
+        "prompt_eval_count": 174,
+        "eval_count": 600,
+        "total_duration": 107299308200,
+        "load_duration": 32049300,
+        "prompt_eval_duration": 1395327000,
+        "eval_duration": 105837506000,
+        "elapsed_seconds": 109.43083350005327,
+        "model": "qwen2.5:3b",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 600
+        },
+        "prompt_chars": 746,
+        "queue_wait_seconds": 1.4399993233382702e-05
+      }
+    }
+  ],
+  "raw_generation_options": [
+    "{\"num_ctx\": 4096, \"num_predict\": 600, \"seed\": 42, \"temperature\": 0}"
+  ],
+  "educator_reviewed": 0,
+  "terminology_and_reasoning_review": "Qualified bilingual educational evaluation remains required."
+}

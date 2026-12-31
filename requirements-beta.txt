@@ -1,0 +1,2 @@
+# Optional authentication dependencies; install only in the approved beta runtime.
+streamlit[auth]==1.65.0

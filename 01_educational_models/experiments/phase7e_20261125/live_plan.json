@@ -1,0 +1,14 @@
+{
+  "client_date": "2026-11-25",
+  "microphone_verification_completed": false,
+  "cases": [
+    {"subject":"Mathematics","question":"Plot y=x^2-4 with roots and tangent at x=1.","command":"Highlight the vertex.","expected_element":"Vertex 1"},
+    {"subject":"Physics","question":"Draw the parallel circuit of 6 ohm and 3 ohm resistors across a 12 V power supply.","command":"Highlight resistor r one.","expected_element":"Resistor R1"},
+    {"subject":"Chemistry","question":"Draw ethanol.","command":"Highlight the hydroxyl group.","expected_element":"Hydroxyl (alcohol) group"},
+    {"subject":"Biology","question":"Draw the human nervous system.","command":"Highlight the spinal cord.","expected_element":"Spinal cord"},
+    {"subject":"Computer Science","question":"Visualize bubble sort for [5, 2, 8, 1, 3].","command":"Show the smallest element.","expected_element":"Smallest element at index 3"},
+    {"subject":"Biology heart regression","question":"Draw the human heart.","command":"Highlight the mitral valve.","expected_element":"Mitral valve"}
+  ],
+  "edge_cases": ["Real microphone recording without speaking", "Real microphone ordinary background noise without a command"],
+  "actual_results": []
+}

@@ -1,0 +1,122 @@
+.........................F.............................................. [ 29%]
+................................F....................................... [ 58%]
+........................................................................ [ 87%]
+...............................                                          [100%]
+================================== FAILURES ===================================
+________ test_actual_student_atlas_commands_preserve_answer_and_models ________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000019D46637FE0>
+
+    def test_actual_student_atlas_commands_preserve_answer_and_models(monkeypatch):
+     from pathlib import Path
+     import copy,streamlit as st,classification,answer_generator
+     from streamlit.testing.v1 import AppTest
+     st.cache_resource.clear()
+     engine=Mock();engine.classify.return_value=dict(subject='Biology',chapter='Neural Control and Coordination',difficulty='Moderate',confidence=.98,chapter_method='test',difficulty_method='test',warnings=[],timings={})
+     monkeypatch.setattr(classification,'load_models',lambda *_:object());monkeypatch.setattr(classification,'Classifier',lambda *_:engine)
+     real=answer_generator.generate_answer_result;client=Mock();client.generate.side_effect=AssertionError('No Qwen call during local teaching or atlas navigation')
+     monkeypatch.setattr(answer_generator,'generate_answer_result',lambda *a,**kw:real(*a,client=client,**kw))
+     app=AppTest.from_file(str(Path(answer_generator.__file__).with_name('unified_classifier_app.py'))).run(timeout=60)
+     app.text_area(key='question_input').set_value('Draw the human brain.');app.button(key='submit_question').click().run(timeout=60)
+     assert not app.exception and app.image
+     answer=copy.deepcopy(app.session_state['workflow_result']['answer'])
+     def choose(label,value):next(x for x in app.selectbox if x.label==label).select(value).run(timeout=60)
+     def command(text):
+      next(x for x in app.text_input if x.label=='Typed visual command').set_value(text)
+      next(x for x in app.button if x.label=='Apply visual command').click().run(timeout=60)
+      assert not app.exception
+     choose('Anatomical detail','intermediate');command('Highlight the cerebral cortex')
+     selector=lambda:next(x for x in app.multiselect if x.label.startswith('Highlight visual'))
+     selected=selector().value;assert selected
+     next(x for x in app.checkbox if x.label=='Show anatomical labels').uncheck().run(timeout=60)
+     assert selector().value==selected
+>    next(x for x in app.slider if x.label=='Diagram zoom (%)').set_value(175).run(timeout=60)
+
+tests\test_anatomical_atlas.py:103: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+..\..\..\OneDrive\Desktop\robovaani-model-research\venv\Lib\site-packages\streamlit\testing\v1\element_tree.py:263: in run
+    return self.root.run(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\OneDrive\Desktop\robovaani-model-research\venv\Lib\site-packages\streamlit\testing\v1\element_tree.py:2911: in run
+    result = self._runner._run(widget_states, timeout=timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\OneDrive\Desktop\robovaani-model-research\venv\Lib\site-packages\streamlit\testing\v1\app_test.py:530: in _run
+    self._tree = script_runner.run(
+..\..\..\OneDrive\Desktop\robovaani-model-research\venv\Lib\site-packages\streamlit\testing\v1\local_script_runner.py:183: in run
+    require_widgets_deltas(self, timeout)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+runner = LocalScriptRunner(forward_msg_queue=<streamlit.runtime.forward_msg_queue.ForwardMsgQueue object at 0x0000019D488C24B0>...ig {
+      alignment: LEFT
+    }
+  }
+}
+}, {}, {'client_state': page_script_hash: "944ae040965f9891af2a93c787eeb134"
+}])
+timeout = 60
+
+    def require_widgets_deltas(runner: LocalScriptRunner, timeout: float = 3) -> None:
+        """Wait for the given ScriptRunner to emit a completion event. If the timeout
+        is reached, the runner will be shutdown and an error will be thrown.
+        """
+    
+        t0 = time.time()
+        while time.time() - t0 < timeout:
+            time.sleep(0.001)
+            if runner.script_stopped():
+                return
+    
+        # If we get here, the runner hasn't yet completed before our
+        # timeout. Create an error string for debugging.
+        err_string = f"AppTest script run timed out after {timeout}(s)"
+    
+        # Shutdown the runner before throwing an error, so that the script
+        # doesn't hang forever.
+        runner.request_stop()
+        runner.join()
+    
+>       raise RuntimeError(err_string)
+E       RuntimeError: AppTest script run timed out after 60(s)
+
+..\..\..\OneDrive\Desktop\robovaani-model-research\venv\Lib\site-packages\streamlit\testing\v1\local_script_runner.py:247: RuntimeError
+---------------------------- Captured stderr call -----------------------------
+2026-11-30 18:13:37.498 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+______________ test_anatomy_templates_and_actual_exports[brain] _______________
+
+key = 'brain'
+
+    @pytest.mark.parametrize('key', CATALOG)
+    def test_anatomy_templates_and_actual_exports(key):
+        question = 'Draw the ' + CATALOG[key]['aliases'][0] + ' and label its structures.'
+        visual = build_visual(question)
+        assert visual.spec and visual.spec.kind == 'anatomy', visual.reason
+        assert visual.spec.data['diagrams'] == [key]
+        rendered = render_visual(visual.spec)
+        with Image.open(BytesIO(rendered.png)) as image:
+            assert image.format == 'PNG' and min(image.size) > 300
+            assert image.convert('L').getextrema()[0] < 100
+        root = ET.fromstring(rendered.svg)
+        assert root.tag.endswith('svg')
+        assert not any(x.tag.endswith('script') for x in root.iter())
+        for image_node in root.iter('{http://www.w3.org/2000/svg}image'):
+            assert key=='brain_superior' and image_node.get('href','').startswith('data:image/png;base64,')
+        from visual_learning.detailed_anatomy import safe_tree
+        from visual_learning.detailed_anatomy import available
+        if available(key):safe_tree(rendered.svg)
+        assert [p['label'] for p in parts_for(key)] == rendered.facts[key]['labels']
+        if key=='brain' and rendered.facts[key]['quality']=='licensed_detailed_illustration':
+            # A lateral surface view must not invent an exposed deep diencephalon.
+            assert 'Diencephalon' not in rendered.facts[key]['labels']
+            assert {'Frontal lobe','Parietal lobe','Temporal lobe','Occipital lobe'} <= set(rendered.facts[key]['labels'])
+        else:
+>           assert {p['label'] for p in CATALOG[key]['parts']} <= set(rendered.facts[key]['labels'])
+E           AssertionError: assert {'Brainstem',...Diencephalon'} <= {'Brainstem',...al lobe', ...}
+E             
+E             Extra items in the left set:
+E             'Diencephalon'
+
+tests\test_multimodal.py:64: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_anatomical_atlas.py::test_actual_student_atlas_commands_preserve_answer_and_models
+FAILED tests/test_multimodal.py::test_anatomy_templates_and_actual_exports[brain]
+2 failed, 245 passed in 719.44s (0:11:59)

@@ -1,0 +1,43 @@
+{
+  "other_four_registry_entries_unchanged": {
+    "brain_sagittal": true,
+    "brain_coronal": true,
+    "brain_superior": true,
+    "brain_inferior": true
+  },
+  "core_source_unchanged": {
+    "01_educational_models/src/answer_generator.py": true,
+    "01_educational_models/src/classification.py": true,
+    "01_educational_models/src/workflow.py": true,
+    "01_educational_models/src/visual_learning/anatomy_speech.py": true,
+    "01_educational_models/src/visual_learning/visual_speech.py": true
+  },
+  "modified_source": [
+    "01_educational_models/src/visual_learning/anatomy.py",
+    "01_educational_models/src/visual_learning/anatomy_atlas.py",
+    "01_educational_models/src/visual_learning/detailed_anatomy.py",
+    "01_educational_models/src/visual_learning/engine.py",
+    "01_educational_models/src/visual_learning/streamlit_ui.py",
+    "01_educational_models/src/visual_learning/anatomy_assets/registry.json"
+  ],
+  "added_source": [
+    "01_educational_models/src/visual_learning/brain_lateral_rendering.py"
+  ],
+  "actual_browser": {
+    "url": "http://127.0.0.1:8522/",
+    "subject": "Biology",
+    "chapter": "Neural Control and Coordination",
+    "difficulty": "Easy",
+    "subject_confidence": 0.971,
+    "single": true,
+    "multiple": true,
+    "clear": true,
+    "basic": true,
+    "intermediate": true,
+    "zoom_percent": 200,
+    "zoom_html_width": "200%",
+    "answer_unchanged": true,
+    "command_source": "typed",
+    "real_microphone": false
+  }
+}

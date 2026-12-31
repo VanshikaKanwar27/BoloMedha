@@ -1,0 +1,23 @@
+{
+  "benchmark_records": 150,
+  "complete_json_answers": 117,
+  "truncated_answers": 33,
+  "source_hashes_validated": 13,
+  "report_local_links_validated": true,
+  "tests": {
+    "regression.xml": {
+      "tests": 794,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "final_ui.xml": {
+      "tests": 71,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "new_speech_models_downloaded": false,
+  "real_microphone_test_in_this_phase": false
+}

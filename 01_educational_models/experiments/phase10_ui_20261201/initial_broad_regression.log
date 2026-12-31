@@ -1,0 +1,683 @@
+........................................................................ [  8%]
+........................................................................ [ 17%]
+.......F................................................................ [ 25%]
+..........................FFFF.......................................... [ 34%]
+........................................................................ [ 43%]
+...........F..............................................FFFF.......... [ 51%]
+........................................................................ [ 60%]
+.................................................................F...... [ 69%]
+........................................................................ [ 77%]
+.........................................................FFF............ [ 86%]
+...........................FF........................................... [ 95%]
+........................................                                 [100%]
+================================== FAILURES ===================================
+_________ test_streamlit_visual_display_frame_controls_and_downloads __________
+
+ui = (AppTest(
+    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\...
+            children={
+                0: UnknownElement()
+            }
+        )
+    }
+), <Mock id='2416009801664'>)
+
+    def test_streamlit_visual_display_frame_controls_and_downloads(ui):
+        app,generate=ui
+        app.text_area[0].input(QUESTIONS['bubble']).run()
+        app.button(key='submit_question').click().run(timeout=60)
+        assert not app.exception
+        assert any(h.value=='Visual Explanation' for h in app.subheader)
+        assert len(app.image)==1
+>       assert len(app.get('download_button'))==2
+E       AssertionError: assert 3 == 2
+E        +  where 3 = len([DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_032ac35692983d52', label='Download visual PNG'), DownloadButton(key='visual_svg_032ac35692983d52', label='Download visual SVG')])
+E        +    where [DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_032ac35692983d52', label='Download visual PNG'), DownloadButton(key='visual_svg_032ac35692983d52', label='Download visual SVG')] = get('download_button')
+E        +      where get = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).get
+
+tests\test_visual_learning.py:220: AssertionError
+---------------------------- Captured stderr setup ----------------------------
+2026-12-01 21:21:55.265 No runtime found, using MemoryCacheStorageManager
+2026-12-01 21:21:55.269 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+----------------------------- Captured log setup ------------------------------
+WARNING  streamlit.runtime.caching.cache_data_api:cache_data_api.py:398 No runtime found, using MemoryCacheStorageManager
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:483 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+-------------------------- Captured stderr teardown ---------------------------
+2026-12-01 21:21:56.790 No runtime found, using MemoryCacheStorageManager
+---------------------------- Captured log teardown ----------------------------
+WARNING  streamlit.runtime.caching.cache_data_api:cache_data_api.py:398 No runtime found, using MemoryCacheStorageManager
+_ test_student_streamlit_runs_original_answer_workflow_and_downloads[Draw the molecular structure of ethanol and highlight its alcohol group.] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000002328567EF30>
+question = 'Draw the molecular structure of ethanol and highlight its alcohol group.'
+
+    @pytest.mark.parametrize('question',[
+        'Draw the molecular structure of ethanol and highlight its alcohol group.',
+        'Show ethanoic acid and ethanol esterification.',
+        'Show mole ratios for 2H2 + O2 -> 2H2O.',
+        'Show the balanced chemical equation 2H2 + O2 -> 2H2O.'])
+    def test_student_streamlit_runs_original_answer_workflow_and_downloads(monkeypatch,question):
+        import streamlit as st
+        import classification,answer_generator
+        from answer_quality import parse_answer
+        from streamlit.testing.v1 import AppTest
+        st.cache_resource.clear();st.cache_data.clear()
+        engine=Mock();engine.classify.return_value=dict(subject='Chemistry',chapter='Organic Chemistry',difficulty='Easy',confidence=.9,
+            chapter_method='test',difficulty_method='test',warnings=[],timings={})
+        monkeypatch.setattr(classification,'load_models',lambda *_:object())
+        monkeypatch.setattr(classification,'Classifier',lambda *_:engine)
+        answer=parse_answer(json.dumps(dict(concept='Chemistry explanation',steps=['Existing explanation.'],final_answer='Original answer preserved.',uncertainty='Not independently certified.',status='ok')))
+        generate=Mock(return_value=answer);monkeypatch.setattr(answer_generator,'generate_answer_result',generate)
+        path=Path(__file__).resolve().parents[1]/'01_educational_models/src/unified_classifier_app.py'
+        app=AppTest.from_file(str(path)).run(timeout=30)
+        app.text_area[0].input(question).run();app.button(key='submit_question').click().run(timeout=60)
+>       assert not app.exception and app.image and len(app.get('download_button'))==2
+E       AssertionError: assert (not ElementList() and ElementList(_list=[Image()]) and 3 == 2)
+E        +  where ElementList() = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).exception
+E        +  and   ElementList(_list=[Image()]) = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).image
+E        +  and   3 = len([DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_880bdd45e4a84c27', label='Download visual PNG'), DownloadButton(key='visual_svg_880bdd45e4a84c27', label='Download visual SVG')])
+E        +    where [DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_880bdd45e4a84c27', label='Download visual PNG'), DownloadButton(key='visual_svg_880bdd45e4a84c27', label='Download visual SVG')] = get('download_button')
+E        +      where get = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).get
+
+tests\test_organic_visuals.py:214: AssertionError
+---------------------------- Captured stderr call -----------------------------
+2026-12-01 21:22:02.538 No runtime found, using MemoryCacheStorageManager
+2026-12-01 21:22:02.540 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.caching.cache_data_api:cache_data_api.py:398 No runtime found, using MemoryCacheStorageManager
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:483 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_ test_student_streamlit_runs_original_answer_workflow_and_downloads[Show ethanoic acid and ethanol esterification.] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000023285822960>
+question = 'Show ethanoic acid and ethanol esterification.'
+
+    @pytest.mark.parametrize('question',[
+        'Draw the molecular structure of ethanol and highlight its alcohol group.',
+        'Show ethanoic acid and ethanol esterification.',
+        'Show mole ratios for 2H2 + O2 -> 2H2O.',
+        'Show the balanced chemical equation 2H2 + O2 -> 2H2O.'])
+    def test_student_streamlit_runs_original_answer_workflow_and_downloads(monkeypatch,question):
+        import streamlit as st
+        import classification,answer_generator
+        from answer_quality import parse_answer
+        from streamlit.testing.v1 import AppTest
+        st.cache_resource.clear();st.cache_data.clear()
+        engine=Mock();engine.classify.return_value=dict(subject='Chemistry',chapter='Organic Chemistry',difficulty='Easy',confidence=.9,
+            chapter_method='test',difficulty_method='test',warnings=[],timings={})
+        monkeypatch.setattr(classification,'load_models',lambda *_:object())
+        monkeypatch.setattr(classification,'Classifier',lambda *_:engine)
+        answer=parse_answer(json.dumps(dict(concept='Chemistry explanation',steps=['Existing explanation.'],final_answer='Original answer preserved.',uncertainty='Not independently certified.',status='ok')))
+        generate=Mock(return_value=answer);monkeypatch.setattr(answer_generator,'generate_answer_result',generate)
+        path=Path(__file__).resolve().parents[1]/'01_educational_models/src/unified_classifier_app.py'
+        app=AppTest.from_file(str(path)).run(timeout=30)
+        app.text_area[0].input(question).run();app.button(key='submit_question').click().run(timeout=60)
+>       assert not app.exception and app.image and len(app.get('download_button'))==2
+E       AssertionError: assert (not ElementList() and ElementList(_list=[Image()]) and 3 == 2)
+E        +  where ElementList() = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).exception
+E        +  and   ElementList(_list=[Image()]) = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).image
+E        +  and   3 = len([DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_6dbcf52b39edeadd', label='Download visual PNG'), DownloadButton(key='visual_svg_6dbcf52b39edeadd', label='Download visual SVG')])
+E        +    where [DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_6dbcf52b39edeadd', label='Download visual PNG'), DownloadButton(key='visual_svg_6dbcf52b39edeadd', label='Download visual SVG')] = get('download_button')
+E        +      where get = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).get
+
+tests\test_organic_visuals.py:214: AssertionError
+---------------------------- Captured stderr call -----------------------------
+2026-12-01 21:22:03.462 No runtime found, using MemoryCacheStorageManager
+2026-12-01 21:22:03.463 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.caching.cache_data_api:cache_data_api.py:398 No runtime found, using MemoryCacheStorageManager
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:483 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_ test_student_streamlit_runs_original_answer_workflow_and_downloads[Show mole ratios for 2H2 + O2 -> 2H2O.] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000232856177A0>
+question = 'Show mole ratios for 2H2 + O2 -> 2H2O.'
+
+    @pytest.mark.parametrize('question',[
+        'Draw the molecular structure of ethanol and highlight its alcohol group.',
+        'Show ethanoic acid and ethanol esterification.',
+        'Show mole ratios for 2H2 + O2 -> 2H2O.',
+        'Show the balanced chemical equation 2H2 + O2 -> 2H2O.'])
+    def test_student_streamlit_runs_original_answer_workflow_and_downloads(monkeypatch,question):
+        import streamlit as st
+        import classification,answer_generator
+        from answer_quality import parse_answer
+        from streamlit.testing.v1 import AppTest
+        st.cache_resource.clear();st.cache_data.clear()
+        engine=Mock();engine.classify.return_value=dict(subject='Chemistry',chapter='Organic Chemistry',difficulty='Easy',confidence=.9,
+            chapter_method='test',difficulty_method='test',warnings=[],timings={})
+        monkeypatch.setattr(classification,'load_models',lambda *_:object())
+        monkeypatch.setattr(classification,'Classifier',lambda *_:engine)
+        answer=parse_answer(json.dumps(dict(concept='Chemistry explanation',steps=['Existing explanation.'],final_answer='Original answer preserved.',uncertainty='Not independently certified.',status='ok')))
+        generate=Mock(return_value=answer);monkeypatch.setattr(answer_generator,'generate_answer_result',generate)
+        path=Path(__file__).resolve().parents[1]/'01_educational_models/src/unified_classifier_app.py'
+        app=AppTest.from_file(str(path)).run(timeout=30)
+        app.text_area[0].input(question).run();app.button(key='submit_question').click().run(timeout=60)
+>       assert not app.exception and app.image and len(app.get('download_button'))==2
+E       AssertionError: assert (not ElementList() and ElementList(_list=[Image()]) and 3 == 2)
+E        +  where ElementList() = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).exception
+E        +  and   ElementList(_list=[Image()]) = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).image
+E        +  and   3 = len([DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_0d0f697c80b1dbb2', label='Download visual PNG'), DownloadButton(key='visual_svg_0d0f697c80b1dbb2', label='Download visual SVG')])
+E        +    where [DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_0d0f697c80b1dbb2', label='Download visual PNG'), DownloadButton(key='visual_svg_0d0f697c80b1dbb2', label='Download visual SVG')] = get('download_button')
+E        +      where get = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).get
+
+tests\test_organic_visuals.py:214: AssertionError
+---------------------------- Captured stderr call -----------------------------
+2026-12-01 21:22:04.391 No runtime found, using MemoryCacheStorageManager
+2026-12-01 21:22:04.392 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.caching.cache_data_api:cache_data_api.py:398 No runtime found, using MemoryCacheStorageManager
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:483 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_ test_student_streamlit_runs_original_answer_workflow_and_downloads[Show the balanced chemical equation 2H2 + O2 -> 2H2O.] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000002328558CDD0>
+question = 'Show the balanced chemical equation 2H2 + O2 -> 2H2O.'
+
+    @pytest.mark.parametrize('question',[
+        'Draw the molecular structure of ethanol and highlight its alcohol group.',
+        'Show ethanoic acid and ethanol esterification.',
+        'Show mole ratios for 2H2 + O2 -> 2H2O.',
+        'Show the balanced chemical equation 2H2 + O2 -> 2H2O.'])
+    def test_student_streamlit_runs_original_answer_workflow_and_downloads(monkeypatch,question):
+        import streamlit as st
+        import classification,answer_generator
+        from answer_quality import parse_answer
+        from streamlit.testing.v1 import AppTest
+        st.cache_resource.clear();st.cache_data.clear()
+        engine=Mock();engine.classify.return_value=dict(subject='Chemistry',chapter='Organic Chemistry',difficulty='Easy',confidence=.9,
+            chapter_method='test',difficulty_method='test',warnings=[],timings={})
+        monkeypatch.setattr(classification,'load_models',lambda *_:object())
+        monkeypatch.setattr(classification,'Classifier',lambda *_:engine)
+        answer=parse_answer(json.dumps(dict(concept='Chemistry explanation',steps=['Existing explanation.'],final_answer='Original answer preserved.',uncertainty='Not independently certified.',status='ok')))
+        generate=Mock(return_value=answer);monkeypatch.setattr(answer_generator,'generate_answer_result',generate)
+        path=Path(__file__).resolve().parents[1]/'01_educational_models/src/unified_classifier_app.py'
+        app=AppTest.from_file(str(path)).run(timeout=30)
+        app.text_area[0].input(question).run();app.button(key='submit_question').click().run(timeout=60)
+>       assert not app.exception and app.image and len(app.get('download_button'))==2
+E       AssertionError: assert (not ElementList() and ElementList(_list=[Image()]) and 3 == 2)
+E        +  where ElementList() = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).exception
+E        +  and   ElementList(_list=[Image()]) = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).image
+E        +  and   3 = len([DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_776d0c539ff066e5', label='Download visual PNG'), DownloadButton(key='visual_svg_776d0c539ff066e5', label='Download visual SVG')])
+E        +    where [DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_776d0c539ff066e5', label='Download visual PNG'), DownloadButton(key='visual_svg_776d0c539ff066e5', label='Download visual SVG')] = get('download_button')
+E        +      where get = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).get
+
+tests\test_organic_visuals.py:214: AssertionError
+---------------------------- Captured stderr call -----------------------------
+2026-12-01 21:22:05.602 No runtime found, using MemoryCacheStorageManager
+2026-12-01 21:22:05.603 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.caching.cache_data_api:cache_data_api.py:398 No runtime found, using MemoryCacheStorageManager
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:483 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+___________________ test_student_multimodal_controls_render ___________________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000023284F79B50>
+
+    def test_student_multimodal_controls_render(monkeypatch):
+        from streamlit.testing.v1 import AppTest
+        import classification
+        from answer_quality import parse_answer
+        import answer_generator
+    
+        engine = Mock()
+        engine.classify.return_value = dict(subject='Biology', chapter='Body Fluids and Circulation', difficulty='Easy',
+            confidence=.9, chapter_method='test', difficulty_method='test', warnings=[], timings={})
+        monkeypatch.setattr(classification, 'load_models', lambda *_: object())
+        monkeypatch.setattr(classification, 'Classifier', lambda *_: engine)
+        monkeypatch.setattr(answer_generator, 'generate_answer_result', lambda *a, **kw: parse_answer(json.dumps(dict(
+            concept='Heart', steps=['Four chambers circulate blood.'], final_answer='Two atria and two ventricles.',
+            status='ok', uncertainty='Schematic only.'))))
+        path = Path(__file__).resolve().parents[1] / '01_educational_models/src/unified_classifier_app.py'
+        app = AppTest.from_file(str(path)).run(timeout=30)
+        assert app.get('file_uploader') and not app.exception
+        app.text_area(key='question_input').input('Draw the human heart and label its four chambers.').run()
+        app.button(key='submit_question').click().run(timeout=60)
+>       assert app.image and len(app.get('download_button')) == 2 and not app.exception
+E       AssertionError: assert (ElementList(_list=[Image()]) and 3 == 2)
+E        +  where ElementList(_list=[Image()]) = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).image
+E        +  and   3 = len([DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_dda23f9677cb278d', label='Download visual PNG'), DownloadButton(key='visual_svg_dda23f9677cb278d', label='Download visual SVG')])
+E        +    where [DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_dda23f9677cb278d', label='Download visual PNG'), DownloadButton(key='visual_svg_dda23f9677cb278d', label='Download visual SVG')] = get('download_button')
+E        +      where get = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).get
+
+tests\test_multimodal.py:272: AssertionError
+---------------------------- Captured stderr call -----------------------------
+2026-12-01 21:22:42.522 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:483 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_ test_note_mode_preserves_graph_circuit_genetics_sorting_downloads_and_slider[Plot y=x^2-4 with roots and tangent at x=1.-Mathematics-Quadratic Equations] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000002328C16FEC0>
+service = <rag_index.FixtureRetriever object at 0x0000023284F7A1E0>
+question = 'Plot y=x^2-4 with roots and tangent at x=1.'
+subject = 'Mathematics', chapter = 'Quadratic Equations'
+
+    @pytest.mark.parametrize('question,subject,chapter',[
+        ('Plot y=x^2-4 with roots and tangent at x=1.','Mathematics','Quadratic Equations'),
+        ('Draw the parallel circuit of 6 ohm and 3 ohm resistors across 12 V.','Physics','Current Electricity'),
+        ('Show the Aa × Aa Punnett square.','Biology','Principles of Inheritance and Variation'),
+        ('Visualize bubble sort on [7,1,5,2] after every pass.','Computer Science','Algorithms'),
+    ])
+    def test_note_mode_preserves_graph_circuit_genetics_sorting_downloads_and_slider(monkeypatch,service,question,subject,chapter):
+        import streamlit as st
+        st.cache_resource.clear()
+        import classification,answer_generator,curriculum_rag
+        real=answer_generator.generate_answer_result;c=client();engine=Mock()
+        engine.classify.return_value=dict(subject=subject,chapter=chapter,difficulty='Moderate',confidence=.9,chapter_method='trained',difficulty_method='trained',warnings=[],timings={})
+        monkeypatch.setattr(classification,'load_models',lambda *_:object());monkeypatch.setattr(classification,'Classifier',lambda *_:engine)
+        monkeypatch.setattr(curriculum_rag,'get_retriever',lambda:service)
+        monkeypatch.setattr(answer_generator,'generate_answer_result',lambda *a,**kw:real(*a,client=c,**kw))
+        app=AppTest.from_file(str(APP)).run(timeout=30);app.checkbox(key='use_rag').check().run()
+        app.text_area[0].input(question).run();app.button(key='submit_question').click().run(timeout=60)
+        assert not app.exception and app.session_state['workflow_result']['answer']['status']=='ok'
+        assert app.session_state['workflow_result']['answer']['rag']['status']=='not_used_deterministic_reference'
+>       assert len(app.image)==1 and len(app.get('download_button'))==2
+E       AssertionError: assert (1 == 1 and 3 == 2)
+E        +  where 1 = len(ElementList(_list=[Image()]))
+E        +    where ElementList(_list=[Image()]) = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).image
+E        +  and   3 = len([DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_8ce734d6f68f4aff', label='Download visual PNG'), DownloadButton(key='visual_svg_8ce734d6f68f4aff', label='Download visual SVG')])
+E        +    where [DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_8ce734d6f68f4aff', label='Download visual PNG'), DownloadButton(key='visual_svg_8ce734d6f68f4aff', label='Download visual SVG')] = get('download_button')
+E        +      where get = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).get
+
+tests\test_curriculum_rag.py:281: AssertionError
+---------------------------- Captured stderr call -----------------------------
+2026-12-01 21:23:25.239 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:483 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_ test_note_mode_preserves_graph_circuit_genetics_sorting_downloads_and_slider[Draw the parallel circuit of 6 ohm and 3 ohm resistors across 12 V.-Physics-Current Electricity] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000002328C16E420>
+service = <rag_index.FixtureRetriever object at 0x0000023284F7A1E0>
+question = 'Draw the parallel circuit of 6 ohm and 3 ohm resistors across 12 V.'
+subject = 'Physics', chapter = 'Current Electricity'
+
+    @pytest.mark.parametrize('question,subject,chapter',[
+        ('Plot y=x^2-4 with roots and tangent at x=1.','Mathematics','Quadratic Equations'),
+        ('Draw the parallel circuit of 6 ohm and 3 ohm resistors across 12 V.','Physics','Current Electricity'),
+        ('Show the Aa × Aa Punnett square.','Biology','Principles of Inheritance and Variation'),
+        ('Visualize bubble sort on [7,1,5,2] after every pass.','Computer Science','Algorithms'),
+    ])
+    def test_note_mode_preserves_graph_circuit_genetics_sorting_downloads_and_slider(monkeypatch,service,question,subject,chapter):
+        import streamlit as st
+        st.cache_resource.clear()
+        import classification,answer_generator,curriculum_rag
+        real=answer_generator.generate_answer_result;c=client();engine=Mock()
+        engine.classify.return_value=dict(subject=subject,chapter=chapter,difficulty='Moderate',confidence=.9,chapter_method='trained',difficulty_method='trained',warnings=[],timings={})
+        monkeypatch.setattr(classification,'load_models',lambda *_:object());monkeypatch.setattr(classification,'Classifier',lambda *_:engine)
+        monkeypatch.setattr(curriculum_rag,'get_retriever',lambda:service)
+        monkeypatch.setattr(answer_generator,'generate_answer_result',lambda *a,**kw:real(*a,client=c,**kw))
+        app=AppTest.from_file(str(APP)).run(timeout=30);app.checkbox(key='use_rag').check().run()
+        app.text_area[0].input(question).run();app.button(key='submit_question').click().run(timeout=60)
+        assert not app.exception and app.session_state['workflow_result']['answer']['status']=='ok'
+        assert app.session_state['workflow_result']['answer']['rag']['status']=='not_used_deterministic_reference'
+>       assert len(app.image)==1 and len(app.get('download_button'))==2
+E       AssertionError: assert (1 == 1 and 3 == 2)
+E        +  where 1 = len(ElementList(_list=[Image()]))
+E        +    where ElementList(_list=[Image()]) = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).image
+E        +  and   3 = len([DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_64a61c0d1968d24d', label='Download visual PNG'), DownloadButton(key='visual_svg_64a61c0d1968d24d', label='Download visual SVG')])
+E        +    where [DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_64a61c0d1968d24d', label='Download visual PNG'), DownloadButton(key='visual_svg_64a61c0d1968d24d', label='Download visual SVG')] = get('download_button')
+E        +      where get = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).get
+
+tests\test_curriculum_rag.py:281: AssertionError
+---------------------------- Captured stderr call -----------------------------
+2026-12-01 21:23:30.921 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:483 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_ test_note_mode_preserves_graph_circuit_genetics_sorting_downloads_and_slider[Show the Aa \xd7 Aa Punnett square.-Biology-Principles of Inheritance and Variation] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000002328C1BE7E0>
+service = <rag_index.FixtureRetriever object at 0x0000023284F7A1E0>
+question = 'Show the Aa × Aa Punnett square.', subject = 'Biology'
+chapter = 'Principles of Inheritance and Variation'
+
+    @pytest.mark.parametrize('question,subject,chapter',[
+        ('Plot y=x^2-4 with roots and tangent at x=1.','Mathematics','Quadratic Equations'),
+        ('Draw the parallel circuit of 6 ohm and 3 ohm resistors across 12 V.','Physics','Current Electricity'),
+        ('Show the Aa × Aa Punnett square.','Biology','Principles of Inheritance and Variation'),
+        ('Visualize bubble sort on [7,1,5,2] after every pass.','Computer Science','Algorithms'),
+    ])
+    def test_note_mode_preserves_graph_circuit_genetics_sorting_downloads_and_slider(monkeypatch,service,question,subject,chapter):
+        import streamlit as st
+        st.cache_resource.clear()
+        import classification,answer_generator,curriculum_rag
+        real=answer_generator.generate_answer_result;c=client();engine=Mock()
+        engine.classify.return_value=dict(subject=subject,chapter=chapter,difficulty='Moderate',confidence=.9,chapter_method='trained',difficulty_method='trained',warnings=[],timings={})
+        monkeypatch.setattr(classification,'load_models',lambda *_:object());monkeypatch.setattr(classification,'Classifier',lambda *_:engine)
+        monkeypatch.setattr(curriculum_rag,'get_retriever',lambda:service)
+        monkeypatch.setattr(answer_generator,'generate_answer_result',lambda *a,**kw:real(*a,client=c,**kw))
+        app=AppTest.from_file(str(APP)).run(timeout=30);app.checkbox(key='use_rag').check().run()
+        app.text_area[0].input(question).run();app.button(key='submit_question').click().run(timeout=60)
+        assert not app.exception and app.session_state['workflow_result']['answer']['status']=='ok'
+        assert app.session_state['workflow_result']['answer']['rag']['status']=='not_used_deterministic_reference'
+>       assert len(app.image)==1 and len(app.get('download_button'))==2
+E       AssertionError: assert (1 == 1 and 3 == 2)
+E        +  where 1 = len(ElementList(_list=[Image()]))
+E        +    where ElementList(_list=[Image()]) = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).image
+E        +  and   3 = len([DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_46d484b5e4d9e9d9', label='Download visual PNG'), DownloadButton(key='visual_svg_46d484b5e4d9e9d9', label='Download visual SVG')])
+E        +    where [DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_46d484b5e4d9e9d9', label='Download visual PNG'), DownloadButton(key='visual_svg_46d484b5e4d9e9d9', label='Download visual SVG')] = get('download_button')
+E        +      where get = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).get
+
+tests\test_curriculum_rag.py:281: AssertionError
+---------------------------- Captured stderr call -----------------------------
+2026-12-01 21:23:34.151 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:483 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_ test_note_mode_preserves_graph_circuit_genetics_sorting_downloads_and_slider[Visualize bubble sort on [7,1,5,2] after every pass.-Computer Science-Algorithms] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000002328509D220>
+service = <rag_index.FixtureRetriever object at 0x0000023284F7A1E0>
+question = 'Visualize bubble sort on [7,1,5,2] after every pass.'
+subject = 'Computer Science', chapter = 'Algorithms'
+
+    @pytest.mark.parametrize('question,subject,chapter',[
+        ('Plot y=x^2-4 with roots and tangent at x=1.','Mathematics','Quadratic Equations'),
+        ('Draw the parallel circuit of 6 ohm and 3 ohm resistors across 12 V.','Physics','Current Electricity'),
+        ('Show the Aa × Aa Punnett square.','Biology','Principles of Inheritance and Variation'),
+        ('Visualize bubble sort on [7,1,5,2] after every pass.','Computer Science','Algorithms'),
+    ])
+    def test_note_mode_preserves_graph_circuit_genetics_sorting_downloads_and_slider(monkeypatch,service,question,subject,chapter):
+        import streamlit as st
+        st.cache_resource.clear()
+        import classification,answer_generator,curriculum_rag
+        real=answer_generator.generate_answer_result;c=client();engine=Mock()
+        engine.classify.return_value=dict(subject=subject,chapter=chapter,difficulty='Moderate',confidence=.9,chapter_method='trained',difficulty_method='trained',warnings=[],timings={})
+        monkeypatch.setattr(classification,'load_models',lambda *_:object());monkeypatch.setattr(classification,'Classifier',lambda *_:engine)
+        monkeypatch.setattr(curriculum_rag,'get_retriever',lambda:service)
+        monkeypatch.setattr(answer_generator,'generate_answer_result',lambda *a,**kw:real(*a,client=c,**kw))
+        app=AppTest.from_file(str(APP)).run(timeout=30);app.checkbox(key='use_rag').check().run()
+        app.text_area[0].input(question).run();app.button(key='submit_question').click().run(timeout=60)
+        assert not app.exception and app.session_state['workflow_result']['answer']['status']=='ok'
+        assert app.session_state['workflow_result']['answer']['rag']['status']=='not_used_deterministic_reference'
+>       assert len(app.image)==1 and len(app.get('download_button'))==2
+E       AssertionError: assert (1 == 1 and 3 == 2)
+E        +  where 1 = len(ElementList(_list=[Image()]))
+E        +    where ElementList(_list=[Image()]) = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).image
+E        +  and   3 = len([DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_16e7aa02f42b85d4', label='Download visual PNG'), DownloadButton(key='visual_svg_16e7aa02f42b85d4', label='Download visual SVG')])
+E        +    where [DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_16e7aa02f42b85d4', label='Download visual PNG'), DownloadButton(key='visual_svg_16e7aa02f42b85d4', label='Download visual SVG')] = get('download_button')
+E        +      where get = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).get
+
+tests\test_curriculum_rag.py:281: AssertionError
+---------------------------- Captured stderr call -----------------------------
+2026-12-01 21:23:39.001 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:483 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+____ test_actual_student_typed_commands_preserve_answer_zoom_and_downloads ____
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000232AFD4CDD0>
+
+    def test_actual_student_typed_commands_preserve_answer_zoom_and_downloads(monkeypatch):
+        from pathlib import Path
+        from streamlit.testing.v1 import AppTest
+        import streamlit as st
+        import classification,answer_generator
+        from visual_learning import visual_interaction_ui as shared_ui
+        from visual_learning.visual_elements import build_context
+        st.cache_resource.clear()
+        engine=Mock();engine.classify.return_value=dict(subject='Biology',chapter='Body Fluids and Circulation',difficulty='Easy',
+            confidence=.9,chapter_method='test',difficulty_method='test',warnings=[],timings={})
+        monkeypatch.setattr(classification,'load_models',lambda *_:object())
+        monkeypatch.setattr(classification,'Classifier',lambda *_:engine)
+        real=answer_generator.generate_answer_result;client=Mock()
+        client.generate.side_effect=AssertionError('No model calls needed for command reruns')
+        monkeypatch.setattr(answer_generator,'generate_answer_result',lambda *a,**kw:real(*a,client=client,**kw))
+        monkeypatch.setattr(ui,'readiness',lambda:(False,'Voice transcription unavailable: test has no local model.'))
+        monkeypatch.setattr(shared_ui,'readiness',lambda:(False,'Voice transcription unavailable: test has no local model.'))
+        app=AppTest.from_file(str(Path(__file__).resolve().parents[1]/'01_educational_models/src/unified_classifier_app.py')).run(timeout=30)
+        question='Draw the human heart.'
+        app.text_area(key='question_input').input(question).run()
+        app.button(key='submit_question').click().run(timeout=30)
+        assert not app.exception and app.get('audio_input')
+        assert app.get('audio_input')[0].proto.disabled
+        selection=next(v for v in app.multiselect if v.label.startswith('Highlight visual'))
+        selection_key=selection.key
+        context=build_context(build_visual(question).spec)
+        identifiers={e.name:e.id for e in context.elements}
+        original=deepcopy(app.session_state['workflow_result'])
+        zoom_key=next(v for v in app.slider if v.label=='Diagram zoom (%)').key
+        app.slider(key=zoom_key).set_value(175).run(timeout=30)
+        def command(text,expected):
+            next(v for v in app.text_input if v.label=='Typed visual command').input(text).run()
+            next(v for v in app.button if v.label=='Apply visual command').click().run(timeout=30)
+            assert not app.exception
+            assert app.multiselect(key=selection_key).value==[identifiers[name] for name in expected]
+            assert app.slider(key=zoom_key).value==175
+            assert app.text_area(key='question_input').value==question
+            assert app.session_state['workflow_result']==original
+            assert len(app.get('download_button'))==2
+>       command('Highlight the bicuspid valve.',['Mitral valve'])
+
+tests\test_anatomy_voice_ui.py:118: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+text = 'Highlight the bicuspid valve.', expected = ['Mitral valve']
+
+    def command(text,expected):
+        next(v for v in app.text_input if v.label=='Typed visual command').input(text).run()
+        next(v for v in app.button if v.label=='Apply visual command').click().run(timeout=30)
+        assert not app.exception
+        assert app.multiselect(key=selection_key).value==[identifiers[name] for name in expected]
+        assert app.slider(key=zoom_key).value==175
+        assert app.text_area(key='question_input').value==question
+        assert app.session_state['workflow_result']==original
+>       assert len(app.get('download_button'))==2
+E       AssertionError: assert 3 == 2
+E        +  where 3 = len([DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_5956fecaf9fbcd79', label='Download visual PNG'), DownloadButton(key='visual_svg_5956fecaf9fbcd79', label='Download visual SVG')])
+E        +    where [DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_5956fecaf9fbcd79', label='Download visual PNG'), DownloadButton(key='visual_svg_5956fecaf9fbcd79', label='Download visual SVG')] = get('download_button')
+E        +      where get = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).get
+
+tests\test_anatomy_voice_ui.py:117: AssertionError
+---------------------------- Captured stderr call -----------------------------
+2026-12-01 21:24:02.662 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:483 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_ test_student_workflow_selection_clear_and_downloads[Draw a ray diagram of image formation through a convex lens with the object beyond 2F.-Image] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000232AF74E5A0>
+question = 'Draw a ray diagram of image formation through a convex lens with the object beyond 2F.'
+element = 'Image'
+
+    @pytest.mark.parametrize('question,element',[(FAILURE,'Image'),('Show the human brain and highlight the thalamus.','Thalamus'),('Show the plant cell and highlight the chloroplast.','Chloroplast')])
+    def test_student_workflow_selection_clear_and_downloads(monkeypatch,question,element):
+     from pathlib import Path
+     import classification,answer_generator
+     from streamlit.testing.v1 import AppTest
+     import streamlit as st
+     st.cache_resource.clear()
+     engine=Mock();engine.classify.return_value=dict(subject='Physics' if 'lens' in question else 'Biology',chapter='Ray Optics' if 'lens' in question else 'Neural Control and Coordination',difficulty='Moderate',confidence=.9,chapter_method='test',difficulty_method='test',warnings=[],timings={})
+     monkeypatch.setattr(classification,'load_models',lambda *_:object());monkeypatch.setattr(classification,'Classifier',lambda *_:engine)
+     real=answer_generator.generate_answer_result;client=Mock();client.generate.side_effect=AssertionError('Selections must not regenerate the model answer')
+     monkeypatch.setattr(answer_generator,'generate_answer_result',lambda *a,**kw:real(*a,client=client,**kw))
+     appfile=Path(answer_generator.__file__).with_name('unified_classifier_app.py')
+     app=AppTest.from_file(str(appfile)).run(timeout=60)
+     app.text_area(key='question_input').input(question).run();app.button(key='submit_question').click().run(timeout=60)
+>    assert not app.exception and app.image and len(app.get('download_button'))==2
+E    AssertionError: assert (not ElementList() and ElementList(_list=[Image()]) and 3 == 2)
+E     +  where ElementList() = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).exception
+E     +  and   ElementList(_list=[Image()]) = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).image
+E     +  and   3 = len([DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_25ea3d1fe5e50064', label='Download visual PNG'), DownloadButton(key='visual_svg_25ea3d1fe5e50064', label='Download visual SVG')])
+E     +    where [DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_25ea3d1fe5e50064', label='Download visual PNG'), DownloadButton(key='visual_svg_25ea3d1fe5e50064', label='Download visual SVG')] = get('download_button')
+E     +      where get = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).get
+
+tests\test_anatomy_ray_optics.py:171: AssertionError
+---------------------------- Captured stderr call -----------------------------
+2026-12-01 21:25:55.258 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:483 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_ test_student_workflow_selection_clear_and_downloads[Show the human brain and highlight the thalamus.-Thalamus] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000232B4931D30>
+question = 'Show the human brain and highlight the thalamus.'
+element = 'Thalamus'
+
+    @pytest.mark.parametrize('question,element',[(FAILURE,'Image'),('Show the human brain and highlight the thalamus.','Thalamus'),('Show the plant cell and highlight the chloroplast.','Chloroplast')])
+    def test_student_workflow_selection_clear_and_downloads(monkeypatch,question,element):
+     from pathlib import Path
+     import classification,answer_generator
+     from streamlit.testing.v1 import AppTest
+     import streamlit as st
+     st.cache_resource.clear()
+     engine=Mock();engine.classify.return_value=dict(subject='Physics' if 'lens' in question else 'Biology',chapter='Ray Optics' if 'lens' in question else 'Neural Control and Coordination',difficulty='Moderate',confidence=.9,chapter_method='test',difficulty_method='test',warnings=[],timings={})
+     monkeypatch.setattr(classification,'load_models',lambda *_:object());monkeypatch.setattr(classification,'Classifier',lambda *_:engine)
+     real=answer_generator.generate_answer_result;client=Mock();client.generate.side_effect=AssertionError('Selections must not regenerate the model answer')
+     monkeypatch.setattr(answer_generator,'generate_answer_result',lambda *a,**kw:real(*a,client=client,**kw))
+     appfile=Path(answer_generator.__file__).with_name('unified_classifier_app.py')
+     app=AppTest.from_file(str(appfile)).run(timeout=60)
+     app.text_area(key='question_input').input(question).run();app.button(key='submit_question').click().run(timeout=60)
+>    assert not app.exception and app.image and len(app.get('download_button'))==2
+E    AssertionError: assert (not ElementList() and ElementList(_list=[Image()]) and 3 == 2)
+E     +  where ElementList() = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).exception
+E     +  and   ElementList(_list=[Image()]) = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).image
+E     +  and   3 = len([DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_6654fbe1746d05b9', label='Download visual PNG'), DownloadButton(key='visual_svg_6654fbe1746d05b9', label='Download visual SVG')])
+E     +    where [DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_6654fbe1746d05b9', label='Download visual PNG'), DownloadButton(key='visual_svg_6654fbe1746d05b9', label='Download visual SVG')] = get('download_button')
+E     +      where get = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).get
+
+tests\test_anatomy_ray_optics.py:171: AssertionError
+---------------------------- Captured stderr call -----------------------------
+2026-12-01 21:25:56.929 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:483 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_ test_student_workflow_selection_clear_and_downloads[Show the plant cell and highlight the chloroplast.-Chloroplast] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000232B4995970>
+question = 'Show the plant cell and highlight the chloroplast.'
+element = 'Chloroplast'
+
+    @pytest.mark.parametrize('question,element',[(FAILURE,'Image'),('Show the human brain and highlight the thalamus.','Thalamus'),('Show the plant cell and highlight the chloroplast.','Chloroplast')])
+    def test_student_workflow_selection_clear_and_downloads(monkeypatch,question,element):
+     from pathlib import Path
+     import classification,answer_generator
+     from streamlit.testing.v1 import AppTest
+     import streamlit as st
+     st.cache_resource.clear()
+     engine=Mock();engine.classify.return_value=dict(subject='Physics' if 'lens' in question else 'Biology',chapter='Ray Optics' if 'lens' in question else 'Neural Control and Coordination',difficulty='Moderate',confidence=.9,chapter_method='test',difficulty_method='test',warnings=[],timings={})
+     monkeypatch.setattr(classification,'load_models',lambda *_:object());monkeypatch.setattr(classification,'Classifier',lambda *_:engine)
+     real=answer_generator.generate_answer_result;client=Mock();client.generate.side_effect=AssertionError('Selections must not regenerate the model answer')
+     monkeypatch.setattr(answer_generator,'generate_answer_result',lambda *a,**kw:real(*a,client=client,**kw))
+     appfile=Path(answer_generator.__file__).with_name('unified_classifier_app.py')
+     app=AppTest.from_file(str(appfile)).run(timeout=60)
+     app.text_area(key='question_input').input(question).run();app.button(key='submit_question').click().run(timeout=60)
+>    assert not app.exception and app.image and len(app.get('download_button'))==2
+E    AssertionError: assert (not ElementList() and ElementList(_list=[Image()]) and 3 == 2)
+E     +  where ElementList() = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).exception
+E     +  and   ElementList(_list=[Image()]) = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).image
+E     +  and   3 = len([DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_66106690c3e72a02', label='Download visual PNG'), DownloadButton(key='visual_svg_66106690c3e72a02', label='Download visual SVG')])
+E     +    where [DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_66106690c3e72a02', label='Download visual PNG'), DownloadButton(key='visual_svg_66106690c3e72a02', label='Download visual SVG')] = get('download_button')
+E     +      where get = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).get
+
+tests\test_anatomy_ray_optics.py:171: AssertionError
+---------------------------- Captured stderr call -----------------------------
+2026-12-01 21:26:00.399 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:483 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_ test_actual_student_teaching_sections_and_dynamic_notes[Draw the human heart and highlight the aortic valve.-labels0] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000232AF6AA1E0>
+question = 'Draw the human heart and highlight the aortic valve.'
+labels = ['Aortic valve']
+
+    @pytest.mark.parametrize('question,labels',[
+     ('Draw the human heart and highlight the aortic valve.',['Aortic valve']),
+     ('Draw the human heart and highlight the mitral valve and aortic valve.',['Mitral valve','Aortic valve'])])
+    def test_actual_student_teaching_sections_and_dynamic_notes(monkeypatch,question,labels):
+        from pathlib import Path
+        from streamlit.testing.v1 import AppTest
+        import streamlit as st
+        st.cache_resource.clear()
+        import classification,answer_generator
+        engine=Mock();engine.classify.return_value=dict(subject='Biology',chapter='Body Fluids and Circulation',difficulty='Easy',
+            confidence=.9,chapter_method='test',difficulty_method='test',warnings=[],timings={})
+        monkeypatch.setattr(classification,'load_models',lambda *_:object())
+        monkeypatch.setattr(classification,'Classifier',lambda *_:engine)
+        real=answer_generator.generate_answer_result;client=Mock()
+        client.generate.side_effect=AssertionError('No model call for the supported reference')
+        monkeypatch.setattr(answer_generator,'generate_answer_result',lambda *a,**kw:real(*a,client=client,**kw))
+        path=Path(__file__).resolve().parents[1]/'01_educational_models/src/unified_classifier_app.py'
+        app=AppTest.from_file(str(path)).run(timeout=30)
+        app.text_area(key='question_input').input(question).run()
+        app.button(key='submit_question').click().run(timeout=30)
+        assert not app.exception
+        text='\n'.join(x.value for x in app.markdown)
+        for name in ['Chambers','Valves','Blood vessels','Blood circulation']:
+            assert '**'+name+'**' in text
+        assert 'muscular pump' in text and 'left ventricle into the aorta' in text
+        from visual_learning.visual_elements import build_context
+        from visual_learning import build_visual
+        ids={e.name:e.id for e in build_context(build_visual(question).spec).elements}
+        selected=next(x for x in app.multiselect if x.label.startswith('Highlight visual'))
+        assert set(selected.value)=={ids[name] for name in labels}
+        selected.set_value([ids['Mitral valve'],ids['Aortic valve']]).run(timeout=30)
+>       assert not app.exception and len(app.get('download_button'))==2
+E       AssertionError: assert (not ElementList() and 3 == 2)
+E        +  where ElementList() = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).exception
+E        +  and   3 = len([DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_db0f798248fb1c1b', label='Download visual PNG'), DownloadButton(key='visual_svg_db0f798248fb1c1b', label='Download visual SVG')])
+E        +    where [DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_db0f798248fb1c1b', label='Download visual PNG'), DownloadButton(key='visual_svg_db0f798248fb1c1b', label='Download visual SVG')] = get('download_button')
+E        +      where get = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).get
+
+tests\test_anatomy_teaching.py:184: AssertionError
+---------------------------- Captured stderr call -----------------------------
+2026-12-01 21:26:09.035 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:483 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_ test_actual_student_teaching_sections_and_dynamic_notes[Draw the human heart and highlight the mitral valve and aortic valve.-labels1] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000002328C3E8800>
+question = 'Draw the human heart and highlight the mitral valve and aortic valve.'
+labels = ['Mitral valve', 'Aortic valve']
+
+    @pytest.mark.parametrize('question,labels',[
+     ('Draw the human heart and highlight the aortic valve.',['Aortic valve']),
+     ('Draw the human heart and highlight the mitral valve and aortic valve.',['Mitral valve','Aortic valve'])])
+    def test_actual_student_teaching_sections_and_dynamic_notes(monkeypatch,question,labels):
+        from pathlib import Path
+        from streamlit.testing.v1 import AppTest
+        import streamlit as st
+        st.cache_resource.clear()
+        import classification,answer_generator
+        engine=Mock();engine.classify.return_value=dict(subject='Biology',chapter='Body Fluids and Circulation',difficulty='Easy',
+            confidence=.9,chapter_method='test',difficulty_method='test',warnings=[],timings={})
+        monkeypatch.setattr(classification,'load_models',lambda *_:object())
+        monkeypatch.setattr(classification,'Classifier',lambda *_:engine)
+        real=answer_generator.generate_answer_result;client=Mock()
+        client.generate.side_effect=AssertionError('No model call for the supported reference')
+        monkeypatch.setattr(answer_generator,'generate_answer_result',lambda *a,**kw:real(*a,client=client,**kw))
+        path=Path(__file__).resolve().parents[1]/'01_educational_models/src/unified_classifier_app.py'
+        app=AppTest.from_file(str(path)).run(timeout=30)
+        app.text_area(key='question_input').input(question).run()
+        app.button(key='submit_question').click().run(timeout=30)
+        assert not app.exception
+        text='\n'.join(x.value for x in app.markdown)
+        for name in ['Chambers','Valves','Blood vessels','Blood circulation']:
+            assert '**'+name+'**' in text
+        assert 'muscular pump' in text and 'left ventricle into the aorta' in text
+        from visual_learning.visual_elements import build_context
+        from visual_learning import build_visual
+        ids={e.name:e.id for e in build_context(build_visual(question).spec).elements}
+        selected=next(x for x in app.multiselect if x.label.startswith('Highlight visual'))
+        assert set(selected.value)=={ids[name] for name in labels}
+        selected.set_value([ids['Mitral valve'],ids['Aortic valve']]).run(timeout=30)
+>       assert not app.exception and len(app.get('download_button'))==2
+E       AssertionError: assert (not ElementList() and 3 == 2)
+E        +  where ElementList() = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).exception
+E        +  and   3 = len([DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_dd3c433eff3ab037', label='Download visual PNG'), DownloadButton(key='visual_svg_dd3c433eff3ab037', label='Download visual SVG')])
+E        +    where [DownloadButton(key='bm_download_answer', label='Save explanation (.md)'), DownloadButton(key='visual_png_dd3c433eff3ab037', label='Download visual PNG'), DownloadButton(key='visual_svg_dd3c433eff3ab037', label='Download visual SVG')] = get('download_button')
+E        +      where get = AppTest(\n    _script_path='C:\\Users\\vansh\\Documents\\Codex\\robovaani-model-research\\01_educational_models\\src\\u...k(\n            type='event',\n            children={\n                0: UnknownElement()\n            }\n        )\n    }\n).get
+
+tests\test_anatomy_teaching.py:184: AssertionError
+---------------------------- Captured stderr call -----------------------------
+2026-12-01 21:26:14.492 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:483 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+=========================== short test summary info ===========================
+FAILED tests/test_visual_learning.py::test_streamlit_visual_display_frame_controls_and_downloads
+FAILED tests/test_organic_visuals.py::test_student_streamlit_runs_original_answer_workflow_and_downloads[Draw the molecular structure of ethanol and highlight its alcohol group.]
+FAILED tests/test_organic_visuals.py::test_student_streamlit_runs_original_answer_workflow_and_downloads[Show ethanoic acid and ethanol esterification.]
+FAILED tests/test_organic_visuals.py::test_student_streamlit_runs_original_answer_workflow_and_downloads[Show mole ratios for 2H2 + O2 -> 2H2O.]
+FAILED tests/test_organic_visuals.py::test_student_streamlit_runs_original_answer_workflow_and_downloads[Show the balanced chemical equation 2H2 + O2 -> 2H2O.]
+FAILED tests/test_multimodal.py::test_student_multimodal_controls_render - As...
+FAILED tests/test_curriculum_rag.py::test_note_mode_preserves_graph_circuit_genetics_sorting_downloads_and_slider[Plot y=x^2-4 with roots and tangent at x=1.-Mathematics-Quadratic Equations]
+FAILED tests/test_curriculum_rag.py::test_note_mode_preserves_graph_circuit_genetics_sorting_downloads_and_slider[Draw the parallel circuit of 6 ohm and 3 ohm resistors across 12 V.-Physics-Current Electricity]
+FAILED tests/test_curriculum_rag.py::test_note_mode_preserves_graph_circuit_genetics_sorting_downloads_and_slider[Show the Aa \xd7 Aa Punnett square.-Biology-Principles of Inheritance and Variation]
+FAILED tests/test_curriculum_rag.py::test_note_mode_preserves_graph_circuit_genetics_sorting_downloads_and_slider[Visualize bubble sort on [7,1,5,2] after every pass.-Computer Science-Algorithms]
+FAILED tests/test_anatomy_voice_ui.py::test_actual_student_typed_commands_preserve_answer_zoom_and_downloads
+FAILED tests/test_anatomy_ray_optics.py::test_student_workflow_selection_clear_and_downloads[Draw a ray diagram of image formation through a convex lens with the object beyond 2F.-Image]
+FAILED tests/test_anatomy_ray_optics.py::test_student_workflow_selection_clear_and_downloads[Show the human brain and highlight the thalamus.-Thalamus]
+FAILED tests/test_anatomy_ray_optics.py::test_student_workflow_selection_clear_and_downloads[Show the plant cell and highlight the chloroplast.-Chloroplast]
+FAILED tests/test_anatomy_teaching.py::test_actual_student_teaching_sections_and_dynamic_notes[Draw the human heart and highlight the aortic valve.-labels0]
+FAILED tests/test_anatomy_teaching.py::test_actual_student_teaching_sections_and_dynamic_notes[Draw the human heart and highlight the mitral valve and aortic valve.-labels1]
+16 failed, 816 passed in 294.48s (0:04:54)

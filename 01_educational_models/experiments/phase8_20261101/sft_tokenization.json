@@ -1,0 +1,15 @@
+{
+  "usable_tokenized_examples": {
+    "train": 5884,
+    "validation": 1441
+  },
+  "excluded": {
+    "train": {
+      "Overlength example excluded rather than silently truncating its reasoning.": 6
+    },
+    "validation": {}
+  },
+  "seconds": 13.989793199929409,
+  "loss": "Assistant response only. System/user/padding masked. Overlength rows excluded, never truncated.",
+  "weights_loaded": false
+}

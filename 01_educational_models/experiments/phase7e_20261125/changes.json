@@ -1,0 +1,112 @@
+[
+  {
+    "path": "01_educational_models/src/visual_learning/interaction_types.py",
+    "before": null,
+    "after": "f146589ae85a78b136cc4add2cc6bd0aef407356fb56e65479f149214b0cd45b"
+  },
+  {
+    "path": "01_educational_models/src/visual_learning/visual_commands.py",
+    "before": null,
+    "after": "65a109dc572d93d548e19f3494277f678032cf3412ac09e9cb3b437027a83c24"
+  },
+  {
+    "path": "01_educational_models/src/visual_learning/visual_geometry.py",
+    "before": null,
+    "after": "caaf064e60a85bbcbf9bc61aa248b54ceb1a1270d20bc1848225e9eba39377c7"
+  },
+  {
+    "path": "01_educational_models/src/visual_learning/visual_elements.py",
+    "before": null,
+    "after": "bf41d39bfa79284a36bf315fc2204d4faf6dc6d033bce6e61c0e78c4f512adcb"
+  },
+  {
+    "path": "01_educational_models/src/visual_learning/visual_speech.py",
+    "before": null,
+    "after": "863482b3905098a4dae63f2b53f49de2a7b6be68549b54c7e61824eb763dd698"
+  },
+  {
+    "path": "01_educational_models/src/visual_learning/visual_interaction_ui.py",
+    "before": null,
+    "after": "b4d0892dbb9669351ac03d2a29c380549527f72c535991cfe1734c105c7d2a2f"
+  },
+  {
+    "path": "01_educational_models/src/visual_learning/interaction_rendering.py",
+    "before": null,
+    "after": "799c69f2f49f0cd0d25bc3c23c1a77922501b8986003140df70d18e816938b6d"
+  },
+  {
+    "path": "01_educational_models/src/visual_learning/rendering.py",
+    "before": "a69f8af09f7e37936277cab9ca584820d7bf54ba4d2f92cda48b7c34e1c75752",
+    "after": "5df1aa1705fc48625d895cc3925ad11a407e6418788a54562de1d83fa525586a"
+  },
+  {
+    "path": "01_educational_models/src/visual_learning/organic_rendering.py",
+    "before": "349bd88230f67f6b1077f679ca27e08a1acda8d6543dde52a5da197fbcb3cbd0",
+    "after": "6a5d2926332a9e96ee31eca9601ec41d57f3fd643c51b2e18c1b2395878ed56d"
+  },
+  {
+    "path": "01_educational_models/src/visual_learning/anatomy_rendering.py",
+    "before": "946f79eac4a6927d4555155ef3ef8fb191e6e8ecdccf561681d49725f3a46c46",
+    "after": "ffe45ea11aa3432c592fd01cd22c2c7df06f830edfac57608a558fb799093437"
+  },
+  {
+    "path": "01_educational_models/src/visual_learning/detailed_anatomy.py",
+    "before": "e1bb80cc83ab592d21bbf7ed851f95c38092bf3ba253a79812487c696da19a69",
+    "after": "223a3aeaa8d376a4b6a275db7d9dc20d14de0fdfdc97da8a36591e03b57695e1"
+  },
+  {
+    "path": "01_educational_models/src/visual_learning/streamlit_ui.py",
+    "before": "5e3a46041c2ea7cd222f9265a2bf699e36f151d0c1cac9094f392738faf1e829",
+    "after": "1ad0fee475c109e1d57f597b07b2fa9bf19fb93b6fac80d4ea6e188a1e60975a"
+  },
+  {
+    "path": "01_educational_models/src/visual_learning/anatomy_commands.py",
+    "before": "f501f72edce66da614c373d1c0a7832add5a35c84c3e7548ff8bb9fced76fa09",
+    "after": "bc80a133e6a0690b24333850e3621b8ed5d3cac38090d8739da9f9d89f77b91f"
+  },
+  {
+    "path": "01_educational_models/src/visual_learning/engine.py",
+    "before": "c8db8b3394f54e8a56630432c53914d50b065eddfd9835741244a31140735cda",
+    "after": "f798a36fcdaf7a8e796ab921baefcc1602e78cf085e9a312822d7def28e8880d"
+  },
+  {
+    "path": "01_educational_models/src/visual_learning/maths.py",
+    "before": "cf927993cd8151e8c766ee0cdb62d5b1573a9c553ffad880308fd428d72911ec",
+    "after": "5a49c47021fe827bfbd1c9ef8f0b67ea7e8571c50cdaf3803a46e29dad4b29bf"
+  },
+  {
+    "path": "01_educational_models/src/multimodal_ui.py",
+    "before": "f8914748a214eed23a138ecac4e67222130dc533242c9c3f534ef57ff3611de7",
+    "after": "7376df4d747349ca933222f833c627a621c52407829c99afc309f167adaf7691"
+  },
+  {
+    "path": "tests/test_anatomy_voice_ui.py",
+    "before": "251cefad96360193dfc164936f144fb383fd79569f155e88a7ac0b89dd744d0e",
+    "after": "dbbe3489d2b96d0d5cff1396b6d0dbb0ad187b8f257cb848e07bb1f9b48ec8aa"
+  },
+  {
+    "path": "tests/test_anatomy_teaching.py",
+    "before": "eda5772ed01ea480064fadfc05c954fe5e4b4080ffd319f6e428529a2477a785",
+    "after": "8ac80d42f31c22bc401ee4aa53fa5e10aaac47c05e525ff45af1fd63cae43f68"
+  },
+  {
+    "path": "tests/test_detailed_anatomy.py",
+    "before": "843d545de8da5cc14dc080fe2ebe1260f13f916cb21e92b6e3c7877e08c17466",
+    "after": "2a32392d7c5ce6e173d0bc184a68f25ba8d0146078e9e8da1a4751ba33dd8c05"
+  },
+  {
+    "path": "tests/test_universal_visual_commands.py",
+    "before": null,
+    "after": "9a6e3e76c736cf0727d3464fa47b756b297ba62893a945e8ca83e7ec0be0a0e5"
+  },
+  {
+    "path": "tests/test_universal_visual_rendering.py",
+    "before": null,
+    "after": "4ace653558c309f5e89b1f0f5310a431cd6ce7434ad93eb23d1e4987f09f2df3"
+  },
+  {
+    "path": "tests/test_universal_visual_ui.py",
+    "before": null,
+    "after": "9c61794007bb8a7bd7a667206d48079acdf202d596719bc14dccaf68d1e1cd85"
+  }
+]

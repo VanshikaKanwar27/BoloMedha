@@ -1,0 +1,79 @@
+{
+  "assets": [
+    {
+      "name": "ambiguous_pressure",
+      "png_dimensions": [
+        1260,
+        770
+      ],
+      "png_bytes": 36635,
+      "svg_bytes": 38592,
+      "svg_valid": true
+    },
+    {
+      "name": "biology",
+      "png_dimensions": [
+        1260,
+        770
+      ],
+      "png_bytes": 52945,
+      "svg_bytes": 47696,
+      "svg_valid": true
+    },
+    {
+      "name": "chemistry",
+      "png_dimensions": [
+        1260,
+        770
+      ],
+      "png_bytes": 63944,
+      "svg_bytes": 52429,
+      "svg_valid": true
+    },
+    {
+      "name": "compression",
+      "png_dimensions": [
+        1260,
+        770
+      ],
+      "png_bytes": 36635,
+      "svg_bytes": 38592,
+      "svg_valid": true
+    },
+    {
+      "name": "computing",
+      "png_dimensions": [
+        1260,
+        770
+      ],
+      "png_bytes": 27423,
+      "svg_bytes": 33067,
+      "svg_valid": true
+    },
+    {
+      "name": "math",
+      "png_dimensions": [
+        1260,
+        770
+      ],
+      "png_bytes": 60130,
+      "svg_bytes": 42326,
+      "svg_valid": true
+    },
+    {
+      "name": "physics",
+      "png_dimensions": [
+        1260,
+        770
+      ],
+      "png_bytes": 35682,
+      "svg_bytes": 37332,
+      "svg_valid": true
+    }
+  ],
+  "actual_annotation_database": {
+    "events": 0,
+    "approved": 0,
+    "reviewers": 0
+  }
+}

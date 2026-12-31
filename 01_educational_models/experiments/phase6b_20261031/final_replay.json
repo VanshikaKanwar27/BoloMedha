@@ -1,0 +1,105 @@
+{
+  "source_sha256": "2c34052bb07fdfb4d1c3fdcbaeca81e2399ab6b147b308fc119db437b137075a",
+  "rows": [
+    {
+      "id": "genetics",
+      "before_status": "ok",
+      "before_verification": {
+        "status": "passed_limited",
+        "checks_applied": [
+          "monohybrid",
+          "validated visual facts"
+        ],
+        "issues": [],
+        "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+      },
+      "after_status": "ok",
+      "after_verification": {
+        "status": "passed_limited",
+        "checks_applied": [
+          "monohybrid",
+          "validated visual facts"
+        ],
+        "issues": [],
+        "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+      },
+      "after_final": "Computed results for every requested output:\n\n**Genotype ratio:**\n\nTT:Tt:tt = 1:2:1\n\n**Phenotype ratio under complete dominance:**\n\nDominant:recessive = 3:1, assuming complete dominance.\n\n**Recessive offspring probability:**\n\nRecessive offspring (tt): 25%.\n\n**Punnett square:**\n\n| | T | t |\n|---|---|---|\n| T | TT | Tt |\n| t | Tt | tt |",
+      "mock_calls": 1,
+      "real_ollama_calls": 0
+    },
+    {
+      "id": "equilibrium",
+      "before_status": "ok",
+      "before_verification": {
+        "status": "passed_limited",
+        "checks_applied": [
+          "concepts"
+        ],
+        "issues": [],
+        "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+      },
+      "after_status": "uncertain",
+      "after_verification": {
+        "status": "failed",
+        "checks_applied": [
+          "concepts"
+        ],
+        "issues": [
+          {
+            "code": "equilibrium_conditions",
+            "message": "A total-pressure change alone does not identify reactant partial-pressure changes. Specify compression/expansion or inert gas and its constraint. State a conditional assumption or request clarification; do not certify an unconditional shift/no-shift."
+          }
+        ],
+        "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+      },
+      "after_final": "Increasing pressure does not change the equilibrium position or the equilibrium constant K for the reaction N₂(g) + 3H₂(g) ⇌ 2NH₃(g) at a constant temperature. The equilibrium position remains unchanged because the number of moles of gas is not altered.\n\n**Effect of the specified pressure/volume change on equilibrium position:**\n\nThe equilibrium position does not shift.\n\n**Effect on K at the stated temperature:**\n\nThe equilibrium constant K does not change.",
+      "mock_calls": 2,
+      "real_ollama_calls": 0
+    },
+    {
+      "id": "sql",
+      "before_status": "uncertain",
+      "before_verification": {
+        "status": "failed",
+        "checks_applied": [
+          "sql"
+        ],
+        "issues": [
+          {
+            "code": "sql_code_format",
+            "message": "Put the runnable final SQL query in a fenced sql code block. End the statement with a semicolon, not an English sentence period. Keep explanation and punctuation outside code."
+          },
+          {
+            "code": "sql_missing",
+            "message": "Preserve one complete SQL query in the final answer."
+          }
+        ],
+        "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+      },
+      "after_status": "ok",
+      "after_verification": {
+        "status": "passed_limited",
+        "checks_applied": [
+          "sql"
+        ],
+        "issues": [],
+        "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+      },
+      "after_final": "```sql\nSELECT department, AVG(salary) AS avg_salary\nFROM employees\nGROUP BY department\nHAVING COUNT(department) > 3\nORDER BY avg_salary DESC;\n```",
+      "mock_calls": 1,
+      "real_ollama_calls": 0
+    }
+  ],
+  "source_hashes": {
+    "answer_generator.py": "cfa71db933c97fd5735e0b0d8e0d44a9ff27dd36d2dd2a0317cf749eb015a9a7",
+    "answer_reliability.py": "831748e115be87e530d66eb3be87d716c4425fe5aa761e68b55399ae4f11b9fd",
+    "answer_verification.py": "36597fc9540984682a4374a513d7b1bbc25029db284c2c23f39d7211f6f8dbc0",
+    "annotation_readiness.py": "eea8ee9d71aaa1c0facaf0e74a62aff6081ae0b5b5698a89461ba18d27346199",
+    "gas_equilibrium.py": "b2e64660f23a8b3e2e862fbf4ec7f8f7170d547571d00be9221ecb8e935880b8",
+    "sql_verification.py": "a5412dca051af8bb0a4e98a9427fe9b76b64372e8369eec50066bc6cebcd9d65",
+    "solution_presentation.py": "a01b86723a4629e59f715aa36c0b7b119d2fc0f3a500e68779ab914aa33b21a9",
+    "ui_components.py": "d0f2fdf63bbecf59e54a91a17e98b97b526fecf3903f1c02d8626de14ad2717d",
+    "workflow.py": "e6dd55a84e36daf679629d4ab7acefbf2ed2306441d564cefb33f9d25c32da4f"
+  },
+  "qualification": "Cached generation replay only, no new gold labels or population accuracy estimate."
+}

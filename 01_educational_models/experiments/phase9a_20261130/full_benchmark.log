@@ -1,0 +1,137 @@
+Loading weights:   0%|          | 0/104 [00:00<?, ?it/s]Loading weights:  21%|██        | 22/104 [00:00<00:00, 217.29it/s]Loading weights:  42%|████▏     | 44/104 [00:00<00:00, 167.57it/s]Loading weights: 100%|██████████| 104/104 [00:00<00:00, 405.36it/s]
+{"id": "M02_en", "seconds": 74.18, "subject": "Mathematics", "error": "OllamaTruncatedError: Ollama output was truncated. Retry with a shorter question."}
+{"id": "M02_hi", "seconds": 37.83, "subject": "Mathematics", "error": null}
+{"id": "M02_hi-Latn", "seconds": 25.17, "subject": "Mathematics", "error": null}
+{"id": "M03_en", "seconds": 75.33, "subject": "Mathematics", "error": "OllamaTruncatedError: Ollama output was truncated. Retry with a shorter question."}
+{"id": "M03_hi", "seconds": 51.69, "subject": "Mathematics", "error": null}
+{"id": "M03_hi-Latn", "seconds": 30.0, "subject": "Mathematics", "error": null}
+{"id": "M04_en", "seconds": 46.44, "subject": "Mathematics", "error": null}
+{"id": "M04_hi", "seconds": 26.2, "subject": "Mathematics", "error": null}
+{"id": "M04_hi-Latn", "seconds": 19.97, "subject": "Mathematics", "error": null}
+{"id": "M05_en", "seconds": 26.35, "subject": "Mathematics", "error": null}
+{"id": "M05_hi", "seconds": 42.08, "subject": "Mathematics", "error": null}
+{"id": "M05_hi-Latn", "seconds": 27.37, "subject": "Mathematics", "error": null}
+{"id": "M06_en", "seconds": 30.46, "subject": "Mathematics", "error": null}
+{"id": "M06_hi", "seconds": 40.86, "subject": "Mathematics", "error": null}
+{"id": "M06_hi-Latn", "seconds": 23.29, "subject": "Mathematics", "error": null}
+{"id": "M07_en", "seconds": 36.91, "subject": "Mathematics", "error": null}
+{"id": "M07_hi", "seconds": 30.49, "subject": "Mathematics", "error": null}
+{"id": "M07_hi-Latn", "seconds": 27.0, "subject": "Mathematics", "error": null}
+{"id": "M08_en", "seconds": 31.68, "subject": "Mathematics", "error": null}
+{"id": "M08_hi", "seconds": 33.84, "subject": "Mathematics", "error": null}
+{"id": "M08_hi-Latn", "seconds": 25.8, "subject": "Mathematics", "error": null}
+{"id": "M09_en", "seconds": 28.9, "subject": "Mathematics", "error": null}
+{"id": "M09_hi", "seconds": 48.53, "subject": "Mathematics", "error": null}
+{"id": "M09_hi-Latn", "seconds": 35.12, "subject": "Mathematics", "error": null}
+{"id": "M10_en", "seconds": 27.59, "subject": "Physics", "error": null}
+{"id": "M10_hi", "seconds": 44.43, "subject": "Mathematics", "error": null}
+{"id": "M10_hi-Latn", "seconds": 31.98, "subject": "Mathematics", "error": null}
+{"id": "P02_en", "seconds": 29.23, "subject": "Physics", "error": null}
+{"id": "P02_hi", "seconds": 36.6, "subject": "Mathematics", "error": null}
+{"id": "P02_hi-Latn", "seconds": 28.25, "subject": "Physics", "error": null}
+{"id": "P03_en", "seconds": 29.3, "subject": "Physics", "error": null}
+{"id": "P03_hi", "seconds": 72.9, "subject": "Mathematics", "error": "OllamaTruncatedError: Ollama output was truncated. Retry with a shorter question."}
+{"id": "P03_hi-Latn", "seconds": 33.02, "subject": "Physics", "error": null}
+{"id": "P04_en", "seconds": 25.81, "subject": "Physics", "error": null}
+{"id": "P04_hi", "seconds": 36.34, "subject": "Mathematics", "error": null}
+{"id": "P04_hi-Latn", "seconds": 27.92, "subject": "Physics", "error": null}
+{"id": "P05_en", "seconds": 29.81, "subject": "Physics", "error": null}
+{"id": "P05_hi", "seconds": 44.34, "subject": "Mathematics", "error": null}
+{"id": "P05_hi-Latn", "seconds": 40.56, "subject": "Chemistry", "error": null}
+{"id": "P06_en", "seconds": 30.94, "subject": "Physics", "error": null}
+{"id": "P06_hi", "seconds": 48.5, "subject": "Mathematics", "error": null}
+{"id": "P06_hi-Latn", "seconds": 31.85, "subject": "Mathematics", "error": null}
+{"id": "P07_en", "seconds": 66.77, "subject": "Physics", "error": "OllamaTruncatedError: Ollama output was truncated. Retry with a shorter question."}
+{"id": "P07_hi", "seconds": 70.64, "subject": "Mathematics", "error": "OllamaTruncatedError: Ollama output was truncated. Retry with a shorter question."}
+{"id": "P07_hi-Latn", "seconds": 32.02, "subject": "Physics", "error": null}
+{"id": "P08_en", "seconds": 26.76, "subject": "Physics", "error": null}
+{"id": "P08_hi", "seconds": 36.73, "subject": "Mathematics", "error": null}
+{"id": "P08_hi-Latn", "seconds": 22.2, "subject": "Physics", "error": null}
+{"id": "P09_en", "seconds": 25.87, "subject": "Physics", "error": null}
+{"id": "P09_hi", "seconds": 36.07, "subject": "Mathematics", "error": null}
+{"id": "P09_hi-Latn", "seconds": 21.25, "subject": "Physics", "error": null}
+{"id": "P10_en", "seconds": 62.39, "subject": "Physics", "error": "OllamaTruncatedError: Ollama output was truncated. Retry with a shorter question."}
+{"id": "P10_hi", "seconds": 32.73, "subject": "Mathematics", "error": null}
+{"id": "P10_hi-Latn", "seconds": 28.94, "subject": "Physics", "error": null}
+{"id": "C02_en", "seconds": 40.23, "subject": "Physics", "error": null}
+{"id": "C02_hi", "seconds": 65.64, "subject": "Mathematics", "error": "OllamaTruncatedError: Ollama output was truncated. Retry with a shorter question."}
+{"id": "C02_hi-Latn", "seconds": 39.36, "subject": "Chemistry", "error": null}
+{"id": "C03_en", "seconds": 66.04, "subject": "Chemistry", "error": "OllamaTruncatedError: Ollama output was truncated. Retry with a shorter question."}
+{"id": "C03_hi", "seconds": 41.89, "subject": "Mathematics", "error": null}
+{"id": "C03_hi-Latn", "seconds": 28.9, "subject": "Chemistry", "error": null}
+{"id": "C04_en", "seconds": 31.5, "subject": "Chemistry", "error": null}
+{"id": "C04_hi", "seconds": 30.61, "subject": "Mathematics", "error": null}
+{"id": "C04_hi-Latn", "seconds": 29.38, "subject": "Chemistry", "error": null}
+{"id": "C05_en", "seconds": 32.01, "subject": "Chemistry", "error": null}
+{"id": "C05_hi", "seconds": 69.87, "subject": "Mathematics", "error": "OllamaTruncatedError: Ollama output was truncated. Retry with a shorter question."}
+{"id": "C05_hi-Latn", "seconds": 22.43, "subject": "Chemistry", "error": null}
+{"id": "C06_en", "seconds": 67.41, "subject": "Chemistry", "error": "OllamaTruncatedError: Ollama output was truncated. Retry with a shorter question."}
+{"id": "C06_hi", "seconds": 46.56, "subject": "Mathematics", "error": null}
+{"id": "C06_hi-Latn", "seconds": 26.22, "subject": "Chemistry", "error": null}
+{"id": "C07_en", "seconds": 68.41, "subject": "Chemistry", "error": "OllamaTruncatedError: Ollama output was truncated. Retry with a shorter question."}
+{"id": "C07_hi", "seconds": 42.44, "subject": "Mathematics", "error": null}
+{"id": "C07_hi-Latn", "seconds": 21.17, "subject": "Chemistry", "error": null}
+{"id": "C08_en", "seconds": 33.92, "subject": "Chemistry", "error": null}
+{"id": "C08_hi", "seconds": 66.61, "subject": "Mathematics", "error": "OllamaTruncatedError: Ollama output was truncated. Retry with a shorter question."}
+{"id": "C08_hi-Latn", "seconds": 30.42, "subject": "Chemistry", "error": null}
+{"id": "C09_en", "seconds": 67.56, "subject": "Chemistry", "error": "OllamaTruncatedError: Ollama output was truncated. Retry with a shorter question."}
+{"id": "C09_hi", "seconds": 68.18, "subject": "Mathematics", "error": "OllamaTruncatedError: Ollama output was truncated. Retry with a shorter question."}
+{"id": "C09_hi-Latn", "seconds": 30.45, "subject": "Chemistry", "error": null}
+{"id": "C10_en", "seconds": 70.24, "subject": "Chemistry", "error": "OllamaTruncatedError: Ollama output was truncated. Retry with a shorter question."}
+{"id": "C10_hi", "seconds": 41.71, "subject": "Mathematics", "error": null}
+{"id": "C10_hi-Latn", "seconds": 31516.4, "subject": "Chemistry", "error": null}
+{"id": "B02_en", "seconds": 31.03, "subject": "Biology", "error": null}
+{"id": "B02_hi", "seconds": 73.3, "subject": "Mathematics", "error": null}
+{"id": "B02_hi-Latn", "seconds": 24.29, "subject": "Biology", "error": null}
+{"id": "B03_en", "seconds": 31.86, "subject": "Biology", "error": null}
+{"id": "B03_hi", "seconds": 50.33, "subject": "Mathematics", "error": null}
+{"id": "B03_hi-Latn", "seconds": 26.29, "subject": "Mathematics", "error": null}
+{"id": "B04_en", "seconds": 38.82, "subject": "Biology", "error": null}
+{"id": "B04_hi", "seconds": 54.28, "subject": "Mathematics", "error": null}
+{"id": "B04_hi-Latn", "seconds": 28.8, "subject": "Biology", "error": null}
+{"id": "B05_en", "seconds": 29.12, "subject": "Biology", "error": null}
+{"id": "B05_hi", "seconds": 32.19, "subject": "Mathematics", "error": null}
+{"id": "B05_hi-Latn", "seconds": 29.01, "subject": "Biology", "error": null}
+{"id": "B06_en", "seconds": 45.72, "subject": "Physics", "error": null}
+{"id": "B06_hi", "seconds": 75.29, "subject": "Mathematics", "error": "OllamaTruncatedError: Ollama output was truncated. Retry with a shorter question."}
+{"id": "B06_hi-Latn", "seconds": 44.37, "subject": "Mathematics", "error": null}
+{"id": "B07_en", "seconds": 33.37, "subject": "Biology", "error": null}
+{"id": "B07_hi", "seconds": 83.15, "subject": "Mathematics", "error": null}
+{"id": "B07_hi-Latn", "seconds": 32.26, "subject": "Biology", "error": null}
+{"id": "B08_en", "seconds": 55.25, "subject": "Biology", "error": null}
+{"id": "B08_hi", "seconds": 90.53, "subject": "Mathematics", "error": "OllamaTruncatedError: Ollama output was truncated. Retry with a shorter question."}
+{"id": "B08_hi-Latn", "seconds": 40.17, "subject": "Biology", "error": null}
+{"id": "B09_en", "seconds": 110.52, "subject": "Biology", "error": "OllamaTruncatedError: Ollama output was truncated. Retry with a shorter question."}
+{"id": "B09_hi", "seconds": 101.53, "subject": "Mathematics", "error": null}
+{"id": "B09_hi-Latn", "seconds": 44.12, "subject": "Biology", "error": null}
+{"id": "B10_en", "seconds": 109.32, "subject": "Biology", "error": "OllamaTruncatedError: Ollama output was truncated. Retry with a shorter question."}
+{"id": "B10_hi", "seconds": 137.94, "subject": "Mathematics", "error": "OllamaTruncatedError: Ollama output was truncated. Retry with a shorter question."}
+{"id": "B10_hi-Latn", "seconds": 43.82, "subject": "Biology", "error": null}
+{"id": "S02_en", "seconds": 66.56, "subject": "Mathematics", "error": null}
+{"id": "S02_hi", "seconds": 86.36, "subject": "Mathematics", "error": null}
+{"id": "S02_hi-Latn", "seconds": 63.28, "subject": "Mathematics", "error": null}
+{"id": "S03_en", "seconds": 108.12, "subject": "Computer Science", "error": "OllamaTruncatedError: Ollama output was truncated. Retry with a shorter question."}
+{"id": "S03_hi", "seconds": 50.21, "subject": "Mathematics", "error": null}
+{"id": "S03_hi-Latn", "seconds": 41.92, "subject": "Computer Science", "error": null}
+{"id": "S04_en", "seconds": 48.08, "subject": "Computer Science", "error": null}
+{"id": "S04_hi", "seconds": 41.75, "subject": "Mathematics", "error": null}
+{"id": "S04_hi-Latn", "seconds": 37.86, "subject": "Mathematics", "error": null}
+{"id": "S05_en", "seconds": 45.39, "subject": "Computer Science", "error": null}
+{"id": "S05_hi", "seconds": 39.21, "subject": "Mathematics", "error": null}
+{"id": "S05_hi-Latn", "seconds": 23.56, "subject": "Mathematics", "error": null}
+{"id": "S06_en", "seconds": 69.85, "subject": "Computer Science", "error": "OllamaTruncatedError: Ollama output was truncated. Retry with a shorter question."}
+{"id": "S06_hi", "seconds": 32.23, "subject": "Mathematics", "error": null}
+{"id": "S06_hi-Latn", "seconds": 27.84, "subject": "Mathematics", "error": null}
+{"id": "S07_en", "seconds": 32.31, "subject": "Computer Science", "error": null}
+{"id": "S07_hi", "seconds": 79.44, "subject": "Mathematics", "error": "OllamaTruncatedError: Ollama output was truncated. Retry with a shorter question."}
+{"id": "S07_hi-Latn", "seconds": 32.71, "subject": "Mathematics", "error": null}
+{"id": "S08_en", "seconds": 30.13, "subject": "Computer Science", "error": null}
+{"id": "S08_hi", "seconds": 54.8, "subject": "Mathematics", "error": null}
+{"id": "S08_hi-Latn", "seconds": 30.59, "subject": "Computer Science", "error": null}
+{"id": "S09_en", "seconds": 30.28, "subject": "Computer Science", "error": null}
+{"id": "S09_hi", "seconds": 62.01, "subject": "Mathematics", "error": null}
+{"id": "S09_hi-Latn", "seconds": 25.15, "subject": "Computer Science", "error": null}
+{"id": "S10_en", "seconds": 32.23, "subject": "Computer Science", "error": null}
+{"id": "S10_hi", "seconds": 47.55, "subject": "Mathematics", "error": null}
+{"id": "S10_hi-Latn", "seconds": 76.38, "subject": "Mathematics", "error": "OllamaTruncatedError: Ollama output was truncated. Retry with a shorter question."}
+Completed 150 records.

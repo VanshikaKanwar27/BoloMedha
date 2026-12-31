@@ -1,0 +1,1820 @@
+[
+  {
+    "subject_expected": "Mathematics",
+    "question": "Plot y = x² − 4 and explain its vertex and roots.",
+    "mode": "Unmocked Streamlit AppTest, real classifiers and local Ollama; no real microphone",
+    "result": {
+      "question": "Plot y = x² − 4 and explain its vertex and roots.",
+      "classification": {
+        "question": "Plot y = x² − 4 and explain its vertex and roots.",
+        "subject": "Mathematics",
+        "confidence": 0.9575640559196472,
+        "chapter": "Quadratic Equations",
+        "classification_revision": "phase2-20261022+validated-context-20261027",
+        "subject_review_policy": "top_two_margin",
+        "subject_candidates": [
+          [
+            "Mathematics",
+            0.9575640559196472
+          ],
+          [
+            "Physics",
+            0.024953298270702362
+          ],
+          [
+            "Computer Science",
+            0.008040426298975945
+          ],
+          [
+            "Biology",
+            0.004965171217918396
+          ],
+          [
+            "Chemistry",
+            0.004477064125239849
+          ]
+        ],
+        "subject_reviewed": false,
+        "subject_margin": 0.9326107576489449,
+        "raw_subject": "Mathematics",
+        "subject_method": "DistilBERT",
+        "subject_review_reason": "",
+        "visual_consistency": {},
+        "routing_uncertainty": {
+          "subject": false,
+          "chapter": false,
+          "reason": ""
+        },
+        "chapter_method": "ML + Qwen agreement",
+        "difficulty": "Moderate",
+        "raw_difficulty": "Moderate",
+        "difficulty_method": "Qwen learning-demand rubric (Class 11-12)",
+        "difficulty_reason": "The question requires plotting a quadratic function and identifying its vertex and roots, which involves understanding the properties of quadratic functions and their graphical representation. This includes recognizing the vertex form and the roots (x-intercepts) of the function.",
+        "scope_review": "educational",
+        "warnings": [
+          "Difficulty is experimental and relative to Class 11-12. Subject confidence is uncalibrated and does not detect unsupported topics."
+        ],
+        "timings": {
+          "subject_ms": 230.57120002340525,
+          "chapter_ms": 26882.777800026815,
+          "difficulty_ms": 17057.629900053144
+        }
+      },
+      "answer": {
+        "concept": "To plot the function y = x² - 4 and find its vertex and roots, we will first plot the function and then determine the vertex and roots.",
+        "steps": [
+          "Plot the function y = x² - 4 by choosing several x values and calculating the corresponding y values. The function is a parabola that opens upwards with its vertex at the minimum point.",
+          "The vertex of the parabola y = x² - 4 is at the point (0, -4). This is because the function is in the form y = ax² + bx + c, where a = 1, b = 0, and c = -4. The vertex of such a parabola is given by the formula x = -b/(2a). In this case, a = 1 and b = 0, so x = 0. Substituting x = 0 into the function gives y = -4.",
+          "To find the roots, we set y = 0 and solve for x. The equation becomes x² - 4 = 0. This can be factored as (x - 2)(x + 2) = 0. Therefore, the roots are x = 2 and x = -2."
+        ],
+        "final_answer": "The function y = x² - 4 is a parabola that opens upwards with its vertex at the point (0, -4). The roots of the function are x = 2 and x = -2.",
+        "uncertainty": "Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "status": "ok",
+        "outputs": {
+          "part_1": "The function y = x² - 4 is a parabola that opens upwards with its vertex at the point (0, -4).",
+          "part_2": "The roots of the function are x = 2 and x = -2."
+        },
+        "presentation_safety": {
+          "issues": []
+        },
+        "unverified_source_links": [],
+        "markdown": "### Concept\n\nTo plot the function y = x² - 4 and find its vertex and roots, we will first plot the function and then determine the vertex and roots.\n\n### Step-by-step solution\n\n1. Plot the function y = x² - 4 by choosing several x values and calculating the corresponding y values. The function is a parabola that opens upwards with its vertex at the minimum point.\n\n2. The vertex of the parabola y = x² - 4 is at the point (0, -4). This is because the function is in the form y = ax² + bx + c, where a = 1, b = 0, and c = -4. The vertex of such a parabola is given by the formula x = -b/(2a). In this case, a = 1 and b = 0, so x = 0. Substituting x = 0 into the function gives y = -4.\n\n3. To find the roots, we set y = 0 and solve for x. The equation becomes x² - 4 = 0. This can be factored as (x - 2)(x + 2) = 0. Therefore, the roots are x = 2 and x = -2.\n\n### Final answer\n\nThe function y = x² - 4 is a parabola that opens upwards with its vertex at the point (0, -4). The roots of the function are x = 2 and x = -2.\n\n**Uncertainty:** Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "math_validation": {
+          "checks": [],
+          "incorrect": false,
+          "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+          "task_check": {
+            "checked": false,
+            "reason": "No supported explicit polynomial derivative task."
+          },
+          "scalar_check": {
+            "checked": false,
+            "reason": "No supported unambiguous scalar calculation was recognized."
+          }
+        },
+        "content_validation": {
+          "issues": []
+        },
+        "fact_validation": {
+          "reference_ids": [],
+          "issues": [],
+          "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+        },
+        "presentation_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "completeness": {
+          "checked": true,
+          "covered": [
+            "part_1",
+            "part_2"
+          ],
+          "requested": [
+            "part_1",
+            "part_2"
+          ],
+          "issues": [],
+          "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+        },
+        "task_verification": {
+          "checks": {
+            "concepts": {
+              "checked": false,
+              "valid": true,
+              "issues": [],
+              "topics": [],
+              "gas_equilibrium_context": null,
+              "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+            },
+            "quantity_equalities": {
+              "checked": false,
+              "valid": true,
+              "checks": [],
+              "issues": [],
+              "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+            },
+            "chemical_equation": {
+              "checked": false,
+              "valid": null,
+              "issues": [],
+              "coverage": "Element conservation in one explicit simple neutral final equation only; no product, mechanism, condition, charge or feasibility certification.",
+              "reason": "No explicit balancing request or final balanced-equation claim."
+            },
+            "physics_results": {
+              "checked": false,
+              "issues": [],
+              "coverage": "Only final labelled values and SI units for the explicitly gated mechanics model; no full derivation or general dimensional proof."
+            }
+          },
+          "issues": [],
+          "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+        },
+        "unit_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "visual_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "generation_trace": [
+          {
+            "attempt": 1,
+            "response": "{\n  \"concept\": \"To plot the function y = x² - 4 and find its vertex and roots, we will first plot the function and then determine the vertex and roots.\",\n  \"steps\": [\n    \"Plot the function y = x² - 4 by choosing several x values and calculating the corresponding y values. The function is a parabola that opens upwards with its vertex at the minimum point.\",\n    \"The vertex of the parabola y = x² - 4 is at the point (0, -4). This is because the function is in the form y = ax² + bx + c, where a = 1, b = 0, and c = -4. The vertex of such a parabola is given by the formula x = -b/(2a). In this case, a = 1 and b = 0, so x = 0. Substituting x = 0 into the function gives y = -4.\",\n    \"To find the roots, we set y = 0 and solve for x. The equation becomes x² - 4 = 0. This can be factored as (x - 2)(x + 2) = 0. Therefore, the roots are x = 2 and x = -2.\"\n  ],\n  \"final_answer\": \"The function y = x² - 4 is a parabola that opens upwards with its vertex at the point (0, -4). The roots of the function are x = 2 and x = -2.\",\n  \"uncertainty\": \"None\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"part_1\": \"The function y = x² - 4 is a parabola that opens upwards with its vertex at the point (0, -4).\",\n    \"part_2\": \"The roots of the function are x = 2 and x = -2.\"\n  }\n}",
+            "error": null,
+            "kind": "ollama",
+            "metadata": {
+              "done": true,
+              "done_reason": "stop",
+              "prompt_eval_count": 637,
+              "eval_count": 406,
+              "total_duration": 60759864400,
+              "load_duration": 24173900,
+              "prompt_eval_duration": 16029950000,
+              "eval_duration": 44682813000,
+              "elapsed_seconds": 62.83262850000756,
+              "model": "qwen2.5:3b",
+              "options": {
+                "temperature": 0,
+                "seed": 42,
+                "num_ctx": 4096,
+                "num_predict": 900
+              },
+              "prompt_chars": 2883,
+              "queue_wait_seconds": 1.4400051441043615e-05
+            },
+            "issues": []
+          }
+        ],
+        "answer_source": "Ollama with bounded verification/repair",
+        "question_type": "conceptual",
+        "requested_outputs": [
+          {
+            "id": "part_1",
+            "request": "Plot y = x² − 4"
+          },
+          {
+            "id": "part_2",
+            "request": "explain its vertex and roots."
+          }
+        ],
+        "reference_notes": [],
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "timings": {
+          "generation_ms": 62833.10450002318,
+          "verification_ms": 23.237899993546307,
+          "setup_ms": 31.875799992121756,
+          "answer_total_ms": 62888.55610002065,
+          "retrieval_ms": 0.0
+        }
+      },
+      "error": null,
+      "classification_revision": "phase2-20261022+validated-context-20261027",
+      "answer_context_revision": "a77f29fbf7ba97888dff0d6edba458586d36e1f5d6e6cce5d04b9506f27b6f035e1db8867fc9c041cc16820f9687a89c250d75b679f60f367637616195092aed",
+      "answer_revision": "phase8a-plus-anatomy-optics-20261128",
+      "generation_ms": 62888.625400024466
+    },
+    "exceptions": [],
+    "ui_errors": [],
+    "branding": [
+      "BoloMedha"
+    ],
+    "visual": {
+      "status": "ready",
+      "reason": "",
+      "spec": {
+        "assumptions": [
+          "x is real; trigonometric arguments are in radians. Default windows are illustrative, not given measurements.",
+          "Polynomials are limited to degree two."
+        ],
+        "caption": "Curves, real roots and intersections inside the displayed window are computed from the supplied expressions.",
+        "kind": "function",
+        "payload": "{\"derivative\": false, \"domain\": [-5.0, 5.0], \"expressions\": [\"x^2 - 4\"], \"tangent\": null}",
+        "sources": [],
+        "title": "Function graph"
+      }
+    },
+    "interaction": {
+      "element": "Vertex 1",
+      "selected": [
+        "main:vertices_0"
+      ],
+      "answer_preserved": true,
+      "zoom": 175,
+      "exports": {
+        "png_signature": true,
+        "svg_tag": true,
+        "download_controls": 2
+      },
+      "clear_selected": [],
+      "answer_preserved_after_clear": true,
+      "extra_ollama_calls": 0
+    },
+    "speech_readiness": [
+      true,
+      "Local speech is configured; actual recognition quality still needs microphone testing."
+    ],
+    "seconds": 135.2210907000117,
+    "calls": [
+      {
+        "answer": false,
+        "response": "{\"chapter\": \"Quadratic Equations\"}",
+        "seconds": 26.843296799983364,
+        "metadata": {
+          "done": true,
+          "done_reason": "stop",
+          "prompt_eval_count": 588,
+          "eval_count": 10,
+          "total_duration": 24752764800,
+          "load_duration": 6456045600,
+          "prompt_eval_duration": 17243888000,
+          "eval_duration": 1006397000,
+          "elapsed_seconds": 26.84272300003795,
+          "model": "qwen2.5:3b",
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 4096,
+            "num_predict": 120
+          },
+          "prompt_chars": 2594,
+          "queue_wait_seconds": 1.0499963536858559e-05
+        }
+      },
+      {
+        "answer": false,
+        "response": "{\n  \"reason\": \"The question requires plotting a quadratic function and identifying its vertex and roots, which involves understanding the properties of quadratic functions and their graphical representation. This includes recognizing the vertex form and the roots (x-intercepts) of the function.\",\n  \"difficulty\": \"Moderate\",\n  \"scope\": \"educational\"\n}",
+        "seconds": 17.036724300007336,
+        "metadata": {
+          "done": true,
+          "done_reason": "stop",
+          "prompt_eval_count": 333,
+          "eval_count": 69,
+          "total_duration": 14979210600,
+          "load_duration": 36812100,
+          "prompt_eval_duration": 7902920000,
+          "eval_duration": 7013412000,
+          "elapsed_seconds": 17.03632579999976,
+          "model": "qwen2.5:3b",
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 4096,
+            "num_predict": 180
+          },
+          "prompt_chars": 1565,
+          "queue_wait_seconds": 2.2599997464567423e-05
+        }
+      },
+      {
+        "answer": true,
+        "response": "{\n  \"concept\": \"To plot the function y = x² - 4 and find its vertex and roots, we will first plot the function and then determine the vertex and roots.\",\n  \"steps\": [\n    \"Plot the function y = x² - 4 by choosing several x values and calculating the corresponding y values. The function is a parabola that opens upwards with its vertex at the minimum point.\",\n    \"The vertex of the parabola y = x² - 4 is at the point (0, -4). This is because the function is in the form y = ax² + bx + c, where a = 1, b = 0, and c = -4. The vertex of such a parabola is given by the formula x = -b/(2a). In this case, a = 1 and b = 0, so x = 0. Substituting x = 0 into the function gives y = -4.\",\n    \"To find the roots, we set y = 0 and solve for x. The equation becomes x² - 4 = 0. This can be factored as (x - 2)(x + 2) = 0. Therefore, the roots are x = 2 and x = -2.\"\n  ],\n  \"final_answer\": \"The function y = x² - 4 is a parabola that opens upwards with its vertex at the point (0, -4). The roots of the function are x = 2 and x = -2.\",\n  \"uncertainty\": \"None\",\n  \"status\": \"ok\",\n  \"outputs\": {\n    \"part_1\": \"The function y = x² - 4 is a parabola that opens upwards with its vertex at the point (0, -4).\",\n    \"part_2\": \"The roots of the function are x = 2 and x = -2.\"\n  }\n}",
+        "seconds": 62.83307520003291,
+        "metadata": {
+          "done": true,
+          "done_reason": "stop",
+          "prompt_eval_count": 637,
+          "eval_count": 406,
+          "total_duration": 60759864400,
+          "load_duration": 24173900,
+          "prompt_eval_duration": 16029950000,
+          "eval_duration": 44682813000,
+          "elapsed_seconds": 62.83262850000756,
+          "model": "qwen2.5:3b",
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 4096,
+            "num_predict": 900
+          },
+          "prompt_chars": 2883,
+          "queue_wait_seconds": 1.4400051441043615e-05
+        }
+      }
+    ]
+  },
+  {
+    "subject_expected": "Physics",
+    "question": "Draw a convex lens ray diagram with the object beyond 2F.",
+    "mode": "Unmocked Streamlit AppTest, real classifiers and local Ollama; no real microphone",
+    "result": {
+      "question": "Draw a convex lens ray diagram with the object beyond 2F.",
+      "classification": {
+        "question": "Draw a convex lens ray diagram with the object beyond 2F.",
+        "subject": "Physics",
+        "confidence": 0.9696785807609558,
+        "chapter": "Ray Optics",
+        "classification_revision": "phase2-20261022+validated-context-20261027",
+        "subject_review_policy": "top_two_margin",
+        "subject_candidates": [
+          [
+            "Physics",
+            0.9696785807609558
+          ],
+          [
+            "Mathematics",
+            0.01535042468458414
+          ],
+          [
+            "Chemistry",
+            0.0064131030812859535
+          ],
+          [
+            "Computer Science",
+            0.004958994686603546
+          ],
+          [
+            "Biology",
+            0.0035989207681268454
+          ]
+        ],
+        "subject_reviewed": false,
+        "subject_margin": 0.9543281560763717,
+        "raw_subject": "Physics",
+        "subject_method": "DistilBERT",
+        "subject_review_reason": "",
+        "visual_consistency": {},
+        "routing_uncertainty": {
+          "subject": false,
+          "chapter": false,
+          "reason": ""
+        },
+        "chapter_method": "ML + Qwen agreement",
+        "difficulty": "Easy",
+        "raw_difficulty": "Moderate",
+        "difficulty_method": "Qwen learning-demand rubric (Class 11-12)",
+        "difficulty_reason": "The question asks for a drawing of a convex lens ray diagram, which is a visual and conceptual task. It does not require any complex reasoning or derivation, just the application of basic principles of convex lenses.",
+        "scope_review": "educational",
+        "warnings": [
+          "Difficulty is experimental and relative to Class 11-12. Subject confidence is uncalibrated and does not detect unsupported topics."
+        ],
+        "timings": {
+          "subject_ms": 27.881200017873198,
+          "chapter_ms": 14215.471400006209,
+          "difficulty_ms": 16910.47850000905
+        }
+      },
+      "answer": {
+        "concept": "Convex lens image formation under the ideal paraxial model.",
+        "steps": [
+          "Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances.",
+          "Illustrative (not student-supplied): focal length, object distance, object height. f=10 cm; d_o=30 cm; h_o=1.5 cm.",
+          "Use 1/f = 1/d_o + 1/d_i and m = -d_i/d_o = h_i/h_o.",
+          "Ray 1: parallel to the principal axis; a converging element sends it through its image-side real focus, while a diverging element makes it appear to come from its virtual focus.",
+          "Ray 2: the incident line passes through the object-side (left) focal point, or its backward extension does so when the object is inside F; after refraction it is parallel to the principal axis.",
+          "Ray 3: passes through the optical centre without deviation under the ideal thin-lens approximation.",
+          "d_i=1/(1/(10)-1/(30))=15 cm; m=-(15)/(30)=-0.5; h_i=-0.75 cm."
+        ],
+        "final_answer": "Validated image formation and ray construction:\n\n**Image properties:**\n\nThe image forms between F and 2F, opposite side of the lens. It is real, inverted and diminished. For the explicitly illustrative distance example: signed image distance d_i=15 cm; magnification m=-0.5. Marked illustrative inputs: focal length, object distance, object height. They are not student-supplied values.\n\n**Principal rays:**\n\nRay 1: parallel to the principal axis; a converging element sends it through its image-side real focus, while a diverging element makes it appear to come from its virtual focus.\nRay 2: the incident line passes through the object-side (left) focal point, or its backward extension does so when the object is inside F; after refraction it is parallel to the principal axis.\nRay 3: passes through the optical centre without deviation under the ideal thin-lens approximation.",
+        "uncertainty": "The calculation uses the stated assumptions. It has not been reviewed by an educator. Limited checks applied: validated visual facts. The complete explanation is not certified.",
+        "status": "ok",
+        "outputs": {
+          "image_properties": "The image forms between F and 2F, opposite side of the lens. It is real, inverted and diminished. For the explicitly illustrative distance example: signed image distance d_i=15 cm; magnification m=-0.5. Marked illustrative inputs: focal length, object distance, object height. They are not student-supplied values.",
+          "principal_rays": "Ray 1: parallel to the principal axis; a converging element sends it through its image-side real focus, while a diverging element makes it appear to come from its virtual focus.\nRay 2: the incident line passes through the object-side (left) focal point, or its backward extension does so when the object is inside F; after refraction it is parallel to the principal axis.\nRay 3: passes through the optical centre without deviation under the ideal thin-lens approximation."
+        },
+        "presentation_safety": {
+          "issues": []
+        },
+        "unverified_source_links": [],
+        "markdown": "### Concept\n\nConvex lens image formation under the ideal paraxial model.\n\n### Step-by-step solution\n\n1. Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances.\n\n2. Illustrative (not student-supplied): focal length, object distance, object height. f=10 cm; d_o=30 cm; h_o=1.5 cm.\n\n3. Use 1/f = 1/d_o + 1/d_i and m = -d_i/d_o = h_i/h_o.\n\n4. Ray 1: parallel to the principal axis; a converging element sends it through its image-side real focus, while a diverging element makes it appear to come from its virtual focus.\n\n5. Ray 2: the incident line passes through the object-side (left) focal point, or its backward extension does so when the object is inside F; after refraction it is parallel to the principal axis.\n\n6. Ray 3: passes through the optical centre without deviation under the ideal thin-lens approximation.\n\n7. d_i=1/(1/(10)-1/(30))=15 cm; m=-(15)/(30)=-0.5; h_i=-0.75 cm.\n\n### Final answer\n\nValidated image formation and ray construction:\n\n**Image properties:**\n\nThe image forms between F and 2F, opposite side of the lens. It is real, inverted and diminished. For the explicitly illustrative distance example: signed image distance d_i=15 cm; magnification m=-0.5. Marked illustrative inputs: focal length, object distance, object height. They are not student-supplied values.\n\n**Principal rays:**\n\nRay 1: parallel to the principal axis; a converging element sends it through its image-side real focus, while a diverging element makes it appear to come from its virtual focus.\nRay 2: the incident line passes through the object-side (left) focal point, or its backward extension does so when the object is inside F; after refraction it is parallel to the principal axis.\nRay 3: passes through the optical centre without deviation under the ideal thin-lens approximation.\n\n**Uncertainty:** The calculation uses the stated assumptions. It has not been reviewed by an educator. Limited checks applied: validated visual facts. The complete explanation is not certified.",
+        "math_validation": {
+          "checks": [],
+          "incorrect": false,
+          "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+          "task_check": {
+            "checked": false,
+            "reason": "No supported explicit polynomial derivative task."
+          },
+          "scalar_check": {
+            "checked": false,
+            "reason": "No supported unambiguous scalar calculation was recognized."
+          }
+        },
+        "content_validation": {
+          "issues": []
+        },
+        "fact_validation": {
+          "reference_ids": [],
+          "issues": [],
+          "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+        },
+        "presentation_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "completeness": {
+          "checked": true,
+          "covered": [
+            "image_properties",
+            "principal_rays"
+          ],
+          "requested": [
+            "image_properties",
+            "principal_rays"
+          ],
+          "issues": [],
+          "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+        },
+        "task_verification": {
+          "checks": {
+            "concepts": {
+              "checked": false,
+              "valid": true,
+              "issues": [],
+              "topics": [],
+              "gas_equilibrium_context": null,
+              "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+            },
+            "quantity_equalities": {
+              "checked": false,
+              "valid": true,
+              "checks": [],
+              "issues": [],
+              "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+            },
+            "chemical_equation": {
+              "checked": false,
+              "valid": null,
+              "issues": [],
+              "coverage": "Element conservation in one explicit simple neutral final equation only; no product, mechanism, condition, charge or feasibility certification.",
+              "reason": "No explicit balancing request or final balanced-equation claim."
+            },
+            "physics_results": {
+              "checked": false,
+              "issues": [],
+              "coverage": "Only final labelled values and SI units for the explicitly gated mechanics model; no full derivation or general dimensional proof."
+            }
+          },
+          "issues": [],
+          "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+        },
+        "unit_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "visual_validation": {
+          "checked": true,
+          "valid": true,
+          "issues": [],
+          "kind": "ray_optics",
+          "coverage": "Only the specified visual task and listed output facts are checked; full prose reasoning is not certified."
+        },
+        "quality_repair": {
+          "generation_attempts": 0,
+          "correction_attempts": 0,
+          "method": "deterministic_reference",
+          "initial_issues": []
+        },
+        "generation_trace": [
+          {
+            "attempt": 1,
+            "response": "{\"concept\": \"Convex lens image formation under the ideal paraxial model.\", \"steps\": [\"Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances.\", \"Illustrative (not student-supplied): focal length, object distance, object height. f=10 cm; d_o=30 cm; h_o=1.5 cm.\", \"Use 1/f = 1/d_o + 1/d_i and m = -d_i/d_o = h_i/h_o.\", \"Ray 1: parallel to the principal axis; a converging element sends it through its image-side real focus, while a diverging element makes it appear to come from its virtual focus.\", \"Ray 2: the incident line passes through the object-side (left) focal point, or its backward extension does so when the object is inside F; after refraction it is parallel to the principal axis.\", \"Ray 3: passes through the optical centre without deviation under the ideal thin-lens approximation.\", \"d_i=1/(1/(10)-1/(30))=15 cm; m=-(15)/(30)=-0.5; h_i=-0.75 cm.\"], \"final_answer\": \"Validated image formation and ray construction:\", \"uncertainty\": \"Validated ideal-model geometry and image properties; this is not a thick-lens, aberration or experimental ray-tracing calculation.\", \"status\": \"ok\", \"outputs\": {\"image_properties\": \"The image forms between F and 2F, opposite side of the lens. It is real, inverted and diminished. For the explicitly illustrative distance example: signed image distance d_i=15 cm; magnification m=-0.5. Marked illustrative inputs: focal length, object distance, object height. They are not student-supplied values.\", \"principal_rays\": \"Ray 1: parallel to the principal axis; a converging element sends it through its image-side real focus, while a diverging element makes it appear to come from its virtual focus.\\nRay 2: the incident line passes through the object-side (left) focal point, or its backward extension does so when the object is inside F; after refraction it is parallel to the principal axis.\\nRay 3: passes through the optical centre without deviation under the ideal thin-lens approximation.\"}}",
+            "error": null,
+            "kind": "deterministic_reference",
+            "metadata": {},
+            "issues": []
+          }
+        ],
+        "answer_source": "validated local calculation",
+        "learning_assumptions": [
+          "Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances.",
+          "Single ideal thin lens or paraxial spherical mirror; no aberrations or finite-aperture prediction.",
+          "At infinity uses an on-axis parallel-ray/point-object limit, not a finite extended object."
+        ],
+        "question_type": "conceptual",
+        "requested_outputs": [
+          {
+            "id": "image_properties",
+            "request": "Validated image position, orientation, size and nature"
+          },
+          {
+            "id": "principal_rays",
+            "request": "Principal-ray construction under the stated ideal model"
+          }
+        ],
+        "reference_notes": [],
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "validated visual facts"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "visual_reference": {
+          "question_sha256": "ca997168c782ec8290a5f898ee3a22dbf78a78962f3cba711e9dde85f2e1a281",
+          "spec": "{\"assumptions\": [\"Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances.\", \"Single ideal thin lens or paraxial spherical mirror; no aberrations or finite-aperture prediction.\", \"At infinity uses an on-axis parallel-ray/point-object limit, not a finite extended object.\"], \"caption\": \"Illustrative example: between F and 2F; real; inverted; diminished. Illustrative scale values are individually labelled and were not supplied by the student.\", \"kind\": \"ray_optics\", \"payload\": \"{\\\"category\\\": \\\"beyond_2f\\\", \\\"family\\\": \\\"convex_lens\\\", \\\"focal_length\\\": 10.0, \\\"illustrative\\\": [\\\"focal_length\\\", \\\"object_distance\\\", \\\"object_height\\\"], \\\"object_distance\\\": 30.0, \\\"object_height\\\": 1.5, \\\"unit\\\": \\\"cm\\\"}\", \"sources\": [\"https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses\"], \"title\": \"Convex lens: image formation\"}",
+          "facts": {
+            "focal_length": 10.0,
+            "object_distance": 30.0,
+            "image_distance": 14.999999999999996,
+            "magnification": -0.4999999999999999,
+            "object_height": 1.5,
+            "image_height": -0.7499999999999998,
+            "image_x": 14.999999999999996,
+            "object_x": -30.0,
+            "image_at_infinity": false,
+            "object_at_infinity": false,
+            "nature": "real",
+            "orientation": "inverted",
+            "size": "diminished",
+            "position": "between F and 2F",
+            "side": "opposite side of the lens",
+            "category": "beyond_2f",
+            "family": "convex_lens",
+            "convention": "Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances."
+          }
+        },
+        "timings": {
+          "generation_ms": 0.04769995575770736,
+          "verification_ms": 8.337600040249527,
+          "setup_ms": 6.056600017473102,
+          "answer_total_ms": 14.810400025453418,
+          "retrieval_ms": 0.0
+        }
+      },
+      "error": null,
+      "classification_revision": "phase2-20261022+validated-context-20261027",
+      "answer_context_revision": "a77f29fbf7ba97888dff0d6edba458586d36e1f5d6e6cce5d04b9506f27b6f030a270b334502c82eec64fd1da53efa5c442e8bb6327ee8d823d0676712cd9547",
+      "answer_revision": "phase8a-plus-anatomy-optics-20261128",
+      "generation_ms": 14.870400016661733
+    },
+    "exceptions": [],
+    "ui_errors": [],
+    "branding": [
+      "BoloMedha"
+    ],
+    "visual": {
+      "status": "ready",
+      "reason": "",
+      "spec": {
+        "assumptions": [
+          "Real-is-positive convention: real object distance d_o>0; f>0 for a converging lens/concave mirror and f<0 for a diverging lens/convex mirror; d_i>0 real, d_i<0 virtual; m=-d_i/d_o. Diagram x coordinates are spatial coordinates, distinct from signed optical distances.",
+          "Single ideal thin lens or paraxial spherical mirror; no aberrations or finite-aperture prediction.",
+          "At infinity uses an on-axis parallel-ray/point-object limit, not a finite extended object."
+        ],
+        "caption": "Illustrative example: between F and 2F; real; inverted; diminished. Illustrative scale values are individually labelled and were not supplied by the student.",
+        "kind": "ray_optics",
+        "payload": "{\"category\": \"beyond_2f\", \"family\": \"convex_lens\", \"focal_length\": 10.0, \"illustrative\": [\"focal_length\", \"object_distance\", \"object_height\"], \"object_distance\": 30.0, \"object_height\": 1.5, \"unit\": \"cm\"}",
+        "sources": [
+          "https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses"
+        ],
+        "title": "Convex lens: image formation"
+      }
+    },
+    "interaction": {
+      "element": "Image",
+      "selected": [
+        "main:image"
+      ],
+      "answer_preserved": true,
+      "zoom": 175,
+      "exports": {
+        "png_signature": true,
+        "svg_tag": true,
+        "download_controls": 2
+      },
+      "clear_selected": [],
+      "answer_preserved_after_clear": true,
+      "extra_ollama_calls": 0
+    },
+    "speech_readiness": [
+      true,
+      "Local speech is configured; actual recognition quality still needs microphone testing."
+    ],
+    "seconds": 35.12533189996611,
+    "calls": [
+      {
+        "answer": false,
+        "response": "{\"chapter\": \"Ray Optics\"}",
+        "seconds": 14.212656899995636,
+        "metadata": {
+          "done": true,
+          "done_reason": "stop",
+          "prompt_eval_count": 479,
+          "eval_count": 9,
+          "total_duration": 12174461900,
+          "load_duration": 25558400,
+          "prompt_eval_duration": 11356826000,
+          "eval_duration": 757899000,
+          "elapsed_seconds": 14.212278299964964,
+          "model": "qwen2.5:3b",
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 4096,
+            "num_predict": 120
+          },
+          "prompt_chars": 2093,
+          "queue_wait_seconds": 8.999952115118504e-06
+        }
+      },
+      {
+        "answer": false,
+        "response": "{\n  \"reason\": \"The question asks for a drawing of a convex lens ray diagram, which is a visual and conceptual task. It does not require any complex reasoning or derivation, just the application of basic principles of convex lenses.\",\n  \"difficulty\": \"Easy\",\n  \"scope\": \"educational\"\n}",
+        "seconds": 16.907575300021563,
+        "metadata": {
+          "done": true,
+          "done_reason": "stop",
+          "prompt_eval_count": 332,
+          "eval_count": 64,
+          "total_duration": 14845395500,
+          "load_duration": 26648900,
+          "prompt_eval_duration": 8020903000,
+          "eval_duration": 6771425000,
+          "elapsed_seconds": 16.907080899982248,
+          "model": "qwen2.5:3b",
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 4096,
+            "num_predict": 180
+          },
+          "prompt_chars": 1569,
+          "queue_wait_seconds": 8.600007276982069e-06
+        }
+      }
+    ]
+  },
+  {
+    "subject_expected": "Chemistry",
+    "question": "Show the molecular structure of ethanol.",
+    "mode": "Unmocked Streamlit AppTest, real classifiers and local Ollama; no real microphone",
+    "result": {
+      "question": "Show the molecular structure of ethanol.",
+      "classification": {
+        "question": "Show the molecular structure of ethanol.",
+        "subject": "Chemistry",
+        "confidence": 0.9664660096168518,
+        "chapter": "Chemical Bonding and Molecular Structure",
+        "classification_revision": "phase2-20261022+validated-context-20261027",
+        "subject_review_policy": "top_two_margin",
+        "subject_candidates": [
+          [
+            "Chemistry",
+            0.9664660096168518
+          ],
+          [
+            "Biology",
+            0.017135586589574814
+          ],
+          [
+            "Mathematics",
+            0.006817618850618601
+          ],
+          [
+            "Physics",
+            0.0050795734860002995
+          ],
+          [
+            "Computer Science",
+            0.004501244518905878
+          ]
+        ],
+        "subject_reviewed": false,
+        "subject_margin": 0.949330423027277,
+        "raw_subject": "Chemistry",
+        "subject_method": "DistilBERT",
+        "subject_review_reason": "",
+        "visual_consistency": {},
+        "routing_uncertainty": {
+          "subject": false,
+          "chapter": false,
+          "reason": ""
+        },
+        "chapter_method": "Curriculum-description shortlist + Qwen review",
+        "difficulty": "Easy",
+        "raw_difficulty": "Moderate",
+        "difficulty_method": "Qwen learning-demand rubric (Class 11-12)",
+        "difficulty_reason": "The question asks for the molecular structure of ethanol, which is a straightforward representation of a molecule and does not require any complex reasoning or derivation. Ethanol is a well-known molecule in chemistry, and its structure is a standard fact that students are expected to know.",
+        "scope_review": "educational",
+        "warnings": [
+          "Difficulty is experimental and relative to Class 11-12. Subject confidence is uncalibrated and does not detect unsupported topics."
+        ],
+        "timings": {
+          "subject_ms": 306.0467999894172,
+          "chapter_ms": 8673.477100033779,
+          "difficulty_ms": 18526.913200039417
+        }
+      },
+      "answer": {
+        "concept": "Ethanol is a two-carbon alcohol with a hydroxyl (–OH) group.",
+        "steps": [
+          "Ethanol has formula C2H6O: two carbon atoms, six hydrogen atoms and one oxygen atom.",
+          "Its connectivity is CH3–CH2–OH: the two carbon atoms form a chain and the oxygen is bonded at one end.",
+          "The –OH group is a hydroxyl group attached to a saturated carbon. This makes ethanol an alcohol."
+        ],
+        "final_answer": "Results:\n\n**Molecule 1:**\n\nEthanol: molecular formula C2H6O. Bonds: C1–C2 (single), C2–O3 (single). Hydrogens: C1: 3 H, C2: 2 H, O3: 1 H. Functional groups: alcohol.",
+        "uncertainty": "The calculation uses the stated assumptions. It has not been reviewed by an educator. Limited checks applied: validated visual facts. The complete explanation is not certified.",
+        "status": "ok",
+        "outputs": {
+          "molecule_1": "Ethanol: molecular formula C2H6O. Bonds: C1–C2 (single), C2–O3 (single). Hydrogens: C1: 3 H, C2: 2 H, O3: 1 H. Functional groups: alcohol."
+        },
+        "presentation_safety": {
+          "issues": []
+        },
+        "unverified_source_links": [],
+        "markdown": "### Concept\n\nEthanol is a two-carbon alcohol with a hydroxyl (–OH) group.\n\n### Step-by-step solution\n\n1. Ethanol has formula C2H6O: two carbon atoms, six hydrogen atoms and one oxygen atom.\n\n2. Its connectivity is CH3–CH2–OH: the two carbon atoms form a chain and the oxygen is bonded at one end.\n\n3. The –OH group is a hydroxyl group attached to a saturated carbon. This makes ethanol an alcohol.\n\n### Final answer\n\nResults:\n\n**Molecule 1:**\n\nEthanol: molecular formula C2H6O. Bonds: C1–C2 (single), C2–O3 (single). Hydrogens: C1: 3 H, C2: 2 H, O3: 1 H. Functional groups: alcohol.\n\n**Uncertainty:** The calculation uses the stated assumptions. It has not been reviewed by an educator. Limited checks applied: validated visual facts. The complete explanation is not certified.",
+        "math_validation": {
+          "checks": [],
+          "incorrect": false,
+          "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+          "task_check": {
+            "checked": false,
+            "reason": "No supported explicit polynomial derivative task."
+          },
+          "scalar_check": {
+            "checked": false,
+            "reason": "No supported unambiguous scalar calculation was recognized."
+          }
+        },
+        "content_validation": {
+          "issues": []
+        },
+        "fact_validation": {
+          "reference_ids": [],
+          "issues": [],
+          "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+        },
+        "presentation_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "completeness": {
+          "checked": true,
+          "covered": [
+            "molecule_1"
+          ],
+          "requested": [
+            "molecule_1"
+          ],
+          "issues": [],
+          "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+        },
+        "task_verification": {
+          "checks": {
+            "concepts": {
+              "checked": false,
+              "valid": true,
+              "issues": [],
+              "topics": [],
+              "gas_equilibrium_context": null,
+              "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+            },
+            "quantity_equalities": {
+              "checked": false,
+              "valid": true,
+              "checks": [],
+              "issues": [],
+              "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+            },
+            "chemical_equation": {
+              "checked": false,
+              "valid": null,
+              "issues": [],
+              "coverage": "Element conservation in one explicit simple neutral final equation only; no product, mechanism, condition, charge or feasibility certification.",
+              "reason": "No explicit balancing request or final balanced-equation claim."
+            },
+            "physics_results": {
+              "checked": false,
+              "issues": [],
+              "coverage": "Only final labelled values and SI units for the explicitly gated mechanics model; no full derivation or general dimensional proof."
+            }
+          },
+          "issues": [],
+          "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+        },
+        "unit_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "visual_validation": {
+          "checked": true,
+          "valid": true,
+          "issues": [],
+          "kind": "molecule",
+          "coverage": "Only the specified visual task and listed output facts are checked; full prose reasoning is not certified."
+        },
+        "quality_repair": {
+          "generation_attempts": 0,
+          "correction_attempts": 0,
+          "method": "deterministic_reference",
+          "initial_issues": []
+        },
+        "generation_trace": [
+          {
+            "attempt": 1,
+            "response": "{\"concept\": \"Ethanol is a two-carbon alcohol with a hydroxyl (\\u2013OH) group.\", \"steps\": [\"Ethanol has formula C2H6O: two carbon atoms, six hydrogen atoms and one oxygen atom.\", \"Its connectivity is CH3\\u2013CH2\\u2013OH: the two carbon atoms form a chain and the oxygen is bonded at one end.\", \"The \\u2013OH group is a hydroxyl group attached to a saturated carbon. This makes ethanol an alcohol.\"], \"final_answer\": \"Results:\", \"outputs\": {\"molecule_1\": \"Ethanol: molecular formula C2H6O. Bonds: C1\\u2013C2 (single), C2\\u2013O3 (single). Hydrogens: C1: 3 H, C2: 2 H, O3: 1 H. Functional groups: alcohol.\"}, \"status\": \"ok\", \"uncertainty\": \"Reference calculations cover the stated visual assumptions, not every possible interpretation.\"}",
+            "error": null,
+            "kind": "deterministic_reference",
+            "metadata": {},
+            "issues": []
+          }
+        ],
+        "answer_source": "validated local calculation",
+        "learning_assumptions": [
+          "A 2D connectivity diagram; bond angles are schematic, not a 3D geometry or molecular-orbital model."
+        ],
+        "question_type": "conceptual",
+        "requested_outputs": [
+          {
+            "id": "molecule_1",
+            "request": "Ethanol structure"
+          }
+        ],
+        "reference_notes": [],
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "validated visual facts"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "visual_reference": {
+          "question_sha256": "9f08af2dd54e9cc80f33b910b8d508f379084b8d84d088417fe17c4c08b13873",
+          "spec": "{\"assumptions\": [\"A 2D connectivity diagram; bond angles are schematic, not a 3D geometry or molecular-orbital model.\"], \"caption\": \"Fixed SMILES, RDKit valence/formula checks and explicit hydrogens. Highlighted atoms identify supported functional groups.\", \"kind\": \"molecule\", \"payload\": \"{\\\"molecules\\\": [\\\"ethanol\\\"]}\", \"sources\": [], \"title\": \"Validated organic molecular structures\"}",
+          "facts": {
+            "molecules": [
+              {
+                "name": "Ethanol",
+                "formula": "C2H6O",
+                "smiles": "CCO",
+                "atoms": [
+                  {
+                    "label": "C1",
+                    "hydrogens": 3
+                  },
+                  {
+                    "label": "C2",
+                    "hydrogens": 2
+                  },
+                  {
+                    "label": "O3",
+                    "hydrogens": 1
+                  }
+                ],
+                "groups": {
+                  "alcohol": [
+                    2
+                  ]
+                },
+                "bonds": [
+                  {
+                    "a": 0,
+                    "b": 1,
+                    "order": 1.0,
+                    "aromatic": false
+                  },
+                  {
+                    "a": 1,
+                    "b": 2,
+                    "order": 1.0,
+                    "aromatic": false
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "timings": {
+          "generation_ms": 0.03300001844763756,
+          "verification_ms": 3.403600014280528,
+          "setup_ms": 4.1538000223226845,
+          "answer_total_ms": 7.8452000161632895,
+          "retrieval_ms": 0.0
+        }
+      },
+      "error": null,
+      "classification_revision": "phase2-20261022+validated-context-20261027",
+      "answer_context_revision": "a77f29fbf7ba97888dff0d6edba458586d36e1f5d6e6cce5d04b9506f27b6f031238f128bf018b41d16583c07d34a3fb35794d2ff1a5d4f95dbb0ef4b929472f",
+      "answer_revision": "phase8a-plus-anatomy-optics-20261128",
+      "generation_ms": 7.897400006186217
+    },
+    "exceptions": [],
+    "ui_errors": [],
+    "branding": [
+      "BoloMedha"
+    ],
+    "visual": {
+      "status": "ready",
+      "reason": "",
+      "spec": {
+        "assumptions": [
+          "A 2D connectivity diagram; bond angles are schematic, not a 3D geometry or molecular-orbital model."
+        ],
+        "caption": "Fixed SMILES, RDKit valence/formula checks and explicit hydrogens. Highlighted atoms identify supported functional groups.",
+        "kind": "molecule",
+        "payload": "{\"molecules\": [\"ethanol\"]}",
+        "sources": [],
+        "title": "Validated organic molecular structures"
+      }
+    },
+    "interaction": {
+      "element": "Ethanol",
+      "selected": [
+        "molecule_0:molecule"
+      ],
+      "answer_preserved": true,
+      "zoom": 175,
+      "exports": {
+        "png_signature": true,
+        "svg_tag": true,
+        "download_controls": 2
+      },
+      "clear_selected": [],
+      "answer_preserved_after_clear": true,
+      "extra_ollama_calls": 0
+    },
+    "speech_readiness": [
+      true,
+      "Local speech is configured; actual recognition quality still needs microphone testing."
+    ],
+    "seconds": 29.255348100035917,
+    "calls": [
+      {
+        "answer": false,
+        "response": "{\n  \"chapter\": \"Chemical Bonding and Molecular Structure\"\n}",
+        "seconds": 8.65505060000578,
+        "metadata": {
+          "done": true,
+          "done_reason": "stop",
+          "prompt_eval_count": 220,
+          "eval_count": 16,
+          "total_duration": 6564596000,
+          "load_duration": 37605000,
+          "prompt_eval_duration": 5046790000,
+          "eval_duration": 1458895000,
+          "elapsed_seconds": 8.65454309998313,
+          "model": "qwen2.5:3b",
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 4096,
+            "num_predict": 120
+          },
+          "prompt_chars": 976,
+          "queue_wait_seconds": 8.400005754083395e-06
+        }
+      },
+      {
+        "answer": false,
+        "response": "{\n  \"reason\": \"The question asks for the molecular structure of ethanol, which is a straightforward representation of a molecule and does not require any complex reasoning or derivation. Ethanol is a well-known molecule in chemistry, and its structure is a standard fact that students are expected to know.\",\n  \"difficulty\": \"Easy\",\n  \"scope\": \"educational\"\n}",
+        "seconds": 18.5235427999869,
+        "metadata": {
+          "done": true,
+          "done_reason": "stop",
+          "prompt_eval_count": 325,
+          "eval_count": 75,
+          "total_duration": 16441588200,
+          "load_duration": 26847400,
+          "prompt_eval_duration": 8189753000,
+          "eval_duration": 8203142000,
+          "elapsed_seconds": 18.523201299947686,
+          "model": "qwen2.5:3b",
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 4096,
+            "num_predict": 180
+          },
+          "prompt_chars": 1554,
+          "queue_wait_seconds": 1.1800031643360853e-05
+        }
+      }
+    ]
+  },
+  {
+    "subject_expected": "Biology",
+    "question": "Show a detailed anatomical diagram of the human brain.",
+    "mode": "Unmocked Streamlit AppTest, real classifiers and local Ollama; no real microphone",
+    "result": {
+      "question": "Show a detailed anatomical diagram of the human brain.",
+      "classification": {
+        "question": "Show a detailed anatomical diagram of the human brain.",
+        "subject": "Biology",
+        "confidence": 0.981099545955658,
+        "chapter": "Neural Control and Coordination",
+        "classification_revision": "phase2-20261022+validated-context-20261027",
+        "subject_review_policy": "top_two_margin",
+        "subject_candidates": [
+          [
+            "Biology",
+            0.981099545955658
+          ],
+          [
+            "Computer Science",
+            0.006310667376965284
+          ],
+          [
+            "Mathematics",
+            0.004970225505530834
+          ],
+          [
+            "Physics",
+            0.003892875974997878
+          ],
+          [
+            "Chemistry",
+            0.0037266367580741644
+          ]
+        ],
+        "subject_reviewed": false,
+        "subject_margin": 0.9747888785786927,
+        "raw_subject": "Biology",
+        "subject_method": "DistilBERT",
+        "subject_review_reason": "",
+        "visual_consistency": {},
+        "routing_uncertainty": {
+          "subject": false,
+          "chapter": false,
+          "reason": ""
+        },
+        "chapter_method": "Curriculum-corrected shortlist (4) + Qwen review",
+        "difficulty": "Easy",
+        "raw_difficulty": "Moderate",
+        "difficulty_method": "Qwen learning-demand rubric (Class 11-12)",
+        "difficulty_reason": "The question asks for a detailed anatomical diagram of the human brain, which is a visual representation task rather than a reasoning or problem-solving task. It does not require any specific educational content or application beyond the basic understanding of the human brain structure.",
+        "scope_review": "insufficient_information",
+        "warnings": [
+          "Difficulty is experimental and relative to Class 11-12. Subject confidence is uncalibrated and does not detect unsupported topics.",
+          "Difficulty training data contains no Biology or Computer Science examples."
+        ],
+        "timings": {
+          "subject_ms": 496.6553000267595,
+          "chapter_ms": 8554.380400048103,
+          "difficulty_ms": 18811.952900025062
+        }
+      },
+      "answer": {
+        "concept": "Provide a detailed anatomical diagram of the human brain, focusing on the structures and their functions as described.",
+        "steps": [
+          "Identify and label the main structures of the brain: Cerebrum, Frontal lobe, Parietal lobe, Temporal lobe, Occipital lobe, Cerebellum, Brainstem.",
+          "Describe the functions of each structure: Cerebrum supports conscious perception, thinking, and voluntary movement; Frontal lobe contributes to planning, decision-making, and voluntary motor control; Parietal lobe integrates somatic sensory information and contributes to spatial awareness; Temporal lobe contributes to auditory processing and memory; Occipital lobe contains cortex important for visual processing; Cerebellum helps coordinate movement and balance; Brainstem connects higher brain regions with the spinal cord, with only its exposed inferior portion visible in this lateral asset.",
+          "Include the cerebral cortex, which supports perception, cognition, and voluntary motor control through specialized interconnected areas.",
+          "Ensure the diagram is clear and labeled, with the selected structures highlighted."
+        ],
+        "final_answer": "A detailed anatomical diagram of the human brain, including the Cerebrum, Frontal lobe, Parietal lobe, Temporal lobe, Occipital lobe, Cerebellum, Brainstem, and cerebral cortex, with their respective functions clearly labeled and highlighted.",
+        "uncertainty": "Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "status": "ok",
+        "presentation_safety": {
+          "issues": []
+        },
+        "unverified_source_links": [],
+        "markdown": "### Concept\n\nProvide a detailed anatomical diagram of the human brain, focusing on the structures and their functions as described.\n\n### Step-by-step solution\n\n1. Identify and label the main structures of the brain: Cerebrum, Frontal lobe, Parietal lobe, Temporal lobe, Occipital lobe, Cerebellum, Brainstem.\n\n2. Describe the functions of each structure: Cerebrum supports conscious perception, thinking, and voluntary movement; Frontal lobe contributes to planning, decision-making, and voluntary motor control; Parietal lobe integrates somatic sensory information and contributes to spatial awareness; Temporal lobe contributes to auditory processing and memory; Occipital lobe contains cortex important for visual processing; Cerebellum helps coordinate movement and balance; Brainstem connects higher brain regions with the spinal cord, with only its exposed inferior portion visible in this lateral asset.\n\n3. Include the cerebral cortex, which supports perception, cognition, and voluntary motor control through specialized interconnected areas.\n\n4. Ensure the diagram is clear and labeled, with the selected structures highlighted.\n\n### Final answer\n\nA detailed anatomical diagram of the human brain, including the Cerebrum, Frontal lobe, Parietal lobe, Temporal lobe, Occipital lobe, Cerebellum, Brainstem, and cerebral cortex, with their respective functions clearly labeled and highlighted.\n\n**Uncertainty:** Correctness has not been independently verified for this question type. Requested-result presence is checked only.",
+        "math_validation": {
+          "checks": [],
+          "incorrect": false,
+          "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+          "task_check": {
+            "checked": false,
+            "reason": "No supported explicit polynomial derivative task."
+          },
+          "scalar_check": {
+            "checked": false,
+            "reason": "No supported unambiguous scalar calculation was recognized."
+          }
+        },
+        "content_validation": {
+          "issues": []
+        },
+        "fact_validation": {
+          "reference_ids": [],
+          "issues": [],
+          "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+        },
+        "presentation_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "completeness": {
+          "checked": true,
+          "covered": [
+            "answer"
+          ],
+          "requested": [
+            "answer"
+          ],
+          "issues": [],
+          "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+        },
+        "task_verification": {
+          "checks": {
+            "concepts": {
+              "checked": false,
+              "valid": true,
+              "issues": [],
+              "topics": [],
+              "gas_equilibrium_context": null,
+              "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+            },
+            "quantity_equalities": {
+              "checked": false,
+              "valid": true,
+              "checks": [],
+              "issues": [],
+              "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+            },
+            "chemical_equation": {
+              "checked": false,
+              "valid": null,
+              "issues": [],
+              "coverage": "Element conservation in one explicit simple neutral final equation only; no product, mechanism, condition, charge or feasibility certification.",
+              "reason": "No explicit balancing request or final balanced-equation claim."
+            },
+            "physics_results": {
+              "checked": false,
+              "issues": [],
+              "coverage": "Only final labelled values and SI units for the explicitly gated mechanics model; no full derivation or general dimensional proof."
+            }
+          },
+          "issues": [],
+          "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+        },
+        "unit_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "visual_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "quality_repair": {
+          "generation_attempts": 1,
+          "correction_attempts": 0,
+          "method": "ollama",
+          "initial_issues": []
+        },
+        "generation_trace": [
+          {
+            "attempt": 1,
+            "response": "{\n  \"concept\": \"Provide a detailed anatomical diagram of the human brain, focusing on the structures and their functions as described.\",\n  \"steps\": [\n    \"Identify and label the main structures of the brain: Cerebrum, Frontal lobe, Parietal lobe, Temporal lobe, Occipital lobe, Cerebellum, Brainstem.\",\n    \"Describe the functions of each structure: Cerebrum supports conscious perception, thinking, and voluntary movement; Frontal lobe contributes to planning, decision-making, and voluntary motor control; Parietal lobe integrates somatic sensory information and contributes to spatial awareness; Temporal lobe contributes to auditory processing and memory; Occipital lobe contains cortex important for visual processing; Cerebellum helps coordinate movement and balance; Brainstem connects higher brain regions with the spinal cord, with only its exposed inferior portion visible in this lateral asset.\",\n    \"Include the cerebral cortex, which supports perception, cognition, and voluntary motor control through specialized interconnected areas.\",\n    \"Ensure the diagram is clear and labeled, with the selected structures highlighted.\"\n  ],\n  \"final_answer\": \"A detailed anatomical diagram of the human brain, including the Cerebrum, Frontal lobe, Parietal lobe, Temporal lobe, Occipital lobe, Cerebellum, Brainstem, and cerebral cortex, with their respective functions clearly labeled and highlighted.\",\n  \"uncertainty\": \"None\",\n  \"status\": \"ok\"\n}",
+            "error": null,
+            "kind": "ollama",
+            "metadata": {
+              "done": true,
+              "done_reason": "stop",
+              "prompt_eval_count": 817,
+              "eval_count": 314,
+              "total_duration": 52784014000,
+              "load_duration": 26455300,
+              "prompt_eval_duration": 21132909000,
+              "eval_duration": 31597013000,
+              "elapsed_seconds": 54.880581000004895,
+              "model": "qwen2.5:3b",
+              "options": {
+                "temperature": 0,
+                "seed": 42,
+                "num_ctx": 4096,
+                "num_predict": 900
+              },
+              "prompt_chars": 3866,
+              "queue_wait_seconds": 1.079996582120657e-05
+            },
+            "issues": []
+          }
+        ],
+        "answer_source": "Ollama with bounded verification/repair",
+        "question_type": "conceptual",
+        "requested_outputs": [
+          {
+            "id": "answer",
+            "request": "Show a detailed anatomical diagram of the human brain."
+          }
+        ],
+        "reference_notes": [],
+        "verification": {
+          "status": "not_checked",
+          "checks_applied": [],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "timings": {
+          "generation_ms": 54881.07579998905,
+          "verification_ms": 3.445300040766597,
+          "setup_ms": 301.86499998671934,
+          "answer_total_ms": 55186.58450001385,
+          "retrieval_ms": 0.0
+        }
+      },
+      "error": null,
+      "classification_revision": "phase2-20261022+validated-context-20261027",
+      "answer_context_revision": "a77f29fbf7ba97888dff0d6edba458586d36e1f5d6e6cce5d04b9506f27b6f03ce0407ef428d6cc923ba1bc8b290342475e9ba402e2114c2416c83a39d852fb8",
+      "answer_revision": "phase8a-plus-anatomy-optics-20261128",
+      "generation_ms": 55186.71479995828
+    },
+    "exceptions": [],
+    "ui_errors": [],
+    "branding": [
+      "BoloMedha"
+    ],
+    "visual": {
+      "status": "ready",
+      "reason": "",
+      "spec": {
+        "assumptions": [
+          "Normal educational anatomy; region halos are approximate, not tissue segmentation. Not for diagnosis.",
+          "Specifications cross-checked against references; no independent educator approval is claimed."
+        ],
+        "caption": "Licensed detailed illustrations where available; otherwise explicitly simplified diagrams. Independent educator review is pending.",
+        "kind": "anatomy",
+        "payload": "{\"diagrams\": [\"brain\"], \"highlights\": []}",
+        "sources": [
+          "https://bioart.niaid.nih.gov/bioart/60",
+          "https://creativecommons.org/publicdomain/mark/1.0/",
+          "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+        ],
+        "title": "Human anatomy: labelled diagrams"
+      }
+    },
+    "interaction": {
+      "element": "Cerebrum",
+      "selected": [
+        "brain:0"
+      ],
+      "answer_preserved": true,
+      "zoom": 175,
+      "exports": {
+        "png_signature": true,
+        "svg_tag": true,
+        "download_controls": 2
+      },
+      "clear_selected": [],
+      "answer_preserved_after_clear": true,
+      "extra_ollama_calls": 0
+    },
+    "speech_readiness": [
+      true,
+      "Local speech is configured; actual recognition quality still needs microphone testing."
+    ],
+    "seconds": 94.44113730004756,
+    "calls": [
+      {
+        "answer": false,
+        "response": "{\n  \"chapter\": \"Neural Control and Coordination\"\n}",
+        "seconds": 8.419469099957496,
+        "metadata": {
+          "done": true,
+          "done_reason": "stop",
+          "prompt_eval_count": 199,
+          "eval_count": 15,
+          "total_duration": 6361391000,
+          "load_duration": 27214700,
+          "prompt_eval_duration": 4830539000,
+          "eval_duration": 1481566000,
+          "elapsed_seconds": 8.419067899987567,
+          "model": "qwen2.5:3b",
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 4096,
+            "num_predict": 120
+          },
+          "prompt_chars": 898,
+          "queue_wait_seconds": 9.600014891475439e-06
+        }
+      },
+      {
+        "answer": false,
+        "response": "{\n  \"reason\": \"The question asks for a detailed anatomical diagram of the human brain, which is a visual representation task rather than a reasoning or problem-solving task. It does not require any specific educational content or application beyond the basic understanding of the human brain structure.\",\n  \"difficulty\": \"Easy\",\n  \"scope\": \"insufficient_information\"\n}",
+        "seconds": 18.80827889998909,
+        "metadata": {
+          "done": true,
+          "done_reason": "stop",
+          "prompt_eval_count": 329,
+          "eval_count": 73,
+          "total_duration": 16763199900,
+          "load_duration": 30361000,
+          "prompt_eval_duration": 8589040000,
+          "eval_duration": 8123552000,
+          "elapsed_seconds": 18.80785779998405,
+          "model": "qwen2.5:3b",
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 4096,
+            "num_predict": 180
+          },
+          "prompt_chars": 1566,
+          "queue_wait_seconds": 1.5300000086426735e-05
+        }
+      },
+      {
+        "answer": true,
+        "response": "{\n  \"concept\": \"Provide a detailed anatomical diagram of the human brain, focusing on the structures and their functions as described.\",\n  \"steps\": [\n    \"Identify and label the main structures of the brain: Cerebrum, Frontal lobe, Parietal lobe, Temporal lobe, Occipital lobe, Cerebellum, Brainstem.\",\n    \"Describe the functions of each structure: Cerebrum supports conscious perception, thinking, and voluntary movement; Frontal lobe contributes to planning, decision-making, and voluntary motor control; Parietal lobe integrates somatic sensory information and contributes to spatial awareness; Temporal lobe contributes to auditory processing and memory; Occipital lobe contains cortex important for visual processing; Cerebellum helps coordinate movement and balance; Brainstem connects higher brain regions with the spinal cord, with only its exposed inferior portion visible in this lateral asset.\",\n    \"Include the cerebral cortex, which supports perception, cognition, and voluntary motor control through specialized interconnected areas.\",\n    \"Ensure the diagram is clear and labeled, with the selected structures highlighted.\"\n  ],\n  \"final_answer\": \"A detailed anatomical diagram of the human brain, including the Cerebrum, Frontal lobe, Parietal lobe, Temporal lobe, Occipital lobe, Cerebellum, Brainstem, and cerebral cortex, with their respective functions clearly labeled and highlighted.\",\n  \"uncertainty\": \"None\",\n  \"status\": \"ok\"\n}",
+        "seconds": 54.8810502999695,
+        "metadata": {
+          "done": true,
+          "done_reason": "stop",
+          "prompt_eval_count": 817,
+          "eval_count": 314,
+          "total_duration": 52784014000,
+          "load_duration": 26455300,
+          "prompt_eval_duration": 21132909000,
+          "eval_duration": 31597013000,
+          "elapsed_seconds": 54.880581000004895,
+          "model": "qwen2.5:3b",
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 4096,
+            "num_predict": 900
+          },
+          "prompt_chars": 3866,
+          "queue_wait_seconds": 1.079996582120657e-05
+        }
+      }
+    ]
+  },
+  {
+    "subject_expected": "Computer Science",
+    "question": "Visualize bubble sort for [5, 3, 8, 1, 2].",
+    "mode": "Unmocked Streamlit AppTest, real classifiers and local Ollama; no real microphone",
+    "result": {
+      "question": "Visualize bubble sort for [5, 3, 8, 1, 2].",
+      "classification": {
+        "question": "Visualize bubble sort for [5, 3, 8, 1, 2].",
+        "subject": "Computer Science",
+        "confidence": 0.8558876514434814,
+        "chapter": "Algorithms",
+        "classification_revision": "phase2-20261022+validated-context-20261027",
+        "subject_review_policy": "top_two_margin",
+        "subject_candidates": [
+          [
+            "Computer Science",
+            0.8558876514434814
+          ],
+          [
+            "Mathematics",
+            0.10248783230781555
+          ],
+          [
+            "Physics",
+            0.020112881436944008
+          ],
+          [
+            "Chemistry",
+            0.011404789984226227
+          ],
+          [
+            "Biology",
+            0.010106753557920456
+          ]
+        ],
+        "subject_reviewed": false,
+        "subject_margin": 0.7533998191356659,
+        "raw_subject": "Computer Science",
+        "subject_method": "DistilBERT",
+        "subject_review_reason": "",
+        "visual_consistency": {
+          "status": "matched",
+          "conflict_scope": null,
+          "kind": "sorting",
+          "expected_subject": "Computer Science",
+          "initial_route": "Computer Science",
+          "reviewed": false,
+          "review_subject": null,
+          "reason": "",
+          "revision": "validated-task-review-20261027-v1"
+        },
+        "routing_uncertainty": {
+          "subject": false,
+          "chapter": false,
+          "reason": ""
+        },
+        "chapter_method": "Qwen zero-shot classifier",
+        "difficulty": "Moderate",
+        "raw_difficulty": "Moderate",
+        "difficulty_method": "Qwen learning-demand rubric (Class 11-12)",
+        "difficulty_reason": "The question asks for a visualization of bubble sort for a specific list of numbers, which is a conceptual understanding and does not require complex reasoning or derivation. It is more about explaining the process of bubble sort.",
+        "scope_review": "educational",
+        "warnings": [
+          "Difficulty is experimental and relative to Class 11-12. Subject confidence is uncalibrated and does not detect unsupported topics.",
+          "Difficulty training data contains no Biology or Computer Science examples."
+        ],
+        "timings": {
+          "subject_ms": 40.1288999710232,
+          "chapter_ms": 12614.169300009962,
+          "difficulty_ms": 16462.398000003304
+        }
+      },
+      "answer": {
+        "concept": "Bubble sort: pass-by-pass",
+        "steps": [
+          "Student input: [5, 3, 8, 1, 2].",
+          "Execute bubble sort with left-to-right comparisons and the specified direction.",
+          "Final sorted array: [1, 2, 3, 5, 8].",
+          "After full pass 1: [3, 5, 1, 2, 8]. The selected extreme of the remaining segment is now in its final position.",
+          "After full pass 2: [3, 1, 2, 5, 8]. The selected extreme of the remaining segment is now in its final position.",
+          "After full pass 3: [1, 2, 3, 5, 8]. The selected extreme of the remaining segment is now in its final position.",
+          "After full pass 4: [1, 2, 3, 5, 8]. The selected extreme of the remaining segment is now in its final position."
+        ],
+        "final_answer": "Pass 1: [3, 5, 1, 2, 8]\nPass 2: [3, 1, 2, 5, 8]\nPass 3: [1, 2, 3, 5, 8]\nPass 4: [1, 2, 3, 5, 8]",
+        "uncertainty": "The calculation uses the stated assumptions. It has not been reviewed by an educator. Limited checks applied: sorting, validated visual facts. The complete explanation is not certified.",
+        "status": "ok",
+        "outputs": {
+          "sorting_passes": "Pass 1: [3, 5, 1, 2, 8]\nPass 2: [3, 1, 2, 5, 8]\nPass 3: [1, 2, 3, 5, 8]\nPass 4: [1, 2, 3, 5, 8]"
+        },
+        "presentation_safety": {
+          "issues": []
+        },
+        "unverified_source_links": [],
+        "markdown": "### Concept\n\nBubble sort: pass-by-pass\n\n### Step-by-step solution\n\n1. Student input: [5, 3, 8, 1, 2].\n\n2. Execute bubble sort with left-to-right comparisons and the specified direction.\n\n3. Final sorted array: [1, 2, 3, 5, 8].\n\n4. After full pass 1: [3, 5, 1, 2, 8]. The selected extreme of the remaining segment is now in its final position.\n\n5. After full pass 2: [3, 1, 2, 5, 8]. The selected extreme of the remaining segment is now in its final position.\n\n6. After full pass 3: [1, 2, 3, 5, 8]. The selected extreme of the remaining segment is now in its final position.\n\n7. After full pass 4: [1, 2, 3, 5, 8]. The selected extreme of the remaining segment is now in its final position.\n\n### Final answer\n\nPass 1: [3, 5, 1, 2, 8]\nPass 2: [3, 1, 2, 5, 8]\nPass 3: [1, 2, 3, 5, 8]\nPass 4: [1, 2, 3, 5, 8]\n\n**Uncertainty:** The calculation uses the stated assumptions. It has not been reviewed by an educator. Limited checks applied: sorting, validated visual facts. The complete explanation is not certified.",
+        "math_validation": {
+          "checks": [],
+          "incorrect": false,
+          "coverage": "Only supported explicit arithmetic/polynomial equalities are checked; units, reasoning and unparsed expressions are not verified.",
+          "task_check": {
+            "checked": false,
+            "reason": "No supported explicit polynomial derivative task."
+          },
+          "scalar_check": {
+            "checked": false,
+            "reason": "No supported unambiguous scalar calculation was recognized."
+          }
+        },
+        "content_validation": {
+          "issues": []
+        },
+        "fact_validation": {
+          "reference_ids": [],
+          "issues": [],
+          "coverage": "Only specified wording patterns for intact myelin (excluding loss/comparison questions) and mitotic phase naming are checked. No claim of complete factual verification."
+        },
+        "presentation_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "completeness": {
+          "checked": true,
+          "covered": [
+            "sorting_passes"
+          ],
+          "requested": [
+            "sorting_passes"
+          ],
+          "issues": [],
+          "coverage": "Requested-result presence only; prose meaning and correctness require separate verification."
+        },
+        "task_verification": {
+          "checks": {
+            "concepts": {
+              "checked": false,
+              "valid": true,
+              "issues": [],
+              "topics": [],
+              "gas_equilibrium_context": null,
+              "coverage": "Narrow wording checks for standard school-level concepts; not a general scientific fact checker."
+            },
+            "quantity_equalities": {
+              "checked": false,
+              "valid": true,
+              "checks": [],
+              "issues": [],
+              "coverage": "Simple recognized quantity equalities only; arbitrary compound dimensional algebra remains unchecked."
+            },
+            "chemical_equation": {
+              "checked": false,
+              "valid": null,
+              "issues": [],
+              "coverage": "Element conservation in one explicit simple neutral final equation only; no product, mechanism, condition, charge or feasibility certification.",
+              "reason": "No explicit balancing request or final balanced-equation claim."
+            },
+            "physics_results": {
+              "checked": false,
+              "issues": [],
+              "coverage": "Only final labelled values and SI units for the explicitly gated mechanics model; no full derivation or general dimensional proof."
+            },
+            "sorting": {
+              "checked": true,
+              "valid": true,
+              "actual": [
+                [
+                  1,
+                  [
+                    3,
+                    5,
+                    1,
+                    2,
+                    8
+                  ]
+                ],
+                [
+                  2,
+                  [
+                    3,
+                    1,
+                    2,
+                    5,
+                    8
+                  ]
+                ],
+                [
+                  3,
+                  [
+                    1,
+                    2,
+                    3,
+                    5,
+                    8
+                  ]
+                ],
+                [
+                  4,
+                  [
+                    1,
+                    2,
+                    3,
+                    5,
+                    8
+                  ]
+                ]
+              ],
+              "expected_passes": [
+                [
+                  3,
+                  5,
+                  1,
+                  2,
+                  8
+                ],
+                [
+                  3,
+                  1,
+                  2,
+                  5,
+                  8
+                ],
+                [
+                  1,
+                  2,
+                  3,
+                  5,
+                  8
+                ],
+                [
+                  1,
+                  2,
+                  3,
+                  5,
+                  8
+                ]
+              ],
+              "issues": [],
+              "coverage": "Deterministic pass arrays for a bounded numeric input and specified pass convention; arbitrary generated code/complexity is not executed or certified."
+            }
+          },
+          "issues": [],
+          "coverage": "Only explicitly recognized tasks and finite fixtures; all unrecognized reasoning, code and claims remain unverified."
+        },
+        "unit_validation": {
+          "checked": false,
+          "issues": []
+        },
+        "visual_validation": {
+          "checked": true,
+          "valid": true,
+          "issues": [],
+          "kind": "sorting",
+          "coverage": "Only the specified visual task and listed output facts are checked; full prose reasoning is not certified."
+        },
+        "quality_repair": {
+          "generation_attempts": 0,
+          "correction_attempts": 0,
+          "method": "deterministic_reference",
+          "initial_issues": []
+        },
+        "generation_trace": [
+          {
+            "attempt": 1,
+            "response": "{\"concept\": \"Bubble sort: pass-by-pass\", \"steps\": [\"Student input: [5, 3, 8, 1, 2].\", \"Execute bubble sort with left-to-right comparisons and the specified direction.\", \"Final sorted array: [1, 2, 3, 5, 8].\", \"After full pass 1: [3, 5, 1, 2, 8]. The selected extreme of the remaining segment is now in its final position.\", \"After full pass 2: [3, 1, 2, 5, 8]. The selected extreme of the remaining segment is now in its final position.\", \"After full pass 3: [1, 2, 3, 5, 8]. The selected extreme of the remaining segment is now in its final position.\", \"After full pass 4: [1, 2, 3, 5, 8]. The selected extreme of the remaining segment is now in its final position.\"], \"final_answer\": \"Pass 1: [3, 5, 1, 2, 8]\\nPass 2: [3, 1, 2, 5, 8]\\nPass 3: [1, 2, 3, 5, 8]\\nPass 4: [1, 2, 3, 5, 8]\", \"outputs\": {\"sorting_passes\": \"Pass 1: [3, 5, 1, 2, 8]\\nPass 2: [3, 1, 2, 5, 8]\\nPass 3: [1, 2, 3, 5, 8]\\nPass 4: [1, 2, 3, 5, 8]\"}, \"status\": \"ok\", \"uncertainty\": \"Reference calculations cover the stated visual assumptions, not every possible interpretation.\"}",
+            "error": null,
+            "kind": "deterministic_reference",
+            "metadata": {},
+            "issues": []
+          }
+        ],
+        "answer_source": "validated local calculation",
+        "learning_assumptions": [
+          "All n−1 full passes are retained, including unchanged passes; comparisons run left-to-right."
+        ],
+        "question_type": "sorting",
+        "requested_outputs": [
+          {
+            "id": "sorting_passes",
+            "request": "Array after each full pass"
+          }
+        ],
+        "reference_notes": [],
+        "verification": {
+          "status": "passed_limited",
+          "checks_applied": [
+            "sorting",
+            "validated visual facts"
+          ],
+          "issues": [],
+          "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+        },
+        "visual_reference": {
+          "question_sha256": "d6441bcbf6193fc0f72989b3f8da456dcc54b6e8617af3e449a24972f3b39bb5",
+          "spec": "{\"assumptions\": [\"All n\\u22121 full passes are retained, including unchanged passes; comparisons run left-to-right.\"], \"caption\": \"States are computed by executing the selected deterministic algorithm. Move the frame slider to inspect every full pass.\", \"kind\": \"sorting\", \"payload\": \"{\\\"algorithm\\\": \\\"bubble\\\", \\\"descending\\\": false, \\\"values\\\": [5, 3, 8, 1, 2]}\", \"sources\": [], \"title\": \"Bubble sort: pass-by-pass\"}",
+          "facts": {
+            "states": [
+              [
+                5,
+                3,
+                8,
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                1,
+                2,
+                8
+              ],
+              [
+                3,
+                1,
+                2,
+                5,
+                8
+              ],
+              [
+                1,
+                2,
+                3,
+                5,
+                8
+              ],
+              [
+                1,
+                2,
+                3,
+                5,
+                8
+              ]
+            ]
+          }
+        },
+        "timings": {
+          "generation_ms": 0.02629996743053198,
+          "verification_ms": 3.3149999799206853,
+          "setup_ms": 3.2460999791510403,
+          "answer_total_ms": 6.80939998710528,
+          "retrieval_ms": 0.0
+        }
+      },
+      "error": null,
+      "classification_revision": "phase2-20261022+validated-context-20261027",
+      "answer_context_revision": "a77f29fbf7ba97888dff0d6edba458586d36e1f5d6e6cce5d04b9506f27b6f03fdc30e6bb9ed822879d5ad1b36c443ae7ae14e23638dc9beb79077a3344c907f",
+      "answer_revision": "phase8a-plus-anatomy-optics-20261128",
+      "generation_ms": 6.856599997263402
+    },
+    "exceptions": [],
+    "ui_errors": [],
+    "branding": [
+      "BoloMedha"
+    ],
+    "visual": {
+      "status": "ready",
+      "reason": "",
+      "spec": {
+        "assumptions": [
+          "All n−1 full passes are retained, including unchanged passes; comparisons run left-to-right."
+        ],
+        "caption": "States are computed by executing the selected deterministic algorithm. Move the frame slider to inspect every full pass.",
+        "kind": "sorting",
+        "payload": "{\"algorithm\": \"bubble\", \"descending\": false, \"values\": [5, 3, 8, 1, 2]}",
+        "sources": [],
+        "title": "Bubble sort: pass-by-pass"
+      }
+    },
+    "interaction": {
+      "element": "Smallest element at index 3",
+      "selected": [
+        "main:minimum_3"
+      ],
+      "answer_preserved": true,
+      "zoom": 175,
+      "exports": {
+        "png_signature": true,
+        "svg_tag": true,
+        "download_controls": 2
+      },
+      "clear_selected": [],
+      "answer_preserved_after_clear": true,
+      "extra_ollama_calls": 0
+    },
+    "speech_readiness": [
+      true,
+      "Local speech is configured; actual recognition quality still needs microphone testing."
+    ],
+    "seconds": 31.968111800029874,
+    "calls": [
+      {
+        "answer": false,
+        "response": "{\"chapter\": \"Algorithms\"}",
+        "seconds": 12.61368740000762,
+        "metadata": {
+          "done": true,
+          "done_reason": "stop",
+          "prompt_eval_count": 444,
+          "eval_count": 8,
+          "total_duration": 10538203100,
+          "load_duration": 20034000,
+          "prompt_eval_duration": 9753887000,
+          "eval_duration": 718574000,
+          "elapsed_seconds": 12.613367999962065,
+          "model": "qwen2.5:3b",
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 4096,
+            "num_predict": 120
+          },
+          "prompt_chars": 2069,
+          "queue_wait_seconds": 1.3299984857439995e-05
+        }
+      },
+      {
+        "answer": false,
+        "response": "{\n  \"reason\": \"The question asks for a visualization of bubble sort for a specific list of numbers, which is a conceptual understanding and does not require complex reasoning or derivation. It is more about explaining the process of bubble sort.\",\n  \"difficulty\": \"Moderate\",\n  \"scope\": \"educational\"\n}",
+        "seconds": 16.457558099995367,
+        "metadata": {
+          "done": true,
+          "done_reason": "stop",
+          "prompt_eval_count": 340,
+          "eval_count": 65,
+          "total_duration": 14386577300,
+          "load_duration": 29535700,
+          "prompt_eval_duration": 7919887000,
+          "eval_duration": 6415097000,
+          "elapsed_seconds": 16.45721580000827,
+          "model": "qwen2.5:3b",
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 4096,
+            "num_predict": 180
+          },
+          "prompt_chars": 1563,
+          "queue_wait_seconds": 1.090002479031682e-05
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "baseline": {
+    "n": 30,
+    "errors": 0,
+    "reference_screens_assessed": 27,
+    "reference_screens_matched": 21,
+    "not_assessed": 3,
+    "uncertain": 3,
+    "verification_limited": 13,
+    "verification_failed": 3,
+    "verification_not_checked": 14,
+    "ollama_calls": 37,
+    "mean_seconds": 72.14659329333323
+  },
+  "after": {
+    "n": 30,
+    "errors": 0,
+    "reference_screens_assessed": 27,
+    "reference_screens_matched": 26,
+    "not_assessed": 3,
+    "uncertain": 1,
+    "verification_limited": 19,
+    "verification_failed": 1,
+    "verification_not_checked": 10,
+    "ollama_calls": 33,
+    "mean_seconds": 69.19299896333469
+  }
+}

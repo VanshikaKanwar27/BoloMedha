@@ -1,0 +1,31 @@
+{
+  "python": "3.12.10",
+  "files": {
+    ".gitignore": "a58867d3d73532ad398004bd805467281eb40876340283ea6e000ba860ca2ba5",
+    "01_educational_models\\src\\educational_training\\__init__.py": "5d6e255e49e5d05dcd74b4fa9d27e9c2126b8c60ed4367aad627304d188c1547",
+    "01_educational_models\\src\\educational_training\\acquire.py": "86ff783ce70aa6e83605dc173d4504e6654e3f911dc1cd577a9cf0ca922b9a85",
+    "01_educational_models\\src\\educational_training\\candidate_runtime.py": "568b23541c8fcc6cda77220c7d1f75a1f9ddba5d49a3f3e7b0892ef62bd10748",
+    "01_educational_models\\src\\educational_training\\classifiers.py": "68b4570c61e768c984d2f9b810ef5ac85cffa09a74669103d2fa302ae39851ae",
+    "01_educational_models\\src\\educational_training\\evaluation.py": "fe2c6f704b361d0f8837782d3cebd2fb82af4e65396b7471194440bdee291ac5",
+    "01_educational_models\\src\\educational_training\\ingestion.py": "14d6e8a0684cde4cd79e845bb32c9fe919f1067a810976d98463f43fbd842439",
+    "01_educational_models\\src\\educational_training\\rights.py": "dd9d38e8276e6607252eeaf88eabee155ae1a569674b058c0979ef29ea99565a",
+    "01_educational_models\\src\\educational_training\\sft.py": "db52e96c06634865567a2daa2e499a03204d72cf6ec0dfa9baf09262c6dbcaff",
+    "01_educational_models\\training\\bootstrap_training.py": "be3348bdafb7b938f1d3b56b01a6ffc6698d2ac07b852a1ef2c5e1892378e8b5",
+    "01_educational_models\\training\\dataset_registry.json": "760ab2aa11a71957f6e7cb27e013c999b82f39ca9c1320f1cbcf8045fc905ecf",
+    "01_educational_models\\training\\model_registry.json": "feac405d717c47e993b03f78e3402151eebae0ce5cfe3f67ed903a3e11869553",
+    "01_educational_models\\training\\qwen_lora_config.json": "cdd8912648eeaf19d8e998c9b17fc47c1e0e5687d1a83d325c5ef2c9df0a5c0f",
+    "01_educational_models\\training\\requirements-qlora.txt": "645a46d89103b44c87b512c65ac389eea55e820b0ec93cc094736bd4e171ea72",
+    "01_educational_models\\training\\requirements-sft.txt": "a00a5dd1fce477859d5f1b158c1ccc3287f3c15060b3c6eb5289dcfface16885",
+    "tests\\test_phase8_training.py": "9f9413d679dabfabb1497a0687edb936c1acb88fbf39db098dfa515ff7106377"
+  },
+  "versions": {
+    "torch": "2.14.1",
+    "transformers": "5.19.0",
+    "datasets": "5.1.0",
+    "accelerate": "1.15.0",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1"
+  },
+  "production_dependency_environment_unchanged": true
+}

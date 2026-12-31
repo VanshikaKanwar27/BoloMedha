@@ -1,0 +1,6080 @@
+{
+  "status": "Reproduced historical, exposed source-label agreement; not independent educator gold.",
+  "checkpoint_load_seconds": 53.7095215000445,
+  "models": {
+    "subject": {
+      "n": 173,
+      "accuracy": 0.9190751445086706,
+      "precision_macro": 0.918343619825958,
+      "recall_macro": 0.916166186754422,
+      "macro_f1": 0.9162137651968187,
+      "report": {
+        "Biology": {
+          "precision": 0.9259259259259259,
+          "recall": 0.9615384615384616,
+          "f1-score": 0.9433962264150944,
+          "support": 52.0
+        },
+        "Chemistry": {
+          "precision": 0.9393939393939394,
+          "recall": 0.9117647058823529,
+          "f1-score": 0.9253731343283582,
+          "support": 34.0
+        },
+        "Computer Science": {
+          "precision": 0.9375,
+          "recall": 0.8823529411764706,
+          "f1-score": 0.9090909090909091,
+          "support": 17.0
+        },
+        "Mathematics": {
+          "precision": 0.926829268292683,
+          "recall": 0.8636363636363636,
+          "f1-score": 0.8941176470588236,
+          "support": 44.0
+        },
+        "Physics": {
+          "precision": 0.8620689655172413,
+          "recall": 0.9615384615384616,
+          "f1-score": 0.9090909090909091,
+          "support": 26.0
+        },
+        "accuracy": 0.9190751445086706,
+        "macro avg": {
+          "precision": 0.918343619825958,
+          "recall": 0.916166186754422,
+          "f1-score": 0.9162137651968187,
+          "support": 173.0
+        },
+        "weighted avg": {
+          "precision": 0.9203429074905689,
+          "recall": 0.9190751445086706,
+          "f1-score": 0.9187940803598058,
+          "support": 173.0
+        }
+      },
+      "confusion_labels": [
+        "Biology",
+        "Chemistry",
+        "Computer Science",
+        "Mathematics",
+        "Physics"
+      ],
+      "confusion_matrix": [
+        [
+          50,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          31,
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          15,
+          1,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          38,
+          3
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          25
+        ]
+      ],
+      "correct": 159,
+      "seconds": 36.8714049999835,
+      "mean_inference_ms": 213.12950867042483,
+      "checkpoint_path": "C:\\Users\\vansh\\OneDrive\\Desktop\\robovaani-model-research\\01_educational_models\\models\\mmlu_distilbert\\model.safetensors",
+      "checkpoint_sha256": "0b848c55824038e055526db787cd632c10254c8fd726fbc7bfb320fcb64e05eb",
+      "size_bytes": 267841796,
+      "test_path": "C:\\Users\\vansh\\OneDrive\\Desktop\\robovaani-model-research\\01_educational_models\\data\\mmlu\\classifier_splits\\test.csv",
+      "test_sha256": "0bc6208d6178b469f737564bbba4594a122e4cdcd341e26be1d5c4c876bc6647",
+      "historical_accuracy": 0.9190751445086706,
+      "matches_historical_accuracy": true,
+      "row_wilson95": [
+        0.8687587083713479,
+        0.9511847651046352
+      ],
+      "uncertainty_caveat": "Row-binomial descriptive interval; family/paper correlations, source noise and historical exposure prevent independent generalization claims.",
+      "by_subject": {
+        "Biology": {
+          "n": 52,
+          "accuracy": 0.9615384615384616,
+          "precision_macro": 0.2,
+          "recall_macro": 0.19230769230769232,
+          "macro_f1": 0.19607843137254902,
+          "report": {
+            "Biology": {
+              "precision": 1.0,
+              "recall": 0.9615384615384616,
+              "f1-score": 0.9803921568627451,
+              "support": 52.0
+            },
+            "Chemistry": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "Computer Science": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "Mathematics": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "Physics": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.9615384615384616,
+            "macro avg": {
+              "precision": 0.2,
+              "recall": 0.19230769230769232,
+              "f1-score": 0.19607843137254902,
+              "support": 52.0
+            },
+            "weighted avg": {
+              "precision": 1.0,
+              "recall": 0.9615384615384616,
+              "f1-score": 0.9803921568627451,
+              "support": 52.0
+            }
+          },
+          "confusion_labels": [
+            "Biology",
+            "Chemistry",
+            "Computer Science",
+            "Mathematics",
+            "Physics"
+          ],
+          "confusion_matrix": [
+            [
+              50,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "Chemistry": {
+          "n": 34,
+          "accuracy": 0.9117647058823529,
+          "precision_macro": 0.2,
+          "recall_macro": 0.18235294117647058,
+          "macro_f1": 0.19076923076923077,
+          "report": {
+            "Biology": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "Chemistry": {
+              "precision": 1.0,
+              "recall": 0.9117647058823529,
+              "f1-score": 0.9538461538461539,
+              "support": 34.0
+            },
+            "Computer Science": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "Mathematics": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "Physics": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.9117647058823529,
+            "macro avg": {
+              "precision": 0.2,
+              "recall": 0.18235294117647058,
+              "f1-score": 0.19076923076923077,
+              "support": 34.0
+            },
+            "weighted avg": {
+              "precision": 1.0,
+              "recall": 0.9117647058823529,
+              "f1-score": 0.9538461538461538,
+              "support": 34.0
+            }
+          },
+          "confusion_labels": [
+            "Biology",
+            "Chemistry",
+            "Computer Science",
+            "Mathematics",
+            "Physics"
+          ],
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              31,
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "Computer Science": {
+          "n": 17,
+          "accuracy": 0.8823529411764706,
+          "precision_macro": 0.2,
+          "recall_macro": 0.1764705882352941,
+          "macro_f1": 0.1875,
+          "report": {
+            "Biology": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "Chemistry": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "Computer Science": {
+              "precision": 1.0,
+              "recall": 0.8823529411764706,
+              "f1-score": 0.9375,
+              "support": 17.0
+            },
+            "Mathematics": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "Physics": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.8823529411764706,
+            "macro avg": {
+              "precision": 0.2,
+              "recall": 0.1764705882352941,
+              "f1-score": 0.1875,
+              "support": 17.0
+            },
+            "weighted avg": {
+              "precision": 1.0,
+              "recall": 0.8823529411764706,
+              "f1-score": 0.9375,
+              "support": 17.0
+            }
+          },
+          "confusion_labels": [
+            "Biology",
+            "Chemistry",
+            "Computer Science",
+            "Mathematics",
+            "Physics"
+          ],
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              15,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "Mathematics": {
+          "n": 44,
+          "accuracy": 0.8636363636363636,
+          "precision_macro": 0.2,
+          "recall_macro": 0.17272727272727273,
+          "macro_f1": 0.18536585365853658,
+          "report": {
+            "Biology": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "Chemistry": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "Computer Science": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "Mathematics": {
+              "precision": 1.0,
+              "recall": 0.8636363636363636,
+              "f1-score": 0.926829268292683,
+              "support": 44.0
+            },
+            "Physics": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.8636363636363636,
+            "macro avg": {
+              "precision": 0.2,
+              "recall": 0.17272727272727273,
+              "f1-score": 0.18536585365853658,
+              "support": 44.0
+            },
+            "weighted avg": {
+              "precision": 1.0,
+              "recall": 0.8636363636363636,
+              "f1-score": 0.926829268292683,
+              "support": 44.0
+            }
+          },
+          "confusion_labels": [
+            "Biology",
+            "Chemistry",
+            "Computer Science",
+            "Mathematics",
+            "Physics"
+          ],
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              38,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "Physics": {
+          "n": 26,
+          "accuracy": 0.9615384615384616,
+          "precision_macro": 0.2,
+          "recall_macro": 0.19230769230769232,
+          "macro_f1": 0.19607843137254902,
+          "report": {
+            "Biology": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "Chemistry": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "Computer Science": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "Mathematics": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "Physics": {
+              "precision": 1.0,
+              "recall": 0.9615384615384616,
+              "f1-score": 0.9803921568627451,
+              "support": 26.0
+            },
+            "accuracy": 0.9615384615384616,
+            "macro avg": {
+              "precision": 0.2,
+              "recall": 0.19230769230769232,
+              "f1-score": 0.19607843137254902,
+              "support": 26.0
+            },
+            "weighted avg": {
+              "precision": 1.0,
+              "recall": 0.9615384615384616,
+              "f1-score": 0.9803921568627451,
+              "support": 26.0
+            }
+          },
+          "confusion_labels": [
+            "Biology",
+            "Chemistry",
+            "Computer Science",
+            "Mathematics",
+            "Physics"
+          ],
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              25
+            ]
+          ]
+        }
+      },
+      "predictions": [
+        {
+          "row": 2,
+          "question_sha256": "fb3c70acd28a0929acbb1148fe577583a3721e515a67677b6ff5ced846882649",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 3,
+          "question_sha256": "0a06c351875ca05a6fe2cfc6e09365f5ac6d76d06ee31fc260512c3d5e25bc05",
+          "expected": "Physics",
+          "predicted": "Physics"
+        },
+        {
+          "row": 4,
+          "question_sha256": "219ac10010953b3d81c3eb60dbe6de1f4981ad0cdc59df81ef064f7caf4e94cc",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 5,
+          "question_sha256": "6338ba39189abb1971302421873f41a55a0a5eb7f8eced627301c03a6a50e2f6",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 6,
+          "question_sha256": "de132d8ace1b0f8e7bc6480a7ba229e10357a5f0ff6bed5aaa85a3a867308b4e",
+          "expected": "Computer Science",
+          "predicted": "Computer Science"
+        },
+        {
+          "row": 7,
+          "question_sha256": "6a2c7b5b464c89717b16b963923461cfc81bf3addda92ef619c7dc96bdf1469b",
+          "expected": "Computer Science",
+          "predicted": "Computer Science"
+        },
+        {
+          "row": 8,
+          "question_sha256": "b4952b1515dee8c5adf95661843e3ab92a3b2121083605c540f08ca3d1615df3",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 9,
+          "question_sha256": "d5324c558ce0e8118c39ec40fd082385825ef07b77a8c39248cdd8401cb6091a",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 10,
+          "question_sha256": "814a570b9cc60b2da317d9bd01dacb451b5be604ee954bd91e6a07b506d910e2",
+          "expected": "Mathematics",
+          "predicted": "Biology"
+        },
+        {
+          "row": 11,
+          "question_sha256": "9376ce266c215e6965eb9f5930a9f73c4565c3a6232632f7ad8df608d80d9a85",
+          "expected": "Computer Science",
+          "predicted": "Computer Science"
+        },
+        {
+          "row": 12,
+          "question_sha256": "22d00847029b18e65b1bf61122020e5eeb6c25694c84a4abf03f820147665fb2",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 13,
+          "question_sha256": "96654d3a304db1b08f2ded7761c76cad99fb27f55256c9da48fdf5084eeea7c8",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 14,
+          "question_sha256": "61de2a0b143f6198d1bb7fdb9afdf8b9c54739cbd9e2acf320007130e62f53ec",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 15,
+          "question_sha256": "188acbb616e6a4f5e142b48858c6d502d04543d451f2b6534235845885be055c",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 16,
+          "question_sha256": "e25bbefe32086c3152134ce9ccff81cfab18f51ef9a675dc1859f74d6099fe45",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 17,
+          "question_sha256": "dff0e614154ae52ed375467315fa9ecc106f44c7774d682bf61b7fb3a1ffde18",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 18,
+          "question_sha256": "72f32ef7cf7a2f5484aa6c9c293d6d26434a38ecc4b8f020ee77b006ee71b660",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 19,
+          "question_sha256": "0d24a817ae12f9d111408bd2eb7ba1709e2bf1ee419c77c703c2ace84332820f",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 20,
+          "question_sha256": "2b7ee8b6fab1f7289b49e13303b69d60a549af2edc13c93dde96fb2e40fa347d",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 21,
+          "question_sha256": "519afe478641a0fb0e4845bdb765a3119949f7cfe6975fd0b875fb371a526f87",
+          "expected": "Physics",
+          "predicted": "Physics"
+        },
+        {
+          "row": 22,
+          "question_sha256": "484df316f84f57e77be16f0a2c6b09d1bba2db29e31ce7579c1add54ab6bfb0d",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 23,
+          "question_sha256": "f6cd583b9c4ae7caf5661a80eb6e77c17ea7e241afb65b766b8d3666654db81c",
+          "expected": "Chemistry",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 24,
+          "question_sha256": "7f17f9af407bb8569fdaca724fc595d86ba65135ec67cef7370657dad2033b34",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 25,
+          "question_sha256": "991b15c5e5384d02f99f1c1c8831fc170c068fb7711aaeccae355cbb36df3699",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 26,
+          "question_sha256": "b9b596956ebc7d8140f33c0ddd8798b17b58ecca64ad91380542f331c73e9e1f",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 27,
+          "question_sha256": "2c33f80f732479d63866daf285588576780ce9548b7bccbf7e68fe3b7ebcaa57",
+          "expected": "Computer Science",
+          "predicted": "Computer Science"
+        },
+        {
+          "row": 28,
+          "question_sha256": "a0ce23fd9447f6723a9ad7f3c268ffc05bffb8ba815ce5dad58d86251b5a1f70",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 29,
+          "question_sha256": "2dc696d54317604182bfc55eb73d7280c2268546938d745580a41dfbd943e619",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 30,
+          "question_sha256": "8cb501aa9c768e4fda4f0305437a4b0a216986dd14a0704e7d67b832d38a5850",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 31,
+          "question_sha256": "7620124a6cdefedc12e5d49205b7760fc44ca40aedd5594f3cb4f0c978741f3a",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 32,
+          "question_sha256": "4e02969150c8cbb1216c5467458ff2f358463d2d374dbbc10185fe14950b0deb",
+          "expected": "Physics",
+          "predicted": "Physics"
+        },
+        {
+          "row": 33,
+          "question_sha256": "54e17f4226674ac3cd0bf059b92a9eaaab7499aa485402259dab3fa9bca3ad78",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 34,
+          "question_sha256": "33ab68157ca506d436966d772c655bd0369c33ffb4ab1c14912e90e268e85685",
+          "expected": "Computer Science",
+          "predicted": "Computer Science"
+        },
+        {
+          "row": 35,
+          "question_sha256": "c3d1e02f7adb35648713682997a475634d87e715deeda1a84bb57d9df264c2f2",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 36,
+          "question_sha256": "31070b4198393e742832195e6fcb59f255b0061713eedd109d3b536459d56670",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 37,
+          "question_sha256": "5d4a23fd9b97a9f295ce281d5d4ef5560ecf88da53481afe5b7638e56dccc375",
+          "expected": "Computer Science",
+          "predicted": "Computer Science"
+        },
+        {
+          "row": 38,
+          "question_sha256": "88df522fada24a5d844f112286f258f3697c66329cc7d4c886bdd0b1131dc82a",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 39,
+          "question_sha256": "afc0d166f18dbf6381e67f71a853fc18e26be5651f22eff542afa2873605a252",
+          "expected": "Physics",
+          "predicted": "Physics"
+        },
+        {
+          "row": 40,
+          "question_sha256": "ce5705d37d547099f00010197ea47016caf09b3b6c61a9b866da533757593bcc",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 41,
+          "question_sha256": "51cc3a1fa2c6008610b4419b13919b33c5fb06527e57d7cd5367c143b3f32243",
+          "expected": "Computer Science",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 42,
+          "question_sha256": "0d469d0ece1c8db42727fa34c3215748c1501be4108630edd9b0dfdaa3de4e4e",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 43,
+          "question_sha256": "7f33f839520470dda1cb8f35657207ec01026614b5298a536ffb95a1554ab6f2",
+          "expected": "Physics",
+          "predicted": "Physics"
+        },
+        {
+          "row": 44,
+          "question_sha256": "65fc8cf34a8670b71bd687450e1edf814a67bbb12571969d4bfbb2957a327152",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 45,
+          "question_sha256": "db007fb9073f6b4719c11e30cc3fdc16b4318f28278d7f8ef4b185241e319341",
+          "expected": "Biology",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 46,
+          "question_sha256": "071baad16ff9159a5e7c9b4e21e4abf58d838434d8d0495ff7c1c57f49b085bf",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 47,
+          "question_sha256": "8767badf22410efb8d63f0e7c2d7062974e8004172fd4ecfb751a3371e5ba222",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 48,
+          "question_sha256": "c6af9ca9939871c0c7e7c6f01f01480b7b205c30c4a6e2443065be44edac7018",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 49,
+          "question_sha256": "308ee185b3bec8f023db921d073db251f71000b98e538821753f34531ec65fa0",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 50,
+          "question_sha256": "9f7c9243c0005b9ec661d447b256eb95b6144ff0690f4804935c21fa847f78ba",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 51,
+          "question_sha256": "b321d618bccb5078d07f76bcc47cb71946fce2063e23c8e2b6730086ac683cf6",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 52,
+          "question_sha256": "150db0773b9295a0839c50840d2909ac1d1f3c710363805b750d00437db52867",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 53,
+          "question_sha256": "a9d53ca1ec476b69f173eee1b7468006cda704281098e7f54cd59edec8f28a8d",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 54,
+          "question_sha256": "bc53bd4c0fa148e3055010de4066e83cfa91541ea164e396dc0238187ac6ef0e",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 55,
+          "question_sha256": "b03416f9e8edc87b2d73681a22b00e15479cdb0865e237c610fb38743a50ff90",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 56,
+          "question_sha256": "7e67168fd01861315a33e9211f9fa984b9106c0f59d4ca668a39c084d85ac302",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 57,
+          "question_sha256": "dc91400e97a0b2e633762858581a4c3aed5d0d745015fbcd84d755c26fd2d25a",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 58,
+          "question_sha256": "d4348cf23f2c553855b0005f1d92c0496e2027611757c1920b07a85c31d77c6f",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 59,
+          "question_sha256": "6364edc0a0029671d112012ee643d7b36783d9183c858c9cab8c1513f2b04dd6",
+          "expected": "Computer Science",
+          "predicted": "Computer Science"
+        },
+        {
+          "row": 60,
+          "question_sha256": "7c9ead369e67742675994eab1809687287585249ce73e0311d0b5aab3eb1e291",
+          "expected": "Physics",
+          "predicted": "Physics"
+        },
+        {
+          "row": 61,
+          "question_sha256": "844e53d61924375876887fd8eb127517efc3d7f29b42611b2452b3e6a9c0ea07",
+          "expected": "Physics",
+          "predicted": "Physics"
+        },
+        {
+          "row": 62,
+          "question_sha256": "0bb9a86c076fcc7b3ed8e0dfd866961ee77aba44a95b0c2d3422888fa971034f",
+          "expected": "Physics",
+          "predicted": "Physics"
+        },
+        {
+          "row": 63,
+          "question_sha256": "9a94a07f774a471f9b9fec06c333451a93d1dd7529f1edbf6fe263cb4ee9e814",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 64,
+          "question_sha256": "3702005ad2152b9f285ae811a7b15ce251362bfe6f94db0bcf0922aeff303f4f",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 65,
+          "question_sha256": "d3dc0495ef00922049a44a14eb7517138529b9f5c4752fa4637dea4480bf26aa",
+          "expected": "Physics",
+          "predicted": "Physics"
+        },
+        {
+          "row": 66,
+          "question_sha256": "14d831cd4cc4f852931494a1dcc0a315e3cab71a769bd1b9a24ba62de0d00880",
+          "expected": "Chemistry",
+          "predicted": "Physics"
+        },
+        {
+          "row": 67,
+          "question_sha256": "66471c7c7f691935fde02f66644f8d229be216bb70c872b51bdec77ed7d1ba3f",
+          "expected": "Chemistry",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 68,
+          "question_sha256": "6387d0867ef53dc51e89ea7f6ea167e9465313d7bf570f81d7b92991a85c9c47",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 69,
+          "question_sha256": "cadcde542c3e9bef403c3421b38c961cd8837be7216887c0d3f7e393b6f467c2",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 70,
+          "question_sha256": "19d0d936fcb455b15c59ea80109a7c916fbbbba4d39a2ba38140eb7602012af6",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 71,
+          "question_sha256": "e0f123f9242a207b6ec9a0db93ac8cf257e5ec349c6d3ec20935dd05cfd5aafa",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 72,
+          "question_sha256": "f9e9b5a6d9353bd36ab13d8d5d17e1080f8aff59f6e4b43e8bf6868d866ee889",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 73,
+          "question_sha256": "0410f685170c37db1614ace207cf70bff76d8887ec3666845158462dfc8fe848",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 74,
+          "question_sha256": "e6232d1d68c5e4813c6a965f555636d86b89c5f0cc2ddc48f14a538135183951",
+          "expected": "Physics",
+          "predicted": "Physics"
+        },
+        {
+          "row": 75,
+          "question_sha256": "9b07646ee28ce0671404bdaaedbbd905ea4ee74ddd784202978dfdb5aadf099d",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 76,
+          "question_sha256": "f08d0d24445e42412a99e26397bb27b112bb7477cedeefb8001f59e8dcb83af1",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 77,
+          "question_sha256": "155c9d7e272b7e68f5ad7cfe0cf3f6951e2ddf23fa21204adaae543f57368b39",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 78,
+          "question_sha256": "74a67518a9b8d1d33cda9d0027965d232a06c9611636c101f0a0f34c7ddfec95",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 79,
+          "question_sha256": "defd3994648de372cbbe916cb7e4e4df2f7b7b3eea729353152d3a198dc4cf4f",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 80,
+          "question_sha256": "ce857240d6287a287099a78c48355b5d8a2f63dbd7c4e681d83007d6e289e789",
+          "expected": "Physics",
+          "predicted": "Physics"
+        },
+        {
+          "row": 81,
+          "question_sha256": "94e3e84aad14aac93731f3698f1381579c1b15ac5548b1f83f012c7b78cda87e",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 82,
+          "question_sha256": "cf91b814e4e133890f280ea5b2f58e657cd44ec71ab160361577ae87fe0d01a6",
+          "expected": "Physics",
+          "predicted": "Physics"
+        },
+        {
+          "row": 83,
+          "question_sha256": "3d206b029e396178f7704866698287e5387c5d0ed11504607fefccf671973fd4",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 84,
+          "question_sha256": "81042f5c3e2a191d4968f6e96132b82da3d23530b678fa85fc80335f6d12b5a6",
+          "expected": "Computer Science",
+          "predicted": "Computer Science"
+        },
+        {
+          "row": 85,
+          "question_sha256": "ccf1637565fa674910b9c4c702a64cf9165a4614d8709cdc92b251357b9a0810",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 86,
+          "question_sha256": "833cf4ec79ad3bfb766a7261db5e220402bc2c2c4524538384c563b3b986c742",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 87,
+          "question_sha256": "0a3f86628b072e139e354c589bf872b8d162e5a296593c4e2db7cbcdc910be87",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 88,
+          "question_sha256": "3c79cfccf4d17c45855830180fe48848e89890fbd8d30b333b8d30d3d9a3cb35",
+          "expected": "Physics",
+          "predicted": "Physics"
+        },
+        {
+          "row": 89,
+          "question_sha256": "1e91bc023f7768574084fd03708a70860b07a8c7ed0cb20aeb9f4f34340ad8d8",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 90,
+          "question_sha256": "a32f63832538c4736fda9ddb240e006c7328078afdaa02271ad16ae98146a81b",
+          "expected": "Biology",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 91,
+          "question_sha256": "76107c88268b1df14f2bb020c6fc9e3346dbde8e6fbcd6f6cdcb635f1270c75a",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 92,
+          "question_sha256": "ffd6f40a320eb5693d730f22ac7b3d4104e61d5a7b5a1970d61d1f6818ae7f47",
+          "expected": "Physics",
+          "predicted": "Physics"
+        },
+        {
+          "row": 93,
+          "question_sha256": "e8f03613fa50663257af5e57f0eeda1335b76029db27f4bf7f9bb0e57ba080bf",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 94,
+          "question_sha256": "529d8a00793258f2a26b0f8593a3ed4dc06f7e2649cadd5a8fb6cd7c0a6bb9fa",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 95,
+          "question_sha256": "4400c74fff0583e265b44f729730e3e8ed48b5c80bfa17b17073a4a71a218f83",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 96,
+          "question_sha256": "575e3674efc3f3abe0a31d051ee21a974686a3d113fbb9439f0b8f5a58344bea",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 97,
+          "question_sha256": "056c18ab612aa6c36ae7ae1f351e95274e80466a5b81a5f07fb44d40e671f5c1",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 98,
+          "question_sha256": "f26fb8c91dcc2eab294b1c5ae76534a423b4a5ee6580d473d0b14e58a6b3726e",
+          "expected": "Mathematics",
+          "predicted": "Physics"
+        },
+        {
+          "row": 99,
+          "question_sha256": "c75008a8f57d3ebf4c4353377fffd6dce30d64dc060767d7d81bf4dd4f2217da",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 100,
+          "question_sha256": "1457677d4e8eafca2338172483b04d28096d69e441d75e9c2be1617c14b844b6",
+          "expected": "Physics",
+          "predicted": "Computer Science"
+        },
+        {
+          "row": 101,
+          "question_sha256": "4d7d591bd613435b4892cd21827fc93d2360397431c40c5b56d796b16d73bc27",
+          "expected": "Physics",
+          "predicted": "Physics"
+        },
+        {
+          "row": 102,
+          "question_sha256": "3d00c1a0f14e62d3b5702c28de39ee0d3fb1c118e20a0337dbfb726e9d14bdd1",
+          "expected": "Computer Science",
+          "predicted": "Computer Science"
+        },
+        {
+          "row": 103,
+          "question_sha256": "263b187b493f7c3cfffaea68a0146bc2d770ecb06da09e574fe648c849992ca0",
+          "expected": "Physics",
+          "predicted": "Physics"
+        },
+        {
+          "row": 104,
+          "question_sha256": "2dad7fb91c3a4657eed0bea68c0cc5a0f1e2025e4570322501962bde25019c8b",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 105,
+          "question_sha256": "7bbbbbc5c9e025ce8d81623f518ecff521ada1c9a790f3e6ce78cc4c49fc45cb",
+          "expected": "Physics",
+          "predicted": "Physics"
+        },
+        {
+          "row": 106,
+          "question_sha256": "f1d96a24b5d74d2ea53c1b0a4c28fd352f86059caefcc2a66ba008ef40d7e228",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 107,
+          "question_sha256": "b4f31ab5d0a7f54effc72e6eaefcd1d5a996b858c871e248f3eb095a0183ff96",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 108,
+          "question_sha256": "4ede94cfac26719c0da33014c9f4260b1cf973d5caf0bebd2a59bd088390f991",
+          "expected": "Physics",
+          "predicted": "Physics"
+        },
+        {
+          "row": 109,
+          "question_sha256": "342b3de49483e53288d35736aa565cd5844457ffad2a26fa5a764cc5c0347466",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 110,
+          "question_sha256": "2789ac1eedfae31a008ff6496603b734b5d1c5da4dfe15fd76a703d2b80f5c7c",
+          "expected": "Physics",
+          "predicted": "Physics"
+        },
+        {
+          "row": 111,
+          "question_sha256": "86f513986397b6e3e3d8720553043eb9a06e4906e2b72477d3b3b8169df97670",
+          "expected": "Mathematics",
+          "predicted": "Physics"
+        },
+        {
+          "row": 112,
+          "question_sha256": "bfb6595cb356a557c953be28de985a23996c0c592ec8e9540484616b73f36d5f",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 113,
+          "question_sha256": "b00222c0f6259a474b270ae7db1271aa06bff1619200c9da7f8ee33f84dbcba2",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 114,
+          "question_sha256": "0207cef06bd4d8c4d92767087f9fa308e55b4874f8d929cc200ac81aca8de357",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 115,
+          "question_sha256": "ade9584350476cb8e0380f3904e562d8da2a5f44b2737b0267191dad17d78c8a",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 116,
+          "question_sha256": "251141d9e3f6ae3bca905918e11c9959f48497a19b435df0eb179463cc8e9a22",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 117,
+          "question_sha256": "a4d18a4b16ea1f9fd03db142e616e8fae5f190ed485e454cbac8d272ffde22ca",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 118,
+          "question_sha256": "057c8d88078c1f1c0afe55def942ed3a8668c810c2dbfe7f3c5d1148b56347ed",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 119,
+          "question_sha256": "795c4bdb91d9c97d584e7011fa49282557d1e1b00dcbff334f393e260437d102",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 120,
+          "question_sha256": "0935e842fba8beca5e3ec7fde4238b084128aad91d6a166a28dfc62499f9c28c",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 121,
+          "question_sha256": "fabf70a296b59a26c5a949dc1a39581ceeefa1eff6d041621d5e227cfeda520c",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 122,
+          "question_sha256": "96b5464eb4f67249e8311195c4ce6eb6e86455ba14d0bb88e9a18385c82d4571",
+          "expected": "Mathematics",
+          "predicted": "Biology"
+        },
+        {
+          "row": 123,
+          "question_sha256": "bf37d30d08d2066951b64be6150f43acaa156afdb7ca66df8547ca244d89ec75",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 124,
+          "question_sha256": "72eeec0f15647bf6833c4e691ff18dcb80c33597a27b800aac2655c1db457f5e",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 125,
+          "question_sha256": "25b4ce635eb8ca0c70bca5ac5dee382c48042e9c0325752d4e7cf924133bd5fb",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 126,
+          "question_sha256": "ec8c1a525e76326a934ede420fd39b024f206620b1c566bd427bf109b4bdc0e8",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 127,
+          "question_sha256": "0b6c9dc7b03ee36439987797d3bd7ae6dd400c1a32c3b717829d70a1e977af99",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 128,
+          "question_sha256": "367479bb7137eedd1313354d4647455fe6944fefa7782fc35aa1296ff68414d4",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 129,
+          "question_sha256": "643b1e369add997c0a7d92dbf9e68fddb079a01be16e77ae317ad73f5b65bb1a",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 130,
+          "question_sha256": "4e98500bcca7470f8f3ffb3c04d51cd68d7b5769ce2e437016ed248d8f0be61c",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 131,
+          "question_sha256": "8aa845cb0c7bfc02b5806d203df8b28ec90c06cc456c67017219c6308a15d0c9",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 132,
+          "question_sha256": "f3eb852479a249fb9fcbf6bbe74c083b348839da8f443ecbe2b0f951946a3757",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 133,
+          "question_sha256": "02c386e4aea93e2ed2aef342bb611e0c934d4f449ea0fb2223e6c4702fb265e3",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 134,
+          "question_sha256": "fb953b4f7e1d24b5733888da33b111abe085aa1417b190a239abec1f334288d2",
+          "expected": "Computer Science",
+          "predicted": "Computer Science"
+        },
+        {
+          "row": 135,
+          "question_sha256": "132822e33ea98df00fad3d9108eb7ea63ff64832e9a38159b3c747f87045abb0",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 136,
+          "question_sha256": "af59c70df79bd7b334080d373644e57190aadd6bd257efcc8903e508001a05d1",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 137,
+          "question_sha256": "066fdd81a82c5a1943971ecdb37494407d3052e75eedabc904d10a3b3c2a4a31",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 138,
+          "question_sha256": "25e52904a392bfa24e75d0675835ccc5f36bde5f68a3cdf89e424f0a39e95b7c",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 139,
+          "question_sha256": "d27093f77a92dfcf438c8b866c025219a7c609cfccae1087a6a7ca4701327de6",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 140,
+          "question_sha256": "4f9258759938cb35c56e775ad64758d3d06ab97b6a6c736ef3e66de5bbfa0adb",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 141,
+          "question_sha256": "bdbc9ea3b57706ff8bafaaaaf61ddf0c522676ad8195a427f2486a61157d1756",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 142,
+          "question_sha256": "8c5af2f88b51c0e8e3d032253d91492d2d7d2455250f18bda3cf0371ce26fb6e",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 143,
+          "question_sha256": "32b0aef4f30f96250ddf1728874756ede36c58e219f0e69cef81442119ec17a8",
+          "expected": "Physics",
+          "predicted": "Physics"
+        },
+        {
+          "row": 144,
+          "question_sha256": "de1552f648444cff2e494bd626b2ce25bbd8e59388674ad1cca31ed9c81dec06",
+          "expected": "Physics",
+          "predicted": "Physics"
+        },
+        {
+          "row": 145,
+          "question_sha256": "6e54d12c401afb615006cf82fa4f7aaca82829386dc24bb16110b7a2b4cc66e4",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 146,
+          "question_sha256": "c479bab0dde69b3733a53046251b3d87e735db137a41329573bfadc3ccd07a96",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 147,
+          "question_sha256": "f5ab65afe6bc8f3f82c012e26593c63593cb792415c55b5b60a47d7e912a6b29",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 148,
+          "question_sha256": "fd9da7f8aa85a831e539ca885face8db373aeec2e0a2b3ebac6eff79a32d6f57",
+          "expected": "Physics",
+          "predicted": "Physics"
+        },
+        {
+          "row": 149,
+          "question_sha256": "502ab4b223180f4fbb640e4c0f019932cdcabb471304904ec12d6b5243de9c05",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 150,
+          "question_sha256": "74d9d3a7a34b79be5fa0a96aefd29a18b69b9621c030cf6ca1ac08dbcd2845f9",
+          "expected": "Computer Science",
+          "predicted": "Computer Science"
+        },
+        {
+          "row": 151,
+          "question_sha256": "2fe94e6b60b36289f25512d4b230a165cc2555ceb67c0880f8b6a84de879b11c",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 152,
+          "question_sha256": "1c6c2ad6010055e5336bdebdec16e5e922a02fbe6a73d51d75ce8e7f31b467ad",
+          "expected": "Computer Science",
+          "predicted": "Computer Science"
+        },
+        {
+          "row": 153,
+          "question_sha256": "6ff5fb83f2e32be522fe50d92b5e78eacfff65661e9dd4ec971b0ae721bb5917",
+          "expected": "Computer Science",
+          "predicted": "Biology"
+        },
+        {
+          "row": 154,
+          "question_sha256": "49d0644184bc6b32fe271c8089db155ff0d16950f72d1f7e41689b4a376da2b8",
+          "expected": "Mathematics",
+          "predicted": "Biology"
+        },
+        {
+          "row": 155,
+          "question_sha256": "981346a76fe75823e83abe95726e43e7a33a09a8870a03015f42bff7327e27cd",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 156,
+          "question_sha256": "b4a1e59c48658b39f8c55be11a705b6f0f53b310125d2eeac802ea2c82b6981f",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 157,
+          "question_sha256": "15f8ef73397afeed0271c0d62408fe1f4a222c8bac11d98cc0495ac5fbbc106a",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 158,
+          "question_sha256": "8a5405a80b3ec9ea0895832ae2bc55d46a046e76fd453ce09cb11f46f2790de6",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 159,
+          "question_sha256": "bf293b0d3f569dd377d56431f55d074906b03d7b57425f99345c33d6d0a840d8",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 160,
+          "question_sha256": "2d31ea82d883cfbc30c570d1dc02207223772d2a5945d80bcf7b5b2ca3eea38f",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 161,
+          "question_sha256": "9337721704ab7e6b56c02c9eb86a4a698fe203a515c594cca4d38a7b9934b79d",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 162,
+          "question_sha256": "f16455902cc0e388c82cc55cb933967be0d56417102f1dc4f02699b5d28f6139",
+          "expected": "Mathematics",
+          "predicted": "Mathematics"
+        },
+        {
+          "row": 163,
+          "question_sha256": "f41b0751b6c4b5bb23d365943aaa09535860aa55997212a80885ad767190865f",
+          "expected": "Physics",
+          "predicted": "Physics"
+        },
+        {
+          "row": 164,
+          "question_sha256": "00ebfcaa67939167f411f04f53566a1ae949d9b452e8cf8703591f175557b85b",
+          "expected": "Physics",
+          "predicted": "Physics"
+        },
+        {
+          "row": 165,
+          "question_sha256": "278e504b05d6f71a9e6c53f1f1f4f69eaa461767efbd3c004f30a21baf5ab7c5",
+          "expected": "Physics",
+          "predicted": "Physics"
+        },
+        {
+          "row": 166,
+          "question_sha256": "a8a6180b92222e78c35c5814795ede3a7dda8a3906bb8a0b2252776da952b528",
+          "expected": "Computer Science",
+          "predicted": "Computer Science"
+        },
+        {
+          "row": 167,
+          "question_sha256": "0cad5c9c34c5e8ed7f933488c17a1bbb2f195aa2ff0c3eab2c37212d3ece22bc",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 168,
+          "question_sha256": "0883619dde5be590ab251d2fe61cb581ac8811199a269bc77678529d87eba81f",
+          "expected": "Computer Science",
+          "predicted": "Computer Science"
+        },
+        {
+          "row": 169,
+          "question_sha256": "ae97c41349dedb6f280302b402675096758cd707434a0168bb261890c46f5abe",
+          "expected": "Chemistry",
+          "predicted": "Chemistry"
+        },
+        {
+          "row": 170,
+          "question_sha256": "716c623703e6d7df7c01a5a13afc9cc63728cede304bb2763e7f491fce8aff2b",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 171,
+          "question_sha256": "3a1683934d19d42d93058a9d64b051ea8cf6f0054a8e666d12c79626d8ac99b6",
+          "expected": "Mathematics",
+          "predicted": "Physics"
+        },
+        {
+          "row": 172,
+          "question_sha256": "17327b8292c46e242c4743b3097a2d9581e1ccd77756f4baf2b3b05256e4eb90",
+          "expected": "Biology",
+          "predicted": "Biology"
+        },
+        {
+          "row": 173,
+          "question_sha256": "2c3d2157bac9a5ba40eae9921e56ee8688220b82177a1c7753fc106937b6155d",
+          "expected": "Computer Science",
+          "predicted": "Computer Science"
+        },
+        {
+          "row": 174,
+          "question_sha256": "a1008d32ab94016cbfb64deb9876792a8c4370056b4dd3696e3024b90edb3407",
+          "expected": "Biology",
+          "predicted": "Biology"
+        }
+      ]
+    },
+    "mathematics_chapter": {
+      "n": 81,
+      "accuracy": 0.7037037037037037,
+      "precision_macro": 0.7398692810457517,
+      "recall_macro": 0.7438757321110262,
+      "macro_f1": 0.7059518528376659,
+      "report": {
+        "Binomial Theorem": {
+          "precision": 0.6666666666666666,
+          "recall": 0.2857142857142857,
+          "f1-score": 0.4,
+          "support": 7.0
+        },
+        "Circles": {
+          "precision": 0.6666666666666666,
+          "recall": 0.75,
+          "f1-score": 0.7058823529411765,
+          "support": 8.0
+        },
+        "Complex Numbers": {
+          "precision": 1.0,
+          "recall": 0.8571428571428571,
+          "f1-score": 0.9230769230769231,
+          "support": 7.0
+        },
+        "Conic Sections": {
+          "precision": 0.25,
+          "recall": 0.2,
+          "f1-score": 0.2222222222222222,
+          "support": 5.0
+        },
+        "Definite Integration": {
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1-score": 0.8571428571428571,
+          "support": 3.0
+        },
+        "Differential equation": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "Differentiation": {
+          "precision": 0.6,
+          "recall": 1.0,
+          "f1-score": 0.75,
+          "support": 3.0
+        },
+        "Ellipse": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 4.0
+        },
+        "Parabola": {
+          "precision": 0.4,
+          "recall": 1.0,
+          "f1-score": 0.5714285714285714,
+          "support": 2.0
+        },
+        "Permutations and Combinations": {
+          "precision": 0.6,
+          "recall": 1.0,
+          "f1-score": 0.75,
+          "support": 6.0
+        },
+        "Probability": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 6.0
+        },
+        "Quadratic Equations": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "Sequences and Series": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 2.0
+        },
+        "Sets": {
+          "precision": 0.6666666666666666,
+          "recall": 0.5,
+          "f1-score": 0.5714285714285714,
+          "support": 4.0
+        },
+        "Straight Lines": {
+          "precision": 0.7777777777777778,
+          "recall": 0.6363636363636364,
+          "f1-score": 0.7,
+          "support": 11.0
+        },
+        "Triangles": {
+          "precision": 0.6,
+          "recall": 1.0,
+          "f1-score": 0.75,
+          "support": 3.0
+        },
+        "Vectors": {
+          "precision": 0.6,
+          "recall": 0.75,
+          "f1-score": 0.6666666666666666,
+          "support": 4.0
+        },
+        "accuracy": 0.7037037037037037,
+        "macro avg": {
+          "precision": 0.7398692810457517,
+          "recall": 0.7438757321110262,
+          "f1-score": 0.7059518528376659,
+          "support": 81.0
+        },
+        "weighted avg": {
+          "precision": 0.7422496570644719,
+          "recall": 0.7037037037037037,
+          "f1-score": 0.6936589513931561,
+          "support": 81.0
+        }
+      },
+      "confusion_labels": [
+        "Binomial Theorem",
+        "Circles",
+        "Complex Numbers",
+        "Conic Sections",
+        "Definite Integration",
+        "Differential equation",
+        "Differentiation",
+        "Ellipse",
+        "Parabola",
+        "Permutations and Combinations",
+        "Probability",
+        "Quadratic Equations",
+        "Sequences and Series",
+        "Sets",
+        "Straight Lines",
+        "Triangles",
+        "Vectors"
+      ],
+      "confusion_matrix": [
+        [
+          2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          6,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          3
+        ]
+      ],
+      "correct": 57,
+      "seconds": 0.030341400066390634,
+      "mean_inference_ms": 0.37458518600482266,
+      "checkpoint_path": "C:\\Users\\vansh\\OneDrive\\Desktop\\robovaani-model-research\\01_educational_models\\models\\jee_math_topic_balanced_logistic_regression.joblib",
+      "checkpoint_sha256": "7f5723a323b44623beb75228aad3d7a38cbbb3a814fee9df47ca109a0bbcbc70",
+      "size_bytes": 808004,
+      "test_path": "C:\\Users\\vansh\\OneDrive\\Desktop\\robovaani-model-research\\01_educational_models\\data\\jee\\topic\\clean\\splits\\mathematics\\test.csv",
+      "test_sha256": "88559e943cfc3a9ab424c86532ead4cc5e592dcbec88e84ef9568198c944c136",
+      "historical_accuracy": 0.7037037037037037,
+      "matches_historical_accuracy": true,
+      "row_wilson95": [
+        0.5968803504924756,
+        0.7920804295165405
+      ],
+      "uncertainty_caveat": "Row-binomial descriptive interval; family/paper correlations, source noise and historical exposure prevent independent generalization claims.",
+      "by_subject": {
+        "Mathematics": {
+          "n": 81,
+          "accuracy": 0.7037037037037037,
+          "precision_macro": 0.7398692810457517,
+          "recall_macro": 0.7438757321110262,
+          "macro_f1": 0.7059518528376659,
+          "report": {
+            "Binomial Theorem": {
+              "precision": 0.6666666666666666,
+              "recall": 0.2857142857142857,
+              "f1-score": 0.4,
+              "support": 7.0
+            },
+            "Circles": {
+              "precision": 0.6666666666666666,
+              "recall": 0.75,
+              "f1-score": 0.7058823529411765,
+              "support": 8.0
+            },
+            "Complex Numbers": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1-score": 0.9230769230769231,
+              "support": 7.0
+            },
+            "Conic Sections": {
+              "precision": 0.25,
+              "recall": 0.2,
+              "f1-score": 0.2222222222222222,
+              "support": 5.0
+            },
+            "Definite Integration": {
+              "precision": 0.75,
+              "recall": 1.0,
+              "f1-score": 0.8571428571428571,
+              "support": 3.0
+            },
+            "Differential equation": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 3.0
+            },
+            "Differentiation": {
+              "precision": 0.6,
+              "recall": 1.0,
+              "f1-score": 0.75,
+              "support": 3.0
+            },
+            "Ellipse": {
+              "precision": 1.0,
+              "recall": 0.5,
+              "f1-score": 0.6666666666666666,
+              "support": 4.0
+            },
+            "Parabola": {
+              "precision": 0.4,
+              "recall": 1.0,
+              "f1-score": 0.5714285714285714,
+              "support": 2.0
+            },
+            "Permutations and Combinations": {
+              "precision": 0.6,
+              "recall": 1.0,
+              "f1-score": 0.75,
+              "support": 6.0
+            },
+            "Probability": {
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "f1-score": 0.8,
+              "support": 6.0
+            },
+            "Quadratic Equations": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 3.0
+            },
+            "Sequences and Series": {
+              "precision": 1.0,
+              "recall": 0.5,
+              "f1-score": 0.6666666666666666,
+              "support": 2.0
+            },
+            "Sets": {
+              "precision": 0.6666666666666666,
+              "recall": 0.5,
+              "f1-score": 0.5714285714285714,
+              "support": 4.0
+            },
+            "Straight Lines": {
+              "precision": 0.7777777777777778,
+              "recall": 0.6363636363636364,
+              "f1-score": 0.7,
+              "support": 11.0
+            },
+            "Triangles": {
+              "precision": 0.6,
+              "recall": 1.0,
+              "f1-score": 0.75,
+              "support": 3.0
+            },
+            "Vectors": {
+              "precision": 0.6,
+              "recall": 0.75,
+              "f1-score": 0.6666666666666666,
+              "support": 4.0
+            },
+            "accuracy": 0.7037037037037037,
+            "macro avg": {
+              "precision": 0.7398692810457517,
+              "recall": 0.7438757321110262,
+              "f1-score": 0.7059518528376659,
+              "support": 81.0
+            },
+            "weighted avg": {
+              "precision": 0.7422496570644719,
+              "recall": 0.7037037037037037,
+              "f1-score": 0.6936589513931561,
+              "support": 81.0
+            }
+          },
+          "confusion_labels": [
+            "Binomial Theorem",
+            "Circles",
+            "Complex Numbers",
+            "Conic Sections",
+            "Definite Integration",
+            "Differential equation",
+            "Differentiation",
+            "Ellipse",
+            "Parabola",
+            "Permutations and Combinations",
+            "Probability",
+            "Quadratic Equations",
+            "Sequences and Series",
+            "Sets",
+            "Straight Lines",
+            "Triangles",
+            "Vectors"
+          ],
+          "confusion_matrix": [
+            [
+              2,
+              0,
+              0,
+              0,
+              1,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              6,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              6,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              6,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              4,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              7,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              3
+            ]
+          ]
+        }
+      },
+      "predictions": [
+        {
+          "row": 2,
+          "question_sha256": "e2a0dada47b64de504e33dcbf817d4d6fde57cc7ad8bc1c6827fdf062ad4514c",
+          "expected": "Binomial Theorem",
+          "predicted": "Differentiation"
+        },
+        {
+          "row": 3,
+          "question_sha256": "9728f0cfa4a5f5a027c8f5ed6340d187126f971873860ccb9c0594eaa5ad44ae",
+          "expected": "Permutations and Combinations",
+          "predicted": "Permutations and Combinations"
+        },
+        {
+          "row": 4,
+          "question_sha256": "b51eed0457296408ab3afe49ae302bc11cb083cdc70d98e024b1c2e03ca0a2c2",
+          "expected": "Sets",
+          "predicted": "Sets"
+        },
+        {
+          "row": 5,
+          "question_sha256": "21d961ec42cdf1ddfafc957bbedd4c44fd425f9da8a2bd47cfe49040f227e7a6",
+          "expected": "Complex Numbers",
+          "predicted": "Complex Numbers"
+        },
+        {
+          "row": 6,
+          "question_sha256": "e04fed39f478b3b105fcbfebfbe22147f7f6db835156740f5c278493c9c0229a",
+          "expected": "Straight Lines",
+          "predicted": "Circles"
+        },
+        {
+          "row": 7,
+          "question_sha256": "25696063a47afe6a270b9910e01a49aa152daa449c88838c4fe517765d344be7",
+          "expected": "Vectors",
+          "predicted": "Vectors"
+        },
+        {
+          "row": 8,
+          "question_sha256": "feb699842ee87e83ce5110715904b9a2c78cbae2ca34fa4ac68fc5f92824c845",
+          "expected": "Straight Lines",
+          "predicted": "Straight Lines"
+        },
+        {
+          "row": 9,
+          "question_sha256": "12dab5774682a70c851a5209ddf269ea2afba24667fc558a61355ce93a64a31a",
+          "expected": "Straight Lines",
+          "predicted": "Straight Lines"
+        },
+        {
+          "row": 10,
+          "question_sha256": "5fd0928a8b0312dda072f4bec08c3adbce6aacccf747a162c638139a96ed46b2",
+          "expected": "Triangles",
+          "predicted": "Triangles"
+        },
+        {
+          "row": 11,
+          "question_sha256": "1ef25f1b194efdfaf88bc94cacb8d6a75b48df4688a58a85007efb5fdb3600c7",
+          "expected": "Differentiation",
+          "predicted": "Differentiation"
+        },
+        {
+          "row": 12,
+          "question_sha256": "ba80b03f72bfe518cb00db5ecd352888dd6b1d7d22bcd7a9f41b8889efad940e",
+          "expected": "Straight Lines",
+          "predicted": "Straight Lines"
+        },
+        {
+          "row": 13,
+          "question_sha256": "31cf1b9daf01a631765c6dc95169e684622e7c61b1a7f7018f9399f2400a5e5a",
+          "expected": "Triangles",
+          "predicted": "Triangles"
+        },
+        {
+          "row": 14,
+          "question_sha256": "7ecb8d56f181d7b401b607ea5d0fdc0958699ab8030d827b5eabb59af86ca1bf",
+          "expected": "Sequences and Series",
+          "predicted": "Sequences and Series"
+        },
+        {
+          "row": 15,
+          "question_sha256": "d54ca67bd7d8c336efc0a612f53e9b0ed8e0d4cf049a1fec8b0713192bf5f94c",
+          "expected": "Permutations and Combinations",
+          "predicted": "Permutations and Combinations"
+        },
+        {
+          "row": 16,
+          "question_sha256": "ab32e3be0f23ed3166413aeff501da6596939899e37f0ea6f014532014843152",
+          "expected": "Differentiation",
+          "predicted": "Differentiation"
+        },
+        {
+          "row": 17,
+          "question_sha256": "a6f7ce72d11e77b8d8b4e436984c15d0c81fe33dbc8f5142159dfda33ee4c4e7",
+          "expected": "Differential equation",
+          "predicted": "Differential equation"
+        },
+        {
+          "row": 18,
+          "question_sha256": "e14c4127c5da67c2de9f164eeb5b998758c73cd2145f399b5d1b9107c0f02f5c",
+          "expected": "Probability",
+          "predicted": "Probability"
+        },
+        {
+          "row": 19,
+          "question_sha256": "69e1a3686d1f9079094ddac44915d5dfbe6994442ccca9a7bb1c6262dfddc9f0",
+          "expected": "Probability",
+          "predicted": "Permutations and Combinations"
+        },
+        {
+          "row": 20,
+          "question_sha256": "2f9ed08dc957a34dd24f7e4bef85af037f37a13ec3e4a8bccc8f8b053931cfcf",
+          "expected": "Complex Numbers",
+          "predicted": "Complex Numbers"
+        },
+        {
+          "row": 21,
+          "question_sha256": "3b8d26b0469b892971937dd75a52d7ce465ac942067f37329d38637d20b525f2",
+          "expected": "Circles",
+          "predicted": "Circles"
+        },
+        {
+          "row": 22,
+          "question_sha256": "8ee698409f9db7360c816775410ee45b350164e420f0f08be52fb4033fd1be06",
+          "expected": "Permutations and Combinations",
+          "predicted": "Permutations and Combinations"
+        },
+        {
+          "row": 23,
+          "question_sha256": "c253b8da5d533585b07f4b6f0f0e0fb34ac0dc391fc29086a688113b5d21d1fd",
+          "expected": "Sets",
+          "predicted": "Permutations and Combinations"
+        },
+        {
+          "row": 24,
+          "question_sha256": "8e6a3b33f09b8c2709bb6847430639a9a8bd868f8157c08ec26b4362c68ae878",
+          "expected": "Sets",
+          "predicted": "Permutations and Combinations"
+        },
+        {
+          "row": 25,
+          "question_sha256": "aaf0c718a080c0a8f7822b6423a4d6ec356021119ff69b0cdb6b89a4b5b318b0",
+          "expected": "Probability",
+          "predicted": "Probability"
+        },
+        {
+          "row": 26,
+          "question_sha256": "92709aee5cc5fcfebfc19a09d9fd66b1e4fe11930f619efdc40fe2cbde39af30",
+          "expected": "Probability",
+          "predicted": "Permutations and Combinations"
+        },
+        {
+          "row": 27,
+          "question_sha256": "3ab89b9eb09d65d5854412760a96f2e61b0d98ad535ed81b90c37928b07f6164",
+          "expected": "Conic Sections",
+          "predicted": "Parabola"
+        },
+        {
+          "row": 28,
+          "question_sha256": "8b10b4f52d6472d018b01498dc08ab37d5adc68e93e7f90f086135c245eaec9d",
+          "expected": "Circles",
+          "predicted": "Circles"
+        },
+        {
+          "row": 29,
+          "question_sha256": "7ae6453b638058fc66c7cd6666665a2ac7d514e7dfcccfb9f2ed0b4f95567752",
+          "expected": "Circles",
+          "predicted": "Circles"
+        },
+        {
+          "row": 30,
+          "question_sha256": "6760da54fc821e1f1a90d7f3f1cd883975e25782e57533672b3e07db423ffb74",
+          "expected": "Straight Lines",
+          "predicted": "Vectors"
+        },
+        {
+          "row": 31,
+          "question_sha256": "aaa336ff7d7220c5641a8fd0437fa7f40cafdcda4c4831925bcfd50f79529d66",
+          "expected": "Ellipse",
+          "predicted": "Conic Sections"
+        },
+        {
+          "row": 32,
+          "question_sha256": "b19b8820580804b73251a32ba9b94157924db81cb20a732440f938e82347320a",
+          "expected": "Complex Numbers",
+          "predicted": "Complex Numbers"
+        },
+        {
+          "row": 33,
+          "question_sha256": "fd3d1ff6b9ca3b958c156fa1e15bbed0da5be1fe08be8a8d0062f955538aead2",
+          "expected": "Differential equation",
+          "predicted": "Differential equation"
+        },
+        {
+          "row": 34,
+          "question_sha256": "60ec9d7b240240f854beb4583251c8b81028240ed34fb137db1f4393808597f5",
+          "expected": "Ellipse",
+          "predicted": "Ellipse"
+        },
+        {
+          "row": 35,
+          "question_sha256": "510023af223c43d0a4fa5f2d78f1da7a3ae8dbdb0635397cceda248d93dc4744",
+          "expected": "Sets",
+          "predicted": "Sets"
+        },
+        {
+          "row": 36,
+          "question_sha256": "fc9afdee489ec6f6905089181d1f18aca7d02ddac094f626f59b754578164cff",
+          "expected": "Conic Sections",
+          "predicted": "Parabola"
+        },
+        {
+          "row": 37,
+          "question_sha256": "e4e38c459be031b58516bf0275913f54f102c78c6d7f936149eb7d6d59d76486",
+          "expected": "Permutations and Combinations",
+          "predicted": "Permutations and Combinations"
+        },
+        {
+          "row": 38,
+          "question_sha256": "c3922864848f6f8b690d3353a9d093d0c70b44c8eea4b9203b7aae2949bb2bb9",
+          "expected": "Binomial Theorem",
+          "predicted": "Sets"
+        },
+        {
+          "row": 39,
+          "question_sha256": "077c0b227b52e2927114519f23f93f195ce21c69a797a706fe8c501e2b435180",
+          "expected": "Differential equation",
+          "predicted": "Differential equation"
+        },
+        {
+          "row": 40,
+          "question_sha256": "3dfb98b3850aed15933564e31a0dfd748f0edade7c9dbc5f9d0cb21f2528278b",
+          "expected": "Binomial Theorem",
+          "predicted": "Differentiation"
+        },
+        {
+          "row": 41,
+          "question_sha256": "9d8d2d75d72e59162314a51ceb7ae049026a8723454b796b646d3de935094bf4",
+          "expected": "Circles",
+          "predicted": "Circles"
+        },
+        {
+          "row": 42,
+          "question_sha256": "e16d36be08df19c46fb8b09e765ceabb7c365053d9dc29f5085b5debe4926933",
+          "expected": "Straight Lines",
+          "predicted": "Straight Lines"
+        },
+        {
+          "row": 43,
+          "question_sha256": "f3e4f5a6deec77c055bdad21a3c843c7237a2a9688d14724e5b158834a6e0249",
+          "expected": "Complex Numbers",
+          "predicted": "Complex Numbers"
+        },
+        {
+          "row": 44,
+          "question_sha256": "54b3ec594d5f8c0371e8f8bcb73be03dd8429a6401e71221bb969c5647dc6009",
+          "expected": "Ellipse",
+          "predicted": "Ellipse"
+        },
+        {
+          "row": 45,
+          "question_sha256": "426bc1bc90e0fb248cfd7b6212938eb45aa6ddc82623184b291686278c3d1fba",
+          "expected": "Straight Lines",
+          "predicted": "Straight Lines"
+        },
+        {
+          "row": 46,
+          "question_sha256": "3042db56ea8ce4ee99c746561c94c80d71fa3dd2e763a61215d6bc426d8e3a31",
+          "expected": "Vectors",
+          "predicted": "Straight Lines"
+        },
+        {
+          "row": 47,
+          "question_sha256": "2acb5eb95f655d79d6457c4aeab49007d0931caf3418a79309d6e2c33da44f79",
+          "expected": "Binomial Theorem",
+          "predicted": "Vectors"
+        },
+        {
+          "row": 48,
+          "question_sha256": "94ab89fe53b824ea6082d951dad1f578c4f93fa1c7bcc118dc4752dbc2494e1d",
+          "expected": "Parabola",
+          "predicted": "Parabola"
+        },
+        {
+          "row": 49,
+          "question_sha256": "c406d6ed31e5306d9ccd80f993000f8183dd8d7007f12f53feee994501951a2c",
+          "expected": "Complex Numbers",
+          "predicted": "Binomial Theorem"
+        },
+        {
+          "row": 50,
+          "question_sha256": "83d996eb2c5922b8f317cc04d0f18c2aebb78b5541f0f4a4b69f9279fb335bf4",
+          "expected": "Circles",
+          "predicted": "Straight Lines"
+        },
+        {
+          "row": 51,
+          "question_sha256": "d0c5ef40b7a8df12f7a51e121329a2ded1f9b198a7aaa69589788dd65360259c",
+          "expected": "Permutations and Combinations",
+          "predicted": "Permutations and Combinations"
+        },
+        {
+          "row": 52,
+          "question_sha256": "093f1f9831eac676d4fc652912d0d21bd50c870e22a365ee928c9888943b1ac6",
+          "expected": "Definite Integration",
+          "predicted": "Definite Integration"
+        },
+        {
+          "row": 53,
+          "question_sha256": "b791ad3ed56e411588ecdbd6e03c403630ade3c4f1687120dd7cc1ff62e0e154",
+          "expected": "Definite Integration",
+          "predicted": "Definite Integration"
+        },
+        {
+          "row": 54,
+          "question_sha256": "5c5c083248964479ce332b38f9a2b3f325bf29469c321c4504200f7669908675",
+          "expected": "Parabola",
+          "predicted": "Parabola"
+        },
+        {
+          "row": 55,
+          "question_sha256": "733ae3a44d98a6e90e692d0af2ed3f31baf3321208386c2f78b8c23719755a87",
+          "expected": "Differentiation",
+          "predicted": "Differentiation"
+        },
+        {
+          "row": 56,
+          "question_sha256": "ba9252f848d7b25f7d72ab0d675054af74d30a21303ca8dcc23c9aec0e90219e",
+          "expected": "Complex Numbers",
+          "predicted": "Complex Numbers"
+        },
+        {
+          "row": 57,
+          "question_sha256": "b1d4e265d2bdd3ecffde6acccf77a823bcb8cfe92301608d434528b45d13edf5",
+          "expected": "Probability",
+          "predicted": "Probability"
+        },
+        {
+          "row": 58,
+          "question_sha256": "a68c38e47a3e49469c85db44bb19792d152f04ca54a03f1c6aa2318fb8bea7cd",
+          "expected": "Definite Integration",
+          "predicted": "Definite Integration"
+        },
+        {
+          "row": 59,
+          "question_sha256": "1c6d67bc0af1cba65daa53ad98eebb596da9c945ef849199258eb19d85e34738",
+          "expected": "Complex Numbers",
+          "predicted": "Complex Numbers"
+        },
+        {
+          "row": 60,
+          "question_sha256": "bb781af0c28bb6b9f3f38115204406e0c6671cbd8fc573ccf273254f1cb5e37e",
+          "expected": "Circles",
+          "predicted": "Circles"
+        },
+        {
+          "row": 61,
+          "question_sha256": "ee39488a5c5a83da9ab7234954e296a2b89d3f9a1f1d488b6d3a71deb1176506",
+          "expected": "Straight Lines",
+          "predicted": "Straight Lines"
+        },
+        {
+          "row": 62,
+          "question_sha256": "d4f19a30e0d7df6685a0b1633af74f69a7c21cc835f3a090465c26732c1e5ae3",
+          "expected": "Vectors",
+          "predicted": "Vectors"
+        },
+        {
+          "row": 63,
+          "question_sha256": "737a3f8d6367a7b9f039b0679a1f6615634138c4580e0f017902b8fd5db4ae24",
+          "expected": "Probability",
+          "predicted": "Probability"
+        },
+        {
+          "row": 64,
+          "question_sha256": "c75d2e671e7fad85c039c543f9fda85ad78fcdaf78081fa825829f8a17472414",
+          "expected": "Quadratic Equations",
+          "predicted": "Quadratic Equations"
+        },
+        {
+          "row": 65,
+          "question_sha256": "e816c9eb0b6f795d3f607035fc535f69b02489317259959099dc0c6aae3414d5",
+          "expected": "Binomial Theorem",
+          "predicted": "Definite Integration"
+        },
+        {
+          "row": 66,
+          "question_sha256": "79d8afdfbd3cf7548b730ec1b8bae70e32530009a94d6edc945917f372a6fe9f",
+          "expected": "Ellipse",
+          "predicted": "Conic Sections"
+        },
+        {
+          "row": 67,
+          "question_sha256": "d30782a2d91c30501cf55a953c6dd176eb8f71e2e13e1f124495aff0be5f4257",
+          "expected": "Straight Lines",
+          "predicted": "Triangles"
+        },
+        {
+          "row": 68,
+          "question_sha256": "0518d26d7d6dfb303e126cf99996309da5791d751fa08cc7101baebf6e18b116",
+          "expected": "Conic Sections",
+          "predicted": "Conic Sections"
+        },
+        {
+          "row": 69,
+          "question_sha256": "f98c1d06072a852223bfb3467f5fd0d92a47cf307b8af18e1e2b1c04a67c576d",
+          "expected": "Triangles",
+          "predicted": "Triangles"
+        },
+        {
+          "row": 70,
+          "question_sha256": "9eaba0f20916b9998cb5c7180cb850c79c7b1ff10ab2671124da69cd4d96d201",
+          "expected": "Quadratic Equations",
+          "predicted": "Quadratic Equations"
+        },
+        {
+          "row": 71,
+          "question_sha256": "c6a1ced8987b7b6e72a85d9c69af077b217c5db99cbe60621058f295ba78f6d3",
+          "expected": "Straight Lines",
+          "predicted": "Straight Lines"
+        },
+        {
+          "row": 72,
+          "question_sha256": "c89fca14a3bb1ebc5d1cdc1a6227e73f31fe891c24f472b19e38b49214e3829f",
+          "expected": "Permutations and Combinations",
+          "predicted": "Permutations and Combinations"
+        },
+        {
+          "row": 73,
+          "question_sha256": "7c1e246e1c9ed2456f07ba2d547d33c392de81edc672923aab8a4849f0f0bde8",
+          "expected": "Binomial Theorem",
+          "predicted": "Binomial Theorem"
+        },
+        {
+          "row": 74,
+          "question_sha256": "4a302c4d39e5d9a9abd009dd9404953b65e01ef24cf6216065932f32ee8c1528",
+          "expected": "Quadratic Equations",
+          "predicted": "Quadratic Equations"
+        },
+        {
+          "row": 75,
+          "question_sha256": "430b466a146bc58eddb50cb2e20de06abfd46177af7c7451e2ea9a9003be833b",
+          "expected": "Sequences and Series",
+          "predicted": "Triangles"
+        },
+        {
+          "row": 76,
+          "question_sha256": "892ad31f41aac9cbd9cd50394308cf24b7aee28df00c2d63a059f42c1ac23379",
+          "expected": "Vectors",
+          "predicted": "Vectors"
+        },
+        {
+          "row": 77,
+          "question_sha256": "499868ceda217ee29a314474135e7ef12c05495b6397707a4fc1099dab527b2a",
+          "expected": "Circles",
+          "predicted": "Circles"
+        },
+        {
+          "row": 78,
+          "question_sha256": "1037ee48f05e2a33c70263d6eef2f0654bf838971fdb2fe10af9d1bbf6ffab51",
+          "expected": "Circles",
+          "predicted": "Conic Sections"
+        },
+        {
+          "row": 79,
+          "question_sha256": "0fc324da85bee64878d0afbdc392b56a3dcb1bdcf352ca2963158914dca4a3b7",
+          "expected": "Conic Sections",
+          "predicted": "Circles"
+        },
+        {
+          "row": 80,
+          "question_sha256": "e431468c14d03f61801c502057fd8eecb8cbd31abd2ebd4b372e5b245e556972",
+          "expected": "Binomial Theorem",
+          "predicted": "Binomial Theorem"
+        },
+        {
+          "row": 81,
+          "question_sha256": "cab1a404b5cd2a72d9f3b49445cb2f05116ba4113679077cf496c33a0f321997",
+          "expected": "Conic Sections",
+          "predicted": "Parabola"
+        },
+        {
+          "row": 82,
+          "question_sha256": "b1c67afa9b0d8f7af22d2ce608c6a638d34433bfe50f4184ef9b1150f15ef9bb",
+          "expected": "Straight Lines",
+          "predicted": "Circles"
+        }
+      ]
+    },
+    "physics_chapter": {
+      "n": 52,
+      "accuracy": 0.8653846153846154,
+      "precision_macro": 0.8583168967784354,
+      "recall_macro": 0.8205128205128205,
+      "macro_f1": 0.8198739027383528,
+      "report": {
+        "Centre of Mass": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 4.0
+        },
+        "Current Electricity": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "Dual Nature of Matter": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 2.0
+        },
+        "Electronic devices": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 2.0
+        },
+        "Gravitation": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 2.0
+        },
+        "Kinetic Theory of Gases": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 3.0
+        },
+        "Mechanical Properties of Fluids": {
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1-score": 0.8571428571428571,
+          "support": 6.0
+        },
+        "Newton's Laws of Motion": {
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1-score": 0.8571428571428571,
+          "support": 3.0
+        },
+        "Ray Optics": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 4.0
+        },
+        "Rigid Body Dynamics": {
+          "precision": 0.7692307692307693,
+          "recall": 1.0,
+          "f1-score": 0.8695652173913043,
+          "support": 10.0
+        },
+        "Thermodynamics": {
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1-score": 0.9411764705882353,
+          "support": 8.0
+        },
+        "Wave Optics": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "Work Power & Energy": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 2.0
+        },
+        "accuracy": 0.8653846153846154,
+        "macro avg": {
+          "precision": 0.8583168967784354,
+          "recall": 0.8205128205128205,
+          "f1-score": 0.8198739027383528,
+          "support": 52.0
+        },
+        "weighted avg": {
+          "precision": 0.8567965154503617,
+          "recall": 0.8653846153846154,
+          "f1-score": 0.839859288196884,
+          "support": 52.0
+        }
+      },
+      "confusion_labels": [
+        "Centre of Mass",
+        "Current Electricity",
+        "Dual Nature of Matter",
+        "Electronic devices",
+        "Gravitation",
+        "Kinetic Theory of Gases",
+        "Mechanical Properties of Fluids",
+        "Newton's Laws of Motion",
+        "Ray Optics",
+        "Rigid Body Dynamics",
+        "Thermodynamics",
+        "Wave Optics",
+        "Work Power & Energy"
+      ],
+      "confusion_matrix": [
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "correct": 45,
+      "seconds": 0.03624269994907081,
+      "mean_inference_ms": 0.6969749990205926,
+      "checkpoint_path": "C:\\Users\\vansh\\OneDrive\\Desktop\\robovaani-model-research\\01_educational_models\\models\\jee_physics_topic_balanced.joblib",
+      "checkpoint_sha256": "3892fea6ce2f2efcc6933f8ff9eeab1a65aa2cbf0326a503192d46ba87e4b711",
+      "size_bytes": 314292,
+      "test_path": "C:\\Users\\vansh\\OneDrive\\Desktop\\robovaani-model-research\\01_educational_models\\data\\jee\\topic\\clean\\splits\\physics\\test.csv",
+      "test_sha256": "45408918476d550a6991efed7e04912e852841e8f30be7cc5e6b6342b6cdcfab",
+      "historical_accuracy": 0.8653846153846154,
+      "matches_historical_accuracy": true,
+      "row_wilson95": [
+        0.747266798348062,
+        0.9332311829460386
+      ],
+      "uncertainty_caveat": "Row-binomial descriptive interval; family/paper correlations, source noise and historical exposure prevent independent generalization claims.",
+      "by_subject": {
+        "Physics": {
+          "n": 52,
+          "accuracy": 0.8653846153846154,
+          "precision_macro": 0.8583168967784354,
+          "recall_macro": 0.8205128205128205,
+          "macro_f1": 0.8198739027383528,
+          "report": {
+            "Centre of Mass": {
+              "precision": 1.0,
+              "recall": 0.5,
+              "f1-score": 0.6666666666666666,
+              "support": 4.0
+            },
+            "Current Electricity": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 3.0
+            },
+            "Dual Nature of Matter": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 2.0
+            },
+            "Electronic devices": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 2.0
+            },
+            "Gravitation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 2.0
+            },
+            "Kinetic Theory of Gases": {
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "f1-score": 0.8,
+              "support": 3.0
+            },
+            "Mechanical Properties of Fluids": {
+              "precision": 0.75,
+              "recall": 1.0,
+              "f1-score": 0.8571428571428571,
+              "support": 6.0
+            },
+            "Newton's Laws of Motion": {
+              "precision": 0.75,
+              "recall": 1.0,
+              "f1-score": 0.8571428571428571,
+              "support": 3.0
+            },
+            "Ray Optics": {
+              "precision": 1.0,
+              "recall": 0.5,
+              "f1-score": 0.6666666666666666,
+              "support": 4.0
+            },
+            "Rigid Body Dynamics": {
+              "precision": 0.7692307692307693,
+              "recall": 1.0,
+              "f1-score": 0.8695652173913043,
+              "support": 10.0
+            },
+            "Thermodynamics": {
+              "precision": 0.8888888888888888,
+              "recall": 1.0,
+              "f1-score": 0.9411764705882353,
+              "support": 8.0
+            },
+            "Wave Optics": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 3.0
+            },
+            "Work Power & Energy": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 2.0
+            },
+            "accuracy": 0.8653846153846154,
+            "macro avg": {
+              "precision": 0.8583168967784354,
+              "recall": 0.8205128205128205,
+              "f1-score": 0.8198739027383528,
+              "support": 52.0
+            },
+            "weighted avg": {
+              "precision": 0.8567965154503617,
+              "recall": 0.8653846153846154,
+              "f1-score": 0.839859288196884,
+              "support": 52.0
+            }
+          },
+          "confusion_labels": [
+            "Centre of Mass",
+            "Current Electricity",
+            "Dual Nature of Matter",
+            "Electronic devices",
+            "Gravitation",
+            "Kinetic Theory of Gases",
+            "Mechanical Properties of Fluids",
+            "Newton's Laws of Motion",
+            "Ray Optics",
+            "Rigid Body Dynamics",
+            "Thermodynamics",
+            "Wave Optics",
+            "Work Power & Energy"
+          ],
+          "confusion_matrix": [
+            [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              6,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              10,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              8,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ]
+        }
+      },
+      "predictions": [
+        {
+          "row": 2,
+          "question_sha256": "b303d89625235fa86308ced88c43337b0fc086a32025a0ea855bc442f376a971",
+          "expected": "Gravitation",
+          "predicted": "Newton's Laws of Motion"
+        },
+        {
+          "row": 3,
+          "question_sha256": "6218c299b0ea7ff0e5532312d2f36af932d02dc6638e4aa8c597b29b959994f1",
+          "expected": "Rigid Body Dynamics",
+          "predicted": "Rigid Body Dynamics"
+        },
+        {
+          "row": 4,
+          "question_sha256": "26e619123495ada288894441ea424df8e8a8560043db1a62502d6221aad21b79",
+          "expected": "Wave Optics",
+          "predicted": "Wave Optics"
+        },
+        {
+          "row": 5,
+          "question_sha256": "72e81a22ff33bff64aef32bd8e8d8d8ce284921e97176e1fe657b5ac3c3a6e5f",
+          "expected": "Newton's Laws of Motion",
+          "predicted": "Newton's Laws of Motion"
+        },
+        {
+          "row": 6,
+          "question_sha256": "07884d7effee43efebd2db26da59449372918f84f59613293360e8c135aa9ba9",
+          "expected": "Rigid Body Dynamics",
+          "predicted": "Rigid Body Dynamics"
+        },
+        {
+          "row": 7,
+          "question_sha256": "78138a99f9ce8e45a44c7fc99da73a2429c1009759a195a66378ec33a8591a85",
+          "expected": "Ray Optics",
+          "predicted": "Mechanical Properties of Fluids"
+        },
+        {
+          "row": 8,
+          "question_sha256": "4aa72ed6746436390ae4d2a7cdddd4e00ef5d30dec848f2cc2951c78094a4a16",
+          "expected": "Dual Nature of Matter",
+          "predicted": "Dual Nature of Matter"
+        },
+        {
+          "row": 9,
+          "question_sha256": "7bff5310034e05d1526b0b728f93958138505a77ba9a1cf1e715cc73968a539c",
+          "expected": "Current Electricity",
+          "predicted": "Current Electricity"
+        },
+        {
+          "row": 10,
+          "question_sha256": "2e31f2f733168f1f5e5a1f8c01d09e562f54be9516384c44e89a68307ebc54a3",
+          "expected": "Thermodynamics",
+          "predicted": "Thermodynamics"
+        },
+        {
+          "row": 11,
+          "question_sha256": "923f667f00df1ba105fc0aadbeebaccba727a055d32ee11e947c0d715c3088d6",
+          "expected": "Rigid Body Dynamics",
+          "predicted": "Rigid Body Dynamics"
+        },
+        {
+          "row": 12,
+          "question_sha256": "23f66ba5c8bca94be78cea230def20d85b4ac054a19207ef05bd3b12d1cb5896",
+          "expected": "Work Power & Energy",
+          "predicted": "Work Power & Energy"
+        },
+        {
+          "row": 13,
+          "question_sha256": "e90c69c796004cf604180f430fbb30acd289e027d5adae2a5d23abfe2b29968b",
+          "expected": "Ray Optics",
+          "predicted": "Ray Optics"
+        },
+        {
+          "row": 14,
+          "question_sha256": "7878074bd4e97d42ea68040eaf50245e785e04f2c91d8af28e76847c6caea0cb",
+          "expected": "Rigid Body Dynamics",
+          "predicted": "Rigid Body Dynamics"
+        },
+        {
+          "row": 15,
+          "question_sha256": "e948e22d27dd260514e55bdc552a93182669c736efa7e158e1563dbc9b6793f3",
+          "expected": "Work Power & Energy",
+          "predicted": "Work Power & Energy"
+        },
+        {
+          "row": 16,
+          "question_sha256": "25e103f77af3d3c1ea6ac24cf5189e4e154b7933a7f4464fb85d3b7eff7b0025",
+          "expected": "Rigid Body Dynamics",
+          "predicted": "Rigid Body Dynamics"
+        },
+        {
+          "row": 17,
+          "question_sha256": "a03ad97ee4f2a241d3d006ef16ed00d9cd6f63101d0d50f5398903a3930eae89",
+          "expected": "Thermodynamics",
+          "predicted": "Thermodynamics"
+        },
+        {
+          "row": 18,
+          "question_sha256": "5da6a286479c646a25316ab39875ab208e505094bf4e3d6c238df22089d7c1d2",
+          "expected": "Rigid Body Dynamics",
+          "predicted": "Rigid Body Dynamics"
+        },
+        {
+          "row": 19,
+          "question_sha256": "73b6c9f3356246c6bc04fa46ab265e45a9db96e4aac81943a2c775a74982f0a2",
+          "expected": "Thermodynamics",
+          "predicted": "Thermodynamics"
+        },
+        {
+          "row": 20,
+          "question_sha256": "2719816dbdab7a90ffa507ebbfdca23a9e9a394f15269a2c2a3bd3c550509507",
+          "expected": "Dual Nature of Matter",
+          "predicted": "Dual Nature of Matter"
+        },
+        {
+          "row": 21,
+          "question_sha256": "bfeced9d5870b87f716ea7566fdc935e55c22adac1ded1468407f3de829fd849",
+          "expected": "Rigid Body Dynamics",
+          "predicted": "Rigid Body Dynamics"
+        },
+        {
+          "row": 22,
+          "question_sha256": "5901e5b5065788be5a941071d3e16ff3216d6e94449c452bbcc8e274e79921af",
+          "expected": "Electronic devices",
+          "predicted": "Electronic devices"
+        },
+        {
+          "row": 23,
+          "question_sha256": "5a42bfed7d47eeb7723936694774b53545def06790b3a8b32aa4bfc17d0af565",
+          "expected": "Wave Optics",
+          "predicted": "Wave Optics"
+        },
+        {
+          "row": 24,
+          "question_sha256": "5087c6470fecf02dc4a5cb630cc23113c1f182dd6f744e0bde2a5eebcb9304d2",
+          "expected": "Kinetic Theory of Gases",
+          "predicted": "Kinetic Theory of Gases"
+        },
+        {
+          "row": 25,
+          "question_sha256": "2349366ac6d052f94e76ee4e4ad3eb59f073f71ddc28a7461b0bdb05a8c88140",
+          "expected": "Thermodynamics",
+          "predicted": "Thermodynamics"
+        },
+        {
+          "row": 26,
+          "question_sha256": "f48351f3afcd90873a484bf47b3b2f45c7198bdb853b499db4b30778a92c0cd6",
+          "expected": "Current Electricity",
+          "predicted": "Current Electricity"
+        },
+        {
+          "row": 27,
+          "question_sha256": "9935822004366f976598500c00c721936a62b8e2c2e7f91aa96e7ab117571320",
+          "expected": "Mechanical Properties of Fluids",
+          "predicted": "Mechanical Properties of Fluids"
+        },
+        {
+          "row": 28,
+          "question_sha256": "de7165d0419bea30cf9fef9e670a955744c089e4559417a3333647258e875c42",
+          "expected": "Thermodynamics",
+          "predicted": "Thermodynamics"
+        },
+        {
+          "row": 29,
+          "question_sha256": "7c2df40d46ac956cac188c4851d55033d96ba918f07c729599b2f523d57588e1",
+          "expected": "Mechanical Properties of Fluids",
+          "predicted": "Mechanical Properties of Fluids"
+        },
+        {
+          "row": 30,
+          "question_sha256": "3a6f06960041e10b95c3892ec7e29e16380da6045078a24be5e287e9155b235c",
+          "expected": "Thermodynamics",
+          "predicted": "Thermodynamics"
+        },
+        {
+          "row": 31,
+          "question_sha256": "7685b1ffc0db82ff545d100ffe4779276e5ef80659964cc8b3e5bddc6ae9bc90",
+          "expected": "Kinetic Theory of Gases",
+          "predicted": "Kinetic Theory of Gases"
+        },
+        {
+          "row": 32,
+          "question_sha256": "82c038f3ff824efcee0000783d39a7651068321d04ab1425b264a3c0aca92170",
+          "expected": "Current Electricity",
+          "predicted": "Current Electricity"
+        },
+        {
+          "row": 33,
+          "question_sha256": "b9ac6038ca3fb6296a4877c08f9958d9f3d276c4584bc784dd921695ba4423ce",
+          "expected": "Centre of Mass",
+          "predicted": "Centre of Mass"
+        },
+        {
+          "row": 34,
+          "question_sha256": "a811739f9d3e827ad84ad5f9a38369f4b34c42876f658c8e0ffd3fde66476856",
+          "expected": "Rigid Body Dynamics",
+          "predicted": "Rigid Body Dynamics"
+        },
+        {
+          "row": 35,
+          "question_sha256": "6945eca66eba198f487bc4bab0e4f0ff6613468f60b0c9fa994e21676a6d51f0",
+          "expected": "Mechanical Properties of Fluids",
+          "predicted": "Mechanical Properties of Fluids"
+        },
+        {
+          "row": 36,
+          "question_sha256": "b97f3d77a9ba48568f67cbdb3f916923526c5f1b3b7f49b034159fcb76ab9c74",
+          "expected": "Ray Optics",
+          "predicted": "Ray Optics"
+        },
+        {
+          "row": 37,
+          "question_sha256": "3962ed12e7d3abb43696608c354edf18ec1135b469a858725f6c980b50750b93",
+          "expected": "Electronic devices",
+          "predicted": "Electronic devices"
+        },
+        {
+          "row": 38,
+          "question_sha256": "b3829d03dfb41e8a8f0b81ee27772a6b05af47cd659c1df486b5119857a42dc6",
+          "expected": "Centre of Mass",
+          "predicted": "Rigid Body Dynamics"
+        },
+        {
+          "row": 39,
+          "question_sha256": "c4561554000affad291323f77fb2a4a5d87e17cdeffd85512e757aad4fe50f7d",
+          "expected": "Ray Optics",
+          "predicted": "Mechanical Properties of Fluids"
+        },
+        {
+          "row": 40,
+          "question_sha256": "7a1e71ac6dc2ef5e8c7bf6ac0144a7f42087f3a7486351abf325f5e73e59e9bd",
+          "expected": "Newton's Laws of Motion",
+          "predicted": "Newton's Laws of Motion"
+        },
+        {
+          "row": 41,
+          "question_sha256": "dca9f4a3f4119b387c0d8fe6a29d428ff452bd360dbd8162eca06cd2d630829f",
+          "expected": "Wave Optics",
+          "predicted": "Wave Optics"
+        },
+        {
+          "row": 42,
+          "question_sha256": "a93ba206a5fd1e0e401ee4452db3ef76ad7c2b57010429f863d74dad031a1854",
+          "expected": "Rigid Body Dynamics",
+          "predicted": "Rigid Body Dynamics"
+        },
+        {
+          "row": 43,
+          "question_sha256": "b1710dfdea4f9603e2219a0d7077c4c291894a673bb806603334ae624c54e333",
+          "expected": "Rigid Body Dynamics",
+          "predicted": "Rigid Body Dynamics"
+        },
+        {
+          "row": 44,
+          "question_sha256": "82468dd84d75adff20e2f57cccc102d6d156df24d0f19544d98bb0f570984029",
+          "expected": "Mechanical Properties of Fluids",
+          "predicted": "Mechanical Properties of Fluids"
+        },
+        {
+          "row": 45,
+          "question_sha256": "0dcc85b640ae0e5349080b49f8c16d3812a56a744ee5a0076eff437328d1d721",
+          "expected": "Thermodynamics",
+          "predicted": "Thermodynamics"
+        },
+        {
+          "row": 46,
+          "question_sha256": "6bfa8e90cc8ae2db3affad9938890bf65b77f87a52a4a432081deab467a3d201",
+          "expected": "Mechanical Properties of Fluids",
+          "predicted": "Mechanical Properties of Fluids"
+        },
+        {
+          "row": 47,
+          "question_sha256": "fee90a6b8306cd9aa34a967529ad9ae2e691eba9bf8e064b40ea17270f984e4c",
+          "expected": "Centre of Mass",
+          "predicted": "Centre of Mass"
+        },
+        {
+          "row": 48,
+          "question_sha256": "076d581490c641aaafbe3592d0b1cdea8f08c95e842dcfe75bcb653fff700066",
+          "expected": "Mechanical Properties of Fluids",
+          "predicted": "Mechanical Properties of Fluids"
+        },
+        {
+          "row": 49,
+          "question_sha256": "5c93c0e395be05e95fb005d88c796d50aa5549e549c33627062ec0092daeef1a",
+          "expected": "Thermodynamics",
+          "predicted": "Thermodynamics"
+        },
+        {
+          "row": 50,
+          "question_sha256": "7b3d6bec9a9080f08b93de925678336302b0b95a23da4308fafe70e1207d375f",
+          "expected": "Newton's Laws of Motion",
+          "predicted": "Newton's Laws of Motion"
+        },
+        {
+          "row": 51,
+          "question_sha256": "a798fa57163020c5e4165c410e02fc0168eb559a95b74ace3531a37fcc5e219a",
+          "expected": "Centre of Mass",
+          "predicted": "Rigid Body Dynamics"
+        },
+        {
+          "row": 52,
+          "question_sha256": "4aaf8eb2f0366b9552fc2a143ddecf1dad24a2783faeb9908801796669aaec85",
+          "expected": "Gravitation",
+          "predicted": "Rigid Body Dynamics"
+        },
+        {
+          "row": 53,
+          "question_sha256": "111f23822d642d45965f6f358b982fc945600667fdd09b67956c3ca748047c4d",
+          "expected": "Kinetic Theory of Gases",
+          "predicted": "Thermodynamics"
+        }
+      ]
+    },
+    "difficulty": {
+      "n": 294,
+      "accuracy": 0.5238095238095238,
+      "precision_macro": 0.42894760987246533,
+      "recall_macro": 0.4467975459473334,
+      "macro_f1": 0.42970061441679297,
+      "report": {
+        "Easy": {
+          "precision": 0.3333333333333333,
+          "recall": 0.27419354838709675,
+          "f1-score": 0.3008849557522124,
+          "support": 62.0
+        },
+        "Moderate": {
+          "precision": 0.6820809248554913,
+          "recall": 0.6243386243386243,
+          "f1-score": 0.6519337016574586,
+          "support": 189.0
+        },
+        "Tough": {
+          "precision": 0.2714285714285714,
+          "recall": 0.4418604651162791,
+          "f1-score": 0.336283185840708,
+          "support": 43.0
+        },
+        "accuracy": 0.5238095238095238,
+        "macro avg": {
+          "precision": 0.42894760987246533,
+          "recall": 0.4467975459473334,
+          "f1-score": 0.42970061441679297,
+          "support": 294.0
+        },
+        "weighted avg": {
+          "precision": 0.5484741157679697,
+          "recall": 0.5238095238095238,
+          "f1-score": 0.5317364417042425,
+          "support": 294.0
+        }
+      },
+      "confusion_labels": [
+        "Easy",
+        "Moderate",
+        "Tough"
+      ],
+      "confusion_matrix": [
+        [
+          17,
+          35,
+          10
+        ],
+        [
+          30,
+          118,
+          41
+        ],
+        [
+          4,
+          20,
+          19
+        ]
+      ],
+      "correct": 154,
+      "seconds": 0.11737300001550466,
+      "mean_inference_ms": 0.3992278912091995,
+      "checkpoint_path": "C:\\Users\\vansh\\OneDrive\\Desktop\\robovaani-model-research\\01_educational_models\\models\\jee_difficulty_balanced.joblib",
+      "checkpoint_sha256": "83ca904a0cfb4c2555a551b8dce405d06ca06dcc18808f12a3c53c4003636126",
+      "size_bytes": 431092,
+      "test_path": "C:\\Users\\vansh\\OneDrive\\Desktop\\robovaani-model-research\\01_educational_models\\data\\jee\\difficulty_splits\\test.csv",
+      "test_sha256": "2c5c072f704d5a37041c8602615ca0032fac068862a9212b0f1d9979fbdf3d4d",
+      "historical_accuracy": 0.5238095238095238,
+      "matches_historical_accuracy": true,
+      "row_wilson95": [
+        0.4667820830983838,
+        0.5802227900829159
+      ],
+      "uncertainty_caveat": "Row-binomial descriptive interval; family/paper correlations, source noise and historical exposure prevent independent generalization claims.",
+      "by_subject": {
+        "Chemistry": {
+          "n": 99,
+          "accuracy": 0.494949494949495,
+          "precision_macro": 0.39470899470899473,
+          "recall_macro": 0.4107154073236606,
+          "macro_f1": 0.3943010752688172,
+          "report": {
+            "Easy": {
+              "precision": 0.38095238095238093,
+              "recall": 0.27586206896551724,
+              "f1-score": 0.32,
+              "support": 29.0
+            },
+            "Moderate": {
+              "precision": 0.6031746031746031,
+              "recall": 0.6229508196721312,
+              "f1-score": 0.6129032258064516,
+              "support": 61.0
+            },
+            "Tough": {
+              "precision": 0.2,
+              "recall": 0.3333333333333333,
+              "f1-score": 0.25,
+              "support": 9.0
+            },
+            "accuracy": 0.494949494949495,
+            "macro avg": {
+              "precision": 0.39470899470899473,
+              "recall": 0.4107154073236606,
+              "f1-score": 0.3943010752688172,
+              "support": 99.0
+            },
+            "weighted avg": {
+              "precision": 0.5014269680936346,
+              "recall": 0.494949494949495,
+              "f1-score": 0.4941120886282177,
+              "support": 99.0
+            }
+          },
+          "confusion_labels": [
+            "Easy",
+            "Moderate",
+            "Tough"
+          ],
+          "confusion_matrix": [
+            [
+              8,
+              19,
+              2
+            ],
+            [
+              13,
+              38,
+              10
+            ],
+            [
+              0,
+              6,
+              3
+            ]
+          ]
+        },
+        "Mathematics": {
+          "n": 101,
+          "accuracy": 0.32673267326732675,
+          "precision_macro": 0.33017921146953405,
+          "recall_macro": 0.34614718614718615,
+          "macro_f1": 0.3175213057922866,
+          "report": {
+            "Easy": {
+              "precision": 0.24,
+              "recall": 0.2857142857142857,
+              "f1-score": 0.2608695652173913,
+              "support": 21.0
+            },
+            "Moderate": {
+              "precision": 0.4838709677419355,
+              "recall": 0.2727272727272727,
+              "f1-score": 0.3488372093023256,
+              "support": 55.0
+            },
+            "Tough": {
+              "precision": 0.26666666666666666,
+              "recall": 0.48,
+              "f1-score": 0.34285714285714286,
+              "support": 25.0
+            },
+            "accuracy": 0.32673267326732675,
+            "macro avg": {
+              "precision": 0.33017921146953405,
+              "recall": 0.34614718614718615,
+              "f1-score": 0.3175213057922866,
+              "support": 101.0
+            },
+            "weighted avg": {
+              "precision": 0.37940168210369424,
+              "recall": 0.32673267326732675,
+              "f1-score": 0.3290666926002148,
+              "support": 101.0
+            }
+          },
+          "confusion_labels": [
+            "Easy",
+            "Moderate",
+            "Tough"
+          ],
+          "confusion_matrix": [
+            [
+              6,
+              7,
+              8
+            ],
+            [
+              15,
+              15,
+              25
+            ],
+            [
+              4,
+              9,
+              12
+            ]
+          ]
+        },
+        "Physics": {
+          "n": 94,
+          "accuracy": 0.7659574468085106,
+          "precision_macro": 0.6075949367088608,
+          "recall_macro": 0.528285134449518,
+          "macro_f1": 0.5430856553147575,
+          "report": {
+            "Easy": {
+              "precision": 0.6,
+              "recall": 0.25,
+              "f1-score": 0.35294117647058826,
+              "support": 12.0
+            },
+            "Moderate": {
+              "precision": 0.8227848101265823,
+              "recall": 0.8904109589041096,
+              "f1-score": 0.8552631578947368,
+              "support": 73.0
+            },
+            "Tough": {
+              "precision": 0.4,
+              "recall": 0.4444444444444444,
+              "f1-score": 0.42105263157894735,
+              "support": 9.0
+            },
+            "accuracy": 0.7659574468085106,
+            "macro avg": {
+              "precision": 0.6075949367088608,
+              "recall": 0.528285134449518,
+              "f1-score": 0.5430856553147575,
+              "support": 94.0
+            },
+            "weighted avg": {
+              "precision": 0.7538647993536224,
+              "recall": 0.7659574468085106,
+              "f1-score": 0.749563599235887,
+              "support": 94.0
+            }
+          },
+          "confusion_labels": [
+            "Easy",
+            "Moderate",
+            "Tough"
+          ],
+          "confusion_matrix": [
+            [
+              3,
+              9,
+              0
+            ],
+            [
+              2,
+              65,
+              6
+            ],
+            [
+              0,
+              5,
+              4
+            ]
+          ]
+        }
+      },
+      "predictions": [
+        {
+          "row": 2,
+          "question_sha256": "4aa72ed6746436390ae4d2a7cdddd4e00ef5d30dec848f2cc2951c78094a4a16",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 3,
+          "question_sha256": "111f23822d642d45965f6f358b982fc945600667fdd09b67956c3ca748047c4d",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 4,
+          "question_sha256": "5c9a657ca9e565e5159f8d1c6111b16f2a51cf35aa129dca636c4bfd75c6f613",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 5,
+          "question_sha256": "7bff5310034e05d1526b0b728f93958138505a77ba9a1cf1e715cc73968a539c",
+          "expected": "Easy",
+          "predicted": "Easy"
+        },
+        {
+          "row": 6,
+          "question_sha256": "a93ba206a5fd1e0e401ee4452db3ef76ad7c2b57010429f863d74dad031a1854",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 7,
+          "question_sha256": "5c93c0e395be05e95fb005d88c796d50aa5549e549c33627062ec0092daeef1a",
+          "expected": "Tough",
+          "predicted": "Tough"
+        },
+        {
+          "row": 8,
+          "question_sha256": "5da6a286479c646a25316ab39875ab208e505094bf4e3d6c238df22089d7c1d2",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 9,
+          "question_sha256": "e948e22d27dd260514e55bdc552a93182669c736efa7e158e1563dbc9b6793f3",
+          "expected": "Tough",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 10,
+          "question_sha256": "2e31f2f733168f1f5e5a1f8c01d09e562f54be9516384c44e89a68307ebc54a3",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 11,
+          "question_sha256": "6218c299b0ea7ff0e5532312d2f36af932d02dc6638e4aa8c597b29b959994f1",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 12,
+          "question_sha256": "d72e5031ca70b6c2221a2923d67ac1413b58c2db2790e27c9d14003f78471d7f",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 13,
+          "question_sha256": "26e619123495ada288894441ea424df8e8a8560043db1a62502d6221aad21b79",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 14,
+          "question_sha256": "72e81a22ff33bff64aef32bd8e8d8d8ce284921e97176e1fe657b5ac3c3a6e5f",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 15,
+          "question_sha256": "2f207fb77693c3fb88982aa94ff0738388b7e59ca5c8b9c2795d43547a178e36",
+          "expected": "Tough",
+          "predicted": "Tough"
+        },
+        {
+          "row": 16,
+          "question_sha256": "612f5641661fd4192a0149383470f7844e3c918c8ca9be84aa81cbb89d292b1e",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 17,
+          "question_sha256": "c145fad72a0edb299105203a9dc68ca4c46910950494724c0dec38eabcc82e92",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 18,
+          "question_sha256": "cbe1bc3e8400f8cb1844305b81572f060b342c96722fc8cc4a992f9b978e70f6",
+          "expected": "Tough",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 19,
+          "question_sha256": "07884d7effee43efebd2db26da59449372918f84f59613293360e8c135aa9ba9",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 20,
+          "question_sha256": "78138a99f9ce8e45a44c7fc99da73a2429c1009759a195a66378ec33a8591a85",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 21,
+          "question_sha256": "9a3aadbdf6141cab0289b701e83493726bcd67e15b3a639cf698457609969d22",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 22,
+          "question_sha256": "b308e11c2ad7bd1b9f6a44ea1052f672444b5b67d5fe6856f04eb55e3e5d845f",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 23,
+          "question_sha256": "255ac659c6e90b160084f5594be46584e873ac09bce956f878e7cc69d48d4426",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 24,
+          "question_sha256": "2c93e5b696d8b680529895aab5a38db39a1cddec1ef8507360f97118bd3ce5f5",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 25,
+          "question_sha256": "6fb4dd1cb62e5d987bb5d2720397139aa1f665009730bcdb95323d691144497c",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 26,
+          "question_sha256": "23f66ba5c8bca94be78cea230def20d85b4ac054a19207ef05bd3b12d1cb5896",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 27,
+          "question_sha256": "e90c69c796004cf604180f430fbb30acd289e027d5adae2a5d23abfe2b29968b",
+          "expected": "Easy",
+          "predicted": "Easy"
+        },
+        {
+          "row": 28,
+          "question_sha256": "7878074bd4e97d42ea68040eaf50245e785e04f2c91d8af28e76847c6caea0cb",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 29,
+          "question_sha256": "fcf603b8b20a7a7b35b46efff7e4185ba11aca32609b2cb9acfbed1bbe6c4b2c",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 30,
+          "question_sha256": "25e103f77af3d3c1ea6ac24cf5189e4e154b7933a7f4464fb85d3b7eff7b0025",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 31,
+          "question_sha256": "2082acb0a1af88c0f3165caa27a7a1a0b0ec097cfef82c27854f1cca2248700f",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 32,
+          "question_sha256": "a03ad97ee4f2a241d3d006ef16ed00d9cd6f63101d0d50f5398903a3930eae89",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 33,
+          "question_sha256": "6002ab5e6cc7e9af1c935b1da97124624e2880c32fb6c923defbcdadfaa45082",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 34,
+          "question_sha256": "c9c1585aae73fa51e783c6d4ba3d2cbb89caa3d543d92573dd7490c5860ad594",
+          "expected": "Moderate",
+          "predicted": "Easy"
+        },
+        {
+          "row": 35,
+          "question_sha256": "73b6c9f3356246c6bc04fa46ab265e45a9db96e4aac81943a2c775a74982f0a2",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 36,
+          "question_sha256": "aaf00ed510a04922a87a297b190a294f223f5de746e2c74192a5fbbcde583588",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 37,
+          "question_sha256": "c2257dbeb4f6e3765451339b863804505a14854e1a708e29ea7f369dd01a77e1",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 38,
+          "question_sha256": "2719816dbdab7a90ffa507ebbfdca23a9e9a394f15269a2c2a3bd3c550509507",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 39,
+          "question_sha256": "bfeced9d5870b87f716ea7566fdc935e55c22adac1ded1468407f3de829fd849",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 40,
+          "question_sha256": "5901e5b5065788be5a941071d3e16ff3216d6e94449c452bbcc8e274e79921af",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 41,
+          "question_sha256": "dd9ef75ccc8fc78cfcb33b7c23b4426b876793ff7c6cefae870a8c48acc9f68c",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 42,
+          "question_sha256": "5a42bfed7d47eeb7723936694774b53545def06790b3a8b32aa4bfc17d0af565",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 43,
+          "question_sha256": "5087c6470fecf02dc4a5cb630cc23113c1f182dd6f744e0bde2a5eebcb9304d2",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 44,
+          "question_sha256": "2349366ac6d052f94e76ee4e4ad3eb59f073f71ddc28a7461b0bdb05a8c88140",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 45,
+          "question_sha256": "a7005cb4f30d4d7f58e375abb77822404fa36d46db359375b82f6d9837a7325b",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 46,
+          "question_sha256": "b5e4bd79e1ac67d9d23986066ef1e149c311bf81cb83bd5eefcd418c9a7c9842",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 47,
+          "question_sha256": "f48351f3afcd90873a484bf47b3b2f45c7198bdb853b499db4b30778a92c0cd6",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 48,
+          "question_sha256": "11ffd399d3234d45b02f5cd34d8ffa59604741137650a4cc5620d570db686e5b",
+          "expected": "Tough",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 49,
+          "question_sha256": "9935822004366f976598500c00c721936a62b8e2c2e7f91aa96e7ab117571320",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 50,
+          "question_sha256": "7e88bd3bd337e84bb99c5802d076d5110048a79ed8d9d14b8f2a5da47f402f0b",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 51,
+          "question_sha256": "de7165d0419bea30cf9fef9e670a955744c089e4559417a3333647258e875c42",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 52,
+          "question_sha256": "7c2df40d46ac956cac188c4851d55033d96ba918f07c729599b2f523d57588e1",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 53,
+          "question_sha256": "8719ac5eba39fa192eb137c0bdd8a05dc82659a846bfc81461448eb9ebf87199",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 54,
+          "question_sha256": "3a6f06960041e10b95c3892ec7e29e16380da6045078a24be5e287e9155b235c",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 55,
+          "question_sha256": "7685b1ffc0db82ff545d100ffe4779276e5ef80659964cc8b3e5bddc6ae9bc90",
+          "expected": "Tough",
+          "predicted": "Tough"
+        },
+        {
+          "row": 56,
+          "question_sha256": "82c038f3ff824efcee0000783d39a7651068321d04ab1425b264a3c0aca92170",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 57,
+          "question_sha256": "13be0dbc07f286f2cd037ecfa0486977ce75da4bcda80776f0a9b09d6e62c5f1",
+          "expected": "Tough",
+          "predicted": "Tough"
+        },
+        {
+          "row": 58,
+          "question_sha256": "7bdfe694c50a0c332ec178f22e3cc8a1462619b7c8bb3b277eff5da86de90605",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 59,
+          "question_sha256": "b9ac6038ca3fb6296a4877c08f9958d9f3d276c4584bc784dd921695ba4423ce",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 60,
+          "question_sha256": "246bbb29a89d056a94ca0cba355467604d44809a1b5661f51ff9d3f396c89d32",
+          "expected": "Moderate",
+          "predicted": "Easy"
+        },
+        {
+          "row": 61,
+          "question_sha256": "f825fdf8e19e039274f3d44f80f8d802db1da7093f486274b8347776bee3adb0",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 62,
+          "question_sha256": "2704bb52da1069b6dec73c2159a20ce596634ab3a48c2ef783c3cb5e93f8adfd",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 63,
+          "question_sha256": "a811739f9d3e827ad84ad5f9a38369f4b34c42876f658c8e0ffd3fde66476856",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 64,
+          "question_sha256": "6945eca66eba198f487bc4bab0e4f0ff6613468f60b0c9fa994e21676a6d51f0",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 65,
+          "question_sha256": "b97f3d77a9ba48568f67cbdb3f916923526c5f1b3b7f49b034159fcb76ab9c74",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 66,
+          "question_sha256": "3962ed12e7d3abb43696608c354edf18ec1135b469a858725f6c980b50750b93",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 67,
+          "question_sha256": "7ad777e165cd6cb945b52c5d819bef054cf7dec1e70ada0d473b3adb23f56479",
+          "expected": "Tough",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 68,
+          "question_sha256": "b3829d03dfb41e8a8f0b81ee27772a6b05af47cd659c1df486b5119857a42dc6",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 69,
+          "question_sha256": "0ed7df81472c3d21155b67d4cc4d767e726bcd821ef249800e70fe0328cd4439",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 70,
+          "question_sha256": "c4561554000affad291323f77fb2a4a5d87e17cdeffd85512e757aad4fe50f7d",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 71,
+          "question_sha256": "3dce7a943ddd27dbd13af2d94032bf8e4d311a062abfc60fea08c89dc7ec742a",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 72,
+          "question_sha256": "7a1e71ac6dc2ef5e8c7bf6ac0144a7f42087f3a7486351abf325f5e73e59e9bd",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 73,
+          "question_sha256": "dca9f4a3f4119b387c0d8fe6a29d428ff452bd360dbd8162eca06cd2d630829f",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 74,
+          "question_sha256": "9c9a150f958f7c32e8fa3855a2f55f51aaafce401590823d7fd9251d7c794426",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 75,
+          "question_sha256": "b1710dfdea4f9603e2219a0d7077c4c291894a673bb806603334ae624c54e333",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 76,
+          "question_sha256": "82468dd84d75adff20e2f57cccc102d6d156df24d0f19544d98bb0f570984029",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 77,
+          "question_sha256": "a226ea0b2b92df28d84af9e2c16a19bf245552f0120b7ba639066b22dfcf47c8",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 78,
+          "question_sha256": "5fa7ded44a68b2641cc12598c223cc7490f891e565041d59baf0b79308640712",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 79,
+          "question_sha256": "9fe6069e43b8e785b5d169b4dd73337be9f42f16d4ef5c49322878954c675889",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 80,
+          "question_sha256": "3a86cf7ba0ba265855fba7672d88dca3e3e1efb0ecf32681c257df80339c79f6",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 81,
+          "question_sha256": "a6de894abad6c5f6bc8ff87cc92cabac0100c0acd1d763da20149a27a28783bd",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 82,
+          "question_sha256": "0dcc85b640ae0e5349080b49f8c16d3812a56a744ee5a0076eff437328d1d721",
+          "expected": "Easy",
+          "predicted": "Easy"
+        },
+        {
+          "row": 83,
+          "question_sha256": "6bfa8e90cc8ae2db3affad9938890bf65b77f87a52a4a432081deab467a3d201",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 84,
+          "question_sha256": "fee90a6b8306cd9aa34a967529ad9ae2e691eba9bf8e064b40ea17270f984e4c",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 85,
+          "question_sha256": "ea8d31a1aad54efbbdae22f590df42654d670949e920411fa3f5eeb59c43852a",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 86,
+          "question_sha256": "f86d9664ae5c349414a3bd443ef0cf07e27bfb5016398c75a1d1c89a00a49ce5",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 87,
+          "question_sha256": "076d581490c641aaafbe3592d0b1cdea8f08c95e842dcfe75bcb653fff700066",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 88,
+          "question_sha256": "23957b263a0b201b1b75a2b8b3d5398e6633d244add40f646a179ea5727f74e1",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 89,
+          "question_sha256": "52a5e2a3884ad8e7ac7b56fa570459f0ad2be644e25984711f452cb4ba3a7dc8",
+          "expected": "Tough",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 90,
+          "question_sha256": "d2b5f46a0891278806972ffb874c072f78171fae1609684f5b2319376f422729",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 91,
+          "question_sha256": "7b3d6bec9a9080f08b93de925678336302b0b95a23da4308fafe70e1207d375f",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 92,
+          "question_sha256": "0144291196d2e00e97501a5db7ced8f69ba5664063085fdd3d598401d211ad2e",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 93,
+          "question_sha256": "a798fa57163020c5e4165c410e02fc0168eb559a95b74ace3531a37fcc5e219a",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 94,
+          "question_sha256": "4aaf8eb2f0366b9552fc2a143ddecf1dad24a2783faeb9908801796669aaec85",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 95,
+          "question_sha256": "1194324fe149f4a33e629a41fb4f0116e8bdc805755e170df01482f6b23e6014",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 96,
+          "question_sha256": "396deac2e5c4282ca92901662a2627e60ad0af7eca8de4004fcde878a17e4489",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 97,
+          "question_sha256": "5f3909c1427cb46cedcec473e008cdbe6d691c9ffd8f4f52ca216937b5893e27",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 98,
+          "question_sha256": "842538a294f33618ff6653faf0b2f01a19b4264a53bf6c1de2ce32685f700a23",
+          "expected": "Moderate",
+          "predicted": "Easy"
+        },
+        {
+          "row": 99,
+          "question_sha256": "e87911b2fb65bb4dbe5131470299e3345eec79948f6eb406f90a1e7bbfe9a389",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 100,
+          "question_sha256": "30f09a31f9f8ebeb17c78f43dced4e2726e6e835c657672c37e8e7ee7e32a1f1",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 101,
+          "question_sha256": "2ba1ea50f0e1db471947fe7beae05de0dfc21f53e3373e1b830de83d4f6b43dd",
+          "expected": "Tough",
+          "predicted": "Tough"
+        },
+        {
+          "row": 102,
+          "question_sha256": "aaaa27fdb7d15bff5d6908b3f46e04026487610903485d804f66986aaae0994d",
+          "expected": "Tough",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 103,
+          "question_sha256": "c15108026a0b9f88bed64cc90d8b82d83de9ef7f5d98a82b9743ed3217802f99",
+          "expected": "Tough",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 104,
+          "question_sha256": "77a139fdd903743409756c5e9a605b09972549c69b839bcfb6054b3329d909a0",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 105,
+          "question_sha256": "31fcdd46bf2cdeec93f6ab88a1f7c8a1fd63c2eafa9c370383866a224d2b3d56",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 106,
+          "question_sha256": "044805def06895fa988cd23f36d4ba6ef3986c7a5a98ec0d685467703706af19",
+          "expected": "Easy",
+          "predicted": "Easy"
+        },
+        {
+          "row": 107,
+          "question_sha256": "623f67151133a066e0b1c5a94847b834c47a35197461ebb5c4c7a179f27fa3be",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 108,
+          "question_sha256": "2f87b5cae442c79d9c97724a7eb30f27065eadc55fcc91fc0e7f323e64a13c4a",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 109,
+          "question_sha256": "22c520a3d8ae91561e6063a2cabdef01bda7b9f469e03b9f292c37d4f609cd11",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 110,
+          "question_sha256": "cbe4de1964b2bea331193d49e5d7bcf68045711e35dea7733dc41a11b4490343",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 111,
+          "question_sha256": "f344c94c7c34882beb80e0764f842177ff6cd5060c67bad7d8a448a43729f61f",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 112,
+          "question_sha256": "00d553c86323419c20e3c63676e9cd9b538376a51111c9cd61430ad62e83c649",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 113,
+          "question_sha256": "7c38469dc945d6a30003c4c7fd960de3980a4cb391376563548c915727d96e9f",
+          "expected": "Moderate",
+          "predicted": "Easy"
+        },
+        {
+          "row": 114,
+          "question_sha256": "a7b206502d1c9423a8f43b8e40b7cc881e1c8d132d9e0d2de359760eea590ceb",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 115,
+          "question_sha256": "e50f00d6b43fc90840f4c8b10aacfd5c74f8cd2a16e064cf194141887e9c00f4",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 116,
+          "question_sha256": "018c797cdacc3b7666f36080ca3af083a5f24494febb29f52f93ebf59254eee9",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 117,
+          "question_sha256": "758a0a9723075c070a771dc8750e2744f136f90fb18b697cad371d5a74e4a209",
+          "expected": "Easy",
+          "predicted": "Easy"
+        },
+        {
+          "row": 118,
+          "question_sha256": "ac804c1da56cb3f7b593c865425ca4cca96289c1b17a29bd53b3915d82c8bc01",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 119,
+          "question_sha256": "fb4874c43903720896815a2ea6d8600e034cfc85e0e08d77b02b726995a8fc36",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 120,
+          "question_sha256": "b6ca1257d378683988f23087c3c091ef9ac9620b505deab8da6679de53fddf8f",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 121,
+          "question_sha256": "a133971de15adf91d07dca31fe6b9a8f55bb410933bba1eeed2fcf9f0a2dcc40",
+          "expected": "Easy",
+          "predicted": "Easy"
+        },
+        {
+          "row": 122,
+          "question_sha256": "2eef55947cdd95a3a76bb05277dfb311f7c61b0b7d1db6daf721ed874f53f875",
+          "expected": "Moderate",
+          "predicted": "Easy"
+        },
+        {
+          "row": 123,
+          "question_sha256": "313a519a0ccd1e7d5e7ce0aaaf9db053378448ddf459bd27d8d79a579e49ee80",
+          "expected": "Easy",
+          "predicted": "Easy"
+        },
+        {
+          "row": 124,
+          "question_sha256": "cb6ac5e8753d87bfa39472e47a3988f7286994c95bafe38522105ec752b9ccad",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 125,
+          "question_sha256": "6bc73aca40fc3baf0df9abc4038901f9bbe6457bc7139e4ca73d007ea174760b",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 126,
+          "question_sha256": "77566e90e6dc5b1b3db53c812c912a0fd7f9bdb761d90debc2ac461f3d1df51c",
+          "expected": "Moderate",
+          "predicted": "Easy"
+        },
+        {
+          "row": 127,
+          "question_sha256": "41467a32a30dca186be1303300c0a31e8d890f5223f6b41ffd9eee93600ffcb1",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 128,
+          "question_sha256": "8aa1fa54f841a278742031b3d2df8146f20b6b58012b498a5509cf0d36981114",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 129,
+          "question_sha256": "aa8d717524cb840b70992e011fc98da1a07e31ebca926daacdaabe0fe7fc0b9d",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 130,
+          "question_sha256": "fc59dc2f7bcf83ba8fa9660248bba937fd100424ef2d5c4fd62c87026c29a520",
+          "expected": "Tough",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 131,
+          "question_sha256": "c017d0c3b325909c844ff3d9beb8b8694502d9275fa0e8c28359028e59b34020",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 132,
+          "question_sha256": "17b6bb9a15e2ec4d932ca7f27ef1868f36edcf686f684cd66091ed799e048b07",
+          "expected": "Moderate",
+          "predicted": "Easy"
+        },
+        {
+          "row": 133,
+          "question_sha256": "d0e1f4452f123212bb635d3508f976a354525d106e7a013c2ef5d8c451b679cd",
+          "expected": "Easy",
+          "predicted": "Easy"
+        },
+        {
+          "row": 134,
+          "question_sha256": "bdc2a8782cb1e1d7aa8bcd5160055e0dfc74fac4a98b727c1d92026d8852f4bc",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 135,
+          "question_sha256": "94688c1ad1b2e725e422bbaabf5235d182a7e6c8009186e6b5e798cb3f35af3c",
+          "expected": "Easy",
+          "predicted": "Easy"
+        },
+        {
+          "row": 136,
+          "question_sha256": "01558fe8dad50ecf0421f09bad534c821fd753d8e3edda17f4e5dc7f58c09ebd",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 137,
+          "question_sha256": "87a34644e49724c31152cfd9446310def97673b686a0b53b54f8eba7760b103a",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 138,
+          "question_sha256": "2a341d9d79a74c6a5ef612864792ba4726e46026879b9f7161edf4df55fa687c",
+          "expected": "Easy",
+          "predicted": "Tough"
+        },
+        {
+          "row": 139,
+          "question_sha256": "c2b255a4ddbacab105aeceba199ab7b9d769ba5ce4ab2332b013c497cc7194c0",
+          "expected": "Moderate",
+          "predicted": "Easy"
+        },
+        {
+          "row": 140,
+          "question_sha256": "540b7b6803c9e52664ed071b339583503a09b0c60201f0944a6a9229c4cb333b",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 141,
+          "question_sha256": "dc27e6bcd6c9c72a3c75b2af75051f368cdee139130a24bb3aedfd6bc9d7f897",
+          "expected": "Tough",
+          "predicted": "Tough"
+        },
+        {
+          "row": 142,
+          "question_sha256": "4580314a7387f7b6c6f70f5eb03410c45b29bec56f74528484221f731a6e6195",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 143,
+          "question_sha256": "4aab53fdf32a8c62bf09cf234445f4b703b902d826f352534bfe94f61e9d9f02",
+          "expected": "Easy",
+          "predicted": "Tough"
+        },
+        {
+          "row": 144,
+          "question_sha256": "b920926c883b598586b822c705c0b3d7d88fa21ea85d5b6c9c3051dfff1cf9d5",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 145,
+          "question_sha256": "afbdcaf03290b8fb51b0f5c39ca1aafacdedb2657f37819191b76ab02270ea18",
+          "expected": "Moderate",
+          "predicted": "Easy"
+        },
+        {
+          "row": 146,
+          "question_sha256": "63c8090d82322bc28a6c4cd6f1013563dbfb7a50b1c40e207cef2e38c3648fdd",
+          "expected": "Easy",
+          "predicted": "Easy"
+        },
+        {
+          "row": 147,
+          "question_sha256": "646da1c1423130900bc3eb2af778738b1bcce0d04f01ed97de73017b2717b571",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 148,
+          "question_sha256": "4c9114ae6ef0e0489fb5c4fdf74aabea22927916aaa03a40401f4ba4718e0d17",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 149,
+          "question_sha256": "e0052250d09b92f6e3af78a7222f3e2b662385e6a80e5e79164440eabb8f7a87",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 150,
+          "question_sha256": "ca48ad2ae749be85b4f85f9a10e587345792766cf0c65600fe8f8578dade83d3",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 151,
+          "question_sha256": "76e06ed94e264a4a5fc33d2a57eab34a875b227ab65a765fbcc93e04beb65e8d",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 152,
+          "question_sha256": "ffb5024761bcb591e768af7a2e87b97904bb650e6e82754859eba3fa11f216a8",
+          "expected": "Tough",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 153,
+          "question_sha256": "300270ff2cabedbeb28d16f25eec91041dd1ab893792157b6dcf1debfaa121a6",
+          "expected": "Moderate",
+          "predicted": "Easy"
+        },
+        {
+          "row": 154,
+          "question_sha256": "07e5e89b3dd5dad09e6f21494b2127e5a7bf92db29af73b46c3bf10da47d8e45",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 155,
+          "question_sha256": "f186410370610ab946a48ecbd62592eebea44a5b613d3ecce126dce2882602cc",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 156,
+          "question_sha256": "b60e475f871eb9506e4051881905430eb6931ce798829198435bce42621b0eb1",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 157,
+          "question_sha256": "63e54ca80fc65b5034c1c92ea9671f0aeb3eea71d20c4c063c0a87e3346f5480",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 158,
+          "question_sha256": "9a7994bd8fef6aebe264991bc36f3719d582167813ef7283274b583c313504bb",
+          "expected": "Tough",
+          "predicted": "Tough"
+        },
+        {
+          "row": 159,
+          "question_sha256": "da8d786e335b00957b0e250649f392ceb8ac0c3bb952e5f5c25197a07ea48dbb",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 160,
+          "question_sha256": "851eb643a0ab22c9c0203426198115e9c06049577ca02b083958e822b2bb1519",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 161,
+          "question_sha256": "b271ebc3f387951d48db534c460fc132629806b6cee16605f241d5503df9226c",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 162,
+          "question_sha256": "2f30ff9e890ff77e6057013d5c04f7974657073305bdf5b83b8c8b4f3c07b3f8",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 163,
+          "question_sha256": "d205e91db38d12bdd92459364fbc6653ca1793f1cd2bdd05e94b6d501969a94e",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 164,
+          "question_sha256": "d7eb6705736d0091907d2719a362f1959c5cdc6baf3ac59abeece379d708d17b",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 165,
+          "question_sha256": "9f5dd4588cef8f381e7107ac65025021fd590db90edd27d912a35968ff01201f",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 166,
+          "question_sha256": "3ad7e02c7d2ac6a166c88c29609809187e8615f9d98155eda54b998d5b5262d2",
+          "expected": "Tough",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 167,
+          "question_sha256": "b86b944145f02594279f99cd5a198cc14fe2140c6c50daf0b886190318a79fb0",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 168,
+          "question_sha256": "26b969bd3b79e4f8bd84db05795a8be39e7cc6303fb74671cd54571725cd7908",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 169,
+          "question_sha256": "63aa6116733e4018d6b265eaa09ae8265f58b31e16bab666ef89ada4347e2780",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 170,
+          "question_sha256": "8e71e07e8992baf13c50c013d178db258421c9fa892cf25b58fa9ef95295277a",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 171,
+          "question_sha256": "4ecdab234f319f7c5322cf102e961669deb7539829733c5fb7b35ebf349fe6a7",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 172,
+          "question_sha256": "ceb0fecfff34f626cb724430099661020935aab435a349aec3f8ceff21020145",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 173,
+          "question_sha256": "08a7f9c92e824cc8d61c34a69f3f8174ae8cea208381c8ae88b03746039db7e2",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 174,
+          "question_sha256": "459b2fd46f437e3d317c7c877ae3900893c56b0895129732629665a62c2d45d0",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 175,
+          "question_sha256": "5b4dac8e964078b5004b7f526dc19d794f51bdf336f4fda327cec5c0c68e67b6",
+          "expected": "Moderate",
+          "predicted": "Easy"
+        },
+        {
+          "row": 176,
+          "question_sha256": "bce9512b4f4775351d2f0ed593db131706eb72f35bd76bfa0f143c051633dae0",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 177,
+          "question_sha256": "3256696c2970245b1bff26d7aca81878ee82fb267e15aafee0fd159a3c1bf068",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 178,
+          "question_sha256": "f1d8abed541b3755fb99f1a37e3da8e3ad4f7804d452fb57c42cbc8e11fab8e0",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 179,
+          "question_sha256": "4484608b16241a220ecce87ad49c19e386bc7d6af626dd0b1ca34e205740e48c",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 180,
+          "question_sha256": "87cdc30e2b5c8e080b158cd2cbbf48c1156796cbca318eda01106c9e39269a70",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 181,
+          "question_sha256": "2cf40a36935b81153a396987afadbd40c0cbc9162324b9289d40cf8fce6f89c4",
+          "expected": "Moderate",
+          "predicted": "Easy"
+        },
+        {
+          "row": 182,
+          "question_sha256": "3d1d7eb5f2461cf27408fe09c1fcf7209cb386d3c268532129245b9fcefff5c4",
+          "expected": "Easy",
+          "predicted": "Easy"
+        },
+        {
+          "row": 183,
+          "question_sha256": "2f58f15f413c50a370997fbb4901cfba63a0901455f89fbd850a831e908babaf",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 184,
+          "question_sha256": "ed02df6095de10fc6467afc112f997b8653ef05bdeeb68e3e873e423eef464ff",
+          "expected": "Moderate",
+          "predicted": "Easy"
+        },
+        {
+          "row": 185,
+          "question_sha256": "a12b016c1318c7b9a3ee4d9a9b2f602a139175ea457427baf0822917f0c1effd",
+          "expected": "Moderate",
+          "predicted": "Easy"
+        },
+        {
+          "row": 186,
+          "question_sha256": "62fcbe19f503d7929a5dc82a11883a1069acd385863a5959736b880b111e5a6a",
+          "expected": "Tough",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 187,
+          "question_sha256": "02c688816c19fe536f85f29858ee1da40ad9c5530090c6e5ed1a7219d792f46c",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 188,
+          "question_sha256": "fbba58765f16e6f23934fe3ad21f8d5bd969a1e2b8eeb3e8eb8d5622898c2f18",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 189,
+          "question_sha256": "2a62c806a21330e56d49c67911fdaac64c5d0b6418a772454db4055c3b188eb7",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 190,
+          "question_sha256": "a215f9fc2905389a393c3a22a3fa1177bce2bf7dc3812f70bd1e368a1e8a21c9",
+          "expected": "Moderate",
+          "predicted": "Easy"
+        },
+        {
+          "row": 191,
+          "question_sha256": "96b9eae363f48e0668b53a99bf594d536b447a396963176f398404a2a6cf0db7",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 192,
+          "question_sha256": "682bec14e65365c4c8d7f50aa2e292f42db9780355091683db9ffaf5356377ed",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 193,
+          "question_sha256": "1ba25d07332a11c95c0b66537052974bef741936fbb7d137b1eb05ad0191e8f2",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 194,
+          "question_sha256": "2499d83ecfde4b1cb9307b6b145bb1cfaa8a725a8e7528ae23c3488326f4152e",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 195,
+          "question_sha256": "2f192c28ccd71022558cf37060a475b4844a3d6ae865f8b4241ceca9c5afed5b",
+          "expected": "Easy",
+          "predicted": "Easy"
+        },
+        {
+          "row": 196,
+          "question_sha256": "9728f0cfa4a5f5a027c8f5ed6340d187126f971873860ccb9c0594eaa5ad44ae",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 197,
+          "question_sha256": "b51eed0457296408ab3afe49ae302bc11cb083cdc70d98e024b1c2e03ca0a2c2",
+          "expected": "Easy",
+          "predicted": "Easy"
+        },
+        {
+          "row": 198,
+          "question_sha256": "21d961ec42cdf1ddfafc957bbedd4c44fd425f9da8a2bd47cfe49040f227e7a6",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 199,
+          "question_sha256": "e04fed39f478b3b105fcbfebfbe22147f7f6db835156740f5c278493c9c0229a",
+          "expected": "Easy",
+          "predicted": "Easy"
+        },
+        {
+          "row": 200,
+          "question_sha256": "25696063a47afe6a270b9910e01a49aa152daa449c88838c4fe517765d344be7",
+          "expected": "Tough",
+          "predicted": "Tough"
+        },
+        {
+          "row": 201,
+          "question_sha256": "feb699842ee87e83ce5110715904b9a2c78cbae2ca34fa4ac68fc5f92824c845",
+          "expected": "Tough",
+          "predicted": "Tough"
+        },
+        {
+          "row": 202,
+          "question_sha256": "12dab5774682a70c851a5209ddf269ea2afba24667fc558a61355ce93a64a31a",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 203,
+          "question_sha256": "5fd0928a8b0312dda072f4bec08c3adbce6aacccf747a162c638139a96ed46b2",
+          "expected": "Tough",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 204,
+          "question_sha256": "1ef25f1b194efdfaf88bc94cacb8d6a75b48df4688a58a85007efb5fdb3600c7",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 205,
+          "question_sha256": "ba80b03f72bfe518cb00db5ecd352888dd6b1d7d22bcd7a9f41b8889efad940e",
+          "expected": "Tough",
+          "predicted": "Tough"
+        },
+        {
+          "row": 206,
+          "question_sha256": "31cf1b9daf01a631765c6dc95169e684622e7c61b1a7f7018f9399f2400a5e5a",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 207,
+          "question_sha256": "7ecb8d56f181d7b401b607ea5d0fdc0958699ab8030d827b5eabb59af86ca1bf",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 208,
+          "question_sha256": "d54ca67bd7d8c336efc0a612f53e9b0ed8e0d4cf049a1fec8b0713192bf5f94c",
+          "expected": "Moderate",
+          "predicted": "Easy"
+        },
+        {
+          "row": 209,
+          "question_sha256": "3b0d2b64bb70232c68f56ff4b8a9c41a400eb8de551f9a3d292df4fc5b647efa",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 210,
+          "question_sha256": "ab32e3be0f23ed3166413aeff501da6596939899e37f0ea6f014532014843152",
+          "expected": "Moderate",
+          "predicted": "Easy"
+        },
+        {
+          "row": 211,
+          "question_sha256": "a6f7ce72d11e77b8d8b4e436984c15d0c81fe33dbc8f5142159dfda33ee4c4e7",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 212,
+          "question_sha256": "e14c4127c5da67c2de9f164eeb5b998758c73cd2145f399b5d1b9107c0f02f5c",
+          "expected": "Easy",
+          "predicted": "Easy"
+        },
+        {
+          "row": 213,
+          "question_sha256": "9f98ce1d755b4b9fe1c918b54ba5ba032390590f408e759c6918fbd8c49ebd6d",
+          "expected": "Tough",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 214,
+          "question_sha256": "f954896046d309d5252268ce4a42495e22ba69c927df2999a233c11f49a041ae",
+          "expected": "Moderate",
+          "predicted": "Easy"
+        },
+        {
+          "row": 215,
+          "question_sha256": "69e1a3686d1f9079094ddac44915d5dfbe6994442ccca9a7bb1c6262dfddc9f0",
+          "expected": "Moderate",
+          "predicted": "Easy"
+        },
+        {
+          "row": 216,
+          "question_sha256": "2f9ed08dc957a34dd24f7e4bef85af037f37a13ec3e4a8bccc8f8b053931cfcf",
+          "expected": "Tough",
+          "predicted": "Tough"
+        },
+        {
+          "row": 217,
+          "question_sha256": "3b8d26b0469b892971937dd75a52d7ce465ac942067f37329d38637d20b525f2",
+          "expected": "Moderate",
+          "predicted": "Easy"
+        },
+        {
+          "row": 218,
+          "question_sha256": "8ee698409f9db7360c816775410ee45b350164e420f0f08be52fb4033fd1be06",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 219,
+          "question_sha256": "dfde83ea80b6f51af4b8462346d93dd6054b8aac04176cdedc5f174ad78cdc73",
+          "expected": "Tough",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 220,
+          "question_sha256": "c253b8da5d533585b07f4b6f0f0e0fb34ac0dc391fc29086a688113b5d21d1fd",
+          "expected": "Moderate",
+          "predicted": "Easy"
+        },
+        {
+          "row": 221,
+          "question_sha256": "8e6a3b33f09b8c2709bb6847430639a9a8bd868f8157c08ec26b4362c68ae878",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 222,
+          "question_sha256": "aaf0c718a080c0a8f7822b6423a4d6ec356021119ff69b0cdb6b89a4b5b318b0",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 223,
+          "question_sha256": "92709aee5cc5fcfebfc19a09d9fd66b1e4fe11930f619efdc40fe2cbde39af30",
+          "expected": "Tough",
+          "predicted": "Tough"
+        },
+        {
+          "row": 224,
+          "question_sha256": "de46d1100c01cba6d8f1ed408e66da6f006ae757236ead8117194d11fd385fd7",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 225,
+          "question_sha256": "3ab89b9eb09d65d5854412760a96f2e61b0d98ad535ed81b90c37928b07f6164",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 226,
+          "question_sha256": "8b10b4f52d6472d018b01498dc08ab37d5adc68e93e7f90f086135c245eaec9d",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 227,
+          "question_sha256": "7ae6453b638058fc66c7cd6666665a2ac7d514e7dfcccfb9f2ed0b4f95567752",
+          "expected": "Tough",
+          "predicted": "Tough"
+        },
+        {
+          "row": 228,
+          "question_sha256": "6760da54fc821e1f1a90d7f3f1cd883975e25782e57533672b3e07db423ffb74",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 229,
+          "question_sha256": "aaa336ff7d7220c5641a8fd0437fa7f40cafdcda4c4831925bcfd50f79529d66",
+          "expected": "Moderate",
+          "predicted": "Easy"
+        },
+        {
+          "row": 230,
+          "question_sha256": "b19b8820580804b73251a32ba9b94157924db81cb20a732440f938e82347320a",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 231,
+          "question_sha256": "fd3d1ff6b9ca3b958c156fa1e15bbed0da5be1fe08be8a8d0062f955538aead2",
+          "expected": "Moderate",
+          "predicted": "Easy"
+        },
+        {
+          "row": 232,
+          "question_sha256": "60ec9d7b240240f854beb4583251c8b81028240ed34fb137db1f4393808597f5",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 233,
+          "question_sha256": "510023af223c43d0a4fa5f2d78f1da7a3ae8dbdb0635397cceda248d93dc4744",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 234,
+          "question_sha256": "f571045b9f750d1719f052c7fe0da787029a7cbdce6c7a870d6373a6007e5f85",
+          "expected": "Easy",
+          "predicted": "Tough"
+        },
+        {
+          "row": 235,
+          "question_sha256": "fe12db0f24427298f6e41180a4e882eb098c51c890a692d2d6edea8b2e504a3f",
+          "expected": "Tough",
+          "predicted": "Easy"
+        },
+        {
+          "row": 236,
+          "question_sha256": "766090796ad2088b58faa3c98b355c7f0e7b873db3c5a68160fcea230f2372b6",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 237,
+          "question_sha256": "fc9afdee489ec6f6905089181d1f18aca7d02ddac094f626f59b754578164cff",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 238,
+          "question_sha256": "e4e38c459be031b58516bf0275913f54f102c78c6d7f936149eb7d6d59d76486",
+          "expected": "Moderate",
+          "predicted": "Easy"
+        },
+        {
+          "row": 239,
+          "question_sha256": "c3922864848f6f8b690d3353a9d093d0c70b44c8eea4b9203b7aae2949bb2bb9",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 240,
+          "question_sha256": "077c0b227b52e2927114519f23f93f195ce21c69a797a706fe8c501e2b435180",
+          "expected": "Easy",
+          "predicted": "Easy"
+        },
+        {
+          "row": 241,
+          "question_sha256": "e6c7b7ccb79ba232fa1964c0b61d4639bd1cb4046025244c00b1605aecf4aafe",
+          "expected": "Moderate",
+          "predicted": "Easy"
+        },
+        {
+          "row": 242,
+          "question_sha256": "3dfb98b3850aed15933564e31a0dfd748f0edade7c9dbc5f9d0cb21f2528278b",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 243,
+          "question_sha256": "9d8d2d75d72e59162314a51ceb7ae049026a8723454b796b646d3de935094bf4",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 244,
+          "question_sha256": "e16d36be08df19c46fb8b09e765ceabb7c365053d9dc29f5085b5debe4926933",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 245,
+          "question_sha256": "f3e4f5a6deec77c055bdad21a3c843c7237a2a9688d14724e5b158834a6e0249",
+          "expected": "Moderate",
+          "predicted": "Easy"
+        },
+        {
+          "row": 246,
+          "question_sha256": "d9caca0ed26ad2d7c1e95158180e226afd2f52ee5457771130e5c53d6f0615e1",
+          "expected": "Tough",
+          "predicted": "Easy"
+        },
+        {
+          "row": 247,
+          "question_sha256": "54b3ec594d5f8c0371e8f8bcb73be03dd8429a6401e71221bb969c5647dc6009",
+          "expected": "Easy",
+          "predicted": "Tough"
+        },
+        {
+          "row": 248,
+          "question_sha256": "273f7819ef36ff45681f326aa60f997cd28c18cd3d797f672938b7d8796f6248",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 249,
+          "question_sha256": "6f4cbc23971d0b778e69282e5a05ea187bb9ba3b010e2c5f3b755325cc4c20cb",
+          "expected": "Moderate",
+          "predicted": "Easy"
+        },
+        {
+          "row": 250,
+          "question_sha256": "426bc1bc90e0fb248cfd7b6212938eb45aa6ddc82623184b291686278c3d1fba",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 251,
+          "question_sha256": "3042db56ea8ce4ee99c746561c94c80d71fa3dd2e763a61215d6bc426d8e3a31",
+          "expected": "Tough",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 252,
+          "question_sha256": "2acb5eb95f655d79d6457c4aeab49007d0931caf3418a79309d6e2c33da44f79",
+          "expected": "Easy",
+          "predicted": "Tough"
+        },
+        {
+          "row": 253,
+          "question_sha256": "94ab89fe53b824ea6082d951dad1f578c4f93fa1c7bcc118dc4752dbc2494e1d",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 254,
+          "question_sha256": "948c87982d2aae8de77d112f13c3907fba1c7a230b29130e3ea1d718fcbfe94c",
+          "expected": "Tough",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 255,
+          "question_sha256": "c406d6ed31e5306d9ccd80f993000f8183dd8d7007f12f53feee994501951a2c",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 256,
+          "question_sha256": "83d996eb2c5922b8f317cc04d0f18c2aebb78b5541f0f4a4b69f9279fb335bf4",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 257,
+          "question_sha256": "d0c5ef40b7a8df12f7a51e121329a2ded1f9b198a7aaa69589788dd65360259c",
+          "expected": "Tough",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 258,
+          "question_sha256": "75190c8f3cb5a443f6e21065fa7733a308b21c7eef2777da1c509e022953248e",
+          "expected": "Tough",
+          "predicted": "Tough"
+        },
+        {
+          "row": 259,
+          "question_sha256": "093f1f9831eac676d4fc652912d0d21bd50c870e22a365ee928c9888943b1ac6",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 260,
+          "question_sha256": "b791ad3ed56e411588ecdbd6e03c403630ade3c4f1687120dd7cc1ff62e0e154",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 261,
+          "question_sha256": "5c5c083248964479ce332b38f9a2b3f325bf29469c321c4504200f7669908675",
+          "expected": "Easy",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 262,
+          "question_sha256": "929f49c57ceec5076566cca112fe181e1828e8dd0b37bf4ae1c584268cb57b16",
+          "expected": "Moderate",
+          "predicted": "Easy"
+        },
+        {
+          "row": 263,
+          "question_sha256": "733ae3a44d98a6e90e692d0af2ed3f31baf3321208386c2f78b8c23719755a87",
+          "expected": "Moderate",
+          "predicted": "Easy"
+        },
+        {
+          "row": 264,
+          "question_sha256": "ba9252f848d7b25f7d72ab0d675054af74d30a21303ca8dcc23c9aec0e90219e",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 265,
+          "question_sha256": "ab9c70c5fc58897e3b6ce5dca47046b44daec4cff0d505f1689a18429ed3de05",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 266,
+          "question_sha256": "b1d4e265d2bdd3ecffde6acccf77a823bcb8cfe92301608d434528b45d13edf5",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 267,
+          "question_sha256": "a68c38e47a3e49469c85db44bb19792d152f04ca54a03f1c6aa2318fb8bea7cd",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 268,
+          "question_sha256": "1c6d67bc0af1cba65daa53ad98eebb596da9c945ef849199258eb19d85e34738",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 269,
+          "question_sha256": "bb781af0c28bb6b9f3f38115204406e0c6671cbd8fc573ccf273254f1cb5e37e",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 270,
+          "question_sha256": "e43de396893a95751f3810a615bc8edb4a050183154f621053c3310323115281",
+          "expected": "Tough",
+          "predicted": "Tough"
+        },
+        {
+          "row": 271,
+          "question_sha256": "ee39488a5c5a83da9ab7234954e296a2b89d3f9a1f1d488b6d3a71deb1176506",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 272,
+          "question_sha256": "d4f19a30e0d7df6685a0b1633af74f69a7c21cc835f3a090465c26732c1e5ae3",
+          "expected": "Tough",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 273,
+          "question_sha256": "128eb8ab4ddcf8a63d0aee7eed3f85f0871064211b8f69980ca81fdb17e855c0",
+          "expected": "Easy",
+          "predicted": "Easy"
+        },
+        {
+          "row": 274,
+          "question_sha256": "737a3f8d6367a7b9f039b0679a1f6615634138c4580e0f017902b8fd5db4ae24",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 275,
+          "question_sha256": "c75d2e671e7fad85c039c543f9fda85ad78fcdaf78081fa825829f8a17472414",
+          "expected": "Easy",
+          "predicted": "Tough"
+        },
+        {
+          "row": 276,
+          "question_sha256": "e816c9eb0b6f795d3f607035fc535f69b02489317259959099dc0c6aae3414d5",
+          "expected": "Tough",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 277,
+          "question_sha256": "79d8afdfbd3cf7548b730ec1b8bae70e32530009a94d6edc945917f372a6fe9f",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 278,
+          "question_sha256": "d30782a2d91c30501cf55a953c6dd176eb8f71e2e13e1f124495aff0be5f4257",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 279,
+          "question_sha256": "0518d26d7d6dfb303e126cf99996309da5791d751fa08cc7101baebf6e18b116",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 280,
+          "question_sha256": "f98c1d06072a852223bfb3467f5fd0d92a47cf307b8af18e1e2b1c04a67c576d",
+          "expected": "Easy",
+          "predicted": "Tough"
+        },
+        {
+          "row": 281,
+          "question_sha256": "9eaba0f20916b9998cb5c7180cb850c79c7b1ff10ab2671124da69cd4d96d201",
+          "expected": "Tough",
+          "predicted": "Tough"
+        },
+        {
+          "row": 282,
+          "question_sha256": "c6a1ced8987b7b6e72a85d9c69af077b217c5db99cbe60621058f295ba78f6d3",
+          "expected": "Tough",
+          "predicted": "Easy"
+        },
+        {
+          "row": 283,
+          "question_sha256": "584c9199193b32043fb6d1509b745bbb52a8b32d8c554e91158b6f07b81c6234",
+          "expected": "Tough",
+          "predicted": "Easy"
+        },
+        {
+          "row": 284,
+          "question_sha256": "c89fca14a3bb1ebc5d1cdc1a6227e73f31fe891c24f472b19e38b49214e3829f",
+          "expected": "Tough",
+          "predicted": "Tough"
+        },
+        {
+          "row": 285,
+          "question_sha256": "7c1e246e1c9ed2456f07ba2d547d33c392de81edc672923aab8a4849f0f0bde8",
+          "expected": "Moderate",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 286,
+          "question_sha256": "4a302c4d39e5d9a9abd009dd9404953b65e01ef24cf6216065932f32ee8c1528",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 287,
+          "question_sha256": "430b466a146bc58eddb50cb2e20de06abfd46177af7c7451e2ea9a9003be833b",
+          "expected": "Tough",
+          "predicted": "Moderate"
+        },
+        {
+          "row": 288,
+          "question_sha256": "892ad31f41aac9cbd9cd50394308cf24b7aee28df00c2d63a059f42c1ac23379",
+          "expected": "Tough",
+          "predicted": "Tough"
+        },
+        {
+          "row": 289,
+          "question_sha256": "499868ceda217ee29a314474135e7ef12c05495b6397707a4fc1099dab527b2a",
+          "expected": "Moderate",
+          "predicted": "Easy"
+        },
+        {
+          "row": 290,
+          "question_sha256": "1037ee48f05e2a33c70263d6eef2f0654bf838971fdb2fe10af9d1bbf6ffab51",
+          "expected": "Tough",
+          "predicted": "Tough"
+        },
+        {
+          "row": 291,
+          "question_sha256": "0fc324da85bee64878d0afbdc392b56a3dcb1bdcf352ca2963158914dca4a3b7",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 292,
+          "question_sha256": "e431468c14d03f61801c502057fd8eecb8cbd31abd2ebd4b372e5b245e556972",
+          "expected": "Moderate",
+          "predicted": "Tough"
+        },
+        {
+          "row": 293,
+          "question_sha256": "6cd5a87962dc146ba6d835ac3e2a22b1fd9ca5b58d1321d60a6757b2089e3416",
+          "expected": "Easy",
+          "predicted": "Tough"
+        },
+        {
+          "row": 294,
+          "question_sha256": "cab1a404b5cd2a72d9f3b49445cb2f05116ba4113679077cf496c33a0f321997",
+          "expected": "Easy",
+          "predicted": "Tough"
+        },
+        {
+          "row": 295,
+          "question_sha256": "b1c67afa9b0d8f7af22d2ce608c6a638d34433bfe50f4184ef9b1150f15ef9bb",
+          "expected": "Easy",
+          "predicted": "Tough"
+        }
+      ]
+    }
+  },
+  "python": "3.12.10",
+  "cpu_count": 16,
+  "ram_bytes": 16857817088,
+  "cuda_available": false,
+  "torch_threads": 4,
+  "versions": {
+    "torch": "2.14.1",
+    "transformers": "5.19.0",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.3",
+    "joblib": "1.6.0"
+  },
+  "total_seconds": 90.76488360005897,
+  "process_rss_after_bytes": 760053760
+}

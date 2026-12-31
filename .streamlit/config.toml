@@ -1,0 +1,14 @@
+[server]
+fileWatcherType = "none"
+enableCORS = true
+enableXsrfProtection = true
+enableStaticServing = false
+maxUploadSize = 10
+disconnectedSessionTTL = 60
+[browser]
+gatherUsageStats = false
+[client]
+toolbarMode = "viewer"
+showErrorDetails = "none"
+[theme]
+primaryColor = "#3157CF"

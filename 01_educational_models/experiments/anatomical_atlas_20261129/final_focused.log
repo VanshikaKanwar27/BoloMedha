@@ -1,0 +1,8 @@
+.................................                                        [100%]
+============================= slowest 5 durations =============================
+51.41s call     tests/test_anatomical_atlas.py::test_actual_student_atlas_commands_preserve_answer_and_models
+20.54s call     tests/test_anatomical_atlas.py::test_progressive_visibility_and_exports[superior]
+17.69s call     tests/test_anatomical_atlas.py::test_five_assets_have_licensed_originals_and_stable_identity
+16.05s call     tests/test_anatomical_atlas.py::test_progressive_visibility_and_exports[sagittal]
+15.90s call     tests/test_anatomical_atlas.py::test_progressive_visibility_and_exports[inferior]
+33 passed in 194.76s (0:03:14)

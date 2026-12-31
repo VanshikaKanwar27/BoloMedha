@@ -1,0 +1,26 @@
+{
+  "status": "blocked_no_cuda",
+  "pretrained_checkpoint_loaded": null,
+  "gradient_steps": 0,
+  "examples_seen": 0,
+  "training_loss": null,
+  "validation_loss": null,
+  "gpu": null,
+  "peak_vram_bytes": null,
+  "training_duration_seconds": null,
+  "adapter_path": null,
+  "base_vs_adapter_metrics": null,
+  "bundle": "C:\\Users\\vansh\\OneDrive\\Desktop\\robovaani-model-research\\01_educational_models\\training\\pilots\\phase8b_20261101_v2",
+  "bundle_sha256": "629e4b996c7564545b0d0c8aeb8516bdf9390a7e81be69ecf8657cb1b13f3f7a",
+  "eligible_pool": {
+    "train": 5884,
+    "validation": 1441
+  },
+  "pilot": {
+    "train": 256,
+    "validation": 128
+  },
+  "uploaded": false,
+  "weights_downloaded": false,
+  "random_model_substituted": false
+}

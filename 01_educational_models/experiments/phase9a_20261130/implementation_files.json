@@ -1,0 +1,14 @@
+[
+  "multilingual/commands.py",
+  "multilingual/config.py",
+  "multilingual/streamlit_ui.py",
+  "multilingual/text.py",
+  "multilingual/translation.py",
+  "multilingual/__init__.py",
+  "unified_classifier_app.py",
+  "visual_learning/visual_commands.py",
+  "visual_learning/visual_interaction_ui.py",
+  "visual_learning/maths.py",
+  "visual_learning/engine.py",
+  "branding.py"
+]

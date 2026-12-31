@@ -1,0 +1,12 @@
+{"id": "M01", "arm": "after", "seconds": 43.2, "calls": 1, "status": "ok", "error": null}
+{"id": "M02", "arm": "after", "seconds": 30.82, "calls": 1, "status": "ok", "error": null}
+{"id": "M03", "arm": "after", "seconds": 39.47, "calls": 1, "status": "ok", "error": null}
+{"id": "M04", "arm": "after", "seconds": 34.62, "calls": 1, "status": "ok", "error": null}
+{"id": "M05", "arm": "after", "seconds": 58.11, "calls": 1, "status": "ok", "error": null}
+{"id": "M06", "arm": "after", "seconds": 56.78, "calls": 1, "status": "ok", "error": null}
+{"id": "P01", "arm": "after", "seconds": 49.42, "calls": 2, "status": "uncertain", "error": null}
+{"id": "P02", "arm": "after", "seconds": 25.27, "calls": 1, "status": "ok", "error": null}
+{"id": "P03", "arm": "after", "seconds": 33.76, "calls": 1, "status": "ok", "error": null}
+{"id": "P04", "arm": "after", "seconds": 71.26, "calls": 1, "status": "ok", "error": null}
+{"id": "P05", "arm": "after", "seconds": 55.93, "calls": 1, "status": "ok", "error": null}
+{"id": "P06", "arm": "after", "seconds": 76.67, "calls": 1, "status": "ok", "error": null}

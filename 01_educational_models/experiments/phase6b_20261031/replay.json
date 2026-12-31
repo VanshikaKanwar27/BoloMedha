@@ -1,0 +1,121 @@
+{
+  "source_sha256": "2c34052bb07fdfb4d1c3fdcbaeca81e2399ab6b147b308fc119db437b137075a",
+  "status": "Replay diagnostics, not educator-reviewed accuracy",
+  "rows": [
+    {
+      "id": "genetics",
+      "question": "Two heterozygous pea plants (Tt × Tt) are crossed, where T is dominant for tallness. Show the Punnett square, genotype and phenotype ratios and probability of a short offspring.",
+      "before_status": "ok",
+      "before_verification": {
+        "status": "passed_limited",
+        "checks_applied": [
+          "monohybrid",
+          "validated visual facts"
+        ],
+        "issues": [],
+        "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+      },
+      "after_status": "ok",
+      "after_verification": {
+        "status": "passed_limited",
+        "checks_applied": [
+          "monohybrid",
+          "validated visual facts"
+        ],
+        "issues": [],
+        "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+      },
+      "after_final_answer": "Computed results for every requested output:\n\n**Genotype ratio:**\n\nTT:Tt:tt = 1:2:1\n\n**Phenotype ratio under complete dominance:**\n\nDominant:recessive = 3:1, assuming complete dominance.\n\n**Recessive offspring probability:**\n\nRecessive offspring (tt): 25%.\n\n**Punnett square:**\n\n| | T | t |\n|---|---|---|\n| T | TT | Tt |\n| t | Tt | tt |",
+      "calls_to_mock": 1,
+      "real_ollama_calls": 0
+    },
+    {
+      "id": "equilibrium",
+      "question": "At constant temperature, does increasing pressure change the equilibrium position and K for N2(g) + 3H2(g) ⇌ 2NH3(g)? Explain.",
+      "before_status": "ok",
+      "before_verification": {
+        "status": "passed_limited",
+        "checks_applied": [
+          "concepts"
+        ],
+        "issues": [],
+        "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+      },
+      "after_status": "uncertain",
+      "after_verification": {
+        "status": "failed",
+        "checks_applied": [
+          "concepts"
+        ],
+        "issues": [
+          {
+            "code": "equilibrium_conditions",
+            "message": "A total-pressure change alone does not identify reactant partial-pressure changes. Specify compression/expansion or inert gas and its constraint. State a conditional assumption or request clarification; do not certify an unconditional shift/no-shift."
+          }
+        ],
+        "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+      },
+      "after_final_answer": "Increasing pressure does not change the equilibrium position or the equilibrium constant K for the reaction N₂(g) + 3H₂(g) ⇌ 2NH₃(g) at a constant temperature. The equilibrium position remains unchanged because the number of moles of gas is not altered.\n\n**Effect of the specified pressure/volume change on equilibrium position:**\n\nThe equilibrium position does not shift.\n\n**Effect on K at the stated temperature:**\n\nThe equilibrium constant K does not change.",
+      "calls_to_mock": 2,
+      "real_ollama_calls": 0
+    },
+    {
+      "id": "sql",
+      "question": "Write an SQL query to find departments with more than three employees and display each department name and its average salary, ordered by average salary descending. Assume a table employees(department, salary).",
+      "before_status": "uncertain",
+      "before_verification": {
+        "status": "failed",
+        "checks_applied": [
+          "sql"
+        ],
+        "issues": [
+          {
+            "code": "sql_code_format",
+            "message": "Put the runnable final SQL query in a fenced sql code block. End the statement with a semicolon, not an English sentence period. Keep explanation and punctuation outside code."
+          },
+          {
+            "code": "sql_missing",
+            "message": "Preserve one complete SQL query in the final answer."
+          }
+        ],
+        "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+      },
+      "after_status": "uncertain",
+      "after_verification": {
+        "status": "failed",
+        "checks_applied": [
+          "sql"
+        ],
+        "issues": [
+          {
+            "code": "sql_code_format",
+            "message": "Put the runnable final SQL query in a fenced sql code block. End the statement with a semicolon, not an English sentence period. Keep explanation and punctuation outside code."
+          },
+          {
+            "code": "sql_missing",
+            "message": "Preserve one complete SQL query in the final answer."
+          }
+        ],
+        "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+      },
+      "after_final_answer": "$$\\text{SELECT department, AVG(salary) AS avg_salary FROM employees GROUP BY department HAVING COUNT(department) > 3 ORDER BY avg_salary DESC$$",
+      "calls_to_mock": 2,
+      "real_ollama_calls": 0
+    },
+    {
+      "id": "sql_stray_format_label",
+      "after_status": "uncertain",
+      "after_verification": {
+        "status": "passed_limited",
+        "checks_applied": [
+          "sql"
+        ],
+        "issues": [],
+        "coverage": "Only listed deterministic checks and result presence; unrecognized reasoning, scientific claims and arbitrary code remain unverified."
+      },
+      "after_final_answer": "```sql\nSELECT department, AVG(salary) AS avg_salary\nFROM employees\nGROUP BY department\nHAVING COUNT(department) > 3\nORDER BY avg_salary DESC;\n```",
+      "calls_to_mock": 1,
+      "real_ollama_calls": 0
+    }
+  ]
+}

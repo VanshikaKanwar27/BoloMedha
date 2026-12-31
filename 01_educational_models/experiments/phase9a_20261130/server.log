@@ -1,0 +1,12 @@
+BoloMedha - Speak. Explore. Understand.
+Python: C:\Users\vansh\.codex\visualizations\2026\10\21\01a15ef0-828a-7b22-a623-81c0e1ab513b\phase7_multimodal_20261118\runtime\Scripts\python.exe
+Missing dependencies: none
+Repository: C:\Users\vansh\Documents\Codex\robovaani-model-research
+Vosk model: C:\Users\vansh\.codex\visualizations\2026\10\21\01a15ef0-828a-7b22-a623-81c0e1ab513b\local_speech_models\vosk-model-small-en-us-0.15
+Student application: http://127.0.0.1:8532/
+The existing Ollama, classifier and speech thresholds are preserved.
+
+  You can now view your Streamlit app in your browser.
+
+  URL: http://127.0.0.1:8532
+

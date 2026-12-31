@@ -1,0 +1,24 @@
+{
+  "exit_code": 1,
+  "seconds": 723.9200803999847,
+  "command": [
+    "C:\\Users\\vansh\\.codex\\visualizations\\2026\\10\\21\\01a15ef0-828a-7b22-a623-81c0e1ab513b\\phase7_multimodal_20261118\\runtime\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "-m",
+    "not integration",
+    "--junitxml=C:\\Users\\vansh\\.codex\\visualizations\\2026\\10\\21\\01a15ef0-828a-7b22-a623-81c0e1ab513b\\anatomical_quality_20261129\\tests.xml",
+    "--basetemp=C:\\Users\\vansh\\.codex\\visualizations\\2026\\10\\21\\01a15ef0-828a-7b22-a623-81c0e1ab513b\\anatomical_quality_20261129\\test_temp",
+    "tests/test_anatomical_quality.py",
+    "tests/test_anatomical_atlas.py",
+    "tests/test_anatomy_ray_optics.py",
+    "tests/test_multimodal.py",
+    "tests/test_detailed_anatomy.py",
+    "tests/test_anatomy_teaching.py",
+    "tests/test_universal_visual_commands.py"
+  ]
+}

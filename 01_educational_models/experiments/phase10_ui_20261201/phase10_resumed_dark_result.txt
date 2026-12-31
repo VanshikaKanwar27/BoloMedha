@@ -1,0 +1,151 @@
+- generic: BoloMedha
+- paragraph: Speak. Explore. Understand.
+- paragraph: Your learning space
+- button "Help for Your learning space":
+- radiogroup "Your learning space":
+  - radio "Explore"
+  - paragraph: Explore
+  - radio "Tutor" [checked]
+  - paragraph: Tutor
+- paragraph: Appearance
+- button "Help for Appearance":
+- radiogroup "Appearance":
+  - radio "Light"
+  - paragraph: Light
+  - radio "Dark" [checked]
+  - paragraph: Dark
+- separator
+- paragraph: English tutoring · Hindi & Hinglish text experimental
+- paragraph: Offline English voice commands are available inside supported visuals. Spoken questions and read-aloud answers are not configured.
+- generic "keyboard_arrow_right Learning resources":
+  - generic: keyboard_arrow_right
+  - paragraph: Learning resources
+- generic "keyboard_arrow_right Current language support":
+  - generic: keyboard_arrow_right
+  - paragraph: Current language support
+- generic "keyboard_arrow_right Language preferences / भाषा प्राथमिकताएँ":
+  - generic: keyboard_arrow_right
+  - paragraph: Language preferences / भाषा प्राथमिकताएँ
+- generic "keyboard_arrow_right Recent prompts · this session":
+  - generic: keyboard_arrow_right
+  - paragraph: Recent prompts · this session
+- banner:
+  - button "Main menu":
+- heading "BoloMedha" [level=1]:
+  - text: BoloMedha
+  - link "Link to heading":
+    - /url: "#bolo-medha"
+- paragraph: India's Multilingual Voice AI-Powered Intelligent Tutoring Platform for K-12 Students
+- paragraph: Mathematics · Physics · Chemistry · Biology · Computer Science
+- heading "Your AI tutor workspace" [level=2]:
+  - text: Your AI tutor workspace
+  - link "Link to heading":
+    - /url: "#your-ai-tutor-workspace"
+- paragraph: One question. A worked explanation. A new way to see it.
+- heading "Ask BoloMedha" [level=3]:
+  - text: Ask BoloMedha
+  - link "Link to heading":
+    - /url: "#ask-bolo-medha"
+- paragraph: Explanation language
+- button "Help for Explanation language":
+- combobox "Explanation language": English
+- button "Open":
+- paragraph: English supported · हिन्दी / Hinglish experimental
+- paragraph: Your educational question
+- textbox "Your educational question":
+  - /placeholder: What are you curious about? Include the known values, complete question and any answer choices.
+  - text: Plot y = x² − 4 and explain its vertex and roots.
+- button "✨ Classify & Generate Answer" [disabled]:
+  - generic "✨ Classify & Generate Answer":
+    - paragraph: ✨ Classify & Generate Answer
+- button "↺ New question":
+  - generic "↺ New question":
+    - paragraph: ↺ New question
+- paragraph: English microphone commands are inside supported visuals. Voice question dictation and read-aloud are not configured.
+- heading "Question classification" [level=3]:
+  - text: Question classification
+  - link "Link to heading":
+    - /url: "#question-classification"
+- paragraph: Subject
+- paragraph: Mathematics
+- paragraph: Difficulty
+- paragraph: Moderate
+- paragraph: Subject confidence
+- paragraph: 95.8%
+- paragraph:
+  - strong: "Chapter:"
+  - text: Quadratic Equations
+- paragraph: "Difficulty: Usually needs several linked steps or an application of a concept."
+- generic "keyboard_arrow_right Prediction methods and limitations":
+  - generic: keyboard_arrow_right
+  - paragraph: Prediction methods and limitations
+- separator
+- heading "Your solution" [level=2]:
+  - text: Your solution
+  - link "Link to heading":
+    - /url: "#your-solution"
+- heading "Concept" [level=3]:
+  - text: Concept
+  - link "Link to heading":
+    - /url: "#concept"
+- paragraph: To plot the function y = x² - 4 and find its vertex and roots, we will first plot the function and then determine the vertex and roots.
+- paragraph: Reading view
+- button "Help for Reading view":
+- radiogroup "Reading view":
+  - radio "Full explanation"
+  - paragraph: Full explanation
+  - radio "Guided steps"
+  - paragraph: Guided steps
+  - radio "Overview" [checked]
+  - paragraph: Overview
+- paragraph: Overview keeps the concept and complete final response visible. It does not simplify or verify the wording.
+- generic "keyboard_arrow_right Worked steps":
+  - generic: keyboard_arrow_right
+  - paragraph: Worked steps
+- heading "Final answer" [level=3]:
+  - text: Final answer
+  - link "Link to heading":
+    - /url: "#final-answer"
+- paragraph: The function y = x² - 4 is a parabola that opens upwards with its vertex at the point (0, -4). The roots of the function are x = 2 and x = -2.
+- generic "keyboard_arrow_right Technical verification details":
+  - generic: keyboard_arrow_right
+  - paragraph: Technical verification details
+- paragraph: Check results describe only the expressions they could verify; they do not certify the full answer.
+- generic "keyboard_arrow_right Copy or save this explanation":
+  - generic: keyboard_arrow_right
+  - paragraph: Copy or save this explanation
+- button "Regenerate this answer":
+  - paragraph: Regenerate this answer
+- heading "Visual Explanation" [level=3]:
+  - text: Visual Explanation
+  - link "Link to heading":
+    - /url: "#visual-explanation"
+- generic "keyboard_arrow_right Voice and typed visual commands":
+  - generic: keyboard_arrow_right
+  - paragraph: Voice and typed visual commands
+- generic: Vertex 1
+- button:
+- 'button "Fullscreen: Function graph"':
+- paragraph: Function graph
+- generic "keyboard_arrow_right Zoomable visual SVG":
+  - generic: keyboard_arrow_right
+  - paragraph: Zoomable visual SVG
+- paragraph: Curves, real roots and intersections inside the displayed window are computed from the supplied expressions.
+- paragraph: Visual calculated independently from question inputs; it does not certify the generated answer or classifier prediction.
+- paragraph: x is real; trigonometric arguments are in radians. Default windows are illustrative, not given measurements.
+- paragraph: Polynomials are limited to degree two.
+- button "Download visual PNG":
+  - generic "Download visual PNG":
+    - paragraph: Download visual PNG
+- button "Download visual SVG":
+  - generic "Download visual SVG":
+    - paragraph: Download visual SVG
+- generic "keyboard_arrow_right Verification and local inference timing":
+  - generic: keyboard_arrow_right
+  - paragraph: Verification and local inference timing
+- generic "keyboard_arrow_right Keep exploring · example questions":
+  - generic: keyboard_arrow_right
+  - paragraph: Keep exploring · example questions
+- separator
+- paragraph: BoloMedha · Speak. Explore. Understand.
+- paragraph: AI explanations can contain mistakes. Checks cover supported calculations and facts, not every statement. Ask a teacher when you are unsure.

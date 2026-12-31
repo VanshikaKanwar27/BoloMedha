@@ -1,0 +1,90 @@
+{
+  "phase": "10",
+  "date": "2026-12-02",
+  "resumed": {
+    "documentWidth": 1280,
+    "height": 720,
+    "title": "BoloMedha • Educational AI",
+    "width": 1280,
+    "actual_response_completed": true,
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations",
+      "difficulty": "Moderate",
+      "subject_confidence_percent": 95.8
+    },
+    "in_app_timings_ms": {
+      "subject": 441.5987999527715,
+      "chapter": 30890.906899992842,
+      "difficulty": 11692.727099987678,
+      "answer_total": 50819.611399958376,
+      "generation": 50775.147399981506,
+      "verification": 18.603599979542196
+    },
+    "timing_scope": "Application timing fields exclude model-loading and browser/server overhead; not a measured total wall-clock latency or before/after speed comparison.",
+    "downloads": {
+      "png": {
+        "path": "C:\\Users\\vansh\\Downloads\\BoloMedha_function.png",
+        "bytes": 51382
+      },
+      "svg": {
+        "path": "C:\\Users\\vansh\\Downloads\\BoloMedha_function.svg",
+        "bytes": 53304
+      },
+      "markdown": {
+        "path": "C:\\Users\\vansh\\Downloads\\BoloMedha_explanation.md",
+        "bytes": 1286
+      }
+    },
+    "highlights": [
+      "Vertex 1"
+    ],
+    "dark_theme_preserved_answer_and_highlight": true
+  },
+  "live": {
+    "application_started": true,
+    "pdf_limit_after": "10MB per file",
+    "pdf_without_file_load_disabled": true,
+    "hindi_question": "मानव हृदय का चित्र दिखाओ।",
+    "hindi_detected": "hi",
+    "hinglish_question": "Human heart ka diagram dikhao.",
+    "hinglish_detected": "hi-Latn",
+    "both_unconfirmed_solve_disabled": true,
+    "new_translations_requested_in_final_ui_check": false
+  },
+  "earlier_saved_observations": {
+    "desktop": [
+      1280,
+      900
+    ],
+    "tablet": [
+      768,
+      1024
+    ],
+    "mobile": [
+      390,
+      844
+    ],
+    "document_width_matched_viewports": true,
+    "math_real_ollama": true,
+    "math_roots": [
+      -2,
+      2
+    ],
+    "math_vertex": [
+      0,
+      -4
+    ],
+    "hindi_typed_vertex": true,
+    "hinglish_typed_clear": true,
+    "zoom_percent": 125,
+    "reset_percent": 100,
+    "actual_png_svg_md_downloads": true,
+    "native_copy_acknowledged": true,
+    "external_clipboard_readback_verified": false,
+    "five_subject_cards": true,
+    "real_microphone_this_phase": false,
+    "long_disconnect_answer_loss_observed": true
+  },
+  "scope": "Earlier observations are retained from saved screenshots, DOM and export evidence, not a new five-subject real-inference benchmark."
+}

@@ -1,0 +1,44 @@
+{
+  "checked_on": "2026-11-01",
+  "sources": [
+    {
+      "name": "JEEBench",
+      "publisher": "DAIR, IIT Delhi",
+      "source_url": "https://github.com/dair-iitd/JEEBench",
+      "license": "MIT repository licence; underlying JEE examination-content training rights require review",
+      "license_url": "https://github.com/dair-iitd/JEEBench/blob/main/LICENSE",
+      "total": 515,
+      "subjects": [
+        "Physics",
+        "Chemistry",
+        "Mathematics"
+      ],
+      "chapter_labels": "Not verified without acquiring the data",
+      "difficulty_labels": null,
+      "exam_type": "JEE Advanced 2016-2023 per publisher",
+      "answers": "Includes GPT model responses; not educator-approved worked references",
+      "paper_ids": "Years specified at collection level; per-item identifiers not verified",
+      "status": "not_acquired_pending_underlying_rights_and_reference_quality",
+      "commercial_training": "Not established for original examination questions",
+      "noncommercial_training": "Not established",
+      "download": "Public dataset.zip; not downloaded",
+      "leakage": "Potential old JEE question-family overlap",
+      "ncert": "Needs reviewed mappings"
+    },
+    {
+      "name": "Official NTA NEET/JEE materials",
+      "source_url": "https://nta.ac.in/",
+      "license_url": "https://nta.ac.in/CopyrightPolicy",
+      "status": "manual_permission_verification_required",
+      "evidence": "Copyright-policy URL could not be retrieved; no training authorization assumed and no records acquired",
+      "record_count": null,
+      "subject_distribution": null,
+      "chapter_labels": null,
+      "difficulty_labels": null,
+      "exam_labels": "Require item-level original-paper evidence",
+      "commercial_training": false,
+      "noncommercial_training": false
+    }
+  ],
+  "ingested_records": 0
+}
