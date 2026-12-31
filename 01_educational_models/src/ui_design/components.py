@@ -78,7 +78,7 @@ def reading_steps(st,steps):
  for i,step in enumerate(steps,1):
   st.markdown(f'**{i}.**')
   # The UI owns numbering; remove a duplicate prefix supplied by the model.
-  clean_step=re.sub(r'^\\s*\\d+[.)]\\s*','',str(step),count=1)
+  clean_step=re.sub(r'^\s*\d+[.)]\s*','',str(step),count=1)
   render_math(clean_step,st)
 
 def explanation_copy(answer):
